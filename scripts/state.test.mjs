@@ -29,10 +29,39 @@ test("Share URLs preserve comparison and exploration state with legacy aliases",
     };
 
     const root = restore("/");
+    assert.equal(root.view, "surface");
+    assert.equal(root.geoLayer, "routes");
+    assert.equal(root.batteryReturn, false);
     assert.equal(root.compareMode, "battery");
     assert.equal(root.batteryCapacity, 75);
     writeUrl(root);
     assert.equal(writtenUrl, undefined);
+
+    for (const url of ["/?view=compare", "/?capacity=75"]) {
+      const study = restore(url);
+      assert.equal(study.view, "compare");
+      assert.equal(study.material, "nickel");
+      writeUrl(study);
+      assert.equal(writtenUrl ?? url, "/?view=compare");
+    }
+    assert.equal(restore("/?view=surface&material=graphite").geoLayer, "sites");
+    assert.equal(restore("/?view=map&variant=lfp").geoLayer, "sites");
+    const optical = reducer(restore("/?view=statistics"), {
+      type: "variant",
+      id: "fiber",
+    });
+    assert.equal(optical.view, "surface");
+    assert.equal(optical.geoLayer, "routes");
+    writeUrl(optical);
+    const sharedOptical = restore(writtenUrl);
+    assert.equal(sharedOptical.variant, "fiber");
+    assert.equal(sharedOptical.geoLayer, "routes");
+    const bridge = restore(
+      "/?view=surface&variant=lfp&component=anode&material=graphite&from=battery&capacity=100",
+    );
+    assert.equal(bridge.batteryReturn, true);
+    assert.equal(bridge.geoLayer, "sites");
+    assert.equal(bridge.batteryCapacity, 100);
 
     const site = data.sites.find((item) => item.country === "Korea, North");
     assert.equal(

@@ -1,5 +1,15 @@
 # Verification record
 
+## Globe home and product routes, 24 November 2026
+
+The canonical root opens the Surface globe over the first battery route. All 18 catalogue designs have a sourced product itinerary. Some designs share a family example. The route catalogue distinguishes documented examples, announced projects and illustrative sequences. City anchors give the stages a location. The connecting curves show their order.
+
+- App source SHA-256 `2e3ef2b3d82ae7315859a392bebd88479745bf718434f164b9029efd678dc8e6`. Production tree SHA-256 `65be6ea1cb3e75138436d86c0b6b6dc7209bfc3308086a3551783f9fb0cdb840`. Route revision `routes-2026-11-24.1` has source SHA-256 `c6f43244ddf16559d7d52c89d1cf2e2a9858cc6efe0e5f1cba074756fb6a9e2b`. The commodity snapshot remains `2026-11-24.1`. The battery model remains `anl-nmc811-lfp-2023-v1`, version 1.0.0.
+- The production build, 33 automated tests, snapshot validator and historical-site validator passed. The build retained its existing bundle-size advisory. Route tests cover catalogue completeness, geodesic endpoints, the moving marker and reduced motion.
+- Browser verification used local Playwright because the Browser plugin was unavailable. On phone-sized WebKit, each product displayed its globe, ordered stages and source links. The 320-pixel sweep found no horizontal overflow. At 390 × 844 the globe canvas began 216 pixels from the top and was 349 pixels tall. Desktop Chrome at 1440 × 900 produced different globe frames with animation enabled and identical frames with reduced motion.
+- The globe, flat map, browser Back, explicit comparison links and Ask remained accessible. Disabling WebGL exposed a working flat-map fallback. An independent reviewer identified nearby cities whose dots overlapped at world scale. The final build adds fitted regional maps and an optional Australian detail on the opening route. On 320-pixel WebKit the Australian pair was 90 pixels apart in the local detail. The Chilean pairs were 80 and 23 pixels apart in the inset and 224 and 64 pixels apart on the regional flat map. The English jet-blade stages were 37 pixels apart in the inset.
+- The existing iPhone review preview was updated under the owner's authorization for device testing. Netlify deployment `6b05f04205b3b6850974680c` served all 12 published assets byte-for-byte as built. Over HTTPS, iPhone-sized WebKit opened the globe, switched to the Galileo route, restored it after reload, opened Ask, followed the explicit comparison link and displayed the regional details. Physical iPhone Safari touch and performance acceptance remain with the owner. [iPhone preview](https://iphone-review--material-earth-astra.netlify.app/)
+
 ## Ask Material Earth on iPhone, 24 November 2026
 
 The phone test build adds a local question box for material uses, historical sites, country figures and the NMC811–LFP comparison. Country follow-ups reuse the previous material and measure. A source link accompanies reported facts, and unsupported requests explain the coverage available. The app keeps questions in memory for the current page session.

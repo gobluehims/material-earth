@@ -16,6 +16,8 @@ export interface State {
   country: string | null;
   site: string | null;
   view: View;
+  geoLayer: "routes" | "sites";
+  batteryReturn: boolean;
   measure: Measure;
   compareMode: "battery" | "variants" | "materials";
   batteryCapacity: number;
@@ -58,7 +60,26 @@ export function initialState(): State {
     "country",
     "site",
     "tonnage",
+    "layer",
+    "from",
   ].some((key) => q.has(key));
+  const hasComparisonSelection = [
+    "compareMode",
+    "compareA",
+    "compareB",
+    "mapA",
+    "mapB",
+    "capacity",
+    "batteryComponent",
+  ].some((key) => q.has(key));
+  const geoLayer =
+    q.get("layer") === "routes" ||
+    (q.get("layer") !== "sites" &&
+      !hasExploreSelection &&
+      !hasComparisonSelection &&
+      !requestedView)
+      ? "routes"
+      : "sites";
   const requestedCompareMode = q.get("compareMode");
   const compareMode =
     requestedCompareMode === "materials" || requestedCompareMode === "variants"
@@ -79,9 +100,11 @@ export function initialState(): State {
       requestedView ?? "",
     )
       ? requestedView
-      : hasExploreSelection
-        ? "surface"
-        : "compare") as View,
+      : !hasExploreSelection && hasComparisonSelection
+        ? "compare"
+        : "surface") as View,
+    geoLayer,
+    batteryReturn: q.get("from") === "battery",
     measure: (["production", "reserves", "refining"].includes(
       q.get("measure") ?? "",
     )
@@ -117,7 +140,7 @@ export function initialState(): State {
     tonnageOpen: q.get("tonnage") === "open",
     tonnageTab: q.get("tonnageTab") === "knowledge" ? "knowledge" : "countries",
     reducedMotion: reduce,
-    autoRotate: !reduce && !q.has("country") && !q.has("site"),
+    autoRotate: geoLayer === "sites" && !reduce && !country && !site,
     opacity: 0.3,
     basemap: "natural",
   };
@@ -167,6 +190,9 @@ export function reducer(s: State, a: Action): State {
     return {
       ...s,
       variant: v.id,
+      view: s.view === "both" ? "both" : "surface",
+      geoLayer: "routes",
+      batteryReturn: false,
       component: preferred.component,
       material: preferred.material,
       measure: preferred.measure,
@@ -184,6 +210,7 @@ export function reducer(s: State, a: Action): State {
     return {
       ...s,
       component: c.id,
+      geoLayer: "sites",
       material: c.materials[0]?.material ?? s.material,
       country: null,
       site: null,
@@ -192,15 +219,29 @@ export function reducer(s: State, a: Action): State {
   }
   if (a.type === "material")
     return data.materials.some((m) => m.id === a.id)
-      ? { ...s, material: a.id, country: null, site: null, autoRotate: false }
+      ? {
+          ...s,
+          material: a.id,
+          geoLayer: "sites",
+          country: null,
+          site: null,
+          autoRotate: false,
+        }
       : s;
   if (a.type === "country")
-    return { ...s, country: a.name, site: null, autoRotate: false };
+    return {
+      ...s,
+      country: a.name,
+      geoLayer: a.name ? "sites" : s.geoLayer,
+      site: null,
+      autoRotate: false,
+    };
   const site = data.sites.find((x) => x.id === a.id);
   return site
     ? {
         ...s,
         site: site.id,
+        geoLayer: "sites",
         country: canonicalCountry(site.country),
         material: site.materials.includes(s.material)
           ? s.material
@@ -211,20 +252,26 @@ export function reducer(s: State, a: Action): State {
 }
 export function writeUrl(s: State, mode: "replace" | "push" = "replace") {
   const q = new URLSearchParams();
-  const isDefaultStudy =
-    s.view === "compare" &&
+  const isDefaultHome =
+    s.view === "surface" &&
     s.compareMode === "battery" &&
-    s.variant === "nmc" &&
-    s.component === "cathode" &&
-    s.material === "nickel" &&
-    s.measure === "production" &&
+    s.geoLayer === "routes" &&
+    s.variant === defaultVariant.id &&
+    s.component === defaultSelection.component &&
+    s.material === defaultSelection.material &&
+    s.measure === defaultSelection.measure &&
     s.batteryCapacity === 75 &&
     s.batteryComponent === "all" &&
+    !s.batteryReturn &&
+    !s.tonnageOpen &&
+    s.tonnageTab === "countries" &&
     !s.country &&
     !s.site;
 
-  if (!isDefaultStudy) {
+  if (!isDefaultHome) {
     q.set("view", s.view);
+    if (s.geoLayer === "routes") q.set("layer", s.geoLayer);
+    if (s.batteryReturn && s.view !== "compare") q.set("from", "battery");
     if (s.view === "compare" && s.compareMode === "battery") {
       if (s.material !== "nickel") q.set("material", s.material);
     } else {

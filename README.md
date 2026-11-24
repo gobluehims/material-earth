@@ -1,7 +1,7 @@
 # Material Earth
 
-Compare how battery chemistry changes material dependencies, then explore the
-source-backed catalogue behind modern technology.
+Follow product stages on an interactive globe and explore the source-backed
+catalogue behind modern technology.
 
 A working React / TypeScript exhibit with a Three.js Earth, technology component illustrations, country statistics, a floating tonnage infographic, comparison, search, source details and a guided tour. All application data and basemaps are local. External requests occur only when you follow a source link.
 
@@ -25,7 +25,8 @@ Stop the development server before starting the preview on the same port. Overri
 
 ## Explore
 
-- The root route opens the NMC811–LFP battery design study at a 75 kWh reference capacity. **Explore** opens the broader technology catalogue.
+- The root opens the Surface globe with an Australia–South Korea lithium example. Choose from 18 product designs to see documented or illustrative stages, city labels and source links. Open **Historical sites** for MRDS and commodity evidence. **Compare** opens the 75 kWh NMC811–LFP study on first visit.
+- The arrows show stage order. Pause the traveling marker to keep routes static, or use reduced motion in Display settings. **Map** offers the same itinerary as a flat view, including when the browser cannot run WebGL. Regional views show nearby stages in more detail.
 - Select a technology, component, then material. The globe, material explanation and country statistics update together.
 - Catalogue labels distinguish technologies with reviewed country tables from relationship-only entries. When a technology contains a quantitatively covered material, the first selection prefers it.
 - Drag the Earth, scroll to zoom, or use the zoom/reset buttons. Keyboard: focus the globe, use arrow keys, + / −, Home and Enter. Interaction stops automatic rotation.
@@ -33,10 +34,10 @@ Stop the development server before starting the preview on the same port. Overri
 - Site types use small mine, deposit, occurrence, processing and historical-record symbols with larger interaction targets. Numbered symbols contain real grouped records at the current map scale and open a complete member list. Hover or focus a site or country for its actual record or country evidence; historical site status does not establish current operation.
 - Open **Tonnage lens** beside the Earth. Its equalizer-style country bars follow material, measure and country selection. Click a bar or country label to focus the map. **Known & unknown** separates reserve stocks, identified resources and sourced undiscovered estimates; unavailable figures are never shown as zero. The panel collapses and moves below the globe on mobile.
 - Where three compatible quantified country rows and a published world total exist, the lens and Statistics view show their combined share. Withheld and unavailable rows are excluded and disclosed.
-- Open **Compare → Battery design study** or the prompt above the globe for a sourced **NMC811 vs LFP** comparison. Start with technology, design comparison or evidence; each choice moves focus to the corresponding section of the same model. Choose 1–200 kWh of reference battery capacity; paired component layers filter the material table. Quantified electrode inputs come from Argonne Table 12; missing quantities remain unquantified.
+- Open **Compare → Battery design study** or the link below the globe for a sourced **NMC811 vs LFP** comparison. Start with technology, design comparison or evidence; each choice moves focus to the corresponding section of the same model. Choose 1–200 kWh of reference battery capacity; paired component layers filter the material table. Quantified electrode inputs come from Argonne Table 12; missing quantities remain unquantified.
 - Follow a material into separate mining/refining country context. A compact coverage strip distinguishes the modeled requirement, mining, refining, battery-grade conversion and supplier-allocation evidence. Open Earth and return without losing capacity, component, material, stage or country. Country shares use a compatible published world denominator; they do not describe the reference battery’s suppliers. CSV exports include the engineering assumptions and source locator; JSON also includes source records and the reviewed commodity observations.
 - **Other comparisons** retains the original variant/material explorer. Its country charts use a shared metric-ton scale; these remain commodity totals, not per-technology quantities.
-- Search technology, component, material, country or historical site. Cmd/Ctrl+K opens search. The tour, source drawer and share action are available on desktop and mobile. Share URLs omit default state so the main study uses the canonical root URL.
+- Search technology, component, material, country or historical site. Cmd/Ctrl+K opens search. The tour, source drawer and share action are available on desktop and mobile. Share URLs retain the selected product, geography or comparison, and omit defaults on the globe home.
 - **Ask** looks up materials, historical sites, country figures and the NMC811–LFP study on desktop and mobile. Try `Australia lithium mine production` or `What is germanium used for?`. Answers use the bundled records and link to their sources. Your questions stay in the current page session.
 
 ## Included content

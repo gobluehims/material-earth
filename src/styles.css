@@ -4010,15 +4010,6 @@ input[type="checkbox"] {
     padding: 12px;
   }
 }
-@media (min-width: 1450px) {
-  .explorer:has(.battery-entry) .tonnage-panel {
-    top: 210px;
-    max-height: calc(100% - 242px);
-  }
-  .explorer:has(.battery-entry) .display-toggle {
-    top: 185px;
-  }
-}
 @media (max-width: 700px) {
   .capacity-presets {
     width: 145px;
@@ -5092,6 +5083,306 @@ input[type="checkbox"] {
     bottom: auto;
     width: auto;
     height: 1px;
+  }
+}
+
+.explorer-toolbar:has(.geography-layer) {
+  flex-wrap: wrap;
+}
+.geography-layer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.geography-layer button:not(.icon-button) {
+  min-height: 32px;
+  padding: 5px 9px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.geography-layer button[aria-pressed="true"] {
+  border-color: #667759;
+  background: #253629;
+  color: #e0eccd;
+}
+.route-explorer .display-toggle {
+  position: static;
+  margin-left: 3px;
+}
+.route-explorer .explorer-heading {
+  padding-block: 14px 12px;
+}
+.route-explorer .main-visual {
+  min-height: 270px;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 50% 49%, #20363d80, transparent 66%);
+}
+.route-endpoint-labels {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.route-endpoint-labels span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  padding: 3px 5px;
+  border: 1px solid #a67a4266;
+  border-radius: 4px;
+  background: #101a20c9;
+  color: #ffdda7;
+  white-space: nowrap;
+  font: 500 10px/1.2 var(--sans);
+}
+.globe-unavailable .route-endpoint-labels {
+  display: none;
+}
+.globe-unavailable .globe-render > .empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  background: #0d171c;
+}
+.flat-route-line,
+.flat-route-halo {
+  fill: none;
+  stroke-linecap: round;
+  stroke: #ffca82;
+}
+.flat-route-line {
+  stroke-width: 2;
+}
+.flat-route-halo {
+  stroke-width: 7;
+  opacity: 0.23;
+}
+.route-itinerary {
+  flex: none;
+  position: relative;
+  z-index: 5;
+  margin: 7px 22px 12px;
+  padding: 11px 14px 13px;
+  border: 1px solid #415349;
+  border-radius: 8px;
+  background: #121e23;
+}
+.route-itinerary-heading {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.route-itinerary-heading p {
+  color: #e0ba87;
+  font-size: 10px;
+}
+.route-itinerary-heading h2 {
+  margin-top: 3px;
+  font: 20px/1.2 var(--serif);
+  color: #f1efe0;
+}
+.route-sources {
+  position: relative;
+}
+.route-sources summary {
+  padding: 6px 0;
+  color: var(--sage);
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.route-sources > div {
+  position: absolute;
+  z-index: 8;
+  right: 0;
+  bottom: calc(100% + 4px);
+  display: grid;
+  width: min(312px, calc(100vw - 74px));
+  gap: 8px;
+  padding: 12px;
+  background: #19272a;
+  border: 1px solid #526753;
+  border-radius: 6px;
+  box-shadow: 0 8px 30px #020809aa;
+}
+.route-sources > div p {
+  color: #c5d4c8;
+  font-size: 11px;
+  line-height: 1.45;
+}
+.route-sources a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--sage);
+  font-size: 12px;
+  text-decoration: underline;
+}
+.route-sources a svg {
+  flex: none;
+}
+.route-stops {
+  display: flex;
+  gap: 9px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.route-summary-regional {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(110px, 40%);
+  gap: 10px;
+  align-items: center;
+}
+.route-summary-regional .route-stops {
+  flex-direction: column;
+  gap: 6px;
+}
+.route-summary-regional .route-stops li > svg {
+  display: none;
+}
+.regional-route-map {
+  display: block;
+  width: 100%;
+  max-height: 132px;
+  border: 1px solid #43564d;
+  border-radius: 5px;
+}
+.flat-map-view > .regional-route-map {
+  width: min(100%, 625px);
+  max-height: 300px;
+  margin-inline: auto;
+}
+.route-local-detail {
+  margin-top: 8px;
+}
+.route-local-detail summary {
+  color: var(--sage);
+  font-size: 11px;
+  cursor: pointer;
+}
+.route-local-detail .regional-route-map {
+  max-width: 280px;
+  margin-top: 7px;
+}
+.route-stops li {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.route-stop-number {
+  display: grid;
+  flex: 0 0 21px;
+  height: 21px;
+  place-items: center;
+  border: 1px solid #a98757;
+  border-radius: 50%;
+  color: #ffdfa6;
+  font-size: 10px;
+}
+.route-stops li > div {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  font-size: 10px;
+  color: #a8bbba;
+}
+.route-stops li strong {
+  color: #eef0e6;
+  font-size: 11px;
+}
+.route-stops li > svg {
+  flex: none;
+  margin-inline-start: auto;
+  color: #c39a63;
+}
+.mobile-tech label {
+  min-width: 0;
+}
+.mobile-tech label select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 720px) {
+  .route-explorer .explorer-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .route-explorer .mobile-tech {
+    padding: 10px 17px 8px;
+  }
+  .route-explorer .mobile-tech label {
+    width: 100%;
+  }
+  .route-explorer .mobile-tech select {
+    flex: 1;
+    width: 0;
+    min-height: 36px;
+  }
+  .route-explorer .explorer-toolbar {
+    padding-bottom: 2px;
+    gap: 7px;
+  }
+  .route-explorer .geography-layer {
+    width: 100%;
+  }
+  .route-explorer .display-toggle {
+    margin-inline-start: auto;
+  }
+  .route-explorer .main-visual {
+    height: clamp(370px, 62svh, min(490px, calc(100vw + 50px)));
+  }
+  .route-explorer .main-visual:has(.both-sides) {
+    height: clamp(620px, 85svh, 760px);
+  }
+  .route-itinerary {
+    margin: 6px 16px 12px;
+  }
+  .route-stops {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .route-stops li {
+    position: relative;
+  }
+  .route-stops li > svg {
+    display: none;
+  }
+  .route-stops li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: calc(50% + 12px);
+    height: calc(100% - 14px);
+    width: 1px;
+    background: #856b4c;
+  }
+}
+
+@media (max-width: 360px) {
+  .explorer-toolbar .view-tabs button {
+    min-width: 0;
+    padding-inline: 8px;
+  }
+  .explorer-toolbar .view-tabs button svg {
+    display: none;
   }
 }
 

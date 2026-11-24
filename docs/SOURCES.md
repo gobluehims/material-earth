@@ -19,6 +19,12 @@ The 231 records include unknown values and published world/other-country aggrega
 
 MRDS contributes **921 unique sites from 922 retained original records**, spread by deterministic sampling from its full downloadable CSV. Its global coverage is uneven and systematic updating ceased in 2011. Historical mines, deposits/prospects, occurrences, processing facilities and unclassified records are distinct. No geochemical sample is labelled a deposit. Point counts do not measure resource abundance, recovery or current operation. Generalized Natural Earth geometry has 177 country features and may omit small jurisdictions; the search and statistics lists still expose included country records.
 
+## Product route examples
+
+Route evidence revision **routes-2026-11-24.1** covers all 18 catalogue designs. **Documented supply example** means the cited report describes the transfer or delivery being shown. **Announced project** means the source records a supply plan. **Illustrative sequence** uses separately sourced locations and stages to explain how the product family works. Related designs may share an industry example where the exact grade or device chain is unspecified.
+
+Route anchors are approximate city or facility locations. Great-circle connectors show stage order at globe scale. Plant details and any documented project or supplier relationship are scoped in each itinerary’s source panel. The route record and source links live in [the route catalogue](../src/data/routes.ts), separately from the commodity and relationship snapshot.
+
 ## Resource assessment coverage
 
 The separate `resourceAssessments` collection has **29 records**. Lithium's MCS 2026 World Resources paragraph reports measured and indicated resources in contained lithium tonnes: 26 countries and a rounded world total of **150 million t**. It does not supply a global undiscovered lithium tonnage.
@@ -34,7 +40,7 @@ The **Known & unknown** panel keeps these observations separate from reserves an
 - Aggregate rare-earth-oxide and platinum-group totals are not assigned to individual Nd, Dy, Pt or Ir. Semiconductor-grade purity and manufacturing capacity are not inferred from mineral statistics.
 - Graphite notes distinguish mined natural graphite from manufactured synthetic graphite. SiC, GaN and polyolefin are manufactured materials; their constituent links do not establish a supply chain.
 - Copper is the only included refining series. Rhenium's “mine” series is explicitly the USGS recovered-byproduct estimate; Chile's footnote includes roaster residues originating in several countries.
-- Exploration targets, geochemical concentration samples, forecasts, manufacturer supply routes and subsurface geometry are not inferred or synthesized. The separate battery study scales explicit published kg/kWh values; it does not infer a complete battery composition or supplier origin. See `BATTERY-MODEL.md`.
+- Exploration targets, geochemical concentration samples, forecasts and subsurface geometry are outside this snapshot. Product routes cite selective examples for specific stages or documented transfers. The separate battery study scales published kg/kWh values, with no complete battery composition or supplier allocation. See `BATTERY-MODEL.md`.
 - USMIN was evaluated as U.S.-focused. Its individual releases were not merged without record reconciliation. CMMI sample chemistry was not conflated with mineral inventories. The IEA explorer was inspected as a supplementary scenario source and no projections were imported. The USGS Critical Minerals Atlas was evaluated; the newer MCS 2026 release supplies the implemented country statistics.
 - Commodity-specific MCS chapters improve quantitative coverage; additional USGS/USMIN deposit releases remain future ingestion work rather than fabricated global sites.
 - The catalogue uses representative published designs and historical process examples, not a complete composition for every commercial product. Intel's 45 nm high-k example is dated 2007. The turbine and aerospace alloy facts describe component materials, not whole engines or aircraft. No official critical-mineral classification is assigned without a selected jurisdiction and edition.

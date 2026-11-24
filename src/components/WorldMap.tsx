@@ -3,6 +3,8 @@ import { geoNaturalEarth1, geoPath, geoGraticule10 } from "d3-geo";
 import type { FeatureCollection, Feature, Geometry } from "geojson";
 import type { Measure, Site, Statistic } from "../types";
 import { canonicalCountry } from "../data";
+import { RouteMapOverlay } from "./RegionalRouteMap";
+import type { ProductRoute } from "../data/routes";
 import {
   groupProjectedSites,
   siteKind,
@@ -87,6 +89,7 @@ export function WorldMap({
   color = "#bdd0a1",
   compact = false,
   shadeCountries = true,
+  route,
 }: {
   world: Countries | null;
   sites?: Site[];
@@ -100,6 +103,7 @@ export function WorldMap({
   color?: string;
   compact?: boolean;
   shadeCountries?: boolean;
+  route?: ProductRoute;
 }) {
   const frame = useRef<HTMLDivElement>(null);
   const stableId = useId().replaceAll(":", "");
@@ -211,7 +215,11 @@ export function WorldMap({
         className={`world-map ${compact ? "compact" : ""}`}
         viewBox="0 0 900 480"
         role="group"
-        aria-label="Flat world map. Select a country or documented site."
+        aria-label={
+          route
+            ? "Flat world map showing the product route"
+            : "Flat world map. Select a country or documented site."
+        }
         onPointerLeave={() => {
           dismissed.current = false;
           setHover(null);
@@ -245,7 +253,7 @@ export function WorldMap({
             const value = shadeCountries ? row?.value : null;
             const center = path.centroid(feature);
             const show = (clientX: number, clientY: number) => {
-              if (dismissed.current) return;
+              if (route || dismissed.current) return;
               const point = position(clientX, clientY);
               setHover({
                 key: `country-${name}`,
@@ -275,9 +283,13 @@ export function WorldMap({
                 }
                 stroke={name === country ? "#fff" : "#536366"}
                 strokeWidth={name === country ? 1.8 : 0.5}
-                tabIndex={compact ? -1 : 0}
-                role="button"
-                aria-label={`${name}. ${row ? formatMapRow(row) : `No reviewed ${measure} record`}. Select country.`}
+                tabIndex={compact || route ? -1 : 0}
+                role={route ? undefined : "button"}
+                aria-label={
+                  route
+                    ? undefined
+                    : `${name}. ${row ? formatMapRow(row) : `No reviewed ${measure} record`}. Select country.`
+                }
                 aria-describedby={
                   hover?.key === `country-${name}` ? previewId : undefined
                 }
@@ -287,7 +299,7 @@ export function WorldMap({
                 }}
                 onPointerMove={(event) => show(event.clientX, event.clientY)}
                 onFocus={() => {
-                  if (dismissed.current) return;
+                  if (route || dismissed.current) return;
                   const point = Number.isFinite(center[0])
                     ? svgPosition(center[0], center[1])
                     : { x: 150, y: 110 };
@@ -308,12 +320,13 @@ export function WorldMap({
                   setHover(null);
                 }}
                 onClick={() => {
+                  if (route) return;
                   groupTrigger.current = null;
                   setOpenGroup(null);
                   onCountry(name);
                 }}
                 onKeyDown={(event) => {
-                  if (event.key === "Enter" || event.key === " ") {
+                  if (!route && (event.key === "Enter" || event.key === " ")) {
                     event.preventDefault();
                     onCountry(name);
                   }
@@ -322,6 +335,7 @@ export function WorldMap({
             );
           },
         )}
+        {route && <RouteMapOverlay route={route} projection={projection} />}
         {groups.map((group) => {
           const first = group.members[0];
           const isSelected = group.members.some((site) => site.id === selected);

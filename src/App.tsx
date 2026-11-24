@@ -1,4 +1,6 @@
 import { TonnagePanel } from "./components/TonnagePanel";
+import { RouteItinerary } from "./components/RouteItinerary";
+import { RegionalRouteMap } from "./components/RegionalRouteMap";
 import { CreditsDialog } from "./components/CreditsDialog";
 import { AskDialog } from "./components/AskDialog";
 import { CREATOR_NAME, COPYRIGHT_YEAR } from "./credits";
@@ -53,6 +55,7 @@ import {
 } from "./data";
 import { siteKind, siteKindLabel } from "./data/geography.mjs";
 import { batteryModel, batteryRows } from "./data/battery.mjs";
+import { isRegionalRoute, productRoutes } from "./data/routes";
 import type { Exchange } from "./data/ask";
 import { initialState, reducer, writeUrl } from "./state";
 import type { Action, State } from "./state";
@@ -83,10 +86,11 @@ const icons: Record<string, LucideIcon> = {
   Clock3,
 };
 const batteryMaterialIds = new Set(batteryRows(1).map((row) => row.material));
+const noSites: typeof data.sites = [];
 const tours = [
   {
     title: "Start with a technology",
-    body: "Batteries store energy through chemistry. Switch between the two representative cell designs in the right panel.",
+    body: "Choose a product to see a sourced example of its stages around the world.",
   },
   {
     title: "Look inside the component",
@@ -135,6 +139,12 @@ export default function App() {
   const patch = (p: Partial<State>) => dispatch({ type: "patch", patch: p });
   const { tech, variant } = variantById[state.variant];
   const m = materialById[state.material];
+  const hasEarthView = ["surface", "both", "map"].includes(state.view);
+  const route =
+    hasEarthView && state.geoLayer === "routes"
+      ? productRoutes[state.variant]
+      : undefined;
+  const regionalRoute = route && isRegionalRoute(route) ? route : undefined;
   const hasMaterialRelationship = variant.components
     .find((component) => component.id === state.component)
     ?.materials.some((relationship) => relationship.material === m.id);
@@ -197,12 +207,16 @@ export default function App() {
       ? "NMC811 vs LFP battery materials — Material Earth"
       : comparing
         ? "Technology and material comparisons — Material Earth"
-        : `${m.name}${hasMaterialRelationship ? ` in ${tech.name}` : ""} — Material Earth`;
+        : route
+          ? `${variant.name} routes — Material Earth`
+          : `${m.name}${hasMaterialRelationship ? ` in ${tech.name}` : ""} — Material Earth`;
     const description = isBatteryStudy
       ? "Compare NMC811 and LFP at the same battery capacity, then trace the materials into sourced global production data."
       : comparing
         ? "Compare technology designs and their materials using sourced relationships and country statistics."
-        : `Explore ${m.name}${hasMaterialRelationship ? ` in ${tech.name}` : ""}, with sourced material relationships, geographic records, and available country statistics.`;
+        : route
+          ? "Explore selected product stages on an interactive globe, with linked sources for each example."
+          : `Explore ${m.name}${hasMaterialRelationship ? ` in ${tech.name}` : ""}, with sourced material relationships, geographic records, and available country statistics.`;
     document.title = title;
     document
       .querySelector<HTMLMetaElement>('meta[name="description"]')
@@ -213,6 +227,8 @@ export default function App() {
     state.compareMode,
     state.view,
     tech.name,
+    route,
+    variant.name,
   ]);
   const source = (ids: string[] = []) => {
     setSourceIds(ids);
@@ -256,6 +272,11 @@ export default function App() {
   const view = (v: View) => {
     patch({ view: v, autoRotate: false });
   };
+  const selectProduct = (id: string) => {
+    dispatch({ type: "variant", id });
+    if (window.matchMedia("(max-width: 900px)").matches)
+      window.scrollTo({ top: 0, behavior: "instant" });
+  };
   const selectSite = (id: string) => {
     const site = data.sites.find((item) => item.id === id);
     if (site && recordType !== "all" && recordType !== site.type)
@@ -285,6 +306,7 @@ export default function App() {
       patch({
         view: "compare",
         compareMode: "battery",
+        geoLayer: "sites",
         compareA: "nmc",
         compareB: "lfp",
         variant: "nmc",
@@ -294,6 +316,7 @@ export default function App() {
         site: null,
         measure: "production",
         batteryComponent: "all",
+        batteryReturn: false,
         autoRotate: false,
       });
     if (id === "power") {
@@ -322,6 +345,7 @@ export default function App() {
         component: "cathode",
         material: "lithium",
         view: "surface",
+        geoLayer: n === 0 ? "routes" : "sites",
         measure: "production",
         country: null,
         site: null,
@@ -334,6 +358,7 @@ export default function App() {
         component: "cathode",
         material: "nickel",
         view: "surface",
+        geoLayer: "sites",
         measure: "production",
         country: null,
         site: null,
@@ -469,10 +494,7 @@ export default function App() {
                   key={t.id}
                   className={tech.id === t.id ? "active" : ""}
                   aria-pressed={tech.id === t.id}
-                  onClick={() => {
-                    dispatch({ type: "variant", id: t.variants[0].id });
-                    if (state.view === "compare") view("surface");
-                  }}
+                  onClick={() => selectProduct(t.variants[0].id)}
                 >
                   <Icon size={21} strokeWidth={1.35} />
                   <span>
@@ -523,101 +545,52 @@ export default function App() {
             Built by Astra.
           </div>
         </aside>
-        <main className="explorer">
+        <main className={`explorer${route ? " route-explorer" : ""}`}>
           <div className="mobile-tech">
             <label>
-              Technology
+              Product
               <select
-                aria-label="Technology on mobile"
-                value={tech.id}
-                onChange={(e) => {
-                  dispatch({
-                    type: "variant",
-                    id: data.technologies.find((t) => t.id === e.target.value)!
-                      .variants[0].id,
-                  });
-                  if (state.view === "compare") view("surface");
-                }}
+                aria-label="Product on mobile"
+                value={variant.id}
+                onChange={(event) => selectProduct(event.target.value)}
               >
                 {data.technologies.map((t) => (
-                  <option key={t.id} value={t.id}>
-                    {t.name}
-                  </option>
+                  <optgroup key={t.id} label={t.name}>
+                    {t.variants.map((item) => (
+                      <option key={item.id} value={item.id}>
+                        {item.name}
+                      </option>
+                    ))}
+                  </optgroup>
                 ))}
               </select>
             </label>
-            <button
-              className="icon-button"
-              aria-label="Browse materials and countries"
-              onClick={() => search()}
-            >
-              <Search size={19} />
-            </button>
           </div>
           {state.view !== "compare" && (
             <div className="explorer-heading">
               <div>
-                <h1>From technology. To the Earth.</h1>
-                <p>
-                  See which materials a technology depends on, then inspect the
-                  country evidence available for each one.
-                </p>
+                <h1>
+                  {route ? variant.name : "From technology. To the Earth."}
+                </h1>
+                {!route && (
+                  <p>
+                    See which materials a technology depends on, then inspect
+                    the country evidence available for each one.
+                  </p>
+                )}
               </div>
-              <button
-                className="display-toggle icon-button"
-                aria-expanded={display}
-                aria-label="Display and motion settings"
-                onClick={() => setDisplay(!display)}
-              >
-                <SlidersHorizontal size={18} />
-              </button>
+              {!route && (
+                <button
+                  className="display-toggle icon-button"
+                  aria-expanded={display}
+                  aria-label="Display and motion settings"
+                  onClick={() => setDisplay(!display)}
+                >
+                  <SlidersHorizontal size={18} />
+                </button>
+              )}
             </div>
           )}
-          {state.view !== "compare" &&
-            tech.id === "batteries" &&
-            (batteryMaterialIds.has(state.material) ? (
-              <button
-                className="battery-entry battery-return-bridge"
-                onClick={() =>
-                  patch({
-                    view: "compare",
-                    compareMode: "battery",
-                    measure:
-                      state.measure === "refining" ? "refining" : "production",
-                    batteryComponent: returnBatteryComponent,
-                    autoRotate: false,
-                  })
-                }
-              >
-                <span>
-                  <strong>Return to your battery comparison</strong>
-                  <small>
-                    {state.batteryCapacity} kWh · {m.name} ·{" "}
-                    {returnBatteryComponent} ·{" "}
-                    {
-                      measureNames[
-                        state.measure === "refining" ? "refining" : "production"
-                      ]
-                    }
-                    {state.country ? ` · ${state.country}` : ""}
-                  </small>
-                </span>
-                <ArrowRight size={20} />
-              </button>
-            ) : (
-              <button
-                className="battery-entry"
-                onClick={() => guide("battery")}
-              >
-                <span>
-                  <strong>
-                    What changes when a battery changes chemistry?
-                  </strong>
-                  <small>Explore NMC811 vs LFP at the same capacity</small>
-                </span>
-                <ArrowRight size={20} />
-              </button>
-            ))}
           {!(state.view === "compare" && state.compareMode === "battery") && (
             <div className="explorer-toolbar">
               <div className="view-tabs" aria-label="Map view">
@@ -644,25 +617,65 @@ export default function App() {
                   </button>
                 ))}
               </div>
-              <label className="measure-select">
-                <span>Measure</span>
-                <select
-                  aria-label="Data measure"
-                  value={state.measure}
-                  onChange={(e) =>
-                    patch({
-                      measure: e.target.value as Measure,
-                      autoRotate: false,
-                    })
-                  }
-                >
-                  {Object.entries(measureNames).map(([id, name]) => (
-                    <option key={id} value={id}>
-                      {name}
-                    </option>
-                  ))}
-                </select>
-              </label>
+              {hasEarthView && (
+                <div className="geography-layer" aria-label="Globe layer">
+                  <button
+                    type="button"
+                    aria-pressed={state.geoLayer === "routes"}
+                    onClick={() =>
+                      patch({
+                        geoLayer: "routes",
+                        country: null,
+                        site: null,
+                        autoRotate: false,
+                      })
+                    }
+                  >
+                    Product routes
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={state.geoLayer === "sites"}
+                    onClick={() =>
+                      patch({ geoLayer: "sites", autoRotate: false })
+                    }
+                  >
+                    Historical sites
+                  </button>
+                  {route && (
+                    <button
+                      type="button"
+                      className="display-toggle icon-button"
+                      aria-expanded={display}
+                      aria-label="Display and motion settings"
+                      onClick={() => setDisplay(!display)}
+                    >
+                      <SlidersHorizontal size={16} />
+                    </button>
+                  )}
+                </div>
+              )}
+              {!route && (
+                <label className="measure-select">
+                  <span>Measure</span>
+                  <select
+                    aria-label="Data measure"
+                    value={state.measure}
+                    onChange={(e) =>
+                      patch({
+                        measure: e.target.value as Measure,
+                        autoRotate: false,
+                      })
+                    }
+                  >
+                    {Object.entries(measureNames).map(([id, name]) => (
+                      <option key={id} value={id}>
+                        {name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
             </div>
           )}
           {display && (
@@ -717,7 +730,8 @@ export default function App() {
               >
                 <Globe
                   world={world}
-                  sites={sites}
+                  sites={route ? noSites : sites}
+                  route={route}
                   state={state}
                   color={m.color}
                   onSite={(id) => dispatch({ type: "site", id })}
@@ -732,21 +746,28 @@ export default function App() {
             )}
             {state.view === "map" && (
               <div className="flat-map-view">
-                <WorldMap
-                  world={world}
-                  sites={sites}
-                  rows={countryRows}
-                  shadeCountries={false}
-                  selected={state.site}
-                  country={state.country}
-                  material={m.id}
-                  measure={state.measure}
-                  onCountry={(name) => dispatch({ type: "country", name })}
-                  onSite={(id) => dispatch({ type: "site", id })}
-                  color={m.color}
-                />
+                {regionalRoute ? (
+                  <RegionalRouteMap route={regionalRoute} world={world} />
+                ) : (
+                  <WorldMap
+                    world={world}
+                    sites={route ? noSites : sites}
+                    route={route}
+                    rows={countryRows}
+                    shadeCountries={false}
+                    selected={state.site}
+                    country={state.country}
+                    material={m.id}
+                    measure={state.measure}
+                    onCountry={(name) => dispatch({ type: "country", name })}
+                    onSite={(id) => dispatch({ type: "site", id })}
+                    color={m.color}
+                  />
+                )}
                 <p className="map-caption">
-                  All regions in one view · Select a country or historical site
+                  {route
+                    ? `${regionalRoute ? "Regional view · " : ""}Great-circle connectors between route stages`
+                    : "All regions in one view · Select a country or historical site"}
                 </p>
               </div>
             )}
@@ -799,7 +820,14 @@ export default function App() {
               </div>
             )}
           </div>
-          {state.view !== "compare" && (
+          {route && (
+            <RouteItinerary route={route} world={world}>
+              {regionalRoute && globeVisible && (
+                <RegionalRouteMap route={regionalRoute} world={world} />
+              )}
+            </RouteItinerary>
+          )}
+          {state.view !== "compare" && !route && (
             <div className="map-legend">
               <button onClick={() => setDialog("sites")}>
                 <i style={{ background: m.color }} />
@@ -845,7 +873,7 @@ export default function App() {
               )}
             </div>
           )}
-          {["surface", "both", "map"].includes(state.view) && (
+          {hasEarthView && !route && (
             <TonnagePanel
               state={state}
               onPatch={patch}
@@ -853,11 +881,59 @@ export default function App() {
               onSource={source}
             />
           )}
+          {state.view !== "compare" &&
+            tech.id === "batteries" &&
+            (state.batteryReturn && batteryMaterialIds.has(state.material) ? (
+              <button
+                className="battery-entry battery-return-bridge"
+                onClick={() =>
+                  patch({
+                    view: "compare",
+                    compareMode: "battery",
+                    measure:
+                      state.measure === "refining" ? "refining" : "production",
+                    batteryComponent: returnBatteryComponent,
+                    batteryReturn: false,
+                    autoRotate: false,
+                  })
+                }
+              >
+                <span>
+                  <strong>Return to your battery comparison</strong>
+                  <small>
+                    {state.batteryCapacity} kWh · {m.name} ·{" "}
+                    {returnBatteryComponent} ·{" "}
+                    {
+                      measureNames[
+                        state.measure === "refining" ? "refining" : "production"
+                      ]
+                    }
+                    {state.country ? ` · ${state.country}` : ""}
+                  </small>
+                </span>
+                <ArrowRight size={20} />
+              </button>
+            ) : (
+              <button
+                className="battery-entry"
+                onClick={() => guide("battery")}
+              >
+                <span>
+                  <strong>Compare NMC811 and LFP batteries</strong>
+                  <small>Explore materials at the same battery capacity</small>
+                </span>
+                <ArrowRight size={20} />
+              </button>
+            ))}
         </main>
         {state.view !== "compare" && (
           <Inspector
             state={state}
-            dispatch={dispatch}
+            dispatch={(action) =>
+              action.type === "variant"
+                ? selectProduct(action.id)
+                : dispatch(action)
+            }
             onSource={source}
             onUsed={() => setDialog("used")}
             onSites={() => setDialog("sites")}

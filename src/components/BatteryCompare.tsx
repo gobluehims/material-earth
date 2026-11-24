@@ -699,6 +699,8 @@ export function BatteryCompare({
               onClick={() =>
                 onPatch({
                   view: "surface",
+                  geoLayer: "sites",
+                  batteryReturn: true,
                   measure: activeMeasure,
                   variant: ["iron", "phosphorus"].includes(selected.material)
                     ? "lfp"

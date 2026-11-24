@@ -15,25 +15,18 @@ import type { Site } from "../types";
 import type { State } from "../state";
 import { canonicalCountry, data } from "../data";
 import { groupProjectedSites, siteKind } from "../data/geography.mjs";
+import type { ProductRoute } from "../data/routes";
+import { createGlobeRoute, placeRouteLabels, vectorFor } from "./GlobeRoutes";
 import {
   GeographyPreview,
   SiteGroupPopover,
   type Preview,
 } from "./GeographyPreview";
 
-export const vectorFor = (lat: number, lon: number) => {
-  const a = (lat * Math.PI) / 180;
-  const b = (lon * Math.PI) / 180;
-  return new THREE.Vector3(
-    Math.cos(a) * Math.cos(b),
-    Math.sin(a),
-    -Math.cos(a) * Math.sin(b),
-  );
-};
-
 type Props = {
   world: Countries | null;
   sites: Site[];
+  route?: ProductRoute;
   state: State;
   color: string;
   onSite: (id: string) => void;
@@ -54,6 +47,7 @@ type Viewport = {
 export function Globe(props: Props) {
   const host = useRef<HTMLDivElement>(null);
   const markers = useRef<HTMLDivElement>(null);
+  const routeLabels = useRef<HTMLDivElement>(null);
   const markerGroups = useRef(new Map<number, Site[]>());
   const dismissed = useRef(false);
   const previewId = `globe-preview-${useId().replaceAll(":", "")}`;
@@ -66,6 +60,9 @@ export function Globe(props: Props) {
   live.current = props;
   const [failed, setFailed] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [playing, setPlaying] = useState(true);
+  const animateRoute = useRef(playing);
+  animateRoute.current = playing;
   const [coverage, setCoverage] = useState({ symbols: 0, records: 0 });
   const [hover, setHover] = useState<{
     key: string;
@@ -160,6 +157,7 @@ export function Globe(props: Props) {
     props.state.material,
     props.state.measure,
     props.sites,
+    props.route,
   ]);
 
   useEffect(() => {
@@ -198,7 +196,12 @@ export function Globe(props: Props) {
       20,
     );
     const oppositeCamera = camera.clone();
-    camera.position.copy(vectorFor(17, 5).multiplyScalar(4));
+    const home = vectorFor(17, 5).multiplyScalar(4);
+    let route = live.current.route;
+    let routeVariant = live.current.state.variant;
+    let routeLayer = route ? createGlobeRoute(route) : undefined;
+    if (routeLayer) scene.add(routeLayer.object);
+    camera.position.copy(routeLayer?.center ?? home);
     camera.lookAt(0, 0, 0);
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enablePan = false;
@@ -209,8 +212,10 @@ export function Globe(props: Props) {
     controls.maxZoom = 2.8;
     controls.zoomSpeed = 0.6;
     let dragging = false;
+    let target: THREE.Vector3 | null = null;
     const onStart = () => {
       dragging = true;
+      target = null;
       groupTrigger.current = null;
       setHover(null);
       setOpenGroup(null);
@@ -318,7 +323,8 @@ export function Globe(props: Props) {
       height: number,
     ) => {
       const aspect = width / Math.max(1, height);
-      const extent = (width > 650 ? 1.1 : 1.16) / Math.min(1, aspect);
+      const extent =
+        (routeLayer ? 1.19 : width > 650 ? 1.1 : 1.16) / Math.min(1, aspect);
       target.left = -extent * aspect;
       target.right = extent * aspect;
       target.top = extent;
@@ -403,7 +409,7 @@ export function Globe(props: Props) {
       setHover(null);
     };
     const pointerMove = (event: PointerEvent) => {
-      if (dismissed.current) return;
+      if (live.current.route || dismissed.current) return;
       if (dragging || event.buttons) {
         setHover(null);
         return;
@@ -440,7 +446,10 @@ export function Globe(props: Props) {
       setHover(null);
     };
     const click = (event: MouseEvent) => {
-      if (Math.hypot(event.clientX - down.x, event.clientY - down.y) > 5)
+      if (
+        live.current.route ||
+        Math.hypot(event.clientX - down.x, event.clientY - down.y) > 5
+      )
         return;
       const country = raycast(event);
       if (country) live.current.onCountry(country);
@@ -453,7 +462,7 @@ export function Globe(props: Props) {
       return countryAt(lat, lon);
     };
     const showCenterCountry = () => {
-      if (dismissed.current) return;
+      if (live.current.route || dismissed.current) return;
       const country = centerCountry();
       if (!country) return;
       const row = data.statistics.find(
@@ -482,6 +491,7 @@ export function Globe(props: Props) {
         return;
       }
       if (event.key === "Enter") {
+        if (live.current.route) return;
         const country = centerCountry();
         if (country) live.current.onCountry(country);
         return;
@@ -499,6 +509,7 @@ export function Globe(props: Props) {
       )
         return;
       event.preventDefault();
+      target = null;
       setHover(null);
       live.current.onInteract();
       if (event.key === "Home") api.current?.reset();
@@ -534,7 +545,6 @@ export function Globe(props: Props) {
     renderer.domElement.addEventListener("keydown", key);
     renderer.domElement.addEventListener("focus", showCenterCountry);
 
-    let target: THREE.Vector3 | null = null;
     api.current = {
       zoom: (direction) => {
         live.current.onInteract();
@@ -551,7 +561,7 @@ export function Globe(props: Props) {
         setHover(null);
         camera.zoom = 1;
         camera.updateProjectionMatrix();
-        target = vectorFor(17, 5).multiplyScalar(4);
+        target = (routeLayer?.center ?? home).clone();
       },
       focus: (lat, lon) => {
         target = vectorFor(lat, lon).multiplyScalar(4);
@@ -561,19 +571,45 @@ export function Globe(props: Props) {
     let last = 0;
     let lastCoverage = "";
     let disposed = false;
+    let contextLost = false;
+    const onContextLost = (event: Event) => {
+      event.preventDefault();
+      contextLost = true;
+      setFailed(true);
+      setLoading(false);
+    };
+    renderer.domElement.addEventListener("webglcontextlost", onContextLost);
     const cameraDirection = new THREE.Vector3();
     const markerPosition = new THREE.Vector3();
     const siteIndex = new Map<string, number>();
     const render = (time: number) => {
-      if (disposed) return;
+      if (disposed || contextLost) return;
       frame = requestAnimationFrame(render);
       if (live.current.hidden || document.hidden) return;
       const delta = Math.min((time - last) / 1000, 0.05);
       last = time;
       const { state, sites } = live.current;
+      if (
+        route !== live.current.route ||
+        (route && routeVariant !== state.variant)
+      ) {
+        if (routeLayer) {
+          scene.remove(routeLayer.object);
+          routeLayer.dispose();
+        }
+        route = live.current.route;
+        routeVariant = state.variant;
+        routeLayer = route ? createGlobeRoute(route) : undefined;
+        if (routeLayer) {
+          scene.add(routeLayer.object);
+          camera.zoom = 1;
+          target = routeLayer.center.clone();
+        }
+      }
+      routeLayer?.update(delta, !state.reducedMotion && animateRoute.current);
       sites.forEach((site, index) => siteIndex.set(site.id, index));
       controls.enableDamping = !state.reducedMotion;
-      controls.autoRotate = state.autoRotate && !state.reducedMotion;
+      controls.autoRotate = !route && state.autoRotate && !state.reducedMotion;
       controls.autoRotateSpeed = 0.22;
       controls.update(delta);
       if (target) {
@@ -626,6 +662,13 @@ export function Globe(props: Props) {
         viewport.camera.updateMatrixWorld();
       });
       cameraDirection.copy(camera.position).normalize();
+      if (route && routeLabels.current)
+        placeRouteLabels(
+          route,
+          routeLabels.current,
+          viewports,
+          cameraDirection,
+        );
       const points = sites.flatMap((site) => {
         markerPosition.copy(vectorFor(site.lat, site.lon));
         const near = markerPosition.dot(cameraDirection) >= 0;
@@ -716,6 +759,10 @@ export function Globe(props: Props) {
       renderer.domElement.removeEventListener("click", click);
       renderer.domElement.removeEventListener("keydown", key);
       renderer.domElement.removeEventListener("focus", showCenterCountry);
+      renderer.domElement.removeEventListener(
+        "webglcontextlost",
+        onContextLost,
+      );
       sphereGeo.dispose();
       sphereMat.dispose();
       natural?.dispose();
@@ -725,6 +772,7 @@ export function Globe(props: Props) {
       overlayMat.dispose();
       atmosphere.geometry.dispose();
       atmosphereMat.dispose();
+      routeLayer?.dispose();
       renderer.dispose();
       renderer.domElement.remove();
       api.current = null;
@@ -747,12 +795,34 @@ export function Globe(props: Props) {
     }
   }, [props.state.site, props.state.country, props.world, props.sites]);
 
+  const motionActive = props.route
+    ? playing && !props.state.reducedMotion
+    : props.state.autoRotate;
   return (
     <div
-      className={`globe-stage ${props.state.view === "both" ? "both-sides" : ""}`}
+      className={`globe-stage ${props.state.view === "both" ? "both-sides" : ""}${failed ? " globe-unavailable" : ""}`}
+      data-product-route={props.route ? props.state.variant : undefined}
+      data-route-motion={
+        props.route
+          ? motionActive && !failed
+            ? "playing"
+            : "static"
+          : undefined
+      }
       style={{ display: props.hidden ? "none" : undefined }}
     >
       <div className="globe-render" ref={host}>
+        {props.route && (
+          <div
+            className="route-endpoint-labels"
+            ref={routeLabels}
+            aria-hidden="true"
+          >
+            {props.route.stops.map((stop) => (
+              <span key={stop.city}>{stop.city.split(",")[0]}</span>
+            ))}
+          </div>
+        )}
         {props.state.view === "both" && (
           <div className="globe-hemisphere-labels" aria-hidden="true">
             <span className="globe-hemisphere-label">Near hemisphere</span>
@@ -824,8 +894,9 @@ export function Globe(props: Props) {
           <div className="empty">
             <h3>Your browser cannot display WebGL.</h3>
             <p>
-              The same documented geography is available in the flat map and
-              accessible site list.
+              {props.route
+                ? "See the same product itinerary on the flat map."
+                : "The same documented geography is available in the flat map and accessible site list."}
             </p>
             <button onClick={() => props.onPatch({ view: "map" })}>
               Open world map
@@ -833,36 +904,55 @@ export function Globe(props: Props) {
           </div>
         )}
       </div>
-      <div className="globe-controls">
-        <button aria-label="Zoom out" onClick={() => api.current?.zoom(-1)}>
-          <Minus size={18} />
-        </button>
-        <button aria-label="Zoom in" onClick={() => api.current?.zoom(1)}>
-          <Plus size={18} />
-        </button>
-        <button aria-label="Reset globe" onClick={() => api.current?.reset()}>
-          <RotateCcw size={16} />
-        </button>
-        <button
-          aria-label={
-            props.state.autoRotate ? "Pause rotation" : "Resume rotation"
-          }
-          aria-pressed={props.state.autoRotate}
-          disabled={props.state.reducedMotion}
-          onClick={() => props.onPatch({ autoRotate: !props.state.autoRotate })}
-        >
-          {props.state.autoRotate ? <Pause size={15} /> : <Play size={15} />}
-        </button>
-      </div>
-      <div className="globe-hint">
-        Drag to rotate · Scroll to zoom · Enter selects centered country
-        {coverage.records > coverage.symbols && (
-          <span>
-            {coverage.symbols} symbols represent {coverage.records} records at
-            this scale; numbered symbols open member lists
-          </span>
-        )}
-      </div>
+      {!failed && (
+        <>
+          <div className="globe-controls">
+            <button aria-label="Zoom out" onClick={() => api.current?.zoom(-1)}>
+              <Minus size={18} />
+            </button>
+            <button aria-label="Zoom in" onClick={() => api.current?.zoom(1)}>
+              <Plus size={18} />
+            </button>
+            <button
+              aria-label="Reset globe"
+              onClick={() => api.current?.reset()}
+            >
+              <RotateCcw size={16} />
+            </button>
+            <button
+              aria-label={
+                props.route
+                  ? motionActive
+                    ? "Pause route animation"
+                    : "Play route animation"
+                  : motionActive
+                    ? "Pause rotation"
+                    : "Resume rotation"
+              }
+              aria-pressed={motionActive}
+              disabled={props.state.reducedMotion}
+              onClick={() =>
+                props.route
+                  ? setPlaying(!playing)
+                  : props.onPatch({ autoRotate: !props.state.autoRotate })
+              }
+            >
+              {motionActive ? <Pause size={15} /> : <Play size={15} />}
+            </button>
+          </div>
+          <div className="globe-hint">
+            {props.route
+              ? "Drag to rotate · Zoom to inspect stages"
+              : "Drag to rotate · Scroll to zoom · Enter selects centered country"}
+            {!props.route && coverage.records > coverage.symbols && (
+              <span>
+                {coverage.symbols} symbols represent {coverage.records} records
+                at this scale; numbered symbols open member lists
+              </span>
+            )}
+          </div>
+        </>
+      )}
     </div>
   );
 }
