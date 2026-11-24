@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "file": "mrds-csv.zip",
+      "url": "https://mrdata.usgs.gov/mrds/mrds-csv.zip",
+      "sha256": "31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477"
+    },
+    {
+      "file": "mcs2026.pdf",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1",
+      "sha256": "595e6e66674236dea40125a03eb1ea6b347f331c0bcf3411a1e77eba53c0d391"
+    },
+    {
+      "file": "doe.pdf",
+      "url": "https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf",
+      "sha256": "5f168dae430d49021b033974067680429474bbc1589e03dc24e8224e4e102082"
+    },
+    {
+      "file": "nasa.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20100011899/downloads/20100011899.pdf",
+      "sha256": "a2bdeb93a672a6493806b0f28490135e4062fb111f0ff67e3ebcb2668b34536f"
+    }
+  ],
+  "snapshotDate": "2026-09-06"
+}

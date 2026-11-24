@@ -1,0 +1,75 @@
+                                                                          RHENIUM
+
+Industry sources estimated global secondary production to be between                                      20,000 and                    25,000 kilograms in 2025, excluding
+rhenium recovered from spent catalysts, which was retained in a closed-                                loop system and reused to manufacture new
+catalysts.                            Several molybdenum-rhenium medical devices were approved by the U.S. Food and Drug Administration,
+highlighting the growing importance of medical implants as an end use for rhenium alongside aerospace and petroleum-
+reforming catalysts. As rhenium prices increased, recycling of rhenium-bearing superalloys was expected to become
+more financially attractive. However, industry sources indicated that recyclers would require prices to remain consistently
+above $3,000 per kilogram to offset high processing costs. In response, some companies increased investment in
+hydrometallurgical technologies to improve recovery from superalloy scrap.
+
+On November 7, 2025, the U.S. Final 2025 List of Critical Minerals was published in the Federal Register (90 FR 50494).
+The changes in the 2025 list from the prior list published in 2022 (87 FR 10381) were the addition of copper, lead,
+potash, rhenium, silicon, and silver, based on the U.S. Geological                                                       Survey updated methodology for the 2025 list. As
+required by the Energy Act, public comment and interagency input were requested in response to the draft U.S. list of
+critical minerals published in the Federal Register (90 FR 41591). Based on that input, boron, metallurgical coal,
+phosphate                     rock, and uranium were also added.
+
+World Mine Production and Reserves: Significant revisions were made to the 2024 production for China,
+Kazakhstan, and Uzbekistan based on company and Government reports. Reserves data for China were revised
+based on company and Government reports.
+                                                                               Mine productione, 7                                             Reserves8
+                                                                                   2024             2025
+United States                                                                     9,310            9,800                                          400,000
+Armenia                                                                             200               200                                           95,000
+Chile9                                                                          29,000           30,000                                         1,300,000
+China                                                                           20,000           20,000                                           200,000
+Kazakhstan                                                                        1,500            1,000                                          190,000
+Korea, Republic of                                                                3,000            3,000                                                  NA
+Poland                                                                            9,400          10,000                                                   NA
+Russia                                                                               NA                NA                                         310,000
+Uzbekistan                                                                        7,400            7,000                                                  NA
+  World total (rounded)                                                         79,800           81,000                                               Large
+
+World Resources:8 Most rhenium occurs with molybdenum in porphyry copper deposits. Identified U.S. resources
+are estimated to be about 7 million kilograms. Rhenium also is associated with copper minerals in sedimentary
+deposits in Armenia, Kazakhstan, Poland, Russia, and Uzbekistan, where ore is processed                                          for copper recovery and
+the rhenium-bearing residues are recovered at copper smelters.
+
+Substitutes:                     Substitutes for rhenium in platinum-rhenium catalysts are continually being evaluated;                                         one such
+application using iridium and tin has                                                                                          achieved commercial success. Other metals being evaluated for catalytic use
+include gallium, germanium, indium, selenium, silicon, tungsten, and vanadium. The use of these and other metals in
+bimetallic catalysts might decrease rhenium’s share of the existing catalyst market; however, this would likely be
+offset by rhenium-bearing catalysts being considered for use in several proposed gas-to-liquid projects. Materials that
+can substitute for rhenium in various                                       end uses are as follows: cobalt and tungsten for coatings on copper X-ray
+targets, rhodium and rhodium-iridium for high-                                        temperature thermocouples, tungsten and platinum-ruthenium for
+coatings on electrical contacts, and tungsten and tantalum for electron emitters.
+
+
+
+
+
+
+
+eEstimated. NA Not available. — Zero.
+
+1Based on 80% recovery of estimated rhenium contained in molybdenum disulfide concentrates. Secondary rhenium production not included.
+
+2Includes data for the following Harmonized Tariff Schedule of the United States (HTS) codes: 8112.41.1000, 8112.92.5000 (2021) and
+8112.41.5000 and 8112.49.0000 (2022–25). Does not include wrought forms.
+3The rhenium content of ammonium perrhenate is 69.42%.
+
+4Defined as production + imports – exports.
+
+5Average price per kilogram of rhenium in pellets (99.9% rhenium content) or catalytic-grade ammonium perrhenate (69.4% rhenium content).
+Source: Argus Media group, Argus Non-Ferrous Markets.
+6Defined as imports – exports.
+
+7Estimated amount of rhenium recovered in association with copper and molybdenum production. Secondary rhenium production not included.
+
+8See Appendix C for resource and reserve definitions and information concerning data sources.
+
+9Estimated rhenium recovered from roaster residues from Belgium, Chile, Mexico, and Peru.
+
+                                                          U.S. Geological Survey, Mineral Commodity Summaries, February 2026

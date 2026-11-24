@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://material-earth-astra.netlify.app/sitemap.xml

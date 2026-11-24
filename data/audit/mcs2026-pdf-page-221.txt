@@ -1,0 +1,109 @@
+APPENDIX C 
+Reserves and Resources 
+Reserves data are dynamic. They may be reduced as 
+ore is mined and (or) the feasibility of extraction 
+diminishes, or more commonly, they may continue to 
+increase as additional deposits (known or recently 
+discovered) are developed, or currently exploited 
+deposits are more thoroughly explored and (or) new 
+technology or economic variables improve their 
+economic feasibility. Reserves may be considered a 
+working inventory of mining companies’ supplies of an 
+economically extractable mineral commodity. As such, 
+the magnitude of that inventory is necessarily limited by 
+many considerations, including cost of drilling, taxes, 
+price of the mineral commodity being mined, and the 
+demand for it. Reserves will be developed to the point of 
+business needs and geologic limitations of economic 
+ore grade and tonnage. For example, in 1970, identified 
+and undiscovered world copper resources were 
+estimated to contain 1.6 billion metric tons of copper, 
+with reserves of about 280 million tons of copper. Since 
+then, about 712 million tons of copper have been 
+produced worldwide, but world copper reserves in 2024 
+were estimated to be 980 million tons of copper, more 
+than 3.5 times those in 1970, despite the depletion by 
+mining of much more than the 1970 estimated reserves. 
+Future supplies of minerals will come from reserves and 
+other identified resources, currently undiscovered 
+resources in deposits that will be discovered in the 
+future, and material that will be recycled from current 
+in-use stocks of minerals or from minerals in waste 
+disposal sites. Undiscovered deposits of minerals 
+constitute an important consideration in assessing future 
+supplies. Mineral-resource assessments have been 
+carried out for small parcels of land being evaluated for 
+land reclassification, for the Nation, and for the world. 
+Part A—Resource and Reserve Classification for Minerals1 
+Introduction 
+Through the years, geologists, mining engineers, and 
+others operating in the minerals field have used various 
+terms to describe and classify mineral resources, which 
+as defined herein include energy materials. Some of 
+these terms have gained wide use and acceptance, 
+although they are not always used with precisely the 
+same meaning. 
+The U.S. Geological Survey (USGS) collects information 
+about the quantity and quality of all mineral resources. In 
+1976, the USGS and the U.S. Bureau of Mines 
+developed a common classification and nomenclature, 
+which was published as USGS Bulletin 1450–A—
+“Principles of the Mineral Resource Classification 
+System of the U.S. Bureau of Mines and U.S. Geological 
+Survey.” Experience with this resource classification 
+system showed that some changes were necessary in 
+order to make it more workable in practice and more 
+useful in long-term planning. Therefore, representatives 
+of the USGS and the U.S. Bureau of Mines collaborated 
+to revise Bulletin 1450–A. Their work was published in 
+1980 as USGS Circular 831— “Principles of a 
+Resource/Reserve Classification for Minerals.” 
+Long-term public and commercial planning must be 
+based on the probability of discovering new deposits, on 
+developing economic extraction processes for currently 
+unworkable deposits, and on knowing which resources 
+are immediately available. Thus, resources must be 
+continuously reassessed in the light of new geologic 
+knowledge, of progress in science and technology, and 
+of shifts in economic and political conditions. To best 
+serve these planning needs, known resources should be 
+classified from two standpoints: (1) purely geologic or 
+physical and chemical characteristics— such as grade, 
+quality, tonnage, thickness, and depth— of the material 
+in place; and (2) profitability analyses based on costs of 
+1Based on U.S. Geological Survey Circular 831, 1980. 
+extracting and marketing the material in a given 
+economy at a given time. The former constitutes 
+important objective scientific information of the resource 
+and a relatively unchanging foundation upon which the 
+latter more valuable economic delineation can be based. 
+The revised classification system, designed generally for 
+all mineral materials, is shown graphically in figures C1 
+and C2; its components and their usage are described 
+in the text. The classification of mineral and energy 
+resources is necessarily arbitrary because definitional 
+criteria do not always coincide with natural boundaries. 
+The system can be used to report the status of mineral 
+and energy-fuel resources for the Nation or for specific 
+areas. 
+Resource and Reserve Definitions 
+A dictionary definition of resource, “something in reserve 
+or ready if needed,” has been adapted for mineral and 
+energy resources to comprise all materials, including 
+those only surmised to exist, that have present or 
+anticipated future value. 
+Resource.— A concentration of naturally occurring solid, 
+liquid, or gaseous material in or on the Earth’s crust 
+in such form and amount that economic extraction of 
+a commodity from the concentration is currently or 
+potentially feasible. 
+Original Resource.—The amount of a resource before 
+production. 
+Identified Resources.—Resources for which location, 
+grade, quality, and quantity are known or estimated 
+from specific geologic evidence. Identified resources 
+include economic, marginally economic, and 
+subeconomic components. To reflect varying degrees 
+of geologic certainty, these economic divisions can 
+be subdivided into measured, indicated, and inferred. 
+217

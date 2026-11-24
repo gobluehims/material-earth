@@ -1,0 +1,64 @@
+                                                                   MANGANESE
+
+                              (Data in thousand metric tons, gross weight, unless otherwise specified)
+
+Domestic Production and Use: Manganese ore containing 20% or more manganese has not been produced
+domestically since 1970. Manganese ore was consumed mainly by                   five companies: three companies produced
+manganese dioxide                     for pig iron manufacture,                     and two companies produced                                        silicomanganese and ferromanganese.
+Other                             companies consumed ore for nonmetallurgical purposes, such as in the production of animal feed, brick
+colorant, dry cell batteries, and fertilizers.
+Salient Statistics—        United States:1                                                    2021        2022         2023        2024        2025e
+Production, mine                                                                                 —            —            —           —            —
+Imports for consumption:
+  Manganese ores and concentrates                                                              497          566          245         329          350
+  Ferromanganese                                                                               329          330          320         305          350
+  Silicomanganese                                                                              313          420          257         344          310
+Exports:
+  Manganese ores and concentrates                                                                  1           1            2           3            2
+  Ferromanganese                                                                                   9           3            2           2            3
+  Silicomanganese                                                                                  5           3            4           6          10
+Shipments from Government stockpile:2
+  Manganese ore                                                                                    2          —          NA           NA           NA
+  Ferromanganese and manganese metal, electrolytic                                               21           14         NA           NA           NA
+Consumption, reported:
+  Manganese ore3                                                                               399          357          321         403          410
+  Ferromanganese                                                                               335          339          336        e330          350
+  Silicomanganese                                                                              237          234          230        e230          250
+Consumption, apparent, manganese content4                                                      717          804          653        e670          640
+Price, average, manganese content, cost, insurance, and freight,                              5.27         5.97         4.80        5.53         4.50
+  China, dollars per metric ton unit5
+Stocks, producer and consumer, yearend:
+  Manganese ore3                                                                               220          312          233         188          200
+  Ferromanganese                                                                                 40           50          27          e40          40
+  Silicomanganese                                                                                34           26          18          e30          30
+Net import reliance6 as a percentage of apparent consumption,                                  100          100          100         100          100
+  manganese content
+
+Recycling: Manganese was recycled incidentally as a constituent of ferrous and nonferrous scrap; however, scrap
+recovery specifically for manganese was negligible. Manganese is recovered along with iron from steel slag.
+
+Import Sources (2021–24):                   Manganese ore: Gabon, 64                   %; South Africa, 24%; Mexico, 12%; and other, <1%.
+Ferromanganese: Malaysia, 26%; Australia, 16%; Norway, 1                                       6%; South Africa, 14%; and other, 28%. Silicomanganese:
+Georgia, 24%; South Africa, 23%; Australia, 18%; Malaysia, 13%; and other,                                       22%. Manganese contained in principal
+manganese imports:7 Gabon, 23%; South Africa, 21%; Malaysia, 11%;                                         Australia, 10%; and other, 35%.
+
+Tariff:      Item                                                                  Number                         Normal Trade Relations
+                                                                                                                             12–31–25
+Ores and concentrates:
+  Containing less than 47% manganese                                           2602.00.0040                                    Free.
+  Containing 47% or more of manganese                                          2602.00.0060                                    Free.
+Manganese dioxide                                                              2820.10.0000                            4.7% ad valorem.
+Ferromanganese, containing by weight:
+  More than 2% but less than 4% carbon                                         7202.11.1000                            1.4% ad valorem.
+  More than 4% carbon                                                          7202.11.5000                            1.5% ad valorem.
+  1% or less carbon                                                            7202.19.1000                            2.3% ad valorem.
+  More than 1% but less than 2% carbon                                         7202.19.5000                            1.4% ad valorem.
+Ferrosilicon manganese (silicomanganese)                                       7202.30.0000                            3.9% ad valorem.
+Metal, unwrought:
+  Flake containing at least 99.5% manganese                                    8111.00.4700                            14% ad valorem.
+  Other                                                                        8111.00.4900                            14% ad valorem.
+
+Depletion Allowance:                    22% (domestic), 14% (foreign).
+
+
+Prepared by Ji-Eun Kim [(703) 648–                    7717, ji-eunkim@usgs.gov]

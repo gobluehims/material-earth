@@ -1,0 +1,64 @@
+                                                         NIOBIUM (COLUMBIUM)
+
+                                  (Data in metric tons, niobium content, unless otherwise specified)
+
+Domestic Production and Use: Significant U.S. niobium mine production has not been reported since 1959.
+Companies in the United                                         States produced niobium-containing materials from imported niobium concentrates, oxides,
+and ferroniobium. Niobium was consumed mostly in the form of ferroniobium by the steel industry and as niobium
+alloys and metal by the aerospace industry. Major end-                    use distribution of domestic niobium consumption was
+estimated as follows: steels, about 77%, and superalloys, about 23%. The estimated value of niobium imports was
+$525                                         million.
+Salient Statistics—        United States:                                                    2021        2022         2023        2024        2025e
+Production, mine                                                                                —            —           —            —           —
+Imports for consumption1                                                                    8,230       9,110      10,100        9,820      10,000
+Exports1                                                                                      992          667         951          485         420
+Shipments from Government stockpile2                                                            −1           —          NA           NA          NA
+Consumption:e
+  Apparent3                                                                                 7,240       8,440        9,100       9,340        9,900
+  Reported4                                                                                 6,110       7,230        7,110       6,600        6,700
+Price, average unit value, ferroniobium, dollars per kilogram5                                  21           25          25           26          26
+Net import reliance3 as a percentage of apparent consumption                                  100          100         100          100         100
+
+Recycling: Niobium was recycled when niobium-bearing steels and superalloys were recycled; scrap recovery,
+specifically for niobium content, was negligible. The amount of niobium recycled was not available, but it may have
+been as much as 20% of apparent consumption.
+
+Import Sources (2021–24):                     Niobium and tantalum ores and concentrates: Australia, 62%; Congo (Kinshasa), 9%;
+Mozambique, 9%; United Arab Emirates, 5%; and other, 15%. Niobium oxide: Brazil, 89%; Estonia, 4%; Thailand,
+4%; and other, 3%. Ferroniobium and niobium metal: Brazil, 65%; Canada, 31%; and other, 4%. Total imports: Brazil,
+67%; Canada, 28%                    ; and other, 5%. Of U.S. niobium material imports (by niobium content), 68% was ferroniobium,
+22% was niobium metal, 9         % was niobium oxide, and 1%                     was niobium ores and concentrates.
+
+Tariff:      Item                                                                   Number                          Normal Trade Relations
+                                                                                                                              12–31–25
+Synthetic tantalum-niobium concentrates                                        2615.90.3000                                     Free.
+Niobium ores and concentrates                                                  2615.90.6030                                     Free.
+Niobium oxide                                                                  2825.90.1500                             3.7% ad valorem.
+Ferroniobium:
+  Less than 0.02% phosphorus or sulfur, or                                     7202.93.4000                              5% ad valorem.
+     less than 0.4% silicon
+  Other                                                                        7202.93.8000                              5% ad valorem.
+Niobium:
+  Waste and scrap6                                                             8112.92.0700                                     Free.
+  Powders and unwrought metal                                                  8112.92.4000                             4.9% ad valorem.
+  Other6                                                                       8112.99.9100                              4% ad valorem.
+
+Depletion Allowance:                       22% (domestic), 14% (foreign).
+
+Government Stockpile:                    7
+
+                                                                 FY 2025                                              FY 2026
+                                                   Potential                 Potential                  Potential                  Potential
+Material                                        acquisitions                disposals                acquisitions                 disposals
+Ferroniobium                                          136                        —                         NA                         NA
+
+
+
+
+
+
+
+
+
+
+Prepared by Chad A. Friedline [(703) 648–7713, cfriedline@usgs.gov]

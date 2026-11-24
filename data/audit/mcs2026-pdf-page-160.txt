@@ -1,0 +1,63 @@
+                                                                                        RHENIUM
+
+                                             (Data in kilograms, rhenium content, unless otherwise specified)
+
+Domestic Production and Use: During 2025, rhenium                                                                                -containing products including ammonium perrhenate (APR),
+metal powder, and perrhenic acid were produced as byproducts from roasting molybdenum concentrates from
+porphyry copper-molybdenum deposits in Arizona and Montana. Total estimated U.S. primary production                                         increased
+by 5% to 9,800 kilograms in 2025                                                              compared with 9,310                                          kilograms in 2024. The                                                                                 United                                         States continued to be a
+leading producer of secondary rhenium, recovering rhenium from nickel-base superalloy scrap, spent oil-refining
+catalysts, and foundry revert. The major uses of rhenium were in superalloys used in high-temperature turbine engine
+components and in petroleum-reforming catalysts, representing an estimated 80% and 15%, respectively, of end
+uses. Bimetallic platinum-rhenium catalysts were used in petroleum reforming to produce                     high-octane hydrocarbons,
+which are used in the production of lead-                                        free gasoline. Rhenium improves the high-                                        temperature (>1,000                     degrees
+Celsius) strength properties of some nickel-base superalloys. Rhenium alloys were used in crucibles, electrical
+contacts, electromagnets, electron tubes and targets, heating elements, ionization gauges, mass spectrographs,
+metallic coatings, semiconductors, temperature controls, thermocouples, vacuum tubes, and other applications.
+Salient Statistics—               United States:                                                                         2021            2022           2023            2024           2025e
+Production1                                                                                                             9,290           8,870          9,410           9,310           9,800
+Imports for consumption:
+   Rhenium, unwrought and powders2                                                                                    15,900         11,000          10,200          12,600          23,000
+   Ammonium perrhenate3                                                                                                 6,020           8,810          4,890           7,450           7,800
+Exports                                                                                                                      —               92           689             735          2,200
+Consumption, apparent4                                                                                                31,200         28,600          23,800          28,700          38,000
+Price, average value, gross weight, dollars per kilogram:5
+   Metal, 99.99% pure                                                                                                      977          1,120          1,070           1,360           2,600
+   Ammonium perrhenate                                                                                                     866             911            920          1,290           2,300
+Employment, number                                                                                                      Small           Small          Small           Small           Small
+Net import reliance6 as a percentage of apparent consumption                                                                 70              69              61             68              75
+
+Recycling: Nickel-base superalloy scrap and scrapped turbine blades and vanes continued to be recycled
+hydrometallurgically to produce rhenium metal for use in new superalloy melts. The scrapped parts also were
+processed to generate engine revert—a high-                                                                            quality, lower cost superalloy meltstock—                                  by an increasing number of
+companies, mainly in Canada, Estonia, France, Germany, Japan, Poland, Russia, and the United                                          States. Rhenium-
+containing catalysts also were recycled. The rhenium rec                                                              ycled from spent catalysts was either returned to the oil
+companies or to the catalyst producer for production of new catalysts in what is considered a closed-                     loop system.
+
+Import Sources (2021–24):                     Ammonium perrhenate: Canada,                     25%; Kazakhstan, 24%; Poland,                                         20%;                                         Chile, 17%; and
+other, 14%. Rhenium metal: Chile, 38%;                                        Canada,                                                             28%; Germany, 21%; Poland, 11%;                                         and other, 2%. Total imports:
+Chile, 31%; Canada, 27%;                                        Germany, 16%; Poland,                                                             14%; and other, 12%.
+
+Tariff:      Item                                                                                                      Number                           Normal Trade Relations
+                                                                                                                                                                     12–31–25
+Salts of peroxometallic acids, other, ammonium perrhenate                                                        2841.90.2000                                3.1% ad valorem.
+Rhenium, unwrought, waste and scrap                                                                              8112.41.1000                                           Free.
+Rhenium, unwrought, powders                                                                                      8112.41.5000                                  3% ad valorem.
+Rhenium, other                                                                                                   8112.49.0000                                  4% ad valorem.
+
+Depletion Allowance:                    14% (domestic and foreign).
+
+Government Stockpile:                     None.
+
+Events, Trends, and Issues:                                         In 2025, the estimated price for catalytic-grade APR averaged $2,300                                                             per kilogram,
+78%                                         more than                                         the annual average price                     in 2024.                                                                                 The estimated rhenium metal pellet price averaged $2,                    600 per
+kilogram in 2025, a 90% increase from the annual average price in 2024.                                                              During 2025,                                                             the United States continued to
+rely on imports for much of its supply of rhenium. Canada, Chile, Germany, Kazakhstan, a                                        nd Poland supplied most of
+the imported rhenium. Estimated imports of APR increased by 5% in 2025                                                             compared with those in 2024. Estimated
+imports of        unwrought rhenium and rhenium powders increased by 83% in 2025 compared with those in 2024.
+Estimated apparent consumption                                         in 2025                     increased by 34% compared with that                     in 2024.
+
+Estimated world rhenium production in     2025                                         increased by 1% to 81,000 kilograms compared with                                   79,800 kilograms in
+2024.                                                              The United States and Germany remained the leading producers of secondary rhenium, with additional production
+in Canada, Estonia, France, Japan, Poland, and Russia. Available data were insufficient to estimate U.S. output.
+Prepared by Désirée E. Polyak [(703) 648–                                                            4909, dpolyak@usgs.gov]

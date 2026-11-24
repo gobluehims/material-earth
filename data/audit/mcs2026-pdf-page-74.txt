@@ -1,0 +1,64 @@
+                                                                          COBALT
+
+                                      (Data in metric tons, cobalt content, unless otherwise specified)
+
+Domestic Production and Use: In 2025, the Eagle Mine, a nickel-copper mine in Michigan, produced cobalt-bearing
+nickel concentrate, which was exported to Canada or overseas for processing. Most U.S. cobalt supply consisted of
+imports and secondary (scrap) materials. About five companies in the United                                         States produced cobalt chemicals. An
+estimated 51                                        % of cobalt consumed in the United                     States was used in superalloys, mainly for aircraft gas turbine
+engines; 25% in a variety of chemical applications; 15% in various other metallic applications; and 9% in cemented
+carbides for cutting and wear-                                resistant applications. The total estimated value of cobalt consumed in 2025 was
+$320 million.
+Salient Statistics—         United States:                                       2021              2022              2023              2024             2025e
+Production:e
+  Mine                                                                             650               500               500               200               300
+  Secondary1                                                                    1,800             1,920             2,030             2,050             2,000
+Imports for consumption                                                         9,790            10,500             9,500           10,800            14,000
+Exports                                                                         4,930             5,360             5,110             4,880             4,500
+Consumption (includes secondary):
+  Estimated2                                                                    7,270             7,570             7,840             7,830             8,000
+  Apparente, 3                                                                  6,650             7,150             6,440             7,960             9,600
+Price, average, dollars per pound:
+  U.S. spot, cathode4                                                           24.21             30.78             17.20             16.77                  21
+  London Metal Exchange (LME), cash                                             23.17             28.83             15.48             11.84                  15
+Stocks, yearend:
+  Industrye, 2, 5                                                               1,010                946               925               956            1,500
+  LME, U.S. warehouse                                                                50                34                34                34                34
+Net import reliance6 as a percentage of apparent                                     73                73                69                74                79
+  consumption
+
+Recycling: In 2025, cobalt content of                                                                                 purchased scrap represented 25                    % of estimated cobalt consumption.
+
+Import Sources (2021–24):                     Metal, oxide, and salts: Norway, 26%; Finland, 16%; Canada, 14%; Japan, 14                    %; and
+other, 30%.
+
+Tariff:      Item                                                                       Number                            Normal Trade Relations
+                                                                                                                                     12–31–25
+Cobalt ores and concentrates                                                       2605.00.0000                                        Free.
+Chemical compounds:
+  Cobalt oxides and hydroxides; cobalt oxide                                       2822.00.0010                                0.1% ad valorem.
+  Cobalt oxides and hydroxides; other                                              2822.00.0090                                0.1% ad valorem.
+  Cobalt sulfates                                                                  2833.29.1000                                1.4% ad valorem.
+  Cobalt carbonates                                                                2836.99.1000                                4.2% ad valorem.
+  Cobalt acetates                                                                  2915.29.3000                                4.2% ad valorem.
+Unwrought cobalt, alloys                                                           8105.20.3000                                4.4% ad valorem.
+Unwrought cobalt, other                                                            8105.20.6000                                        Free.
+Cobalt mattes and other intermediate products;                                     8105.20.9000                                        Free.
+  cobalt powders
+Cobalt waste and scrap                                                             8105.30.0000                                        Free.
+Wrought cobalt and cobalt articles                                                 8105.90.0000                                3.7% ad valorem.
+
+Depletion Allowance:                    22% (domestic),                                        14% (foreign).
+
+Government Stockpile:                    7
+
+                                                                           FY 2025                                               FY 2026
+                                                            Potential                   Potential                  Potential                  Potential
+Material                                                  acquisitions                 disposals                acquisitions                  disposals
+Cobalt alloys, gross weight8                                    60                          —                          NA                         NA
+
+
+
+
+
+Prepared by Samantha M. Ewing [(703) 648–                                                            6183,                     sewing@usgs.gov]

@@ -1,0 +1,88 @@
+{
+  "id": "anl-nmc811-lfp-2023-v1",
+  "version": "1.0.0",
+  "reviewedAt": "2026-09-09",
+  "referencePeriod": "2023-05-05",
+  "unit": "kg/kWh",
+  "basis": "Selected cathode elements and anode graphite per kWh of battery capacity, using the published BatPaC Energy designs.",
+  "status": "modeled",
+  "uncertainty": "Not quantified in the source table. Rounded reference values are not confidence intervals or specifications for a commercial battery.",
+  "formula": "material kg = published kg/kWh × selected battery capacity in kWh",
+  "scope": "Selected electrode materials only. No total cell or pack mass, usable-energy conversion, manufacturing losses, performance equivalence, supplier origin, or complete bill of materials is calculated. Capacity scaling holds the published intensities fixed; it does not rerun BatPaC.",
+  "source": {
+    "id": "anl-battery-intensity",
+    "title": "Securing Critical Materials for the U.S. Electric Vehicle Industry — ANL-24/06",
+    "publisher": "Argonne National Laboratory",
+    "url": "https://publications.anl.gov/anlpubs/2024/03/187907.pdf#page=101",
+    "date": "2024 (ANL-24/06; hosted March 2024)",
+    "period": "BatPaC model values accessed May 5, 2023",
+    "scope": "Table 12, printed p. 83 / PDF p. 101; NMC811-G (Energy) and LFP-G (Energy) columns",
+    "license": "Factual table values transcribed with attribution. Report text, figures and model software are not redistributed; no blanket reuse license is asserted.",
+    "notes": "Source numeric precision retained. Dashes for LFP nickel, cobalt and manganese are interpreted as absent from the defined LFP cathode, not missing whole-pack measurements. Iron and phosphorus are constituents but unquantified by this table. Graphite has no specified natural/synthetic split. Material Earth scales published intensities linearly; it has not run BatPaC. Source PDF SHA-256: 75e1a3b01de0545418c8f7e034c0b4c5bd5339365e229ae89f7eacdf15e360e0. Reviewed September 9, 2026."
+  },
+  "rows": [
+    {
+      "material": "lithium",
+      "component": "cathode",
+      "form": "Lithium content in cathode active material",
+      "nmc811": { "value": 0.1, "literal": "0.10", "status": "modeled" },
+      "lfp": { "value": 0.1, "literal": "0.10", "status": "modeled" }
+    },
+    {
+      "material": "nickel",
+      "component": "cathode",
+      "form": "Nickel content in cathode active material",
+      "nmc811": { "value": 0.7, "literal": "0.70", "status": "modeled" },
+      "lfp": { "value": 0, "literal": "-", "status": "absent" }
+    },
+    {
+      "material": "cobalt",
+      "component": "cathode",
+      "form": "Cobalt content in cathode active material",
+      "nmc811": { "value": 0.09, "literal": "0.09", "status": "modeled" },
+      "lfp": { "value": 0, "literal": "-", "status": "absent" }
+    },
+    {
+      "material": "manganese",
+      "component": "cathode",
+      "form": "Manganese content in cathode active material",
+      "nmc811": { "value": 0.08, "literal": "0.08", "status": "modeled" },
+      "lfp": { "value": 0, "literal": "-", "status": "absent" }
+    },
+    {
+      "material": "iron",
+      "component": "cathode",
+      "form": "Iron content in LFP cathode active material",
+      "nmc811": { "value": null, "literal": null, "status": "absent" },
+      "lfp": { "value": null, "literal": null, "status": "unquantified" }
+    },
+    {
+      "material": "phosphorus",
+      "component": "cathode",
+      "form": "Phosphorus content in LFP cathode active material",
+      "nmc811": { "value": null, "literal": null, "status": "absent" },
+      "lfp": { "value": null, "literal": null, "status": "unquantified" }
+    },
+    {
+      "material": "graphite",
+      "component": "anode",
+      "form": "Anode graphite; natural/synthetic split unspecified",
+      "nmc811": { "value": 0.98, "literal": "0.98", "status": "modeled" },
+      "lfp": { "value": 1.09, "literal": "1.09", "status": "modeled" }
+    },
+    {
+      "material": "copper",
+      "component": "collectors",
+      "form": "Copper current collector; quantity outside Table 12",
+      "nmc811": { "value": null, "literal": null, "status": "unquantified" },
+      "lfp": { "value": null, "literal": null, "status": "unquantified" }
+    },
+    {
+      "material": "aluminum",
+      "component": "collectors",
+      "form": "Aluminium current collector; quantity outside Table 12",
+      "nmc811": { "value": null, "literal": null, "status": "unquantified" },
+      "lfp": { "value": null, "literal": null, "status": "unquantified" }
+    }
+  ]
+}

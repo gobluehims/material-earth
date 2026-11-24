@@ -1,0 +1,868 @@
+import { useEffect, useId, useRef, useState } from "react";
+import type { CSSProperties } from "react";
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import {
+  geoContains,
+  geoEquirectangular,
+  geoPath,
+  geoGraticule10,
+  geoCentroid,
+} from "d3-geo";
+import { Plus, Minus, RotateCcw, Pause, Play } from "lucide-react";
+import type { Countries } from "./WorldMap";
+import type { Site } from "../types";
+import type { State } from "../state";
+import { canonicalCountry, data } from "../data";
+import { groupProjectedSites, siteKind } from "../data/geography.mjs";
+import {
+  GeographyPreview,
+  SiteGroupPopover,
+  type Preview,
+} from "./GeographyPreview";
+
+export const vectorFor = (lat: number, lon: number) => {
+  const a = (lat * Math.PI) / 180;
+  const b = (lon * Math.PI) / 180;
+  return new THREE.Vector3(
+    Math.cos(a) * Math.cos(b),
+    Math.sin(a),
+    -Math.cos(a) * Math.sin(b),
+  );
+};
+
+type Props = {
+  world: Countries | null;
+  sites: Site[];
+  state: State;
+  color: string;
+  onSite: (id: string) => void;
+  onCountry: (id: string) => void;
+  onInteract: () => void;
+  onPatch: (p: Partial<State>) => void;
+  hidden: boolean;
+};
+type Viewport = {
+  id: "near" | "opposite";
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  camera: THREE.OrthographicCamera;
+};
+
+export function Globe(props: Props) {
+  const host = useRef<HTMLDivElement>(null);
+  const markers = useRef<HTMLDivElement>(null);
+  const markerGroups = useRef(new Map<number, Site[]>());
+  const dismissed = useRef(false);
+  const previewId = `globe-preview-${useId().replaceAll(":", "")}`;
+  const api = useRef<{
+    zoom: (direction: number) => void;
+    reset: () => void;
+    focus: (lat: number, lon: number) => void;
+  } | null>(null);
+  const live = useRef(props);
+  live.current = props;
+  const [failed, setFailed] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [coverage, setCoverage] = useState({ symbols: 0, records: 0 });
+  const [hover, setHover] = useState<{
+    key: string;
+    preview: Preview;
+    x: number;
+    y: number;
+  } | null>(null);
+  const [openGroup, setOpenGroup] = useState<{
+    sites: Site[];
+    x: number;
+    y: number;
+    trigger: HTMLButtonElement;
+  } | null>(null);
+  const groupTrigger = useRef<HTMLButtonElement | null>(null);
+  const closeGroup = () => {
+    const trigger = groupTrigger.current;
+    if (!trigger) return;
+    groupTrigger.current = null;
+    setOpenGroup(null);
+    requestAnimationFrame(() => trigger.focus());
+  };
+  const selectGroupSite = (id: string) => {
+    groupTrigger.current = null;
+    props.onSite(id);
+    setOpenGroup(null);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        const button = Array.from(
+          markers.current?.querySelectorAll<HTMLButtonElement>(
+            ".mineral-marker",
+          ) ?? [],
+        ).find((candidate) => candidate.dataset.siteId === id);
+        button?.focus();
+      }),
+    );
+  };
+
+  const position = (clientX: number, clientY: number) => {
+    const rect = host.current?.getBoundingClientRect();
+    if (!rect) return { x: 0, y: 0 };
+    return {
+      x: Math.max(148, Math.min(rect.width - 148, clientX - rect.left)),
+      y: Math.max(105, Math.min(rect.height - 12, clientY - rect.top - 8)),
+    };
+  };
+  const showMarker = (index: number, clientX: number, clientY: number) => {
+    if (dismissed.current) return;
+    const sites = markerGroups.current.get(index);
+    if (!sites?.length) return;
+    if (live.current.state.autoRotate) live.current.onInteract();
+    setHover({
+      key: `marker-${index}`,
+      preview: { kind: "site", sites },
+      ...position(clientX, clientY),
+    });
+  };
+  const openMarker = (index: number, target: HTMLButtonElement) => {
+    const sites = markerGroups.current.get(index);
+    if (!sites?.length) return;
+    live.current.onInteract();
+    setHover(null);
+    if (sites.length === 1) {
+      live.current.onSite(sites[0].id);
+      return;
+    }
+    const rect = target.getBoundingClientRect();
+    groupTrigger.current = target;
+    setOpenGroup({
+      sites,
+      trigger: target,
+      ...position(rect.left + rect.width / 2, rect.top + rect.height / 2),
+    });
+  };
+  useEffect(() => {
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        dismissed.current = true;
+        setHover(null);
+        closeGroup();
+      }
+    };
+    window.addEventListener("keydown", escape);
+    return () => window.removeEventListener("keydown", escape);
+  }, []);
+  useEffect(() => {
+    dismissed.current = false;
+    groupTrigger.current = null;
+    setHover(null);
+    setOpenGroup(null);
+  }, [
+    props.state.view,
+    props.state.material,
+    props.state.measure,
+    props.sites,
+  ]);
+
+  useEffect(() => {
+    const element = host.current;
+    if (!element || !props.world) return;
+    const world = props.world;
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true,
+        powerPreference: "low-power",
+      });
+    } catch {
+      setFailed(true);
+      setLoading(false);
+      return;
+    }
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setClearColor(0x0b1013, 0);
+    renderer.setScissorTest(true);
+    element.prepend(renderer.domElement);
+    renderer.domElement.setAttribute(
+      "aria-label",
+      "Interactive 3D Earth. Drag to rotate; scroll to zoom. Use arrow keys to rotate. Both sides adds a linked opposite hemisphere.",
+    );
+    renderer.domElement.setAttribute("aria-describedby", previewId);
+    renderer.domElement.tabIndex = 0;
+    const scene = new THREE.Scene();
+    const camera = new THREE.OrthographicCamera(
+      -1.25,
+      1.25,
+      1.25,
+      -1.25,
+      0.1,
+      20,
+    );
+    const oppositeCamera = camera.clone();
+    camera.position.copy(vectorFor(17, 5).multiplyScalar(4));
+    camera.lookAt(0, 0, 0);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enablePan = false;
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.rotateSpeed = 0.55;
+    controls.minZoom = 0.8;
+    controls.maxZoom = 2.8;
+    controls.zoomSpeed = 0.6;
+    let dragging = false;
+    const onStart = () => {
+      dragging = true;
+      groupTrigger.current = null;
+      setHover(null);
+      setOpenGroup(null);
+      live.current.onInteract();
+    };
+    const onEnd = () => {
+      dragging = false;
+    };
+    controls.addEventListener("start", onStart);
+    controls.addEventListener("end", onEnd);
+
+    const sphereGeo = new THREE.SphereGeometry(1, 96, 64);
+    const sphereMat = new THREE.MeshPhongMaterial({
+      color: 0xc7d5d9,
+      shininess: 7,
+      specular: 0x13252a,
+    });
+    const earth = new THREE.Mesh(sphereGeo, sphereMat);
+    scene.add(earth);
+    scene.add(new THREE.AmbientLight(0xc9d8da, 1.3));
+    const light = new THREE.DirectionalLight(0xfff7db, 2);
+    light.position.set(3, 4, 2);
+    scene.add(light);
+    const atmosphereMat = new THREE.ShaderMaterial({
+      transparent: true,
+      side: THREE.BackSide,
+      depthWrite: false,
+      uniforms: {},
+      vertexShader:
+        "varying vec3 n; varying vec3 v; void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=normalize(-p.xyz);gl_Position=projectionMatrix*p;}",
+      fragmentShader:
+        "varying vec3 n; varying vec3 v; void main(){float a=pow(1.-abs(dot(n,v)),4.)*.20;gl_FragColor=vec4(.40,.58,.67,a);}",
+    });
+    const atmosphere = new THREE.Mesh(
+      new THREE.SphereGeometry(1.018, 64, 48),
+      atmosphereMat,
+    );
+    scene.add(atmosphere);
+    let natural: THREE.Texture | null = null;
+    new THREE.TextureLoader().load(
+      "/earth.jpg",
+      (texture) => {
+        natural = texture;
+        texture.colorSpace = THREE.SRGBColorSpace;
+        texture.anisotropy = Math.min(
+          4,
+          renderer.capabilities.getMaxAnisotropy(),
+        );
+        sphereMat.map = texture;
+        sphereMat.needsUpdate = true;
+        setLoading(false);
+      },
+      undefined,
+      () => setLoading(false),
+    );
+    const atlasCanvas = document.createElement("canvas");
+    atlasCanvas.width = 2048;
+    atlasCanvas.height = 1024;
+    const context = atlasCanvas.getContext("2d")!;
+    const projection = geoEquirectangular()
+      .translate([1024, 512])
+      .scale(2048 / (2 * Math.PI));
+    const path = geoPath(projection, context);
+    context.fillStyle = "#142932";
+    context.fillRect(0, 0, 2048, 1024);
+    context.strokeStyle = "#2c434c";
+    context.lineWidth = 0.6;
+    context.beginPath();
+    path(geoGraticule10());
+    context.stroke();
+    world.features.forEach((feature) => {
+      context.beginPath();
+      path(feature);
+      context.fillStyle = "#466260";
+      context.fill();
+      context.strokeStyle = "#8b9d91";
+      context.lineWidth = 0.8;
+      context.stroke();
+    });
+    const atlas = new THREE.CanvasTexture(atlasCanvas);
+    atlas.colorSpace = THREE.SRGBColorSpace;
+    const boundaryCanvas = document.createElement("canvas");
+    boundaryCanvas.width = 2048;
+    boundaryCanvas.height = 1024;
+    const boundaryContext = boundaryCanvas.getContext("2d")!;
+    const boundaryPath = geoPath(projection, boundaryContext);
+    const boundaryTexture = new THREE.CanvasTexture(boundaryCanvas);
+    boundaryTexture.colorSpace = THREE.SRGBColorSpace;
+    const overlayMat = new THREE.MeshBasicMaterial({
+      map: boundaryTexture,
+      transparent: true,
+      depthWrite: false,
+      opacity: 0.45,
+    });
+    const overlay = new THREE.Mesh(
+      new THREE.SphereGeometry(1.001, 96, 64),
+      overlayMat,
+    );
+    scene.add(overlay);
+    let lastCountry: string | null | undefined;
+    let lastStyle = "";
+    const configureProjection = (
+      target: THREE.OrthographicCamera,
+      width: number,
+      height: number,
+    ) => {
+      const aspect = width / Math.max(1, height);
+      const extent = (width > 650 ? 1.1 : 1.16) / Math.min(1, aspect);
+      target.left = -extent * aspect;
+      target.right = extent * aspect;
+      target.top = extent;
+      target.bottom = -extent;
+      target.updateProjectionMatrix();
+    };
+    const layout = (both: boolean): Viewport[] => {
+      const width = element.clientWidth;
+      const height = element.clientHeight;
+      if (!both) return [{ id: "near", x: 0, y: 0, width, height, camera }];
+      if (width >= 620) {
+        const half = width / 2;
+        return [
+          { id: "near", x: 0, y: 0, width: half, height, camera },
+          {
+            id: "opposite",
+            x: half,
+            y: 0,
+            width: width - half,
+            height,
+            camera: oppositeCamera,
+          },
+        ];
+      }
+      const half = height / 2;
+      return [
+        { id: "near", x: 0, y: 0, width, height: half, camera },
+        {
+          id: "opposite",
+          x: 0,
+          y: half,
+          width,
+          height: height - half,
+          camera: oppositeCamera,
+        },
+      ];
+    };
+    const resize = () => {
+      if (element.clientWidth && element.clientHeight)
+        renderer.setSize(element.clientWidth, element.clientHeight);
+    };
+    const observer = new ResizeObserver(resize);
+    observer.observe(element);
+    resize();
+    const raycaster = new THREE.Raycaster();
+    const countryAt = (lat: number, lon: number) => {
+      const feature = world.features.find((item) =>
+        geoContains(item, [lon, lat]),
+      );
+      return feature ? canonicalCountry(feature.properties.name) : null;
+    };
+    const raycast = (event: MouseEvent | PointerEvent) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      const viewports = layout(live.current.state.view === "both");
+      const viewport = viewports.find(
+        (item) =>
+          x >= item.x &&
+          x <= item.x + item.width &&
+          y >= item.y &&
+          y <= item.y + item.height,
+      );
+      if (!viewport) return null;
+      raycaster.setFromCamera(
+        new THREE.Vector2(
+          ((x - viewport.x) / viewport.width) * 2 - 1,
+          -((y - viewport.y) / viewport.height) * 2 + 1,
+        ),
+        viewport.camera,
+      );
+      const hit = raycaster.intersectObject(earth)[0];
+      if (!hit) return null;
+      const point = hit.point.normalize();
+      const lon = (Math.atan2(-point.z, point.x) * 180) / Math.PI;
+      const lat = (Math.asin(point.y) * 180) / Math.PI;
+      return countryAt(lat, lon);
+    };
+    let down = { x: 0, y: 0 };
+    const pointerDown = (event: PointerEvent) => {
+      down = { x: event.clientX, y: event.clientY };
+      setHover(null);
+    };
+    const pointerMove = (event: PointerEvent) => {
+      if (dismissed.current) return;
+      if (dragging || event.buttons) {
+        setHover(null);
+        return;
+      }
+      const country = raycast(event);
+      if (!country) {
+        setHover(null);
+        return;
+      }
+      if (live.current.state.autoRotate) live.current.onInteract();
+      const row = data.statistics.find(
+        (item) =>
+          item.material === live.current.state.material &&
+          item.measure === live.current.state.measure &&
+          item.country === country,
+      );
+      setHover({
+        key: "country",
+        preview: {
+          kind: "country",
+          country,
+          material: live.current.state.material,
+          measure: live.current.state.measure,
+          row,
+        },
+        ...position(event.clientX, event.clientY),
+      });
+    };
+    const pointerEnter = () => {
+      dismissed.current = false;
+    };
+    const pointerLeave = () => {
+      dismissed.current = false;
+      setHover(null);
+    };
+    const click = (event: MouseEvent) => {
+      if (Math.hypot(event.clientX - down.x, event.clientY - down.y) > 5)
+        return;
+      const country = raycast(event);
+      if (country) live.current.onCountry(country);
+      setHover(null);
+    };
+    const centerCountry = () => {
+      const direction = camera.position.clone().normalize();
+      const lon = (Math.atan2(-direction.z, direction.x) * 180) / Math.PI;
+      const lat = (Math.asin(direction.y) * 180) / Math.PI;
+      return countryAt(lat, lon);
+    };
+    const showCenterCountry = () => {
+      if (dismissed.current) return;
+      const country = centerCountry();
+      if (!country) return;
+      const row = data.statistics.find(
+        (item) =>
+          item.material === live.current.state.material &&
+          item.measure === live.current.state.measure &&
+          item.country === country,
+      );
+      const viewport = layout(live.current.state.view === "both")[0];
+      setHover({
+        key: "country",
+        preview: {
+          kind: "country",
+          country,
+          material: live.current.state.material,
+          measure: live.current.state.measure,
+          row,
+        },
+        x: viewport.x + viewport.width / 2,
+        y: Math.max(105, viewport.y + viewport.height / 2),
+      });
+    };
+    const key = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setHover(null);
+        return;
+      }
+      if (event.key === "Enter") {
+        const country = centerCountry();
+        if (country) live.current.onCountry(country);
+        return;
+      }
+      if (
+        ![
+          "ArrowLeft",
+          "ArrowRight",
+          "ArrowUp",
+          "ArrowDown",
+          "+",
+          "-",
+          "Home",
+        ].includes(event.key)
+      )
+        return;
+      event.preventDefault();
+      setHover(null);
+      live.current.onInteract();
+      if (event.key === "Home") api.current?.reset();
+      else if (event.key === "+" || event.key === "-")
+        api.current?.zoom(event.key === "+" ? 1 : -1);
+      else {
+        const spherical = new THREE.Spherical().setFromVector3(camera.position);
+        spherical.theta +=
+          event.key === "ArrowLeft"
+            ? -0.1
+            : event.key === "ArrowRight"
+              ? 0.1
+              : 0;
+        spherical.phi = THREE.MathUtils.clamp(
+          spherical.phi +
+            (event.key === "ArrowUp"
+              ? -0.1
+              : event.key === "ArrowDown"
+                ? 0.1
+                : 0),
+          0.1,
+          Math.PI - 0.1,
+        );
+        camera.position.setFromSpherical(spherical);
+        camera.lookAt(0, 0, 0);
+      }
+    };
+    renderer.domElement.addEventListener("pointerdown", pointerDown);
+    renderer.domElement.addEventListener("pointerenter", pointerEnter);
+    renderer.domElement.addEventListener("pointermove", pointerMove);
+    renderer.domElement.addEventListener("pointerleave", pointerLeave);
+    renderer.domElement.addEventListener("click", click);
+    renderer.domElement.addEventListener("keydown", key);
+    renderer.domElement.addEventListener("focus", showCenterCountry);
+
+    let target: THREE.Vector3 | null = null;
+    api.current = {
+      zoom: (direction) => {
+        live.current.onInteract();
+        setHover(null);
+        camera.zoom = THREE.MathUtils.clamp(
+          camera.zoom * (direction > 0 ? 1.2 : 1 / 1.2),
+          0.8,
+          2.8,
+        );
+        camera.updateProjectionMatrix();
+      },
+      reset: () => {
+        live.current.onInteract();
+        setHover(null);
+        camera.zoom = 1;
+        camera.updateProjectionMatrix();
+        target = vectorFor(17, 5).multiplyScalar(4);
+      },
+      focus: (lat, lon) => {
+        target = vectorFor(lat, lon).multiplyScalar(4);
+      },
+    };
+    let frame = 0;
+    let last = 0;
+    let lastCoverage = "";
+    let disposed = false;
+    const cameraDirection = new THREE.Vector3();
+    const markerPosition = new THREE.Vector3();
+    const siteIndex = new Map<string, number>();
+    const render = (time: number) => {
+      if (disposed) return;
+      frame = requestAnimationFrame(render);
+      if (live.current.hidden || document.hidden) return;
+      const delta = Math.min((time - last) / 1000, 0.05);
+      last = time;
+      const { state, sites } = live.current;
+      sites.forEach((site, index) => siteIndex.set(site.id, index));
+      controls.enableDamping = !state.reducedMotion;
+      controls.autoRotate = state.autoRotate && !state.reducedMotion;
+      controls.autoRotateSpeed = 0.22;
+      controls.update(delta);
+      if (target) {
+        if (state.reducedMotion) camera.position.copy(target);
+        else camera.position.lerp(target, 0.07);
+        camera.position.setLength(4);
+        camera.lookAt(0, 0, 0);
+        if (camera.position.distanceTo(target) < 0.008) {
+          camera.position.copy(target);
+          target = null;
+        }
+      }
+      oppositeCamera.position.copy(camera.position).multiplyScalar(-1);
+      oppositeCamera.up.set(0, 1, 0);
+      oppositeCamera.zoom = camera.zoom;
+      oppositeCamera.lookAt(0, 0, 0);
+      oppositeCamera.updateMatrixWorld();
+      sphereMat.transparent = false;
+      sphereMat.opacity = 1;
+      sphereMat.depthWrite = true;
+      overlayMat.opacity = 0.45;
+      atmosphere.visible = true;
+      if (state.basemap !== lastStyle || (natural && sphereMat.map === null)) {
+        sphereMat.map =
+          state.basemap === "natural" && natural ? natural : atlas;
+        sphereMat.color.set(state.basemap === "natural" ? 0xb8c6c7 : 0xcddfd7);
+        sphereMat.needsUpdate = true;
+        lastStyle = state.basemap;
+      }
+      if (state.country !== lastCountry) {
+        boundaryContext.clearRect(0, 0, 2048, 1024);
+        world.features.forEach((feature) => {
+          boundaryContext.beginPath();
+          boundaryPath(feature);
+          if (canonicalCountry(feature.properties.name) === state.country) {
+            boundaryContext.fillStyle = "#dcebb0";
+            boundaryContext.fill();
+          }
+          boundaryContext.strokeStyle = "#c4d2bc";
+          boundaryContext.lineWidth = 0.8;
+          boundaryContext.stroke();
+        });
+        boundaryTexture.needsUpdate = true;
+        lastCountry = state.country;
+      }
+      const both = state.view === "both";
+      const viewports = layout(both);
+      viewports.forEach((viewport) => {
+        configureProjection(viewport.camera, viewport.width, viewport.height);
+        viewport.camera.updateMatrixWorld();
+      });
+      cameraDirection.copy(camera.position).normalize();
+      const points = sites.flatMap((site) => {
+        markerPosition.copy(vectorFor(site.lat, site.lon));
+        const near = markerPosition.dot(cameraDirection) >= 0;
+        const viewport = both
+          ? viewports[near ? 0 : 1]
+          : near
+            ? viewports[0]
+            : null;
+        if (!viewport) return [];
+        markerPosition.multiplyScalar(1.012).project(viewport.camera);
+        const x = viewport.x + (markerPosition.x * 0.5 + 0.5) * viewport.width;
+        const y =
+          viewport.y + (-markerPosition.y * 0.5 + 0.5) * viewport.height;
+        const inView =
+          x > viewport.x + 10 &&
+          x < viewport.x + viewport.width - 10 &&
+          y > viewport.y + 10 &&
+          y < viewport.y + viewport.height - 10;
+        return inView ? [{ site, x, y, viewport: viewport.id }] : [];
+      });
+      const groups = groupProjectedSites(points, 31, state.site);
+      const buttons =
+        markers.current?.querySelectorAll<HTMLButtonElement>(".mineral-marker");
+      buttons?.forEach((button) => {
+        button.style.display = "none";
+      });
+      markerGroups.current.clear();
+      groups.forEach((group) => {
+        const root = group.members[0];
+        const index = siteIndex.get(root.id);
+        const button = index === undefined ? undefined : buttons?.[index];
+        if (!button || index === undefined) return;
+        markerGroups.current.set(index, group.members);
+        button.style.display = "block";
+        button.style.transform = `translate(${group.x}px,${group.y}px)`;
+        button.classList.toggle(
+          "selected",
+          group.members.some((site) => site.id === state.site),
+        );
+        button.dataset.count = String(group.members.length);
+        button.dataset.viewport = group.viewport;
+        button.setAttribute(
+          "aria-label",
+          group.members.length > 1
+            ? `${group.members.length} grouped documented records at this globe scale. Open member list.`
+            : `Open site ${root.name}, ${root.country}. Historical record status: ${root.historicalStatus}.`,
+        );
+        const glyph = button.querySelector<HTMLElement>(".site-symbol");
+        if (glyph) glyph.className = `site-symbol ${siteKind(root.type)}`;
+        const count = button.querySelector<HTMLElement>(".cluster-count");
+        if (count)
+          count.textContent =
+            group.members.length > 1 ? String(group.members.length) : "";
+      });
+      const coverageKey = `${groups.length}:${points.length}`;
+      if (coverageKey !== lastCoverage) {
+        lastCoverage = coverageKey;
+        setCoverage({ symbols: groups.length, records: points.length });
+      }
+      renderer.setScissorTest(true);
+      viewports.forEach((viewport) => {
+        const bottom = element.clientHeight - viewport.y - viewport.height;
+        renderer.setViewport(
+          viewport.x,
+          bottom,
+          viewport.width,
+          viewport.height,
+        );
+        renderer.setScissor(
+          viewport.x,
+          bottom,
+          viewport.width,
+          viewport.height,
+        );
+        renderer.render(scene, viewport.camera);
+      });
+    };
+    frame = requestAnimationFrame(render);
+    return () => {
+      disposed = true;
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      controls.dispose();
+      renderer.domElement.removeEventListener("pointerdown", pointerDown);
+      renderer.domElement.removeEventListener("pointerenter", pointerEnter);
+      renderer.domElement.removeEventListener("pointermove", pointerMove);
+      renderer.domElement.removeEventListener("pointerleave", pointerLeave);
+      renderer.domElement.removeEventListener("click", click);
+      renderer.domElement.removeEventListener("keydown", key);
+      renderer.domElement.removeEventListener("focus", showCenterCountry);
+      sphereGeo.dispose();
+      sphereMat.dispose();
+      natural?.dispose();
+      atlas.dispose();
+      boundaryTexture.dispose();
+      overlay.geometry.dispose();
+      overlayMat.dispose();
+      atmosphere.geometry.dispose();
+      atmosphereMat.dispose();
+      renderer.dispose();
+      renderer.domElement.remove();
+      api.current = null;
+    };
+  }, [props.world]);
+
+  useEffect(() => {
+    if (props.state.site) {
+      const site = props.sites.find((item) => item.id === props.state.site);
+      if (site) api.current?.focus(site.lat, site.lon);
+    } else if (props.state.country && props.world) {
+      const feature = props.world.features.find(
+        (item) =>
+          canonicalCountry(item.properties.name) === props.state.country,
+      );
+      if (feature) {
+        const [lon, lat] = geoCentroid(feature);
+        api.current?.focus(lat, lon);
+      }
+    }
+  }, [props.state.site, props.state.country, props.world, props.sites]);
+
+  return (
+    <div
+      className={`globe-stage ${props.state.view === "both" ? "both-sides" : ""}`}
+      style={{ display: props.hidden ? "none" : undefined }}
+    >
+      <div className="globe-render" ref={host}>
+        {props.state.view === "both" && (
+          <div className="globe-hemisphere-labels" aria-hidden="true">
+            <span className="globe-hemisphere-label">Near hemisphere</span>
+            <span className="globe-hemisphere-label">Opposite hemisphere</span>
+          </div>
+        )}
+        <div ref={markers} className="globe-markers">
+          {props.sites.map((site, index) => (
+            <button
+              key={site.id}
+              className="mineral-marker"
+              data-site-id={site.id}
+              style={{ "--mineral": props.color } as CSSProperties}
+              aria-label={`Open site ${site.name}, ${site.country}`}
+              aria-describedby={
+                hover?.key === `marker-${index}` ? previewId : undefined
+              }
+              onPointerEnter={(event) => {
+                dismissed.current = false;
+                showMarker(index, event.clientX, event.clientY);
+              }}
+              onPointerMove={(event) =>
+                showMarker(index, event.clientX, event.clientY)
+              }
+              onPointerLeave={() => {
+                dismissed.current = false;
+                setHover(null);
+              }}
+              onFocus={(event) => {
+                if (dismissed.current) return;
+                const rect = event.currentTarget.getBoundingClientRect();
+                showMarker(
+                  index,
+                  rect.left + rect.width / 2,
+                  rect.top + rect.height / 2,
+                );
+              }}
+              onBlur={() => {
+                dismissed.current = false;
+                setHover(null);
+              }}
+              onClick={(event) => openMarker(index, event.currentTarget)}
+            >
+              <span className={`site-symbol ${siteKind(site.type)}`} />
+              <span className="cluster-count" />
+            </button>
+          ))}
+        </div>
+        <GeographyPreview
+          id={previewId}
+          preview={hover?.preview ?? null}
+          x={hover?.x ?? 0}
+          y={hover?.y ?? 0}
+        />
+        <SiteGroupPopover
+          sites={openGroup?.sites ?? []}
+          x={openGroup?.x ?? 0}
+          y={openGroup?.y ?? 0}
+          selected={props.state.site}
+          onSite={selectGroupSite}
+          onClose={closeGroup}
+        />
+        {loading && (
+          <div className="globe-loading">
+            <span className="loader" /> Preparing the Earth…
+          </div>
+        )}
+        {failed && (
+          <div className="empty">
+            <h3>Your browser cannot display WebGL.</h3>
+            <p>
+              The same documented geography is available in the flat map and
+              accessible site list.
+            </p>
+            <button onClick={() => props.onPatch({ view: "map" })}>
+              Open world map
+            </button>
+          </div>
+        )}
+      </div>
+      <div className="globe-controls">
+        <button aria-label="Zoom out" onClick={() => api.current?.zoom(-1)}>
+          <Minus size={18} />
+        </button>
+        <button aria-label="Zoom in" onClick={() => api.current?.zoom(1)}>
+          <Plus size={18} />
+        </button>
+        <button aria-label="Reset globe" onClick={() => api.current?.reset()}>
+          <RotateCcw size={16} />
+        </button>
+        <button
+          aria-label={
+            props.state.autoRotate ? "Pause rotation" : "Resume rotation"
+          }
+          aria-pressed={props.state.autoRotate}
+          disabled={props.state.reducedMotion}
+          onClick={() => props.onPatch({ autoRotate: !props.state.autoRotate })}
+        >
+          {props.state.autoRotate ? <Pause size={15} /> : <Play size={15} />}
+        </button>
+      </div>
+      <div className="globe-hint">
+        Drag to rotate · Scroll to zoom · Enter selects centered country
+        {coverage.records > coverage.symbols && (
+          <span>
+            {coverage.symbols} symbols represent {coverage.records} records at
+            this scale; numbered symbols open member lists
+          </span>
+        )}
+      </div>
+    </div>
+  );
+}
