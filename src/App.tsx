@@ -120,6 +120,7 @@ export default function App() {
   const [dialog, setDialog] = useState<
     null | "search" | "ask" | "sources" | "used" | "sites" | "credits"
   >(null);
+  const askTrigger = useRef<HTMLButtonElement>(null);
   const [askHistory, setAskHistory] = useState<Exchange[]>([]);
   const [sourceIds, setSourceIds] = useState<string[]>([]);
   const [searchKind, setSearchKind] = useState<
@@ -395,6 +396,7 @@ export default function App() {
         </nav>
         <div className="header-actions">
           <button
+            ref={askTrigger}
             className="header-button ask-trigger"
             aria-label="Ask Material Earth"
             aria-haspopup="dialog"
@@ -957,7 +959,12 @@ export default function App() {
           history={askHistory}
           setHistory={setAskHistory}
           capacity={state.batteryCapacity}
-          onClose={() => setDialog(null)}
+          onClose={() => {
+            setDialog(null);
+            requestAnimationFrame(() =>
+              askTrigger.current?.focus({ preventScroll: true }),
+            );
+          }}
         />
       )}
       {dialog === "sources" && (
