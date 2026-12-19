@@ -25,6 +25,10 @@ Route evidence revision **routes-2026-11-24.1** covers all 18 catalogue designs.
 
 Route anchors are approximate city or facility locations. Great-circle connectors show stage order at globe scale. Plant details and any documented project or supplier relationship are scoped in each itinerary’s source panel. The route record and source links live in [the route catalogue](../src/data/routes.ts), separately from the commodity and relationship snapshot.
 
+### Traction motor teaching cutaway
+
+The Ornans itinerary opens a representative permanent-magnet synchronous motor with one pole pair. Its example field turns at the same speed as the rotor with a fixed illustrative lead. Geometry, dimensions, pole count and field angle are schematic teaching choices. The catalogue's DOE references support the NdFeB rotor magnet, copper winding and electrical-steel material relationships. The route's Alstom declaration supports its facility and motor-type information. [Microchip motor principle](https://onlinedocs.microchip.com/oxy/GUID-69278EBA-9F00-4CEE-8103-2998236856BD-en-US-2/GUID-232FB98C-DB53-4E8B-9603-421460DED99D.html) · [TI application report, sections 2–3](https://www.ti.com/lit/an/sprabz0a/sprabz0a.pdf) · [Rendering attribution](../THIRD_PARTY_NOTICES.md)
+
 ## Resource assessment coverage
 
 The separate `resourceAssessments` collection has **29 records**. Lithium's MCS 2026 World Resources paragraph reports measured and indicated resources in contained lithium tonnes: 26 countries and a rounded world total of **150 million t**. It does not supply a global undiscovered lithium tonnage.

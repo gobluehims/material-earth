@@ -29,6 +29,7 @@ type Props = {
   route?: ProductRoute;
   state: State;
   color: string;
+  materialName: string;
   onSite: (id: string) => void;
   onCountry: (id: string) => void;
   onInteract: () => void;
@@ -50,11 +51,13 @@ export function Globe(props: Props) {
   const routeLabels = useRef<HTMLDivElement>(null);
   const markerGroups = useRef(new Map<number, Site[]>());
   const dismissed = useRef(false);
+  const suppressHoverUntil = useRef(0);
   const previewId = `globe-preview-${useId().replaceAll(":", "")}`;
   const api = useRef<{
     zoom: (direction: number) => void;
     reset: () => void;
     focus: (lat: number, lon: number) => void;
+    render: () => void;
   } | null>(null);
   const live = useRef(props);
   live.current = props;
@@ -86,6 +89,9 @@ export function Globe(props: Props) {
   };
   const selectGroupSite = (id: string) => {
     groupTrigger.current = null;
+    dismissed.current = true;
+    suppressHoverUntil.current = performance.now() + 450;
+    setHover(null);
     props.onSite(id);
     setOpenGroup(null);
     requestAnimationFrame(() =>
@@ -109,7 +115,8 @@ export function Globe(props: Props) {
     };
   };
   const showMarker = (index: number, clientX: number, clientY: number) => {
-    if (dismissed.current) return;
+    if (dismissed.current || performance.now() < suppressHoverUntil.current)
+      return;
     const sites = markerGroups.current.get(index);
     if (!sites?.length) return;
     if (live.current.state.autoRotate) live.current.onInteract();
@@ -163,6 +170,7 @@ export function Globe(props: Props) {
   useEffect(() => {
     const element = host.current;
     if (!element || !props.world) return;
+    const container: HTMLDivElement = element;
     const world = props.world;
     let renderer: THREE.WebGLRenderer;
     try {
@@ -213,6 +221,22 @@ export function Globe(props: Props) {
     controls.zoomSpeed = 0.6;
     let dragging = false;
     let target: THREE.Vector3 | null = null;
+    let frame = 0;
+    let last = 0;
+    let inRender = false;
+    let disposed = false;
+    let contextLost = false;
+    const requestRender = () => {
+      if (
+        disposed ||
+        contextLost ||
+        live.current.hidden ||
+        document.hidden ||
+        frame !== 0
+      )
+        return;
+      frame = requestAnimationFrame(render);
+    };
     const onStart = () => {
       dragging = true;
       target = null;
@@ -220,12 +244,18 @@ export function Globe(props: Props) {
       setHover(null);
       setOpenGroup(null);
       live.current.onInteract();
+      requestRender();
     };
     const onEnd = () => {
       dragging = false;
+      requestRender();
+    };
+    const onControlsChange = () => {
+      if (!inRender) requestRender();
     };
     controls.addEventListener("start", onStart);
     controls.addEventListener("end", onEnd);
+    controls.addEventListener("change", onControlsChange);
 
     const sphereGeo = new THREE.SphereGeometry(1, 96, 64);
     const sphereMat = new THREE.MeshPhongMaterial({
@@ -267,9 +297,13 @@ export function Globe(props: Props) {
         sphereMat.map = texture;
         sphereMat.needsUpdate = true;
         setLoading(false);
+        requestRender();
       },
       undefined,
-      () => setLoading(false),
+      () => {
+        setLoading(false);
+        requestRender();
+      },
     );
     const atlasCanvas = document.createElement("canvas");
     atlasCanvas.width = 2048;
@@ -363,8 +397,10 @@ export function Globe(props: Props) {
       ];
     };
     const resize = () => {
-      if (element.clientWidth && element.clientHeight)
+      if (element.clientWidth && element.clientHeight) {
         renderer.setSize(element.clientWidth, element.clientHeight);
+        requestRender();
+      }
     };
     const observer = new ResizeObserver(resize);
     observer.observe(element);
@@ -535,6 +571,7 @@ export function Globe(props: Props) {
         );
         camera.position.setFromSpherical(spherical);
         camera.lookAt(0, 0, 0);
+        requestRender();
       }
     };
     renderer.domElement.addEventListener("pointerdown", pointerDown);
@@ -555,6 +592,7 @@ export function Globe(props: Props) {
           2.8,
         );
         camera.updateProjectionMatrix();
+        requestRender();
       },
       reset: () => {
         live.current.onInteract();
@@ -562,33 +600,41 @@ export function Globe(props: Props) {
         camera.zoom = 1;
         camera.updateProjectionMatrix();
         target = (routeLayer?.center ?? home).clone();
+        requestRender();
       },
       focus: (lat, lon) => {
         target = vectorFor(lat, lon).multiplyScalar(4);
+        requestRender();
       },
+      render: requestRender,
     };
-    let frame = 0;
-    let last = 0;
     let lastCoverage = "";
-    let disposed = false;
-    let contextLost = false;
     const onContextLost = (event: Event) => {
       event.preventDefault();
       contextLost = true;
       setFailed(true);
       setLoading(false);
     };
+    const onVisibilityChange = () => {
+      last = 0;
+      if (!document.hidden) requestRender();
+    };
     renderer.domElement.addEventListener("webglcontextlost", onContextLost);
+    document.addEventListener("visibilitychange", onVisibilityChange);
     const cameraDirection = new THREE.Vector3();
     const markerPosition = new THREE.Vector3();
+    const prevCameraPos = new THREE.Vector3();
     const siteIndex = new Map<string, number>();
-    const render = (time: number) => {
-      if (disposed || contextLost) return;
-      frame = requestAnimationFrame(render);
-      if (live.current.hidden || document.hidden) return;
-      const delta = Math.min((time - last) / 1000, 0.05);
-      last = time;
+    function render(time: number) {
+      frame = 0;
+      if (disposed || contextLost || live.current.hidden || document.hidden) {
+        last = 0;
+        return;
+      }
+      const delta = last ? Math.min((time - last) / 1000, 0.05) : 0.016;
       const { state, sites } = live.current;
+      prevCameraPos.copy(camera.position);
+      const prevZoom = camera.zoom;
       if (
         route !== live.current.route ||
         (route && routeVariant !== state.variant)
@@ -606,12 +652,21 @@ export function Globe(props: Props) {
           target = routeLayer.center.clone();
         }
       }
-      routeLayer?.update(delta, !state.reducedMotion && animateRoute.current);
+      const routeAnimating = Boolean(
+        routeLayer && !state.reducedMotion && animateRoute.current,
+      );
+      const autoRotating = Boolean(
+        !route && state.autoRotate && !state.reducedMotion,
+      );
+      routeLayer?.update(delta, routeAnimating);
+      siteIndex.clear();
       sites.forEach((site, index) => siteIndex.set(site.id, index));
       controls.enableDamping = !state.reducedMotion;
-      controls.autoRotate = !route && state.autoRotate && !state.reducedMotion;
+      controls.autoRotate = autoRotating;
       controls.autoRotateSpeed = 0.22;
+      inRender = true;
       controls.update(delta);
+      inRender = false;
       if (target) {
         if (state.reducedMotion) camera.position.copy(target);
         else camera.position.lerp(target, 0.07);
@@ -730,7 +785,7 @@ export function Globe(props: Props) {
       }
       renderer.setScissorTest(true);
       viewports.forEach((viewport) => {
-        const bottom = element.clientHeight - viewport.y - viewport.height;
+        const bottom = container.clientHeight - viewport.y - viewport.height;
         renderer.setViewport(
           viewport.x,
           bottom,
@@ -745,13 +800,30 @@ export function Globe(props: Props) {
         );
         renderer.render(scene, viewport.camera);
       });
-    };
-    frame = requestAnimationFrame(render);
+      const cameraMoved =
+        prevCameraPos.distanceToSquared(camera.position) > 1e-10 ||
+        Math.abs(prevZoom - camera.zoom) > 1e-6;
+      if (
+        dragging ||
+        target !== null ||
+        cameraMoved ||
+        routeAnimating ||
+        autoRotating
+      ) {
+        last = time;
+        requestRender();
+      } else {
+        last = 0;
+      }
+    }
+    requestRender();
     return () => {
       disposed = true;
       cancelAnimationFrame(frame);
       observer.disconnect();
+      controls.removeEventListener("change", onControlsChange);
       controls.dispose();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
       renderer.domElement.removeEventListener("pointerdown", pointerDown);
       renderer.domElement.removeEventListener("pointerenter", pointerEnter);
       renderer.domElement.removeEventListener("pointermove", pointerMove);
@@ -794,6 +866,10 @@ export function Globe(props: Props) {
       }
     }
   }, [props.state.site, props.state.country, props.world, props.sites]);
+
+  useEffect(() => {
+    api.current?.render();
+  }, [props.state, props.sites, props.route, props.hidden, playing]);
 
   const motionActive = props.route
     ? playing && !props.state.reducedMotion
@@ -885,6 +961,28 @@ export function Globe(props: Props) {
           onSite={selectGroupSite}
           onClose={closeGroup}
         />
+        {!props.route && !loading && !failed && props.sites.length === 0 && (
+          <div className="globe-empty-sites" role="status">
+            <span>
+              No historical MRDS sites are included for{" "}
+              {props.materialName.toLowerCase()} in this snapshot. See material
+              details on the right.
+            </span>
+            <button
+              type="button"
+              onClick={() =>
+                props.onPatch({
+                  geoLayer: "routes",
+                  country: null,
+                  site: null,
+                  autoRotate: false,
+                })
+              }
+            >
+              Show product route
+            </button>
+          </div>
+        )}
         {loading && (
           <div className="globe-loading">
             <span className="loader" /> Preparing the Earth…

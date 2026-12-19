@@ -136,6 +136,26 @@ test("Ask retrieves dated evidence and distinguishes measures, blanks and scope"
         answerQuestion("Compare NMC811 and LFP at 1,100 kWh").text,
         /1 and 200 kWh/,
       );
+      const evCobalt = answerQuestion(
+        "How much cobalt is in a 75 kWh EV battery?",
+      );
+      assert.match(
+        evCobalt.text,
+        /75 kWh.*NMC811: 6\.75 kg.*LFP: absent in the modeled cathode/i,
+      );
+      assert.match(evCobalt.sources[0].url, /#page=101$/);
+      const pairProd = answerQuestion(
+        "Compare Australia and Chile lithium mine production",
+      );
+      assert.match(
+        pairProd.text,
+        /Lithium mine production.*2025 estimate.*Australia: 92,000 t.*Chile: 56,000 t/,
+      );
+      assert.match(pairProd.sources[0].url, /#page=123$/);
+      assert.match(
+        answerQuestion("Compare Australia and Chile lithium").text,
+        /which measure for lithium in Australia and Chile/i,
+      );
     },
   );
 

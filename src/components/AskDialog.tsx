@@ -7,8 +7,9 @@ import { Modal } from "./Dialogs";
 
 const examples = [
   "Australia lithium mine production",
+  "Compare Australia and Chile lithium production",
+  "How much cobalt is in a 75 kWh EV battery?",
   "What is germanium used for?",
-  "NMC811 vs LFP at 75 kWh",
 ];
 
 export function AskDialog({
@@ -75,8 +76,9 @@ export function AskDialog({
         {!history.length && (
           <div className="ask-welcome">
             <p>
-              Look up a material, site, country figure or the battery study.
-              Answers come from the records bundled with Material Earth.
+              Source-backed lookup over Material Earth’s bundled USGS, MRDS and
+              Argonne records. Ask about a material, site, country figure,
+              two-country comparison, or battery capacity (1–200 kWh).
             </p>
             <div className="ask-examples" aria-label="Example questions">
               {examples.map((example) => (

@@ -1,71 +1,119 @@
 # Material Earth
 
-Follow product stages on an interactive globe and explore the source-backed
-catalogue behind modern technology.
+**Connect modern hardware to the physical materials, geography, and industrial stages behind it.**
 
-A working React / TypeScript exhibit with a Three.js Earth, technology component illustrations, country statistics, a floating tonnage infographic, comparison, search, source details and a guided tour. All application data and basemaps are local. External requests occur only when you follow a source link.
+Material Earth is an open-source, zero-backend React / TypeScript / Three.js visualization platform that pairs interactive engineering dissections with source-backed mineral geography, dated country statistics, and parametric design comparisons. Everything runs locally in the browser—no backend, API keys, or tile tokens required.
 
-## Run
+> **Live demo:** https://material-earth-astra.netlify.app/
 
-Use Node.js 22.12+ (or a current supported Node release) and npm.
+![Material Earth desktop globe and Tonnage lens](docs/preview-tonnage-desktop.jpg)
+
+---
+
+## What's Inside
+
+| Experience | What You Can Explore |
+| :--- | :--- |
+| **Interactive 3D Globe & Product Routes** | Three.js Earth (with `Surface`, linked `Both sides` hemispheres, flat `Map` / WebGL fallback, and `Statistics` views) tracing **18 product designs** across **9 technology families** with regional detail insets and source links. |
+| **3D Permanent-Magnet Traction Motor Cutaway** | Interactive toon-shaded 3D cutaway (adapted from the MIT-licensed Inkworks renderer) with live rotor spin, rotating stator field vector, direct 3D part picking, 2D end-view toggle, and direct links to neodymium, copper, and iron evidence. Accessible in one click from **Guided exploration → Traction motor cutaway (3D)**, the motor inspector, Search, or the **Ornans, France** stop. |
+| **NMC811 vs. LFP Battery Design Study** | Parametric **1–200 kWh** comparison built from Argonne National Laboratory `ANL-24/06` Table 12, interactive planar cell cross-section, 5-step evidence coverage strip (`Requirement → Mining → Refining → Battery-grade conversion → Supplier allocation`), CSV/JSON lineage exports, and round-trip Earth view bridge. |
+| **Tonnage Lens & Known vs. Unknown** | Zero-based linear country equalizer bars, three-country concentration signal, and non-additive separation of **Reserves**, **Identified resources**, and **Undiscovered estimates** (including USGS copper's 2015 global assessment). |
+| **921 Historical Mineral Sites (USGS MRDS)** | Curated, deterministically sampled historical locations with scale-aware symbol grouping, member lists, and direct links to original MRDS records. |
+| **Ask Material Earth & Global Search** | Deterministic, zero-hallucination local lookup (`Ask`) supporting country observations, two-country comparisons, follow-up queries, material uses, historical sites, and `1–200 kWh` battery queries—plus instant `Cmd/Ctrl+K` search across all records. |
+
+### Technology Families Covered
+
+Batteries (`NMC`, `LFP`) · Electric motors (`Permanent-magnet NdFeB`, `Induction`) · Semiconductors (`Silicon logic`, `Silicon power`, `SiC`, `GaN`) · Gas turbines (`CMSX-4`, `René N4`) · Aerospace alloys (`Ti-6Al-4V`, `6-4 ELI`) · Infrared & optics (`Germanium IR`, `Optical fibre`) · Hydrogen (`PEM electrolyser`) · Superconducting magnets (`Nb-Ti`, `Nb₃Sn`) · Atomic clocks (`Rb-87 vapor cell`).
+
+---
+
+## Epistemic & Scientific Rigor
+
+Material Earth is built to be **verifiably honest** about what published data support and where coverage stops:
+
+- **Missing ≠ Zero ≠ Withheld:** Unavailable and USGS-withheld (`W`) figures are never coerced to `0`.
+- **Non-additive stock classes:** Reserves, identified resources, and undiscovered resource assessments are never summed or subtracted to fabricate an "unexplored" remainder.
+- **Explicit route confidence:** Every route is labeled as a **Documented supply example**, **Announced project**, or **Illustrative sequence**.
+- **No fabricated supplier edges:** Country production tables stay at country scale and are never attributed to individual historical mines or claimed as a specific battery's suppliers.
+- **Reproducible, SHA-256-pinned provenance:** All upstream source archives are pinned by SHA-256 in [`data/source-manifest.json`](data/source-manifest.json), with 34 source entries inspectable inside the app's **Sources** drawer.
+
+### Current Data Snapshot & Scope
+
+- **Commodity snapshot:** Revision **`2026-11-24.1`** (retrieved **6 September 2026 UTC**), using **USGS MCS 2026 v1.3** (revised **27 May 2026**; 2025 production/refining estimates, 2026 reserve stocks).
+  - 9 technology families, 18 variants, 36 materials, 921 unique historical MRDS sites (from 922 retained records; systematic MRDS updates ceased in 2011), 231 dated country/aggregate statistic records across 8 reviewed materials (`lithium`, `nickel`, `cobalt`, `copper`, `manganese`, `natural graphite`, `niobium`, `rhenium`; copper includes refining), and 29 resource-assessment records (`lithium` identified resources, `copper` 2015 global identified/undiscovered assessment).
+- **Product routes:** Revision **`routes-2026-11-24.1`** ([`src/data/routes.ts`](src/data/routes.ts)).
+- **Battery design model:** **`anl-nmc811-lfp-2023-v1` v1.0.0** (reviewed **9 September 2026**), transcribed from Argonne `ANL-24/06` Table 12 (BatPaC values accessed **5 May 2023**).
+
+See [docs/SOURCES.md](docs/SOURCES.md) for the complete source inventory and explicit coverage gaps.
+
+---
+
+## Quick Start
+
+Requires **Node.js 22.12+** (or current LTS) and npm.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open **http://127.0.0.1:4376**. For the production build:
+Open **http://127.0.0.1:4376**.
+
+For a production build and local preview:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-Stop the development server before starting the preview on the same port. Override a busy port with `npm run dev -- --port 4377`. The included `dist/` is the validated production build and can be served with any static HTTP server. Deploy it at the origin root; asset paths are root-relative. Do not open the HTML directly with `file://`.
+> Netlify runs `npm run build` and publishes the untracked `dist/` directory at the origin root (asset paths are root-relative). Do not open `dist/index.html` directly via `file://`.
 
-## Explore
-
-- The root opens the Surface globe with an Australia–South Korea lithium example. Choose from 18 product designs to see documented or illustrative stages, city labels and source links. Open **Historical sites** for MRDS and commodity evidence. **Compare** opens the 75 kWh NMC811–LFP study on first visit.
-- The arrows show stage order. Pause the traveling marker to keep routes static, or use reduced motion in Display settings. **Map** offers the same itinerary as a flat view, including when the browser cannot run WebGL. Regional views show nearby stages in more detail.
-- Select a technology, component, then material. The globe, material explanation and country statistics update together.
-- Catalogue labels distinguish technologies with reviewed country tables from relationship-only entries. When a technology contains a quantitatively covered material, the first selection prefers it.
-- Drag the Earth, scroll to zoom, or use the zoom/reset buttons. Keyboard: focus the globe, use arrow keys, + / −, Home and Enter. Interaction stops automatic rotation.
-- Switch Surface, Both sides, Map or Statistics without clearing the selected material or country. Both sides pairs linked opaque near and opposite hemispheres so every filtered site is shown on one side. Legacy `view=translucent` links open this view. Display settings contain basemap and reduced-motion controls; data measure is separate.
-- Site types use small mine, deposit, occurrence, processing and historical-record symbols with larger interaction targets. Numbered symbols contain real grouped records at the current map scale and open a complete member list. Hover or focus a site or country for its actual record or country evidence; historical site status does not establish current operation.
-- Open **Tonnage lens** beside the Earth. Its equalizer-style country bars follow material, measure and country selection. Click a bar or country label to focus the map. **Known & unknown** separates reserve stocks, identified resources and sourced undiscovered estimates; unavailable figures are never shown as zero. The panel collapses and moves below the globe on mobile.
-- Where three compatible quantified country rows and a published world total exist, the lens and Statistics view show their combined share. Withheld and unavailable rows are excluded and disclosed.
-- Open **Compare → Battery design study** or the link below the globe for a sourced **NMC811 vs LFP** comparison. Start with technology, design comparison or evidence; each choice moves focus to the corresponding section of the same model. Choose 1–200 kWh of reference battery capacity; paired component layers filter the material table. Quantified electrode inputs come from Argonne Table 12; missing quantities remain unquantified.
-- Follow a material into separate mining/refining country context. A compact coverage strip distinguishes the modeled requirement, mining, refining, battery-grade conversion and supplier-allocation evidence. Open Earth and return without losing capacity, component, material, stage or country. Country shares use a compatible published world denominator; they do not describe the reference battery’s suppliers. CSV exports include the engineering assumptions and source locator; JSON also includes source records and the reviewed commodity observations.
-- **Other comparisons** retains the original variant/material explorer. Its country charts use a shared metric-ton scale; these remain commodity totals, not per-technology quantities.
-- Search technology, component, material, country or historical site. Cmd/Ctrl+K opens search. The tour, source drawer and share action are available on desktop and mobile. Share URLs retain the selected product, geography or comparison, and omit defaults on the globe home.
-- **Ask** looks up materials, historical sites, country figures and the NMC811–LFP study on desktop and mobile. Try `Australia lithium mine production` or `What is germanium used for?`. Answers use the bundled records and link to their sources. Your questions stay in the current page session.
-
-## Included content
-
-Nine technology families, 18 representative variants, 36 materials, 921 unique historical sites, 231 dated production/reserve/refining records and 29 resource-assessment records. Country tables cover lithium, nickel, cobalt, copper, manganese, natural graphite, niobium and rhenium. Refining is available for copper. Resource coverage includes measured and indicated lithium resources for 26 countries plus the world total, and two world copper observations from a 2015 assessment cited in MCS 2026. Values outside the reviewed scope remain unavailable.
-
-The snapshot was retrieved **6 September 2026 UTC**. Local revision **2026-11-24.1** completes the natural graphite reserves footnote and corrects the rhenium reserves basis. Commodity statistics use **USGS MCS 2026 v1.3**, revised **27 May 2026**, predominantly **2025 estimates**. Reserve stocks are identified by their 2026 publication edition. MRDS is a curated historical inventory whose systematic updates ceased in 2011. Site counts describe coverage, not abundance or current operation.
-
-The battery study is a separate versioned model, reviewed **9 September 2026**, based on **ANL-24/06, Table 12, printed p. 83 / PDF p. 101**, using BatPaC values accessed **5 May 2023**. It supplies five quantitative material comparisons plus explicitly unquantified related components. The combined source drawer has 34 records. See [Battery model and assumptions](docs/BATTERY-MODEL.md).
-
-## Verify and extend
+## Verify & Reproduce
 
 ```sh
-npm run validate:data
-npm test
-python3 scripts/validate-mrds.py
-npm run build
+npm run validate:data         # Validates snapshot schema, provenance, coordinates & contracts
+npm test                      # Runs automated unit & regression suite (33 tests)
+python3 scripts/validate-mrds.py  # Cross-checks all 921 normalized sites against retained MRDS CSV
+npm run build                 # TypeScript check (tsc -b) + Vite production bundle
 ```
 
-- [Source inventory and coverage](docs/SOURCES.md)
-- [Reproduce and update the snapshot](docs/INGESTION.md)
-- [Browser and data verification](docs/QA.md)
+To reproduce the local snapshot from pinned upstream archives, see [docs/INGESTION.md](docs/INGESTION.md).
+
+---
+
+## Project Structure
+
+- `src/App.tsx` & `src/state.ts` — Application shell, view coordination, and shareable URL state
+- `src/components/Globe.tsx` & `GlobeRoutes.ts` — On-demand Three.js spherical Earth, paired hemispheres, and animated great-circle routes
+- `src/components/TractionMotorExplainer.tsx`, `tractionMotorScene.ts`, `inkMotorRenderer.ts` — Interactive 3D toon-shaded permanent-magnet motor cutaway & 2D end-view fallback
+- `src/components/BatteryCompare.tsx` & `BatteryCell.tsx` — Parametric NMC811 vs. LFP comparison study & exports
+- `src/components/TonnagePanel.tsx` — Zero-baseline equalizer bars & Known/Unknown resource lens
+- `src/data/` — Bundled snapshot (`snapshot.json`), product routes (`routes.ts`), battery model (`battery-model.json`), and deterministic Q&A engine (`ask.ts`)
+- `scripts/` — Source fetcher, snapshot builder, data validators, and `node:test` suites
+- `src/credits.ts` — Centralized creator attribution and optional repo/contact/newsletter links
+
+### Documentation
+
+- [Source inventory and coverage gaps](docs/SOURCES.md)
+- [Battery design model and assumptions](docs/BATTERY-MODEL.md)
+- [Snapshot ingestion and audit guide](docs/INGESTION.md)
+- [Design and runtime architecture](docs/DESIGN.md)
+- [Verification and QA record](docs/QA.md)
 - [Two-minute demo script](docs/DEMO.md)
-- [Design and architecture](docs/DESIGN.md)
-- [Third-party asset attribution](THIRD_PARTY_NOTICES.md)
+- [Third-party asset and renderer notices](THIRD_PARTY_NOTICES.md)
 
-Source entities live in `src/data/snapshot.json`; relationship and table authoring lives in `scripts/build-snapshot.py`. Reusable illustrations and views are in `src/components/`. `src/state.ts` coordinates selection and shareable URLs. No backend, model API key, tile-provider token or authentication is required.
+---
 
-## Creator credit
+## Custom Interactive Explainers & Digital Product Passports
 
-© 2026 Himanshu Saxena · Material Earth. A visible footer opens Credits & sources, including implementation, scientific and basemap attribution. The display name and year are centralized in `src/credits.ts`. Government data and third-party assets retain their respective terms.
+Material Earth is open-source software created by **Himanshu Saxena**.
+
+If your team builds hardware, batteries, clean energy, robotics, or **EU Digital Product Passport / Battery Passport** interfaces and wants a bespoke interactive 3D cutaway, parametric trade-off calculator, or source-backed supply-chain explorer, fixed-scope custom builds are available.
+
+- Configure your live contact, newsletter, and GitHub links in [`src/credits.ts`](src/credits.ts) to enable direct links in the app's footer and Credits dialog.
+
+## License & Attribution
+
+Application source code is released under the **[MIT License](LICENSE)** (© 2026 Himanshu Saxena).
+
+Public-domain U.S. government datasets (USGS, DOE, NASA), Natural Earth cartography, cited research publications, and third-party software/renderer components (including the MIT-licensed Inkworks toon/edge renderer in [`public/licenses/inkworks.txt`](public/licenses/inkworks.txt)) retain their respective licenses and terms. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

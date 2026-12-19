@@ -1,6 +1,6 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Orbit } from "lucide-react";
 import { useState } from "react";
-import type { ReactNode } from "react";
+import type { ReactNode, Ref } from "react";
 import { isRegionalRoute, routeLegs } from "../data/routes";
 import type { ProductRoute } from "../data/routes";
 import { RegionalRouteMap } from "./RegionalRouteMap";
@@ -16,10 +16,14 @@ export function RouteItinerary({
   route,
   world,
   children,
+  motorTrigger,
+  onMotorExplainer,
 }: {
   route: ProductRoute;
   world: Countries | null;
   children?: ReactNode;
+  motorTrigger?: Ref<HTMLButtonElement>;
+  onMotorExplainer?: () => void;
 }) {
   return (
     <section className="route-itinerary" aria-label="Product itinerary">
@@ -57,6 +61,20 @@ export function RouteItinerary({
               <div>
                 <strong>{stop.city}</strong>
                 <span>{stop.stage}</span>
+                {index === 0 &&
+                  stop.city === "Ornans, France" &&
+                  onMotorExplainer && (
+                    <button
+                      ref={motorTrigger}
+                      type="button"
+                      className="route-motor-trigger"
+                      aria-haspopup="dialog"
+                      onClick={onMotorExplainer}
+                    >
+                      <Orbit size={16} aria-hidden="true" />
+                      See how it works
+                    </button>
+                  )}
               </div>
               {index + 1 < route.stops.length && (
                 <ArrowRight size={13} aria-hidden="true" />

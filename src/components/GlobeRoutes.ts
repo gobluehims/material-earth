@@ -175,7 +175,11 @@ export function placeRouteLabels(
     labelSizes.set(label, size);
     const { width, height } = size;
     const top = y - height / 2;
-    if (top < viewport.y + 3 || top + height > viewport.y + viewport.height - 3)
+    const topInset = viewports.length > 1 ? 36 : 3;
+    if (
+      top < viewport.y + topInset ||
+      top + height > viewport.y + viewport.height - 3
+    )
       continue;
     if (
       i !== 0 &&

@@ -1,0 +1,414 @@
+.route-stops .route-motor-trigger {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 44px;
+  max-width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  margin-top: 3px;
+  padding: 6px 9px;
+  border: 1px solid #8e7958;
+  border-radius: 5px;
+  background: #292925;
+  color: #ffe0aa;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.route-stops .route-motor-trigger svg {
+  flex: none;
+}
+
+.route-stops .route-motor-trigger:hover {
+  background: #3d3426;
+  border-color: #dfb579;
+}
+
+.dialog.traction-motor-dialog {
+  width: 856px;
+  max-height: 92dvh;
+  padding: 22px;
+}
+
+.traction-motor-dialog .dialog-heading {
+  margin-bottom: 5px;
+}
+
+.traction-motor-dialog .dialog-heading h2 {
+  font-size: clamp(22px, 4vw, 32px);
+  line-height: 1.1;
+}
+
+.traction-motor-dialog .dialog-heading .icon-button {
+  flex: 0 0 44px;
+  height: 44px;
+}
+
+.motor-scope {
+  margin-bottom: 16px;
+  color: #b9c8c1;
+  font-size: 13px;
+}
+
+.motor-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(215px, 1fr);
+  align-items: start;
+  gap: 21px;
+}
+
+.motor-figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #d5dce4;
+  border-radius: 10px;
+  background: #f8f9fb;
+  color: #161b26;
+}
+
+.motor-drawing {
+  position: relative;
+  height: clamp(255px, 35vw, 339px);
+  background-image:
+    linear-gradient(rgba(70, 110, 160, 0.11) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(70, 110, 160, 0.11) 1px, transparent 1px),
+    linear-gradient(rgba(70, 110, 160, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(70, 110, 160, 0.07) 1px, transparent 1px);
+  background-size:
+    100px 100px,
+    100px 100px,
+    20px 20px,
+    20px 20px;
+  background-position: center;
+  isolation: isolate;
+}
+
+.motor-drawing-key,
+.motor-pole-key {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  gap: 11px;
+  color: #424c5a;
+  font-size: 11px;
+  font-weight: 650;
+  pointer-events: none;
+}
+
+.motor-drawing-key {
+  inset: 8px 10px auto;
+  justify-content: space-between;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.motor-drawing-key span,
+.motor-pole-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(248, 249, 251, 0.88);
+}
+
+.motor-drawing-key span:last-child {
+  color: #176448;
+}
+
+.motor-pole-key {
+  inset: auto 10px 8px;
+}
+
+.motor-pole-key i,
+.motor-part i {
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-radius: 2px;
+}
+
+.motor-north {
+  background: #bb483d;
+}
+
+.motor-south {
+  background: #32679c;
+}
+
+.motor-canvas,
+.motor-section {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.motor-canvas {
+  visibility: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+.motor-canvas-ready {
+  visibility: visible;
+}
+
+.motor-canvas:active {
+  cursor: grabbing;
+}
+
+.motor-section-hidden {
+  display: none;
+}
+
+.motor-caption {
+  padding: 6px 10px;
+  border-block: 1px solid #d9dfe7;
+  background: #edf1f5;
+  color: #465360;
+  font-size: 11px;
+}
+
+.motor-controls {
+  display: grid;
+  grid-template-columns: auto minmax(66px, 1fr);
+  align-items: center;
+  gap: 0 11px;
+  padding: 9px 10px 0;
+}
+
+.motor-transport,
+.motor-view-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.motor-transport button,
+.motor-view-controls button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: #fff;
+  border: 1px solid #8a96a4;
+  border-radius: 4px;
+  color: #202a34;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.motor-transport button {
+  min-width: 44px;
+  padding-inline: 5px;
+}
+
+.motor-transport button:not(:disabled):hover,
+.motor-view-controls button:not(:disabled):hover {
+  background: #e0e6ed;
+  border-color: #5b6a79;
+  color: #161b26;
+}
+
+.motor-transport button.motor-play {
+  min-width: 66px;
+  background: #202a34;
+  color: #fff;
+  border-color: #202a34;
+}
+
+.motor-transport button.motor-play:not(:disabled):hover {
+  background: #384858;
+  border-color: #384858;
+  color: #fff;
+}
+
+.motor-transport button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.motor-angle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-width: 0;
+  color: #344150;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.motor-angle output {
+  font:
+    650 12px ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+}
+
+.motor-angle input {
+  grid-column: span 2;
+  align-self: center;
+  width: 100%;
+  min-height: 32px;
+  margin: 0;
+  accent-color: #253a47;
+  cursor: pointer;
+}
+
+.motor-view-controls {
+  grid-column: 1 / -1;
+  gap: 8px;
+  padding-block: 8px 10px;
+}
+
+.motor-view-controls button {
+  padding-inline: 11px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.motor-view-controls > span {
+  margin-inline-start: auto;
+  color: #445568;
+  font-size: 11px;
+}
+
+.motor-reading {
+  display: grid;
+  gap: 10px;
+}
+
+.motor-reading > p {
+  color: #d4dfda;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.motor-part-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.motor-part {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  border: 1px solid #566b68;
+  border-radius: 4px;
+  font-size: 12px;
+  text-align: left;
+}
+
+.motor-part:hover,
+.motor-part[aria-pressed="true"] {
+  border-color: #a7bcb0;
+  background: #283934;
+}
+
+.motor-part[aria-pressed="true"] {
+  box-shadow: inset 0 -2px #a7bcb0;
+}
+
+.motor-part-rotor i {
+  background: linear-gradient(90deg, #de766a 50%, #759fde 50%);
+}
+
+.motor-part-windings i {
+  background: #d89761;
+}
+
+.motor-part-structure i {
+  background: #a8b8bd;
+}
+
+.motor-part-note {
+  border-top: 1px solid #405650;
+  padding-top: 10px;
+}
+
+.motor-part-note h3 {
+  margin-bottom: 4px;
+  color: #f0f1e9;
+  font: 20px/1.15 var(--serif);
+}
+
+.motor-part-note p {
+  color: #c6d5d1;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.motor-part-note button {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 6px;
+  color: #ffe0aa;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.motor-part-note button svg {
+  flex: none;
+}
+
+.motor-references {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 17px;
+  margin-top: 6px;
+  border-top: 1px solid #405650;
+}
+
+.motor-references a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 4px;
+  color: #c5d4cc;
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.motor-figure :focus-visible {
+  outline: 2px solid #176448;
+  outline-offset: 2px;
+}
+
+.inspector .material-detail h3[tabindex="-1"]:focus {
+  outline: 2px solid var(--sage);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .dialog.traction-motor-dialog {
+    max-width: calc(100% - 14px);
+    max-height: 94dvh;
+    padding: 13px;
+  }
+
+  .motor-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .motor-drawing {
+    height: clamp(182px, 55vw, 255px);
+  }
+
+  .motor-scope {
+    margin-bottom: 11px;
+  }
+}

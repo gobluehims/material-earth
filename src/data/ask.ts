@@ -83,8 +83,17 @@ const commodityWords = new Set(
     " ",
   ),
 );
+const commodityCompareWords = new Set([
+  ...commodityWords,
+  "and",
+  "between",
+  "compare",
+  "comparison",
+  "versus",
+  "vs",
+]);
 const studyWords = new Set(
-  `${grammarWords} and battery batteries capacity cell chemistry compare comparison design designs difference different equal input inputs kwh material materials model modeled or reference same table use used uses versus vs between more less than`.split(
+  `${grammarWords} and battery batteries capacity cell chemistry compare comparison design designs difference different equal ev input inputs kwh material materials model modeled or pack reference same table use used uses versus vs between more less than`.split(
     " ",
   ),
 );
@@ -264,6 +273,39 @@ function countryAnswer(
       );
 }
 
+function compareCountriesAnswer(
+  material: Material,
+  measure: Measure,
+  pair: [string, string],
+  years: string[] = [],
+): Answer {
+  const label = measureNames[measure].toLowerCase();
+  const series = records(material.id, measure);
+  if (!series.length)
+    return answer(
+      `No reviewed ${material.name.toLowerCase()} ${label} table is available in Material Earth.`,
+    );
+  const year = series[0].year;
+  if (years.some((value) => value !== String(year)))
+    return answer(
+      `This ${material.name.toLowerCase()} ${label} table covers the ${year} ${measure === "reserves" ? "publication edition" : "estimate"}. There is no reviewed observation for the requested year.`,
+      [series[0].source],
+    );
+  const period =
+    measure === "reserves" ? `${year} publication edition` : `${year} estimate`;
+  const parts = pair.map((country) => {
+    const row = series.find((item) => item.country === country);
+    if (!row) return `${country}: no reviewed observation`;
+    const figure =
+      row.qualifier === "not quantified" ? "Not quantified" : formatValue(row);
+    return `${country}: ${figure}`;
+  });
+  return answer(
+    `${material.name} ${label} · ${period}. ${parts.join(". ")}. ${series[0].basis}.`,
+    [series[0].source],
+  );
+}
+
 function describeBatteryValue(value: BatteryValue) {
   if (value.status === "absent") return "absent in the modeled cathode";
   return value.kg === null ? "unquantified" : `${number(value.kg)} kg`;
@@ -372,8 +414,12 @@ export function answerQuestion(
       /\b(output|production|produce|produces|produced|producer)\b/.test(query));
   const quantitative = reserve || refining || resource || production;
   const study = query.match(studyPattern);
+  const hasCapacity = /\d\s*kwh\b/i.test(input);
+  const batteryStudyQuery =
+    Boolean(study) ||
+    (hasCapacity && /\b(battery|batteries|cell|pack|ev)\b/.test(query));
 
-  if (study) {
+  if (batteryStudyQuery) {
     if (quantitative || countries.length)
       return answer(
         "Ask for either a modeled battery material at one capacity or a dated commodity total for one country.",
@@ -408,8 +454,35 @@ export function answerQuestion(
   if (production) measures.push("production");
   if (reserve) measures.push("reserves");
   if (refining) measures.push("refining");
+  const explicitCompare = /\b(compare|versus|vs)\b/.test(query);
 
   if (quantitative) {
+    if (
+      explicitCompare &&
+      countries.length === 2 &&
+      material &&
+      measures.length === 1 &&
+      !resource
+    ) {
+      if (
+        /\b(synthetic graphite|battery grade|lithium carbonate|lce)\b/.test(
+          query,
+        )
+      )
+        return answer(
+          "The reviewed country tables have no figures for that material form. Try contained lithium or natural graphite.",
+        );
+      if (hasUnsupportedWords(countryLookup.remaining, commodityCompareWords))
+        return answer(
+          "I can compare dated country totals for one material and measure. Try Compare Australia and Chile lithium mine production.",
+        );
+      return compareCountriesAnswer(
+        material,
+        measures[0],
+        [countries[0], countries[1]],
+        years,
+      );
+    }
     if (
       countries.length > 1 ||
       /\b(compare|versus|vs|between|besides|except)\b/.test(query)
@@ -481,6 +554,16 @@ export function answerQuestion(
     return countryAnswer(material, measures[0], country, years, ranked);
   }
 
+  if (
+    !years.length &&
+    explicitCompare &&
+    countries.length === 2 &&
+    material &&
+    !hasUnsupportedWords(countryLookup.remaining, commodityCompareWords)
+  )
+    return answer(
+      `Which measure for ${material.name.toLowerCase()} in ${countries[0]} and ${countries[1]}? Try mine production, reserves or refinery output.`,
+    );
   if (years.length || countries.length > 1) return answer(noAnswer);
   if (countries.length) {
     const country = countries[0];

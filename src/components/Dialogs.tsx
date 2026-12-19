@@ -155,16 +155,18 @@ type Result = {
   kind: Kind;
   name: string;
   detail: string;
-} & ({ actions: SearchAction[] } | { study: "battery" });
+} & ({ actions: SearchAction[] } | { study: "battery" | "motor" });
 export function SearchDialog({
   onSelect,
   onBatteryStudy,
+  onMotorExplainer,
   onClose,
   initial = "",
   kind: initialKind = "all",
 }: {
   onSelect: (...actions: SearchAction[]) => void;
   onBatteryStudy: () => void;
+  onMotorExplainer?: () => void;
   onClose: () => void;
   initial?: string;
   kind?: Kind;
@@ -184,6 +186,14 @@ export function SearchDialog({
         detail:
           "Argonne Table 12 · Compare battery materials and country evidence",
         study: "battery",
+      },
+      {
+        key: "traction-motor-3d",
+        kind: "technology",
+        name: "Permanent-magnet traction motor · 3D cutaway",
+        detail:
+          "Interactive 3D cutaway · Spin rotor, stator field & material links",
+        study: "motor",
       },
       ...variantEntries.map<Result>(({ tech, variant }) => ({
         key: variant.id,
@@ -284,7 +294,8 @@ export function SearchDialog({
         ))}
       </div>
       <p className="result-count">
-        {filtered.length} matching records
+        {filtered.length} matching{" "}
+        {filtered.length === 1 ? "record" : "records"}
         {filtered.length > 80
           ? " · Refine your search to see beyond the first 80."
           : ""}
@@ -294,9 +305,10 @@ export function SearchDialog({
           <button
             key={r.kind + r.key}
             onClick={() => {
-              if ("actions" in r) onSelect(...r.actions);
-              else onBatteryStudy();
               onClose();
+              if ("actions" in r) onSelect(...r.actions);
+              else if (r.study === "motor") onMotorExplainer?.();
+              else onBatteryStudy();
             }}
           >
             <span className="result-kind">{r.kind}</span>
@@ -412,7 +424,8 @@ export function SitesDialog({
         />
       </label>
       <p className="result-count">
-        {sites.length} records in the curated subset
+        {sites.length} {sites.length === 1 ? "record" : "records"} in the
+        curated subset
       </p>
       <div className="search-results">
         {sites.map((s) => (

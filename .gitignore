@@ -1,5 +1,12 @@
 node_modules/
+dist/
 .netlify/
 work/
 *.tsbuildinfo
 .DS_Store
+
+# Local demo captures and frame exports
+video-frames/
+check-*.jpg
+review-*.jpg
+*.mp4

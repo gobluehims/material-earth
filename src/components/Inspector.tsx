@@ -1,5 +1,12 @@
-import type { Dispatch } from "react";
-import { ArrowUpRight, ChevronRight, BookOpen, MapPin, X } from "lucide-react";
+import type { Dispatch, Ref } from "react";
+import {
+  ArrowUpRight,
+  ChevronRight,
+  BookOpen,
+  MapPin,
+  Orbit,
+  X,
+} from "lucide-react";
 import type { Action, State } from "../state";
 import {
   data,
@@ -18,12 +25,16 @@ export function Inspector({
   onSource,
   onUsed,
   onSites,
+  onMotorExplainer,
+  materialHeadingRef,
 }: {
   state: State;
   dispatch: Dispatch<Action>;
   onSource: (ids: string[]) => void;
   onUsed: () => void;
   onSites: () => void;
+  onMotorExplainer?: () => void;
+  materialHeadingRef?: Ref<HTMLHeadingElement>;
 }) {
   const { tech, variant } = variantById[state.variant];
   const c =
@@ -77,6 +88,20 @@ export function Inspector({
           active={c.id}
           onSelect={(id) => dispatch({ type: "component", id })}
         />
+        {onMotorExplainer && (
+          <button
+            type="button"
+            className="motor-inspector-cta"
+            aria-haspopup="dialog"
+            onClick={onMotorExplainer}
+          >
+            <span>
+              <Orbit size={16} aria-hidden="true" />
+              Interactive 3D cutaway · See how it works
+            </span>
+            <ChevronRight size={15} aria-hidden="true" />
+          </button>
+        )}
         <div className="component-tabs" aria-label="Select component">
           {variant.components.map((comp) => (
             <button
@@ -124,7 +149,12 @@ export function Inspector({
             <small>{m.name}</small>
           </div>
           <div>
-            <h3>{m.name}</h3>
+            <h3
+              ref={materialHeadingRef}
+              tabIndex={materialHeadingRef ? -1 : undefined}
+            >
+              {m.name}
+            </h3>
             <p>{relationship?.role ?? m.summary}</p>
             <button className="text-button" onClick={onUsed}>
               Used in {used.length} {used.length === 1 ? "design" : "designs"}{" "}

@@ -1,9 +1,15 @@
 import { TonnagePanel } from "./components/TonnagePanel";
 import { RouteItinerary } from "./components/RouteItinerary";
+import { TractionMotorExplainer } from "./components/TractionMotorExplainer";
 import { RegionalRouteMap } from "./components/RegionalRouteMap";
 import { CreditsDialog } from "./components/CreditsDialog";
 import { AskDialog } from "./components/AskDialog";
-import { CREATOR_NAME, COPYRIGHT_YEAR } from "./credits";
+import {
+  CREATOR_NAME,
+  COPYRIGHT_YEAR,
+  REPO_URL,
+  CONTACT_URL,
+} from "./credits";
 import {
   lazy,
   Suspense,
@@ -67,6 +73,7 @@ import { Statistics } from "./components/Statistics";
 import { Compare } from "./components/Compare";
 import {
   SearchDialog,
+  Modal,
   SourceDrawer,
   UsedInDialog,
   SitesDialog,
@@ -122,9 +129,11 @@ export default function App() {
   const [world, setWorld] = useState<Countries | null>(null);
   const [geoError, setGeoError] = useState(false);
   const [dialog, setDialog] = useState<
-    null | "search" | "ask" | "sources" | "used" | "sites" | "credits"
+    null | "search" | "ask" | "sources" | "used" | "sites" | "credits" | "motor"
   >(null);
   const askTrigger = useRef<HTMLButtonElement>(null);
+  const motorTrigger = useRef<HTMLButtonElement>(null);
+  const materialHeading = useRef<HTMLHeadingElement>(null);
   const [askHistory, setAskHistory] = useState<Exchange[]>([]);
   const [sourceIds, setSourceIds] = useState<string[]>([]);
   const [searchKind, setSearchKind] = useState<
@@ -171,6 +180,7 @@ export default function App() {
     const restore = () => {
       restoringUrl.current = true;
       dispatch({ type: "restore", state: initialState() });
+      setDialog((open) => (open === "motor" ? null : open));
     };
     window.addEventListener("popstate", restore);
     return () => window.removeEventListener("popstate", restore);
@@ -186,6 +196,7 @@ export default function App() {
     const fn = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === "k") {
         e.preventDefault();
+        if (dialog === "motor") return;
         setSearchKind("all");
         setSearchInitial("");
         setDialog("search");
@@ -193,7 +204,7 @@ export default function App() {
     };
     window.addEventListener("keydown", fn);
     return () => window.removeEventListener("keydown", fn);
-  }, []);
+  }, [dialog]);
   useEffect(() => {
     if (notice) {
       const id = setTimeout(() => setNotice(""), 3500);
@@ -297,6 +308,13 @@ export default function App() {
   };
   const guide = (id: string) => {
     setDialog(null);
+    if (id === "motor") {
+      dispatch({ type: "variant", id: "ndfeb" });
+      if (state.view === "compare" || state.view === "statistics")
+        view("surface");
+      setDialog("motor");
+      return;
+    }
     if (id === "blade") {
       dispatch({ type: "variant", id: "cmsx4" });
       dispatch({ type: "material", id: "rhenium" });
@@ -508,6 +526,15 @@ export default function App() {
           </nav>
           <div className="guided-nav">
             <div className="rail-label">Guided exploration</div>
+            <button
+              className="guided-motor-trigger"
+              aria-haspopup="dialog"
+              onClick={() => guide("motor")}
+            >
+              <Orbit size={18} />
+              Traction motor cutaway
+              <span className="guided-badge">3D</span>
+            </button>
             <button onClick={() => search("material")}>
               <Globe2 size={18} />
               Explore by material
@@ -734,13 +761,14 @@ export default function App() {
                   route={route}
                   state={state}
                   color={m.color}
+                  materialName={m.name}
                   onSite={(id) => dispatch({ type: "site", id })}
                   onCountry={(name) => dispatch({ type: "country", name })}
                   onInteract={() => {
                     if (state.autoRotate) patch({ autoRotate: false });
                   }}
                   onPatch={patch}
-                  hidden={!globeVisible}
+                  hidden={!globeVisible || dialog === "motor"}
                 />
               </Suspense>
             )}
@@ -821,7 +849,14 @@ export default function App() {
             )}
           </div>
           {route && (
-            <RouteItinerary route={route} world={world}>
+            <RouteItinerary
+              route={route}
+              world={world}
+              motorTrigger={motorTrigger}
+              onMotorExplainer={
+                state.variant === "ndfeb" ? () => setDialog("motor") : undefined
+              }
+            >
               {regionalRoute && globeVisible && (
                 <RegionalRouteMap route={regionalRoute} world={world} />
               )}
@@ -929,6 +964,12 @@ export default function App() {
         {state.view !== "compare" && (
           <Inspector
             state={state}
+            materialHeadingRef={
+              state.variant === "ndfeb" ? materialHeading : undefined
+            }
+            onMotorExplainer={
+              state.variant === "ndfeb" ? () => setDialog("motor") : undefined
+            }
             dispatch={(action) =>
               action.type === "variant"
                 ? selectProduct(action.id)
@@ -955,6 +996,26 @@ export default function App() {
           © {COPYRIGHT_YEAR} {CREATOR_NAME}
           <span>Credits</span>
         </button>
+        {CONTACT_URL && (
+          <a
+            className="footer-link"
+            href={CONTACT_URL}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Custom builds <ArrowUpRight size={13} />
+          </a>
+        )}
+        {REPO_URL && (
+          <a
+            className="footer-link"
+            href={REPO_URL}
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub <ArrowUpRight size={13} />
+          </a>
+        )}
         <button onClick={() => source(["mcs", "mrds", "earth", "ne"])}>
           View sources <ArrowUpRight size={14} />
         </button>
@@ -964,6 +1025,34 @@ export default function App() {
           onClose={() => setDialog(null)}
           onSources={() => source()}
         />
+      )}
+      {dialog === "motor" && (
+        <Modal
+          title="Permanent-magnet traction motor"
+          className="traction-motor-dialog"
+          onClose={() => {
+            setDialog(null);
+            requestAnimationFrame(() =>
+              motorTrigger.current?.focus({ preventScroll: true }),
+            );
+          }}
+        >
+          <TractionMotorExplainer
+            reducedMotion={state.reducedMotion}
+            onEvidence={(component, material) => {
+              setDialog(null);
+              dispatch({ type: "component", id: component });
+              dispatch({ type: "material", id: material });
+              requestAnimationFrame(() => {
+                materialHeading.current?.focus({ preventScroll: true });
+                materialHeading.current?.scrollIntoView({
+                  block: "nearest",
+                  behavior: "instant",
+                });
+              });
+            }}
+          />
+        </Modal>
       )}
       {tour !== null && (
         <section
@@ -1025,6 +1114,7 @@ export default function App() {
         <SearchDialog
           onSelect={selectSearchResult}
           onBatteryStudy={() => guide("battery")}
+          onMotorExplainer={() => guide("motor")}
           initial={searchInitial}
           kind={searchKind}
           onClose={() => setDialog(null)}

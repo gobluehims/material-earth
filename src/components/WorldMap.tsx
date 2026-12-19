@@ -134,6 +134,8 @@ export function WorldMap({
   const selectGroupSite = (id: string) => {
     const trigger = groupTrigger.current;
     groupTrigger.current = null;
+    dismissed.current = true;
+    setHover(null);
     onSite?.(id);
     setOpenGroup(null);
     requestAnimationFrame(() => trigger?.focus());
