@@ -27,6 +27,7 @@ type Props = {
   world: Countries | null;
   sites: Site[];
   route?: ProductRoute;
+  focusPoint?: { lat: number; lon: number; key: number } | null;
   state: State;
   color: string;
   materialName: string;
@@ -56,7 +57,7 @@ export function Globe(props: Props) {
   const api = useRef<{
     zoom: (direction: number) => void;
     reset: () => void;
-    focus: (lat: number, lon: number) => void;
+    focus: (lat: number, lon: number, zoomTo?: number) => void;
     render: () => void;
   } | null>(null);
   const live = useRef(props);
@@ -259,31 +260,57 @@ export function Globe(props: Props) {
 
     const sphereGeo = new THREE.SphereGeometry(1, 96, 64);
     const sphereMat = new THREE.MeshPhongMaterial({
-      color: 0xc7d5d9,
-      shininess: 7,
-      specular: 0x13252a,
+      color: 0xc9d8dc,
+      shininess: 14,
+      specular: 0x1c3a44,
     });
     const earth = new THREE.Mesh(sphereGeo, sphereMat);
     scene.add(earth);
-    scene.add(new THREE.AmbientLight(0xc9d8da, 1.3));
-    const light = new THREE.DirectionalLight(0xfff7db, 2);
-    light.position.set(3, 4, 2);
+    scene.add(new THREE.AmbientLight(0xc2d5db, 1.15));
+    const light = new THREE.DirectionalLight(0xfff6dc, 2.15);
+    light.position.set(3.2, 4, 2.4);
     scene.add(light);
+    const rimLight = new THREE.DirectionalLight(0x6ea8c9, 0.7);
+    rimLight.position.set(-4, -1.5, -3);
+    scene.add(rimLight);
     const atmosphereMat = new THREE.ShaderMaterial({
       transparent: true,
       side: THREE.BackSide,
       depthWrite: false,
+      blending: THREE.AdditiveBlending,
       uniforms: {},
       vertexShader:
         "varying vec3 n; varying vec3 v; void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=normalize(-p.xyz);gl_Position=projectionMatrix*p;}",
       fragmentShader:
-        "varying vec3 n; varying vec3 v; void main(){float a=pow(1.-abs(dot(n,v)),4.)*.20;gl_FragColor=vec4(.40,.58,.67,a);}",
+        "varying vec3 n; varying vec3 v; void main(){float fresnel=1.-abs(dot(n,v));float glow=pow(fresnel,3.2)*.34+pow(fresnel,7.)*.22;gl_FragColor=vec4(.44,.68,.78,glow);}",
     });
     const atmosphere = new THREE.Mesh(
-      new THREE.SphereGeometry(1.018, 64, 48),
+      new THREE.SphereGeometry(1.032, 64, 48),
       atmosphereMat,
     );
     scene.add(atmosphere);
+    const starPositions = new Float32Array(260 * 3);
+    for (let i = 0; i < 260; i++) {
+      const u = ((i * 0.61803398875) % 1) * 2 - 1;
+      const theta = i * 2.399963229728653;
+      const r = 11.5 + (i % 5) * 0.4;
+      const s = Math.sqrt(Math.max(0, 1 - u * u));
+      starPositions[i * 3] = r * s * Math.cos(theta);
+      starPositions[i * 3 + 1] = r * u;
+      starPositions[i * 3 + 2] = r * s * Math.sin(theta);
+    }
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute("position", new THREE.BufferAttribute(starPositions, 3));
+    const starMat = new THREE.PointsMaterial({
+      color: 0xbfd4dc,
+      size: 1.4,
+      sizeAttenuation: false,
+      transparent: true,
+      opacity: 0.28,
+      depthWrite: false,
+    });
+    const stars = new THREE.Points(starGeo, starMat);
+    scene.add(stars);
     let natural: THREE.Texture | null = null;
     new THREE.TextureLoader().load(
       "/earth.jpg",
@@ -602,8 +629,12 @@ export function Globe(props: Props) {
         target = (routeLayer?.center ?? home).clone();
         requestRender();
       },
-      focus: (lat, lon) => {
+      focus: (lat, lon, zoomTo) => {
         target = vectorFor(lat, lon).multiplyScalar(4);
+        if (zoomTo !== undefined) {
+          camera.zoom = THREE.MathUtils.clamp(zoomTo, 0.8, 2.8);
+          camera.updateProjectionMatrix();
+        }
         requestRender();
       },
       render: requestRender,
@@ -844,6 +875,8 @@ export function Globe(props: Props) {
       overlayMat.dispose();
       atmosphere.geometry.dispose();
       atmosphereMat.dispose();
+      starGeo.dispose();
+      starMat.dispose();
       routeLayer?.dispose();
       renderer.dispose();
       renderer.domElement.remove();
@@ -866,6 +899,16 @@ export function Globe(props: Props) {
       }
     }
   }, [props.state.site, props.state.country, props.world, props.sites]);
+
+  useEffect(() => {
+    if (props.focusPoint) {
+      api.current?.focus(
+        props.focusPoint.lat,
+        props.focusPoint.lon,
+        props.route ? 1.55 : undefined,
+      );
+    }
+  }, [props.focusPoint, props.route]);
 
   useEffect(() => {
     api.current?.render();

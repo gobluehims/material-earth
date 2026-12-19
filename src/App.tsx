@@ -133,7 +133,14 @@ export default function App() {
   >(null);
   const askTrigger = useRef<HTMLButtonElement>(null);
   const motorTrigger = useRef<HTMLButtonElement>(null);
+  const motorReturnFocus = useRef<HTMLElement | null>(null);
   const materialHeading = useRef<HTMLHeadingElement>(null);
+  const [focusStop, setFocusStop] = useState<{
+    index: number;
+    lat: number;
+    lon: number;
+    key: number;
+  } | null>(null);
   const [askHistory, setAskHistory] = useState<Exchange[]>([]);
   const [sourceIds, setSourceIds] = useState<string[]>([]);
   const [searchKind, setSearchKind] = useState<
@@ -306,13 +313,24 @@ export default function App() {
     )
       view("surface");
   };
+  useEffect(() => {
+    setFocusStop(null);
+  }, [state.variant, state.geoLayer]);
+  const openMotor = (trigger?: HTMLElement | null) => {
+    motorReturnFocus.current =
+      trigger ??
+      (document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null);
+    setDialog("motor");
+  };
   const guide = (id: string) => {
     setDialog(null);
     if (id === "motor") {
       dispatch({ type: "variant", id: "ndfeb" });
       if (state.view === "compare" || state.view === "statistics")
         view("surface");
-      setDialog("motor");
+      openMotor();
       return;
     }
     if (id === "blade") {
@@ -529,7 +547,13 @@ export default function App() {
             <button
               className="guided-motor-trigger"
               aria-haspopup="dialog"
-              onClick={() => guide("motor")}
+              onClick={(event) => {
+                motorReturnFocus.current = event.currentTarget;
+                dispatch({ type: "variant", id: "ndfeb" });
+                if (state.view === "compare" || state.view === "statistics")
+                  view("surface");
+                setDialog("motor");
+              }}
             >
               <Orbit size={18} />
               Traction motor cutaway
@@ -759,6 +783,7 @@ export default function App() {
                   world={world}
                   sites={route ? noSites : sites}
                   route={route}
+                  focusPoint={focusStop}
                   state={state}
                   color={m.color}
                   materialName={m.name}
@@ -766,6 +791,7 @@ export default function App() {
                   onCountry={(name) => dispatch({ type: "country", name })}
                   onInteract={() => {
                     if (state.autoRotate) patch({ autoRotate: false });
+                    setFocusStop(null);
                   }}
                   onPatch={patch}
                   hidden={!globeVisible || dialog === "motor"}
@@ -853,8 +879,22 @@ export default function App() {
               route={route}
               world={world}
               motorTrigger={motorTrigger}
+              activeStop={focusStop?.index ?? null}
+              onSelectStop={
+                globeVisible
+                  ? (stop, index) =>
+                      setFocusStop({
+                        index,
+                        lat: stop.lat,
+                        lon: stop.lon,
+                        key: Date.now(),
+                      })
+                  : undefined
+              }
               onMotorExplainer={
-                state.variant === "ndfeb" ? () => setDialog("motor") : undefined
+                state.variant === "ndfeb"
+                  ? () => openMotor(motorTrigger.current)
+                  : undefined
               }
             >
               {regionalRoute && globeVisible && (
@@ -968,7 +1008,7 @@ export default function App() {
               state.variant === "ndfeb" ? materialHeading : undefined
             }
             onMotorExplainer={
-              state.variant === "ndfeb" ? () => setDialog("motor") : undefined
+              state.variant === "ndfeb" ? () => openMotor() : undefined
             }
             dispatch={(action) =>
               action.type === "variant"
@@ -1032,9 +1072,13 @@ export default function App() {
           className="traction-motor-dialog"
           onClose={() => {
             setDialog(null);
-            requestAnimationFrame(() =>
-              motorTrigger.current?.focus({ preventScroll: true }),
-            );
+            requestAnimationFrame(() => {
+              const target =
+                motorReturnFocus.current && motorReturnFocus.current.isConnected
+                  ? motorReturnFocus.current
+                  : motorTrigger.current;
+              target?.focus({ preventScroll: true });
+            });
           }}
         >
           <TractionMotorExplainer

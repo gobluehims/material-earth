@@ -1,0 +1,360 @@
+/* Material Earth × Anatomy isometric visual language */
+.iso {
+  --anatomy-page: #0b1013;
+  --anatomy-card: #0e161b;
+  --anatomy-text: #a5b4b2;
+  --anatomy-strong: #f1f0e9;
+  --anatomy-muted: #7b8d90;
+  --anatomy-paper: #0e161b;
+  --anatomy-face: #18272b;
+  --anatomy-top: #18242a;
+  --anatomy-shade-0: #0c1418;
+  --anatomy-shade-1: #101a20;
+  --anatomy-shade-2: #142127;
+  --anatomy-shade-3: #1b2b32;
+  --anatomy-lit-top: #2b3f36;
+  --anatomy-lit-shade: #21322c;
+  --anatomy-hi: #c8d6cd;
+  --anatomy-mid: #6b7f7e;
+  --anatomy-lo: #3b4e52;
+  --anatomy-faint: #253439;
+  --anatomy-lit: #d8eab6;
+  --anatomy-halo: #04080a;
+  --anatomy-halo-opacity: 0.88;
+  --anatomy-dot: #c9d9ce;
+  --anatomy-red: #e08d72;
+  --anatomy-green: #bdd0a1;
+  --anatomy-blue: #8cb7cd;
+  --anatomy-copper-top: #3c2a21;
+  --anatomy-copper-shade: #2b1e18;
+  --anatomy-copper-edge: #e5b082;
+  --anatomy-weight: 0.72px;
+  --anatomy-ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --anatomy-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.iso-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.iso-svg path,
+.iso-svg circle {
+  vector-effect: non-scaling-stroke;
+}
+
+.iso-fill {
+  fill: var(--anatomy-paper);
+  stroke: none;
+}
+
+.iso-solid[data-lit] > .iso-fill {
+  fill: var(--anatomy-face);
+}
+
+.iso-shade,
+.iso-top {
+  stroke: none;
+  transition: fill 220ms var(--anatomy-ease);
+}
+
+.iso-shade[data-shade="0"] {
+  fill: var(--anatomy-shade-0);
+}
+.iso-shade[data-shade="1"] {
+  fill: var(--anatomy-shade-1);
+}
+.iso-shade[data-shade="2"] {
+  fill: var(--anatomy-shade-2);
+}
+.iso-shade[data-shade="3"] {
+  fill: var(--anatomy-shade-3);
+}
+.iso-top {
+  fill: var(--anatomy-top);
+}
+
+.iso-solid[data-lit] > .iso-top {
+  fill: var(--anatomy-lit-top);
+}
+.iso-solid[data-lit] > .iso-shade {
+  fill: var(--anatomy-lit-shade);
+}
+.iso-solid[data-lit] > .iso-edge {
+  stroke: var(--anatomy-lit);
+  stroke-width: 1.05px;
+}
+
+/* Subtle copper/warm accent solids (busbars, windings, collector posts) */
+.iso-solid.iso-copper > .iso-top {
+  fill: var(--anatomy-copper-top);
+}
+.iso-solid.iso-copper > .iso-shade {
+  fill: var(--anatomy-copper-shade);
+}
+.iso-solid.iso-copper > .iso-edge {
+  stroke: #b58966;
+}
+.iso-solid.iso-copper[data-lit] > .iso-top {
+  fill: #513627;
+}
+.iso-solid.iso-copper[data-lit] > .iso-shade {
+  fill: #3e281d;
+}
+.iso-solid.iso-copper[data-lit] > .iso-edge {
+  stroke: var(--anatomy-copper-edge);
+  stroke-width: 1.1px;
+}
+
+/* Subtle cool glass/electrolyte/vapor/cryo accent solids */
+.iso-solid.iso-cool > .iso-top {
+  fill: #1b313a;
+}
+.iso-solid.iso-cool > .iso-shade {
+  fill: #14262e;
+}
+.iso-solid.iso-cool > .iso-edge {
+  stroke: #79a7ba;
+}
+.iso-solid.iso-cool[data-lit] > .iso-top {
+  fill: #244450;
+}
+.iso-solid.iso-cool[data-lit] > .iso-edge {
+  stroke: #a6d5e7;
+  stroke-width: 1.1px;
+}
+
+/* Subtle sage active-material solids */
+.iso-solid.iso-sage > .iso-top {
+  fill: #213026;
+}
+.iso-solid.iso-sage > .iso-shade {
+  fill: #19251e;
+}
+.iso-solid.iso-sage[data-lit] > .iso-top {
+  fill: #324a38;
+}
+.iso-solid.iso-sage[data-lit] > .iso-edge {
+  stroke: #dff0bc;
+  stroke-width: 1.1px;
+}
+
+.iso-halo {
+  fill: var(--anatomy-halo);
+  stroke: none;
+  filter: blur(8px);
+  opacity: var(--anatomy-halo-opacity);
+  transform: translateY(3px);
+}
+
+.iso-line {
+  fill: none;
+  stroke: var(--anatomy-lo);
+  stroke-width: var(--anatomy-weight);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 180ms var(--anatomy-ease);
+}
+
+.iso-line[data-tone="hi"] {
+  stroke: var(--anatomy-hi);
+}
+.iso-line[data-tone="mid"] {
+  stroke: var(--anatomy-mid);
+}
+.iso-line[data-tone="lo"] {
+  stroke: var(--anatomy-lo);
+}
+.iso-line[data-tone="faint"] {
+  stroke: var(--anatomy-faint);
+}
+.iso-line[data-tone="lit"] {
+  stroke: var(--anatomy-lit);
+  stroke-width: 1.05px;
+}
+.iso-line[data-tone="red"] {
+  stroke: var(--anatomy-red);
+}
+.iso-line[data-tone="green"] {
+  stroke: var(--anatomy-green);
+}
+.iso-line[data-tone="blue"] {
+  stroke: var(--anatomy-blue);
+}
+.iso-line[data-dotted] {
+  stroke-dasharray: 0.01 3.5;
+  stroke-width: 1px;
+}
+.iso-line[data-dashed] {
+  stroke-dasharray: 3 3;
+}
+.iso-line[data-flow] {
+  stroke-dasharray: 2.5 6;
+}
+
+.iso-wire-end {
+  fill: var(--anatomy-paper);
+  stroke: var(--anatomy-lo);
+  stroke-width: var(--anatomy-weight);
+}
+.iso-wire[data-tone="hi"] .iso-wire-end {
+  stroke: var(--anatomy-hi);
+}
+.iso-wire[data-tone="mid"] .iso-wire-end {
+  stroke: var(--anatomy-mid);
+}
+.iso-wire[data-tone="lit"] .iso-wire-end {
+  stroke: var(--anatomy-lit);
+}
+.iso-wire[data-tone="blue"] .iso-wire-end {
+  stroke: var(--anatomy-blue);
+}
+.iso-wire[data-tone="green"] .iso-wire-end {
+  stroke: var(--anatomy-green);
+}
+.iso-wire[data-tone="red"] .iso-wire-end {
+  stroke: var(--anatomy-red);
+}
+
+.iso-dots circle {
+  fill: var(--anatomy-dot);
+  stroke: none;
+  opacity: 0.36;
+}
+.iso-dots[data-tone="hi"] circle {
+  opacity: 0.85;
+}
+.iso-dots[data-tone="mid"] circle {
+  opacity: 0.5;
+}
+.iso-dots[data-tone="lo"] circle {
+  opacity: 0.25;
+}
+.iso-dots[data-tone="faint"] circle {
+  opacity: 0.14;
+}
+
+.iso-face-text {
+  fill: var(--anatomy-mid);
+  font-family: var(--anatomy-mono);
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  user-select: none;
+}
+.iso-face-text[data-tone="hi"] {
+  fill: var(--anatomy-hi);
+}
+.iso-face-text[data-tone="lo"] {
+  fill: var(--anatomy-lo);
+}
+
+.iso-interactive {
+  cursor: pointer;
+  transition: transform 280ms var(--anatomy-ease);
+}
+.iso-interactive:hover .iso-solid:not([data-lit]) > .iso-edge {
+  stroke: #a6beac;
+}
+.iso-interactive:focus-visible {
+  outline: 2px solid #d8eab6;
+  outline-offset: 2px;
+}
+
+@keyframes iso-flow {
+  to {
+    stroke-dashoffset: -34;
+  }
+}
+@keyframes iso-pulse {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  18% {
+    opacity: 0.92;
+  }
+  45% {
+    opacity: 0.2;
+  }
+}
+
+.iso-line[data-flow] {
+  animation: iso-flow 1800ms linear infinite;
+}
+.iso-dots circle[data-pulse] {
+  animation: iso-pulse 1800ms ease-in-out infinite;
+  animation-delay: var(--pulse-at, 0ms);
+}
+
+/* Framed Anatomy plate for Inspector and Battery Design Study */
+.iso-card {
+  position: relative;
+  border: 1px solid #2b3a3e;
+  border-radius: 8px;
+  background:
+    radial-gradient(ellipse at 50% 42%, #142228 0%, #0d1519 72%),
+    #0d1519;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 12px 30px rgba(0, 0, 0, 0.28);
+  padding: 26px 10px 22px;
+  overflow: hidden;
+}
+
+.iso-card-hero {
+  padding: 36px 18px 30px;
+}
+
+.iso-corners {
+  position: absolute;
+  inset: 9px 11px;
+  pointer-events: none;
+}
+
+.iso-corner {
+  position: absolute;
+  font-family: var(--anatomy-mono);
+  font-size: 9px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7d9293;
+  white-space: nowrap;
+}
+
+.iso-corner[data-corner="fig"] {
+  top: 0;
+  left: 0;
+  color: #a9bdb5;
+}
+.iso-corner[data-corner="title"] {
+  top: 0;
+  right: 0;
+}
+.iso-corner[data-corner="hint"] {
+  bottom: 0;
+  left: 0;
+}
+.iso-corner[data-corner="readout"] {
+  bottom: 0;
+  right: 0;
+  color: #d6e7b8;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-reduced-motion="true"] .iso-line[data-flow],
+[data-reduced-motion="true"] .iso-dots circle[data-pulse] {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iso-line[data-flow],
+  .iso-dots circle[data-pulse] {
+    animation: none;
+  }
+  .iso-interactive {
+    transition: none;
+  }
+}

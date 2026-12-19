@@ -442,7 +442,11 @@ export function BatteryCompare({
               <span>LiFePO₄</span>
             </div>
           </div>
-          <BatteryCell active={activeComponent} onSelect={chooseComponent} />
+          <BatteryCell
+            active={activeComponent}
+            onSelect={chooseComponent}
+            capacity={state.batteryCapacity}
+          />
           <div
             className="battery-component-tabs cell-controls"
             aria-label="Inspect a cell component"

@@ -17,12 +17,16 @@ export function RouteItinerary({
   world,
   children,
   motorTrigger,
+  activeStop,
+  onSelectStop,
   onMotorExplainer,
 }: {
   route: ProductRoute;
   world: Countries | null;
   children?: ReactNode;
   motorTrigger?: Ref<HTMLButtonElement>;
+  activeStop?: number | null;
+  onSelectStop?: (stop: ProductRoute["stops"][number], index: number) => void;
   onMotorExplainer?: () => void;
 }) {
   return (
@@ -54,13 +58,30 @@ export function RouteItinerary({
       >
         <ol className="route-stops">
           {route.stops.map((stop, index) => (
-            <li key={stop.city}>
+            <li
+              key={stop.city}
+              className={activeStop === index ? "active-stop" : undefined}
+            >
               <span className="route-stop-number" aria-hidden="true">
                 {index + 1}
               </span>
-              <div>
-                <strong>{stop.city}</strong>
-                <span>{stop.stage}</span>
+              <div className="route-stop-body">
+                {onSelectStop ? (
+                  <button
+                    type="button"
+                    className="route-stop-button"
+                    aria-pressed={activeStop === index}
+                    onClick={() => onSelectStop(stop, index)}
+                  >
+                    <strong>{stop.city}</strong>
+                    <span>{stop.stage}</span>
+                  </button>
+                ) : (
+                  <>
+                    <strong>{stop.city}</strong>
+                    <span>{stop.stage}</span>
+                  </>
+                )}
                 {index === 0 &&
                   stop.city === "Ornans, France" &&
                   onMotorExplainer && (

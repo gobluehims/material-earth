@@ -151,7 +151,8 @@ input[type="checkbox"] {
   align-items: center;
   gap: 35px;
   padding: 0 22px;
-  background: #0b1114;
+  background: rgba(11, 17, 20, 0.9);
+  backdrop-filter: blur(12px);
   z-index: 20;
 }
 .brand {
@@ -709,16 +710,16 @@ input[type="checkbox"] {
 }
 .component-diagram svg {
   width: 100%;
-  max-height: 227px;
+  max-height: 220px;
   overflow: visible;
 }
 .component-diagram figcaption {
   text-align: center;
   font-size: 9px;
   color: #97a5a3;
-  margin: 3px 0 17px;
+  margin: 7px 0 15px;
 }
-.component-diagram text {
+.component-diagram:not(.iso) text {
   font-family: inherit;
   font-size: 9.5px;
   fill: #bbc6c2;
@@ -730,18 +731,20 @@ input[type="checkbox"] {
 .diagram-part {
   cursor: pointer;
   outline-offset: 4px;
+}
+.component-diagram:not(.iso) .diagram-part {
   transition: opacity 0.2s;
 }
-.diagram-part:hover {
+.component-diagram:not(.iso) .diagram-part:hover {
   filter: brightness(1.35);
 }
-.diagram-part.active > path:first-child,
-.diagram-part.active > circle:first-child,
-.diagram-part.active > rect:first-child {
+.component-diagram:not(.iso) .diagram-part.active > path:first-child,
+.component-diagram:not(.iso) .diagram-part.active > circle:first-child,
+.component-diagram:not(.iso) .diagram-part.active > rect:first-child {
   stroke: #d5e7b5;
   stroke-width: 2px;
 }
-.diagram-part.active text {
+.component-diagram:not(.iso) .diagram-part.active text {
   fill: #e0edc4;
 }
 .component-tabs {
@@ -2569,7 +2572,7 @@ input[type="checkbox"] {
 .material-chips button span {
   font-size: 10px;
 }
-.component-diagram text {
+.component-diagram:not(.iso) text {
   font-size: 10.5px;
 }
 .component-diagram figcaption {
@@ -4234,9 +4237,9 @@ input[type="checkbox"] {
 .battery-cell svg {
   display: block;
   width: 100%;
-  max-height: 245px;
+  max-height: 320px;
 }
-.battery-cell text {
+.battery-cell:not(.iso) text {
   font:
     13px system-ui,
     sans-serif;
@@ -4247,7 +4250,7 @@ input[type="checkbox"] {
   font-size: 12px;
   color: #b1bcb3;
   line-height: 1.6;
-  margin-top: 8px;
+  margin-top: 10px;
 }
 .cell-liquid {
   fill: #284953;
@@ -4259,7 +4262,7 @@ input[type="checkbox"] {
 .cell-part {
   cursor: pointer;
 }
-.cell-part path {
+.battery-cell:not(.iso) .cell-part path {
   fill: none;
   stroke: #94a697;
   stroke-width: 1;
@@ -5452,6 +5455,32 @@ input[type="checkbox"] {
   gap: 3px;
   font-size: 10px;
   color: #a8bbba;
+}
+.route-stop-button {
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+  padding: 4px 7px;
+  margin: -4px -7px 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  text-align: left;
+}
+.route-stop-button:hover {
+  border-color: #556a5d;
+  background: #1a2a2f;
+}
+.route-stops li.active-stop .route-stop-button {
+  border-color: #93a77d;
+  background: #20312a;
+}
+.route-stops li.active-stop .route-stop-number {
+  border-color: #d7e8b6;
+  background: #2f4232;
+  color: #eef5dc;
 }
 .route-stops li strong {
   color: #eef0e6;

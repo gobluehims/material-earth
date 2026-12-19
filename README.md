@@ -6,7 +6,7 @@ Material Earth is an open-source, zero-backend React / TypeScript / Three.js vis
 
 > **Live demo:** https://material-earth-astra.netlify.app/
 
-![Material Earth desktop globe and Tonnage lens](docs/preview-tonnage-desktop.jpg)
+![Material Earth — 3D globe, geodesic supply routes, and isometric hardware cutaways](public/material-earth-social.jpg)
 
 ---
 
@@ -14,9 +14,10 @@ Material Earth is an open-source, zero-backend React / TypeScript / Three.js vis
 
 | Experience | What You Can Explore |
 | :--- | :--- |
-| **Interactive 3D Globe & Product Routes** | Three.js Earth (with `Surface`, linked `Both sides` hemispheres, flat `Map` / WebGL fallback, and `Statistics` views) tracing **18 product designs** across **9 technology families** with regional detail insets and source links. |
+| **Interactive 3D Globe & Product Routes** | Three.js Earth with atmospheric Fresnel rim, starfield, click-to-fly itinerary stops (`Surface`, linked `Both sides` hemispheres, flat `Map` / WebGL fallback, and `Statistics` views) tracing **18 product designs** across **9 technology families** with regional detail insets and source links. |
+| **Interactive Isometric Hardware Instruments** | Multi-part interactive isometric bench instruments across all **9 technology families** (`Fig 01`–`Fig 09`, built with an MIT-licensed isometric SVG kit) linking every physical assembly directly to its material and geographic evidence. |
 | **3D Permanent-Magnet Traction Motor Cutaway** | Interactive toon-shaded 3D cutaway (adapted from the MIT-licensed Inkworks renderer) with live rotor spin, rotating stator field vector, direct 3D part picking, 2D end-view toggle, and direct links to neodymium, copper, and iron evidence. Accessible in one click from **Guided exploration → Traction motor cutaway (3D)**, the motor inspector, Search, or the **Ornans, France** stop. |
-| **NMC811 vs. LFP Battery Design Study** | Parametric **1–200 kWh** comparison built from Argonne National Laboratory `ANL-24/06` Table 12, interactive planar cell cross-section, 5-step evidence coverage strip (`Requirement → Mining → Refining → Battery-grade conversion → Supplier allocation`), CSV/JSON lineage exports, and round-trip Earth view bridge. |
+| **NMC811 vs. LFP Battery Design Study** | Parametric **1–200 kWh** comparison built from Argonne National Laboratory `ANL-24/06` Table 12, interactive isometric planar cell bench with live `kWh` dial gauge, 5-step evidence coverage strip (`Requirement → Mining → Refining → Battery-grade conversion → Supplier allocation`), CSV/JSON lineage exports, and round-trip Earth view bridge. |
 | **Tonnage Lens & Known vs. Unknown** | Zero-based linear country equalizer bars, three-country concentration signal, and non-additive separation of **Reserves**, **Identified resources**, and **Undiscovered estimates** (including USGS copper's 2015 global assessment). |
 | **921 Historical Mineral Sites (USGS MRDS)** | Curated, deterministically sampled historical locations with scale-aware symbol grouping, member lists, and direct links to original MRDS records. |
 | **Ask Material Earth & Global Search** | Deterministic, zero-hallucination local lookup (`Ask`) supporting country observations, two-country comparisons, follow-up queries, material uses, historical sites, and `1–200 kWh` battery queries—plus instant `Cmd/Ctrl+K` search across all records. |
