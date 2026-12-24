@@ -1117,6 +1117,193 @@ export function renderAnatomyInstrument({
     );
   }
 
+  // 10. AI DATA CENTERS & GRID POWER — AI substrate + GOES transformer rack bench
+  if (family === "ai-datacenters") {
+    const primaryId = ids[0] ?? "substrates";
+    const secondaryId = ids[1] ?? primaryId;
+    const rackLeft = k.slabOf({ x: -62, y: -32, w: 54, d: 58, r: 2.2 }, 0, 38, P, 3, 0.6);
+    const rackSeam1 = k.sideSeam({ x: -62, y: -32, w: 54, d: 58, r: 2.2 }, 12, P, 3);
+    const rackSeam2 = k.sideSeam({ x: -62, y: -32, w: 54, d: 58, r: 2.2 }, 25, P, 3);
+    const gpuDie = k.slabOf({ x: -51, y: -20, w: 32, d: 34, r: 1.6 }, 38, 6, P, 3, 0.5);
+    const gpuDots = k.dotGrid(-45, -14, 3, 3, 10, 44, P);
+    const xfmrCore = k.slabOf({ x: 6, y: -28, w: 54, d: 50, r: 2.4 }, 0, 32, P, 3, 0.6);
+    const coilA = k.cylinder(22, -3, 10, 32, 14, P, 24, 0.4);
+    const coilB = k.cylinder(44, -3, 10, 32, 14, P, 24, 0.4);
+    const busWire = {
+      from: k.iso([-8, -3, 34], P),
+      via: [k.iso([0, -3, 42], P)],
+      to: k.iso([16, -3, 42], P),
+    };
+    return (
+      <>
+        <BenchStand />
+        <g {...bind(primaryId)} transform={lift(primaryId)}>
+          <Solid
+            paths={rackLeft}
+            tone="mid"
+            crease="lo"
+            lit={active === primaryId}
+            inner={
+              <>
+                <Line d={rackSeam1} tone="faint" />
+                <Line d={rackSeam2} tone="faint" />
+              </>
+            }
+          />
+          <Solid
+            paths={gpuDie}
+            className="iso-cool"
+            tone="hi"
+            crease="lo"
+            lit={active === primaryId}
+          />
+          <Dots points={gpuDots} size={0.85} tone="hi" />
+          <FaceText
+            transform={k.topMatrix([-52, 20], 38.4, P, "x")}
+            size={4.1}
+            tone="hi"
+          >
+            ABF/HPQ
+          </FaceText>
+        </g>
+        <g {...bind(secondaryId)} transform={lift(secondaryId)}>
+          <Solid
+            paths={xfmrCore}
+            tone="lo"
+            crease="lo"
+            lit={active === secondaryId}
+          />
+          <Solid
+            paths={coilA}
+            className="iso-copper"
+            tone="hi"
+            lit={active === secondaryId}
+          />
+          <Solid
+            paths={coilB}
+            className="iso-copper"
+            tone="hi"
+            lit={active === secondaryId}
+          />
+          <FaceText
+            transform={k.topMatrix([12, 16], 32.4, P, "x")}
+            size={4.1}
+            tone="hi"
+          >
+            GOES/HV
+          </FaceText>
+        </g>
+        <Wire
+          from={busWire.from}
+          via={busWire.via}
+          to={busWire.to}
+          tone="lit"
+          flow
+          size={1.25}
+        />
+      </>
+    );
+  }
+
+  // 11. HUMANOID & PRECISION ROBOTICS — Strain-wave joint actuator & PEEK link bench
+  if (family === "robotics") {
+    const primaryId = ids[0] ?? "actuators";
+    const secondaryId = ids[1] ?? primaryId;
+    const baseMount = k.slabOf({ x: -60, y: -28, w: 50, d: 52, r: 3 }, 0, 14, P, 3, 0.5);
+    const gearHousing = k.cylinder(-35, -2, 22, 14, 24, P, 36, 0.6);
+    const flexSpline = k.cylinder(-35, -2, 14, 38, 9, P, 30, 0.4);
+    const gearKnurl = k.knurl(-35, -2, 22, 19, 34, 32, P, 0.3);
+    const linkArm = k.slabOf({ x: -12, y: -14, w: 72, d: 24, r: 5 }, 16, 16, P, 4, 0.6);
+    const linkSeam = k.sideSeam({ x: -12, y: -14, w: 72, d: 24, r: 5 }, 24, P, 4);
+    const wristJoint = k.cylinder(48, -2, 11, 14, 22, P, 24, 0.4);
+    const linkBolts = k.dotGrid(4, -7, 3, 2, 14, 32, P);
+    return (
+      <>
+        <BenchStand />
+        <g {...bind(primaryId)} transform={lift(primaryId)}>
+          <Solid paths={baseMount} tone="lo" lit={active === primaryId} />
+          <Solid
+            paths={gearHousing}
+            className="iso-copper"
+            tone="mid"
+            crease="lo"
+            lit={active === primaryId}
+            inner={<Line d={gearKnurl} tone="lo" />}
+          />
+          <Solid
+            paths={flexSpline}
+            className="iso-sage"
+            tone="hi"
+            lit={active === primaryId}
+          />
+        </g>
+        <g {...bind(secondaryId)} transform={lift(secondaryId)}>
+          <Solid
+            paths={linkArm}
+            className="iso-cool"
+            tone="hi"
+            crease="lo"
+            lit={active === secondaryId}
+            inner={<Line d={linkSeam} tone="faint" />}
+          />
+          <Dots points={linkBolts} size={0.75} tone="hi" />
+          <Solid paths={wristJoint} tone="mid" lit={active === secondaryId} />
+          <FaceText
+            transform={k.topMatrix([2, -3], 32.5, P, "x")}
+            size={4.1}
+            tone="hi"
+          >
+            PEEK/RV
+          </FaceText>
+        </g>
+      </>
+    );
+  }
+
+  // 12. QUANTUM COMPUTING & CRYOGENICS — Multi-tier 10 mK dilution cryostat chandelier
+  if (family === "quantum") {
+    const primaryId = ids[0] ?? "cryostat";
+    const secondaryId = ids[1] ?? primaryId;
+    const plateTop = k.cylinder(0, -4, 38, 42, 4, P, 40, 0.5);
+    const plateMid = k.cylinder(0, -4, 32, 26, 4, P, 36, 0.5);
+    const plateBot = k.cylinder(0, -4, 24, 10, 4, P, 32, 0.5);
+    const qpuPuck = k.cylinder(0, -4, 12, 2, 8, P, 24, 0.4);
+    const valveBlock = k.slabOf({ x: -60, y: -16, w: 18, d: 24, r: 2 }, 4, 24, P, 3, 0.5);
+    const coaxLeft = {
+      from: k.iso([-22, -4, 42], P),
+      to: k.iso([-16, -4, 12], P),
+    };
+    const coaxRight = {
+      from: k.iso([22, -4, 42], P),
+      to: k.iso([16, -4, 12], P),
+    };
+    const qpuDots = k.dotGrid(-6, -10, 2, 2, 12, 10.4, P);
+    return (
+      <>
+        <BenchStand />
+        <g {...bind(primaryId)} transform={lift(primaryId)}>
+          <Solid paths={plateBot} className="iso-copper" tone="mid" lit={active === primaryId} />
+          <Solid paths={plateMid} className="iso-copper" tone="hi" lit={active === primaryId} />
+          <Solid paths={plateTop} className="iso-copper" tone="hi" crease="lo" lit={active === primaryId} />
+          <Wire from={coaxLeft.from} to={coaxLeft.to} tone="blue" flow size={1.2} />
+          <Wire from={coaxRight.from} to={coaxRight.to} tone="blue" flow size={1.2} />
+          <FaceText
+            transform={k.topMatrix([-14, -4], 46.5, P, "x")}
+            size={4.1}
+            tone="hi"
+          >
+            10mK 3He
+          </FaceText>
+        </g>
+        <g {...bind(secondaryId)} transform={lift(secondaryId)}>
+          <Solid paths={valveBlock} className="iso-cool" tone="mid" lit={active === secondaryId} />
+          <Solid paths={qpuPuck} className="iso-sage" tone="hi" lit={active === secondaryId} />
+          <Dots points={qpuDots} size={0.9} tone="hi" pulse />
+        </g>
+      </>
+    );
+  }
+
   // 9. ATOMIC CLOCKS — Rb-87 optical physics package
   return (
     <>
@@ -1184,6 +1371,9 @@ export const INSTRUMENT_META: Record<string, { fig: string; title: string }> = {
   hydrogen: { fig: "Fig 07", title: "PEM test stack" },
   magnets: { fig: "Fig 08", title: "Cryostat bore" },
   clocks: { fig: "Fig 09", title: "Rb-87 physics pkg" },
+  "ai-datacenters": { fig: "Fig 10", title: "AI & GOES rack" },
+  robotics: { fig: "Fig 11", title: "Strain-wave joint" },
+  quantum: { fig: "Fig 12", title: "10 mK cryostat" },
 };
 
 export const DIAGRAM_SIZE = { width: W, height: H };

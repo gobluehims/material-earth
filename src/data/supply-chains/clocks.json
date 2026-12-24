@@ -1,0 +1,3312 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-22.1",
+  "technologyId": "clocks",
+  "title": "Rubidium Atomic Clocks Global Supply Chain (Rb-87)",
+  "subtitle": "Six-stage primary-source atlas from rare-metal pegmatites and high-purity quartz to Rb-87 vapor cells, space RAFS, chip-scale clocks, and GNSS constellations",
+  "reviewedAt": "2026-12-22",
+  "variants": [
+    {
+      "id": "rubidium-clock",
+      "label": "Rb-87",
+      "name": "Rubidium-87 Atomic Frequency Standard (RAFS & CSAC)",
+      "formula": "⁸⁷Rb vapor (6.8347 GHz) + SiO₂ cell + Ar/N₂/Kr buffer",
+      "marketShare": {
+        "value": null,
+        "unit": "%",
+        "display": "Workhorse GNSS & telecom atomic clock (all 31 active GPS SVs, Galileo RAFS, BDS-3, CSAC)",
+        "provenance": {
+          "sourceId": "nist",
+          "url": "https://www.nist.gov/atomic-clocks/how-atomic-clocks-work/clocks-galore",
+          "date": "2024",
+          "scope": "NIST documents rubidium clocks as the workhorse standard across modern GPS satellites, telecom sync, and compact clocks; global commercial unit shares not publicly disclosed",
+          "status": "not-disclosed",
+          "locator": "NIST Clocks Galore; GPS.gov Space Segment; ESA Galileo's Clocks"
+        }
+      },
+      "concentrationLabel": "Primary Rb & Ga chokepoint",
+      "concentrationMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "0 t reported global Rb mine output (2025, stockpile-fed) · 99% primary Ga in China",
+        "provenance": {
+          "sourceId": "sc-clk-mcs-rubidium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+          "date": "2025",
+          "scope": "USGS MCS 2026 reports zero official global rubidium mine output in 2025 (downstream refining relies on historical stockpiles) and 99% of primary low-purity gallium in China",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 pp. 163 & 86–87"
+        }
+      },
+      "summary": "Rubidium-87 atomic clocks discipline a local quartz oscillator to the 6.834682612 GHz ground-state hyperfine resonance of ⁸⁷Rb vapor—anchoring both spaceborne GNSS constellations (GPS, Galileo, BeiDou-3) and terrestrial 5G/grid timing and chip-scale atomic clocks (CSACs). Despite tiny gram-scale alkali consumption, the supply chain faces acute upstream fragility: primary rubidium ore mining ceased worldwide over the past two decades, leaving refineries reliant on dwindling pegmatite stockpiles alongside 99%-China-concentrated gallium for VCSEL lasers."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Raw extraction",
+      "name": "Stage 1 · Raw extraction",
+      "accent": "#bdd0a1",
+      "tagline": "LCT pegmatite lepidolite & pollucite, high-purity optical quartz & gallium feedstock",
+      "summary": "Rubidium is never mined as a primary mineral—it is recovered strictly as a trace byproduct of zoned LCT (lithium-cesium-tantalum) pegmatites containing lepidolite (up to 3.5% Rb₂O) and pollucite (up to 1.5% Rb₂O). Critically, USGS Mineral Commodity Summaries 2026 reports zero official global rubidium mine production in 2025: Namibian rubidium mining ceased in the early 2000s, Zimbabwe's Bikita Mine depleted pollucite reserves in 2018 (now reprocessing tailings for export to China), Australia's Sinclair Mine was exhausted in 2019, and Canada's Tanco Mine operates intermittently on ore and stockpiles. Parallel optical/semiconductor feedstocks are equally concentrated: Spruce Pine, NC anchors >99.999% high-purity quartz, and China supplies 99% of primary low-purity gallium.",
+      "variantFocus": {
+        "rubidium-clock": "Depends on depleted/stockpiled pollucite and lepidolite pegmatites (Canada Tanco, Zimbabwe Bikita tailings, Namibia Karibib, China Jiangxi/Xinjiang), ultra-high-purity optical quartz (Spruce Pine NC) for fused-silica vapor cells, and bauxite/zinc-byproduct gallium for VCSEL CPT clocks."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "t Rb₂O",
+        "display": "0 t reported global Rb mine output (2025) · stockpile-fed · <200 kt global Rb reserves",
+        "provenance": {
+          "sourceId": "sc-clk-mcs-rubidium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+          "date": "2025",
+          "scope": "USGS MCS 2026: no official sources for global rubidium mine production in 2025; commercial stockpiles risk depletion without new extraction; combined reserves <200,000 t",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 p. 163"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": null,
+          "unit": "t Rb₂O",
+          "display": "Rb mine output withheld/ceased · 100% U.S. Rb & Cs import reliance · 99% primary Ga in China",
+          "provenance": {
+            "sourceId": "sc-clk-mcs-rubidium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+            "date": "2025",
+            "scope": "USGS MCS 2026 rubidium, cesium, and gallium primary supply summary",
+            "status": "not-disclosed",
+            "locator": "USGS MCS 2026 pp. 68–69, 86–87 & 162–163"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rb-cs-pegmatites",
+          "label": "Rubidium & cesium pegmatite extraction (lepidolite & pollucite)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "USGS MCS 2026 reports zero official global Rb/Cs mine tonnage in 2025 (stockpile- and tailings-fed); combined reserves across AU/CA/CN/NA estimated <200,000 t",
+          "globalTotal": {
+            "value": null,
+            "unit": "t Rb₂O",
+            "display": "Not disclosed (0 t reported global Rb mine output in 2025; stockpile-fed)",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "Known primary rubidium ore mining ceased worldwide; downstream refineries rely on existing stockpiles and tailings",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 163"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Canada",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-cesium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+                "date": "2025",
+                "scope": "Tanco Mine (Bernic Lake, MB) reported intermittent cesium/alkali processing from mined ore and stockpiles in 2025; exact tonnage withheld",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 69; Tanco Mine"
+              }
+            },
+            {
+              "country": "Zimbabwe",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Bikita Mine depleted primary pollucite reserves in 2018; tailings recovery for shipment to China restarted in recent years; tonnage not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 69 & 163"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-cesium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+                "date": "2025",
+                "scope": "Highest-grade domestic geyserite, lepidolite, and pollucite in Yichun, Jiangxi (plus Xinjiang pegmatites); no official resource/production tonnage published",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 69 & 163"
+              }
+            },
+            {
+              "country": "Namibia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Rubidium mining ceased in early 2000s; Karibib lepidolite project holds 23,000 t Rb JORC M&I resource (financing/ownership transfer underway Sept 2025)",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 163"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Sinclair pollucite mine exhausted in 2019; Mount Edon (WA) holds 7,900 t Rb2O JORC inferred resource with 97% pilot recovery test",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 163"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hpq-optical-quartz-mining",
+          "label": "High-purity optical quartz (HPQ) & cultured piezoelectric quartz feed",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Global HPQ world totals are withheld (U.S. Spruce Pine ~100,000 t 2025, world leader); cultured piezoelectric quartz shares reflect 2021–24 U.S. imports (USGS MCS 2026 pp. 154–155)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 89.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+                "date": "2024",
+                "scope": "2021–24 share of U.S. unmounted cultured piezoelectric quartz crystal imports (used for disciplined clock oscillators); also announced >35 Mt HPQ reserves Apr 2025",
+                "status": "reported",
+                "locator": "USGS MCS 2026 pp. 154–155"
+              }
+            },
+            {
+              "country": "Denmark",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+                "date": "2024",
+                "scope": "2021–24 share of U.S. unmounted cultured piezoelectric quartz crystal imports",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 154"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+                "date": "2024",
+                "scope": "2021–24 share of U.S. unmounted cultured piezoelectric quartz crystal imports",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 154"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+                "date": "2025",
+                "scope": "Estimated world leader in ground HPQ (>99.999% pure) at ~100,000 t in 2025 (rounded) from two producers in Spruce Pine, NC; world % not available",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 154–155"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ga-vcsel-primary",
+          "label": "Primary gallium recovery (bauxite/zinc byproduct for GaAs VCSELs)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "gallium",
+          "unitNote": "Kilograms low-purity primary Ga; 2025 world total = 900,000 kg (900 t Ga; China = 99% per USGS MCS 2026 pp. 86–87)",
+          "globalTotal": {
+            "value": 900000,
+            "unit": "kg Ga",
+            "display": "900,000 kg (900 t) low-purity Ga",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+              "date": "2025",
+              "scope": "Global primary low-purity gallium production",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 87"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 99.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "USGS explicitly states China accounted for 99% of worldwide primary low-purity gallium production in 2025 (900,000 kg rounded; 839/848 t = 98.9% in 2024)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 86–87"
+              },
+              "volume": {
+                "value": 900000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 0.7,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production vs. 900,000 kg world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 87"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 0.3,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production vs. 900,000 kg world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 87"
+              },
+              "volume": {
+                "value": 3000,
+                "unit": "kg Ga"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-mcs-rubidium",
+        "sc-clk-mcs-cesium",
+        "sc-clk-mcs-quartz",
+        "sc-clk-mcs-gallium",
+        "sc-clk-tanco",
+        "sc-clk-sibelco"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "Rb-87 isotope & ultra-pure refining",
+      "name": "Stage 2 · Rb-87 isotope & ultra-pure refining",
+      "accent": "#d7b98e",
+      "tagline": "Stockpile RbCl/Rb₂CO₃ → metallic ⁸⁷Rb, fused silica ampoules & UHP buffer gas / GaAs VCSEL epitaxy",
+      "summary": "Atomic clocks require extreme chemical and isotopic purity across three parallel refining tracks. First, stockpiled pollucite/lepidolite concentrates are leached into RbCl/Rb₂CO₃ (processed mainly in China, Germany, and Russia per USGS MCS 2026), reduced to 99.75–99.95%+ metallic rubidium ($138/g in Sept 2025), and isotopically enriched from 27.83% natural ⁸⁷Rb to >97% ⁸⁷Rb (distributed via national isotope programs like U.S. DOE NIDC) for isotopic filter and resonance cells. Second, ultra-high-purity quartz is fused into optical silica and alkali-resistant aluminosilicate glass ampoules. Third, cryogenic air-separation units supply ultra-high-purity Ar/N₂/Kr buffer gases while 6-inch GaAs epitaxy fabs grow 795 nm VCSEL lasers—exposed to China's 99% primary gallium dominance and export controls.",
+      "variantFocus": {
+        "rubidium-clock": "Unites three distinct ultra-high-purity chains: stockpile-derived metallic Rb & enriched ⁸⁷Rb isotope, optical fused-silica / aluminosilicate cell glass, and UHP Ar/N₂/Kr buffer gases plus 795 nm GaAs VCSEL epitaxy (CSAC)."
+      },
+      "bottleneckMetric": {
+        "value": 99.0,
+        "unit": "%",
+        "display": "99% primary Ga in China · 100% U.S. Rb/Cs/Ga import reliance · 93% U.S. Kr reliance",
+        "provenance": {
+          "sourceId": "sc-clk-mcs-gallium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+          "date": "2025",
+          "scope": "China 99% primary Ga share; U.S. 100% net import reliance on Rb, Cs, and Ga and 93% on Kr",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 pp. 68, 86–87, 100 & 162"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": 138.0,
+          "unit": "$/g",
+          "display": "$138/g 99.75% Rb metal (Sept 2025) · <2,000 kg/yr U.S. total Rb demand",
+          "provenance": {
+            "sourceId": "sc-clk-mcs-rubidium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+            "date": "2025-09",
+            "scope": "U.S. 1-gram ampoule price for 99.75% metallic rubidium ($138, +8% YoY) and estimated <2,000 kg/yr total U.S. consumption",
+            "status": "reported",
+            "locator": "USGS MCS 2026 p. 162"
+          }
+        }
+      },
+      "chemicalPathways": [
+        {
+          "id": "rb87-isotope-refining",
+          "name": "Lepidolite / Pollucite → RbCl / Rb₂CO₃ → Metallic Rubidium (99.95%+) & Enriched ⁸⁷Rb",
+          "feedstock": "Stockpiled pollucite & lepidolite concentrates / tailings (1.5–3.5% Rb₂O)",
+          "intermediate": "Fractional crystallization / solvent extraction to high-purity RbCl & Rb₂CO₃",
+          "refinedForm": "Vacuum-distilled metallic Rubidium (99.75–99.95%+) & isotopically enriched ⁸⁷Rb",
+          "formula": "Lepidolite/Pollucite → RbCl/Rb₂CO₃ → Rb⁰ / ⁸⁷Rb",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "summary": "Natural rubidium contains 72.17% ⁸⁵Rb and 27.83% ⁸⁷Rb. Space RAFS and precision rubidium oscillators require separated ⁸⁷Rb (for the resonance cell and optical pumping) and often ⁸⁵Rb (for the isotopic filter cell in RF-lamp clocks), refined from historical ore stockpiles primarily in China, Germany, and Russia, with stable-isotope enrichment anchored by national labs such as U.S. DOE NIDC.",
+          "leaderMetric": {
+            "value": null,
+            "unit": "%",
+            "display": "Stockpile-fed refining in China, Germany & Russia (country shares not disclosed)",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "USGS MCS 2026 estimates primary refined rubidium producers include China, Germany, and Russia from existing stockpiles; exact tonnage and shares withheld",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 pp. 162–163; DOE NIDC"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Refined rubidium compounds processed in China from existing ore stockpiles and Bikita tailings; share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 69, 162–163"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Refined rubidium/cesium compounds processed in Germany from stockpiles (incl. Albemarle Langelsheim Cs/special metals facility); share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 163; Albemarle FY2025 10-K"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+                "date": "2025",
+                "scope": "Estimated among primary global producers of refined rubidium compounds; Microchip FY2026 10-K flags Russian rubidium/cesium supply risk",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 162; Microchip FY2026 10-K"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-doe-nidc",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "100% import reliant for rubidium minerals; DOE National Isotope Development Center (ORNL) manages stable isotope distribution; <2,000 kg/yr U.S. Rb demand",
+                "status": "not-disclosed",
+                "locator": "DOE NIDC; USGS MCS 2026 p. 162"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fused-silica-ampoules",
+          "name": "High-Purity Fused Silica & Aluminosilicate Glass Ampoules",
+          "feedstock": "Ultra-high-purity natural quartz (<10 ppm impurities, Spruce Pine NC) & synthetic silica",
+          "intermediate": "Electric/flame-fused optical quartz tubing, specialty alkali-resistant aluminosilicate glass & borosilicate MEMS wafers",
+          "refinedForm": "Hermetically sealed optical vapor cells, electrodeless RF discharge lamp bulbs & anodic-bonded MEMS micro-cells",
+          "formula": "HPQ (>99.999% SiO₂) → Optical SiO₂ / Aluminosilicate",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "silicon",
+          "summary": "Hot rubidium vapor (~65–110 °C) rapidly darkens ordinary soda-lime glass by chemical attack; vapor cells and RF discharge lamps therefore require ultra-pure fused silica (e.g., Heraeus Covantics Hanau) or alkali-resistant aluminosilicate glass (e.g., Schott Mainz) blown or anodically bonded to silicon cavities.",
+          "leaderMetric": {
+            "value": 100000,
+            "unit": "t",
+            "display": "U.S. HPQ ~100,000 t (2025 world leader) · optical silica shares not disclosed",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-quartz",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+              "date": "2025",
+              "scope": "U.S. ground HPQ output (~100,000 t rounded, Spruce Pine NC, world leader); fused-silica optical ampoule country shares not publicly disclosed",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 154–155; Heraeus Covantics; Schott"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+                "date": "2025",
+                "scope": "Estimated global leader in >99.999% HPQ feedstock (Spruce Pine NC; ~100,000 t 2025) & specialty fused quartz; optical cell share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 154–155; Sibelco"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-heraeus",
+                "url": "https://www.heraeus-covantics.com/",
+                "date": "2026",
+                "scope": "Heraeus Covantics (Hanau) optical fused silica / technical lamp glass and Schott (Mainz) specialty aerospace/optical glass; global share not disclosed",
+                "status": "not-disclosed",
+                "locator": "Heraeus Covantics; Schott"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+                "date": "2024",
+                "scope": "Major synthetic fused silica & cultured quartz optical/oscillator supplier (3% of U.S. piezo-quartz imports); share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 154"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+                "date": "2025",
+                "scope": "Rapidly expanding HPQ & fused quartz glass base (>35 Mt reserves announced Apr 2025 at 99.995–99.998%); optical cell share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 155"
+              }
+            }
+          ]
+        },
+        {
+          "id": "buffer-gas-gaas-vcsel",
+          "name": "Ultra-High-Purity Buffer Gases (Ar/N₂/Kr) & GaAs/VCSEL Semiconductor Epitaxy",
+          "feedstock": "Cryogenic air-separation Ar, N₂, Kr gases + primary Gallium (99% China) & Arsenic",
+          "intermediate": "6-inch semi-insulating GaAs wafers & MOCVD AlGaAs/GaAs laser epitaxy + UHP noble-gas blending",
+          "refinedForm": "Temperature-compensated Ar/N₂/Kr buffer mix (suppresses wall-collision spin relaxation) & single-mode 795 nm Rb-D1 VCSEL dies",
+          "formula": "UHP Ar/N₂/Kr + AlGaAs/GaAs (795 nm VCSEL)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "gallium",
+          "summary": "Inside every rubidium vapor cell, precise mixtures of ultra-high-purity argon, nitrogen, and krypton buffer gases slow atomic diffusion to cell walls and cancel temperature-induced frequency shifts (krypton carries 93% U.S. net import reliance). Simultaneously, chip-scale atomic clocks replace bulky RF lamps with 795 nm single-mode GaAs VCSEL lasers fabricated in compound-semiconductor fabs (such as Coherent Sherman, TX) that depend on 99%-China-controlled primary gallium.",
+          "leaderMetric": {
+            "value": 99.0,
+            "unit": "%",
+            "display": "99% primary Ga in China (900 t) · 93% U.S. Kr reliance · Coherent 6-in GaAs fabs",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+              "date": "2025",
+              "scope": "2025 global primary low-purity gallium production (China 99%) and U.S. krypton import reliance (93%); Coherent FY2026 10-K documents 6-inch GaAs VCSEL fabs",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 86–87 & 100; Coherent FY2026 10-K"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 99.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "99% of global primary low-purity gallium production (900 t); subject to Aug 2023 export controls and Dec 2024–Nov 2025 U.S. ban",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 86–87"
+              },
+              "volume": {
+                "value": 900000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 0.7,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production (6,000 / 900,000 kg) and rare-gas supply constrained by Ukraine conflict",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 87 & 101"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 0.3,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production (3,000 / 900,000 kg) plus high-purity GaAs wafer leadership",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 87"
+              },
+              "volume": {
+                "value": 3000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "0% primary low-purity Ga since 1987 (100% import reliant; 19 t reported consumption); operates 6-inch GaAs VCSEL fabs (Coherent Sherman, TX) & 1.1B m3 Ar",
+                "status": "reported",
+                "locator": "USGS MCS 2026 pp. 86–87 & 100; Coherent FY2026 10-K"
+              },
+              "volume": {
+                "value": 0,
+                "unit": "kg Ga"
+              }
+            }
+          ]
+        }
+      ],
+      "subsegments": [
+        {
+          "id": "ga-refining-vcsel",
+          "label": "Primary gallium refining (GaAs VCSEL laser precursor)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "gallium",
+          "unitNote": "Kilograms low-purity primary Ga; 2025 world total = 900,000 kg (USGS MCS 2026 p. 87)",
+          "globalTotal": {
+            "value": 900000,
+            "unit": "kg Ga",
+            "display": "900,000 kg primary Ga (99% China)",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+              "date": "2025",
+              "scope": "Global primary low-purity gallium production",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 87"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 99.0,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "99% of global primary low-purity gallium production",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 86–87"
+              },
+              "volume": {
+                "value": 900000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 0.7,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 87"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kg Ga"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 0.3,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-gallium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+                "date": "2025",
+                "scope": "2025 primary low-purity gallium production",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 87"
+              },
+              "volume": {
+                "value": 3000,
+                "unit": "kg Ga"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rb-isotope-chemical-refining",
+          "label": "Rubidium chemical & ⁸⁷Rb isotope refining (stockpile-fed)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "No official country production tonnages published (USGS MCS 2026 pp. 162–163); active refining nations documented qualitatively",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Stockpile-fed refined Rb compound production; exact share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 162–163"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+                "date": "2025",
+                "scope": "Stockpile-fed refined Rb/Cs compound production (Albemarle Langelsheim); exact share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 163; Albemarle FY2025 10-K"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+                "date": "2025",
+                "scope": "Estimated primary global producer of refined rubidium compounds; share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 162"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-doe-nidc",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "DOE NIDC stable-isotope management & domestic downstream processing from imported feedstocks; <2,000 kg/yr U.S. demand",
+                "status": "not-disclosed",
+                "locator": "DOE NIDC; USGS MCS 2026 p. 162"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-mcs-rubidium",
+        "sc-clk-mcs-gallium",
+        "sc-clk-mcs-quartz",
+        "sc-clk-mcs-helium-rg",
+        "sc-clk-sec-alb-2025",
+        "sc-clk-sec-cohr-2026",
+        "sc-clk-heraeus",
+        "sc-clk-schott",
+        "sc-clk-doe-nidc"
+      ]
+    },
+    {
+      "id": "physics-package",
+      "order": 3,
+      "shortName": "Vapor cells, lamps & VCSELs",
+      "name": "Stage 3 · Vapor cells, lamps & VCSELs",
+      "accent": "#e5ae87",
+      "tagline": "Glass-blown ⁸⁷Rb cells & RF discharge lamps (space RAFS) vs. MEMS cells & 795 nm CPT VCSELs",
+      "summary": "The physics package is the quantum heart of a rubidium clock, bifurcating into two distinct fabrication architectures. Space-qualified RAFS (Galileo, GPS, BeiDou-3) and high-stability benchtop standards (SRS PRS10) use hand- or precision-blown glass ⁸⁷Rb vapor cells, electrodeless RF-excited rubidium discharge lamps (rated up to 20 years on terrestrial units), microwave cavities resonant at 6.834682612 GHz, and mu-metal magnetic shields. Conversely, chip-scale atomic clocks (CSACs)—pioneered by NIST in Boulder—replace the cm-scale microwave cavity and lamp with anodically bonded MEMS silicon-glass vapor cells (~mm³) optically interrogated by low-power 795 nm single-mode VCSELs using Coherent Population Trapping (CPT).",
+      "variantFocus": {
+        "rubidium-clock": "Splits cleanly between traditional glass-blown RF-lamp / microwave-cavity physics packages (maximum spaceflight stability: 1.8 ns/12 h on Galileo RAFS) and MEMS vapor-cell + 795 nm VCSEL CPT physics packages (milliwatt portable CSACs)."
+      },
+      "bottleneckMetric": {
+        "value": 6.835,
+        "unit": "GHz",
+        "display": "6.8347 GHz ⁸⁷Rb hyperfine resonance · 20-yr RF lamp life vs. MEMS VCSEL CPT cell",
+        "provenance": {
+          "sourceId": "sc-clk-srs-prs10",
+          "url": "https://www.thinksrs.com/products/prs10.html",
+          "date": "2026",
+          "scope": "Rb-87 ground-state hyperfine transition (6.834,682,612 GHz), 0.1% optical absorption dip, and 20-year RF lamp lifetime vs. NIST MEMS CPT architecture",
+          "status": "reported",
+          "locator": "Stanford Research Systems PRS10; NIST Clocks Galore; NIST CSAC"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": 1.8,
+          "unit": "ns/12h",
+          "display": "1.8 ns/12h space RF-lamp RAFS stability vs. milliwatt MEMS VCSEL CPT",
+          "provenance": {
+            "sourceId": "sc-clk-esa-galileo-clocks",
+            "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+            "date": "2011-08-01",
+            "scope": "Galileo space RAFS accuracy (1.8 ns over 12 hours) vs. NIST MEMS/VCSEL CPT chip-scale atomic clock architecture",
+            "status": "reported",
+            "locator": "ESA Galileo's Clocks; NIST CSAC (2006/2007); PMC11434288"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rf-lamp-glass-cells",
+          "label": "Glass-blown ⁸⁷Rb vapor cells & RF discharge lamps (space RAFS & benchtop)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "Vertically integrated inside sovereign/defense clock builders; commercial market shares are not publicly disclosed",
+          "countryShares": [
+            {
+              "country": "Switzerland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-safran-rafs",
+                "url": "https://safran-navigation-timing.com/product/rafs/",
+                "date": "2026",
+                "scope": "Safran Navigation & Timing (Neuchâtel) vertically integrated space RAFS rubidium vapor-cell and RF-lamp physics packages",
+                "status": "not-disclosed",
+                "locator": "Safran RAFS; ESA Galileo's Clocks"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-srs-prs10",
+                "url": "https://www.thinksrs.com/products/prs10.html",
+                "date": "2026",
+                "scope": "Excelitas (GPS RAFS lineage), Microchip (Beverly MA), and Stanford Research Systems (Sunnyvale CA, 20-yr lamp PRS10) in-house physics packages",
+                "status": "not-disclosed",
+                "locator": "SRS PRS10; Microchip FY2026 10-K; Excelitas"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-bds3-2026",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165971/",
+                "date": "2026",
+                "scope": "Domestic Chinese spaceborne Rb physics packages built by CAS/CASIC institutes for BeiDou-3; unit volume not disclosed",
+                "status": "not-disclosed",
+                "locator": "Sensors 2026 (PMC13165971); PMC11434288"
+              }
+            },
+            {
+              "country": "Israel",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-accubeat",
+                "url": "https://www.accubeat.com/",
+                "date": "2026",
+                "scope": "AccuBeat (Jerusalem) ruggedized rubidium physics packages and oscillators",
+                "status": "not-disclosed",
+                "locator": "AccuBeat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mems-cpt-vcsel-packages",
+          "label": "MEMS microfabricated vapor cells & 795 nm VCSEL CPT modules (CSAC)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "gallium",
+          "unitNote": "Pioneered at NIST Boulder; commercial CSAC/VCSEL physics-package country shares not publicly disclosed",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-nist-csac-07",
+                "url": "https://www.nist.gov/publications/chip-scale-atomic-devices",
+                "date": "2007",
+                "scope": "NIST Boulder MEMS vapor-cell CPT invention, Coherent 6-in GaAs VCSEL fabs, and Microchip Beverly MA commercial CSAC manufacturing",
+                "status": "not-disclosed",
+                "locator": "NIST CSAC (2007); Coherent FY2026 10-K; Microchip FY2026 10-K"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-csac-2024",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+                "date": "2024",
+                "scope": "European specialty single-mode VCSEL photonics and MEMS alkali vapor-cell R&D/production",
+                "status": "not-disclosed",
+                "locator": "Micromachines 2024 (PMC11434288)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-csac-2024",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+                "date": "2024",
+                "scope": "Rapidly scaling domestic MEMS hot-atom vapor cell and chip-scale CPT clock R&D",
+                "status": "not-disclosed",
+                "locator": "Micromachines 2024 (PMC11434288)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-srs-prs10",
+        "sc-clk-nist-csac-06",
+        "sc-clk-nist-csac-07",
+        "sc-clk-nist-adi",
+        "sc-clk-pmc-csac-2024",
+        "sc-clk-sec-cohr-2026",
+        "sc-clk-esa-galileo-clocks"
+      ]
+    },
+    {
+      "id": "clock-assembly",
+      "order": 4,
+      "shortName": "Frequency standards & RAFS units",
+      "name": "Stage 4 · Frequency standards & RAFS units",
+      "accent": "#8ebec4",
+      "tagline": "Space-qualified RAFS (Safran Neuchâtel, Excelitas) & terrestrial/CSAC rubidium oscillators",
+      "summary": "Full atomic clock assembly integrates the rubidium physics package with a radiation-hardened or ultra-low-phase-noise quartz crystal oscillator, microwave frequency synthesizer (6.8347 GHz), digital servo loop, thermal oven control, and long-term vacuum/radiation burn-in. Space-qualified Rubidium Atomic Frequency Standards (RAFS) represent an extreme sovereign bottleneck: Europe relies on Safran Navigation & Timing (formerly SpectraTime) in Neuchâtel, Switzerland for Galileo RAFS (1.8 ns/12 h), the United States relies on Excelitas (PerkinElmer/EG&G heritage) for GPS RAFS, and China relies on domestic CAS/CASIC institutes for BeiDou-3. Commercial terrestrial and CSAC rubidium oscillators are anchored by Microchip Technology (52,100 sq ft Beverly, MA plant), Stanford Research Systems (Sunnyvale, CA), Safran (SRO-100), and AccuBeat (Jerusalem).",
+      "variantFocus": {
+        "rubidium-clock": "Spaceflight RAFS undergo multi-year radiation, thermal-vacuum, and frequency-drift qualification (captive sovereign procurement), whereas commercial/tactical rubidium oscillators and CSACs optimize SWaP, phase noise (<-130 dBc/Hz at 10 Hz on SRS PRS10), and 72-hr Stratum 1 holdover."
+      },
+      "bottleneckMetric": {
+        "value": 52100,
+        "unit": "sq ft",
+        "display": "Microchip Beverly MA (52,100 sq ft) · Safran Neuchâtel Galileo RAFS · Excelitas GPS",
+        "provenance": {
+          "sourceId": "sc-clk-sec-mchp-2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+          "date": "2026-05-21",
+          "scope": "Microchip Technology Beverly, MA timing/atomic clock manufacturing plant (52,100 sq ft) alongside sovereign Galileo (Safran) and GPS (Excelitas) RAFS hubs",
+          "status": "reported",
+          "locator": "Microchip Technology FY2026 Form 10-K, Item 2; Safran RAFS; ESA Galileo's Clocks"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": 1.8,
+          "unit": "ns/12h",
+          "display": "1.8 ns/12h Galileo RAFS · 72-hr Stratum 1 holdover (SRS PRS10)",
+          "provenance": {
+            "sourceId": "sc-clk-esa-galileo-clocks",
+            "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+            "date": "2011-08-01",
+            "scope": "Galileo RAFS 12-hour timing accuracy (1.8 ns) and SRS PRS10 terrestrial Stratum 1 holdover (72 hours)",
+            "status": "reported",
+            "locator": "ESA Galileo's Clocks; Stanford Research Systems PRS10"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "space-rafs-assembly",
+          "label": "Space-qualified Rubidium Atomic Frequency Standards (RAFS)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "Captive sovereign aerospace/defense procurement per GNSS constellation; unit volumes and revenue shares are not publicly disclosed",
+          "countryShares": [
+            {
+              "country": "Switzerland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-safran-rafs",
+                "url": "https://safran-navigation-timing.com/product/rafs/",
+                "date": "2026",
+                "scope": "Safran Navigation & Timing (formerly SpectraTime, Neuchâtel) supplies Galileo space-qualified RAFS (1.8 ns/12 h)",
+                "status": "not-disclosed",
+                "locator": "Safran RAFS; ESA Galileo's Clocks"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-excelitas",
+                "url": "https://www.excelitas.com/",
+                "date": "2026",
+                "scope": "Excelitas Technologies (PerkinElmer/EG&G heritage) supplies space-qualified RAFS for U.S. GPS constellations (IIR/IIR-M/III)",
+                "status": "not-disclosed",
+                "locator": "Excelitas; NIST Clocks Galore"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-bds3-2026",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165971/",
+                "date": "2026",
+                "scope": "Domestic Chinese spaceborne rubidium atomic clocks deployed across the BeiDou-3 global constellation",
+                "status": "not-disclosed",
+                "locator": "Sensors 2026 (PMC13165971)"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-unoosa-icg",
+                "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+                "date": "2026",
+                "scope": "Sovereign Russian spaceborne atomic frequency standards for the GLONASS navigation constellation",
+                "status": "not-disclosed",
+                "locator": "UNOOSA International Committee on GNSS"
+              }
+            }
+          ]
+        },
+        {
+          "id": "terrestrial-csac-assembly",
+          "label": "Terrestrial rubidium frequency standards & CSAC units (telecom, lab & defense PNT)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "Global commercial unit market shares are not disclosed in audited filings; verified OEM manufacturing plants documented",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-sec-mchp-2026",
+                "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+                "date": "2026-05-21",
+                "scope": "Microchip Technology (Beverly, MA — 52,100 sq ft) CSAC & timing systems plus Stanford Research Systems (Sunnyvale, CA — PRS10)",
+                "status": "not-disclosed",
+                "locator": "Microchip FY2026 Form 10-K, Item 2; SRS PRS10"
+              }
+            },
+            {
+              "country": "Switzerland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-safran-rafs",
+                "url": "https://safran-navigation-timing.com/product/rafs/",
+                "date": "2026",
+                "scope": "Safran Navigation & Timing (Neuchâtel) commercial SRO-100 & MIRA rubidium oscillators",
+                "status": "not-disclosed",
+                "locator": "Safran Navigation & Timing"
+              }
+            },
+            {
+              "country": "Israel",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-accubeat",
+                "url": "https://www.accubeat.com/",
+                "date": "2026",
+                "scope": "AccuBeat (Jerusalem) ruggedized rubidium atomic clocks and GPS-disciplined oscillators",
+                "status": "not-disclosed",
+                "locator": "AccuBeat"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-csac-2024",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+                "date": "2024",
+                "scope": "Domestic telecom, power-grid, and chip-scale rubidium clock manufacturers",
+                "status": "not-disclosed",
+                "locator": "Micromachines 2024 (PMC11434288)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-sec-mchp-2026",
+        "sc-clk-safran-rafs",
+        "sc-clk-excelitas",
+        "sc-clk-srs-prs10",
+        "sc-clk-accubeat",
+        "sc-clk-esa-galileo-clocks",
+        "sc-clk-pmc-bds3-2026"
+      ]
+    },
+    {
+      "id": "gnss-telecom-integration",
+      "order": 5,
+      "shortName": "GNSS satellites & 5G timing",
+      "name": "Stage 5 · GNSS satellites & 5G timing",
+      "accent": "#9ec5d6",
+      "tagline": "Galileo / GPS / BeiDou-3 MEO satellite payloads, 5G/grid grandmasters & assured PNT",
+      "summary": "Rubidium atomic clocks become global critical infrastructure when integrated into Medium Earth Orbit (MEO) navigation satellites and terrestrial synchronization grandmasters. Every operational U.S. GPS satellite (31 active spacecraft at ~20,200 km MEO) now flies rubidium atomic clocks (NIST), while Europe's Galileo pairs two RAFS with two Passive Hydrogen Masers per spacecraft, China's BeiDou-3 operates global MEO rubidium+PHM payloads (operational since 2020), and six U.S. Naval Observatory rubidium fountain clocks help steer military GPS time. In overall orbital spacecraft manufacturing, EU JRC (2023) documented that U.S. industry produced 70% (>700 t) of 2022 launched satellite mass, ahead of China (173 t), Russia (67 t), and Europe (45 t).",
+      "variantFocus": {
+        "rubidium-clock": "Enables nanosecond-class global positioning (100 ns clock error equals ~30 m positioning error per NIST), 5G TDD base-station holdover, financial timestamping, electrical-grid synchrophasors, and GNSS-denied defense assured PNT."
+      },
+      "bottleneckMetric": {
+        "value": 70.0,
+        "unit": "%",
+        "display": "70% of 2022 launched satellite mass in U.S. (>700 t) · 31 active GPS MEO satellites",
+        "provenance": {
+          "sourceId": "sc-clk-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+          "date": "2022",
+          "scope": "2022 global satellite manufacturing mass share (U.S. 70% / >700 t; China 173 t; Russia 67 t; Europe 45 t) and U.S. Space Force 31 operational GPS satellites",
+          "status": "reported",
+          "locator": "EU JRC132889 PDF p. 139 (printed p. 136); GPS.gov Space Segment"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": 31,
+          "unit": "satellites",
+          "display": "31 active GPS SVs (all Rb) · Galileo dual RAFS+PHM · BDS-3 global GNSS",
+          "provenance": {
+            "sourceId": "sc-clk-gps-space",
+            "url": "https://www.gps.gov/space-segment",
+            "date": "2026",
+            "scope": "31 operational U.S. GPS satellites in 20,200 km MEO carrying rubidium clocks alongside Galileo and BeiDou-3 global constellations",
+            "status": "reported",
+            "locator": "GPS.gov Space Segment; NIST Clocks Galore; GSC Galileo; PMC13165971"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "satellite-manufacturing-mass",
+          "label": "Global satellite manufacturing mass placed in orbit (2022 JRC benchmark)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "unitNote": "2022 launched spacecraft mass by manufacturing region (EU JRC132889 PDF p. 139 / printed p. 136: U.S. 70% >700 t; China 173 t; Russia 67 t; Europe 45 t; shares for CN/RU/EU normalized against ~1,000 t implied total)",
+          "globalTotal": {
+            "value": 1000,
+            "unit": "t launched",
+            "display": "~1,000 t total launched spacecraft mass (2022 implied from U.S. 70% >700 t)",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+              "date": "2022",
+              "scope": "Implied 2022 global launched satellite mass from JRC reported 70% (>700 t) U.S. share plus 173 t China, 67 t Russia, and 45 t Europe",
+              "status": "estimated",
+              "locator": "EU JRC132889 PDF p. 139 (printed p. 136)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 70.0,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+                "date": "2022",
+                "scope": "Explicitly reported 70% mass share (>700 tonnes) of 2022 global space systems manufactured and launched",
+                "status": "reported",
+                "locator": "EU JRC132889 PDF p. 139 (printed p. 136)"
+              },
+              "volume": {
+                "value": 700,
+                "unit": "t"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 17.3,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+                "date": "2022",
+                "scope": "173 tonnes reported by JRC; percentage derived against ~1,000 t implied global total (700 t / 0.70)",
+                "status": "estimated",
+                "locator": "EU JRC132889 PDF p. 139 (printed p. 136)"
+              },
+              "volume": {
+                "value": 173,
+                "unit": "t"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 6.7,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+                "date": "2022",
+                "scope": "67 tonnes reported by JRC; percentage derived against ~1,000 t implied global total",
+                "status": "estimated",
+                "locator": "EU JRC132889 PDF p. 139 (printed p. 136)"
+              },
+              "volume": {
+                "value": 67,
+                "unit": "t"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": 4.5,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+                "date": "2022",
+                "scope": "45 tonnes reported for European manufacturers by JRC (Airbus DS, Thales Alenia Space, OHB); percentage derived against ~1,000 t implied global total",
+                "status": "estimated",
+                "locator": "EU JRC132889 PDF p. 139 (printed p. 136)"
+              },
+              "volume": {
+                "value": 45,
+                "unit": "t"
+              }
+            }
+          ]
+        },
+        {
+          "id": "gnss-constellation-clocks",
+          "label": "Sovereign MEO GNSS constellations & 5G/grid timing deployment",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "Four global MEO GNSS constellations (GPS, Galileo, BeiDou-3, GLONASS) plus terrestrial telecom/grid/defense sync; commercial market shares not disclosed",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-gps-space",
+                "url": "https://www.gps.gov/space-segment",
+                "date": "2026",
+                "scope": "31 operational GPS MEO satellites (20,200 km; all carrying rubidium clocks per NIST) + 6 USNO rubidium fountain clocks",
+                "status": "not-disclosed",
+                "locator": "GPS.gov Space Segment; NIST Clocks Galore; USGS MCS 2026 p. 162"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-esa-galileo-clocks",
+                "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+                "date": "2026",
+                "scope": "Galileo MEO constellation (24-slot Walker + active spares; 2 RAFS + 2 PHM per spacecraft) integrated by Airbus/OHB/Thales Alenia Space",
+                "status": "not-disclosed",
+                "locator": "ESA Galileo's Clocks; GSC Constellation Information; JRC132889 p. 131"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-pmc-bds3-2026",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165971/",
+                "date": "2026",
+                "scope": "BeiDou-3 (BDS-3) global navigation constellation operational since 2020 with domestic rubidium and PHM onboard clocks",
+                "status": "not-disclosed",
+                "locator": "Sensors 2026 (PMC13165971); UNOOSA ICG"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-unoosa-icg",
+                "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+                "date": "2026",
+                "scope": "GLONASS global navigation constellation operating in MEO",
+                "status": "not-disclosed",
+                "locator": "UNOOSA International Committee on GNSS"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-jrc-132889",
+        "sc-clk-gps-space",
+        "sc-clk-gps-time",
+        "sc-clk-esa-galileo-clocks",
+        "sc-clk-gsc-galileo",
+        "sc-clk-pmc-bds3-2026",
+        "sc-clk-unoosa-icg",
+        "nist"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "End-of-life & space lifecycle",
+      "name": "Stage 6 · End-of-life & space lifecycle",
+      "accent": "#8bc4a3",
+      "tagline": "0% rubidium recovery (USGS), terrestrial e-waste Au/Cu only & non-recoverable MEO graveyard orbits",
+      "summary": "Unlike high-mass industrial batteries or copper windings, rubidium atomic clocks currently operate as an almost completely linear, one-way material flow. USGS Mineral Commodity Summaries 2026 reports global rubidium recycling as 'None.' For spaceborne GNSS constellations (GPS, Galileo, BeiDou-3) orbiting at ~20,000–23,200 km MEO, end-of-life spacecraft are boosted into higher disposal ('graveyard') orbits to prevent orbital debris collisions—making physical material recovery impossible in the foreseeable future (EU JRC132889 p. 139; ESA Space Debris Mitigation). For decommissioned terrestrial telecom, laboratory, and defense rubidium oscillators (typically after 15–20 year lamp lifespans), conventional e-waste smelters recover only bulk circuit-board gold, silver, and copper while milligram-scale sealed ⁸⁷Rb glass vapor cells are lost to slag.",
+      "variantFocus": {
+        "rubidium-clock": "Zero closed-loop ⁸⁷Rb recycling worldwide: MEO GNSS clocks are permanently retired into non-recoverable graveyard orbits, while terrestrial oscillator disposal recovers only bulk PCB precious/base metals."
+      },
+      "bottleneckMetric": {
+        "value": 0.0,
+        "unit": "%",
+        "display": "0% rubidium recycling (USGS MCS 2026: 'None') · MEO spacecraft unrecoverable",
+        "provenance": {
+          "sourceId": "sc-clk-mcs-rubidium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+          "date": "2025",
+          "scope": "USGS MCS 2026 explicitly lists Rubidium Recycling as 'None'; EU JRC132889 confirms MEO/GEO spacecraft re-orbiting into graveyard orbits precludes end-of-life material recovery",
+          "status": "reported",
+          "locator": "USGS MCS 2026 p. 162; EU JRC132889 PDF p. 142 (printed p. 139)"
+        }
+      },
+      "variantMetrics": {
+        "rubidium-clock": {
+          "value": null,
+          "unit": "%",
+          "display": "0% Rb recovery · terrestrial PCB Au/Cu recovery only · MEO graveyard disposal",
+          "provenance": {
+            "sourceId": "sc-clk-jrc-132889",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+            "date": "2023",
+            "scope": "Spacecraft material recovery is 'not realistic in the short term' due to graveyard-orbit MEO/GEO disposal; terrestrial oscillator e-waste share not separately disclosed",
+            "status": "not-disclosed",
+            "locator": "EU JRC132889 PDF p. 142; USGS MCS 2026 p. 162; ESA Space Debris"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "meo-spacecraft-graveyard-disposal",
+          "label": "MEO GNSS spacecraft disposal orbits (non-recoverable space hardware)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "MEO/GEO satellites are boosted to graveyard orbits at end of mission (0% material recovery; EU JRC132889 p. 139 & ESA Space Debris Mitigation)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+                "date": "2023",
+                "scope": "0% end-of-life material recovery from retired MEO GPS satellites boosted to disposal orbits",
+                "status": "reported",
+                "locator": "EU JRC132889 PDF p. 142 (printed p. 139); GPS.gov"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "sc-clk-esa-debris",
+                "url": "https://www.esa.int/articles/mitigating-space-debris-generation",
+                "date": "2026",
+                "scope": "0% end-of-life material recovery from retired MEO Galileo satellites under ESA space debris mitigation disposal-orbit policy",
+                "status": "reported",
+                "locator": "ESA Mitigating Space Debris Generation; EU JRC132889 PDF p. 142"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+                "date": "2023",
+                "scope": "0% end-of-life material recovery from MEO/GEO BeiDou-3 satellites disposed in graveyard orbits",
+                "status": "reported",
+                "locator": "EU JRC132889 PDF p. 142 (printed p. 139)"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "sc-clk-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+                "date": "2023",
+                "scope": "0% end-of-life material recovery from retired MEO GLONASS spacecraft",
+                "status": "reported",
+                "locator": "EU JRC132889 PDF p. 142 (printed p. 139)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "terrestrial-oscillator-eol",
+          "label": "Decommissioned terrestrial Rb oscillators (electronics Au/Cu scrap vs. 0% Rb)",
+          "chemistries": [
+            "rubidium-clock"
+          ],
+          "materialId": "rubidium",
+          "unitNote": "USGS MCS 2026 p. 162 reports 'None' for rubidium recycling; bulk PCB precious-metal recycling from decommissioned timing gear is not broken out by country",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+                "date": "2025",
+                "scope": "USGS reports 'None' for rubidium recycling; retired terrestrial telecom/lab Rb oscillators yield only bulk PCB Au/Cu scrap in standard e-waste streams",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 162; SRS PRS10 (20-yr lamp life)"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-clk-mcs-rubidium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+                "date": "2025",
+                "scope": "WEEE electronics recycling recovers PCB precious metals (Au/Cu) while milligram-scale sealed Rb-87 cells are not recovered",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 162"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-clk-mcs-rubidium",
+        "sc-clk-jrc-132889",
+        "sc-clk-esa-debris",
+        "sc-clk-srs-prs10"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-sinomine-tanco",
+      "company": "Sinomine Resource Group (Tantalum Mining Corp. of Canada)",
+      "name": "Tanco LCT Pegmatite Mine",
+      "city": "Bernic Lake, Manitoba",
+      "country": "Canada",
+      "lat": 50.43,
+      "lon": -95.45,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "LCT pegmatite pollucite / spodumene ore & cesium/rubidium-bearing concentrates",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Not disclosed (1 of 2 pollucite mines globally; intermittent Cs/ore processing in 2025)",
+        "provenance": {
+          "sourceId": "sc-clk-tanco",
+          "url": "https://tancomine.com/",
+          "date": "2026",
+          "scope": "50+ year commercial LCT pegmatite ~180 km ENE of Winnipeg; USGS MCS 2026 p. 69 confirms intermittent 2025 Cs processing from ore and stockpiles; tonnage withheld",
+          "status": "not-disclosed",
+          "locator": "Tanco Mine Official Site; USGS MCS 2026 p. 69"
+        }
+      },
+      "notes": "World-renowned zoned LCT pegmatite under Bernic Lake owned by Sinomine; one of only two pollucite-producing mines globally alongside Bikita (Zimbabwe)."
+    },
+    {
+      "id": "fac-sinomine-bikita",
+      "company": "Bikita Minerals (Sinomine Resource Group)",
+      "name": "Bikita Pegmatite & Pollucite Tailings Complex",
+      "city": "Masvingo Province",
+      "country": "Zimbabwe",
+      "lat": -19.95,
+      "lon": 31.43,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Reprocessed pollucite/lepidolite tailings & lithium concentrates shipped to China",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Not disclosed (primary pollucite depleted 2018; tailings recovery restarted for China)",
+        "provenance": {
+          "sourceId": "sc-clk-mcs-cesium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+          "date": "2025",
+          "scope": "USGS MCS 2026 documents depletion of primary pollucite in 2018 and restarted recovery/processing of cesium-bearing tailings for shipment to China; tonnage withheld",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 pp. 69 & 163; Tanco Mine"
+        }
+      },
+      "notes": "Owned by Sinomine Resource Group; exemplifies the post-depletion shift from primary pollucite mining to historical tailings reprocessing for rare alkali chemicals."
+    },
+    {
+      "id": "fac-sibelco-sprucepine",
+      "company": "Sibelco",
+      "name": "Spruce Pine High-Purity Quartz Mine & Processing Complex",
+      "city": "Spruce Pine, North Carolina",
+      "country": "United States",
+      "lat": 35.92,
+      "lon": -82.06,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Ultra-high-purity natural quartz (>99.999% SiO₂) for optical fused silica & lamps",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Not disclosed (1 of 2 Spruce Pine producers anchoring ~100,000 t U.S. 2025 HPQ)",
+        "provenance": {
+          "sourceId": "sc-clk-sibelco",
+          "url": "https://www.sibelco.com/en/news",
+          "date": "2026-10-22",
+          "scope": "Spruce Pine HPQ operations (one of two U.S. HPQ producers); Oct 2026 LOI for up to $56M in CHIPS Act funding; site tonnage withheld",
+          "status": "not-disclosed",
+          "locator": "Sibelco News (2026-10-22); USGS MCS 2026 pp. 154–155"
+        }
+      },
+      "notes": "Uniquely low-inclusion pegmatite deposit supplying >99.999% SiO₂ feedstock for optical fused silica vapor cells, high-temperature lamp tubing, and semiconductor crucibles."
+    },
+    {
+      "id": "fac-albemarle-langelsheim",
+      "company": "Albemarle Corporation",
+      "name": "Langelsheim Specialty Metals & Cesium/Alkali Plant",
+      "city": "Langelsheim, Lower Saxony",
+      "country": "Germany",
+      "lat": 51.94,
+      "lon": 10.33,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Refined cesium, specialty alkali salts & special metals (from historical stockpiles)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Not disclosed (owned Specialties plant producing cesium & special metals)",
+        "provenance": {
+          "sourceId": "sc-clk-sec-alb-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+          "date": "2026-02-11",
+          "scope": "Owned Langelsheim, Germany plant producing cesium, lithium derivatives, and special metals; USGS MCS 2026 cites Germany as key stockpile-fed Cs/Rb refiner",
+          "status": "not-disclosed",
+          "locator": "Albemarle FY2025 Form 10-K, Item 2; USGS MCS 2026 pp. 69 & 163"
+        }
+      },
+      "notes": "Key Western European rare-alkali refining site offsetting China's growing dominance in cesium and rubidium chemical processing."
+    },
+    {
+      "id": "fac-heraeus-hanau",
+      "company": "Heraeus Covantics",
+      "name": "Hanau Optical Fused Silica & Technical Lamp Glass Plant",
+      "city": "Hanau, Hesse",
+      "country": "Germany",
+      "lat": 50.13,
+      "lon": 8.92,
+      "stageId": "chemical-refining",
+      "secondaryStageIds": [
+        "physics-package"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "High-purity synthetic & natural optical fused silica tubing and lamp envelopes",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Not disclosed (global photonics, technical lamp & semiconductor fused silica hub)",
+        "provenance": {
+          "sourceId": "sc-clk-heraeus",
+          "url": "https://www.heraeus-covantics.com/",
+          "date": "2026",
+          "scope": "Manufactures optical fused silica for photonics, technical lamps, and specialty fiber; site tonnage not publicly disclosed",
+          "status": "not-disclosed",
+          "locator": "Heraeus Covantics Corporate Portal"
+        }
+      },
+      "notes": "Supplies high-transmission optical fused silica and lamp-grade quartz tubing suited for alkali vapor cells and electrodeless RF discharge lamps."
+    },
+    {
+      "id": "fac-coherent-sherman",
+      "company": "Coherent Corp.",
+      "name": "Sherman 6-Inch GaAs VCSEL & Optoelectronics Fab",
+      "city": "Sherman, Texas",
+      "country": "United States",
+      "lat": 33.63,
+      "lon": -96.61,
+      "stageId": "chemical-refining",
+      "secondaryStageIds": [
+        "physics-package"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "6-inch GaAs VCSEL & InP compound-semiconductor laser wafers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 700000,
+        "unit": "sq ft",
+        "display": "700,000 sq ft owned manufacturing campus ($50M CHIPS Act PMT)",
+        "provenance": {
+          "sourceId": "sc-clk-sec-cohr-2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+          "date": "2026-08-14",
+          "scope": "Owned 700,000 sq ft manufacturing facility in Sherman, TX supporting vertically integrated 6-inch GaAs VCSEL and InP laser production",
+          "status": "reported",
+          "locator": "Coherent Corp. FY2026 Form 10-K, Item 1 & Item 2"
+        }
+      },
+      "notes": "Vertically integrated 6-inch GaAs semiconductor laser campus (part of Coherent's VCSEL platform including Vixar atomic-sensor heritage) backed by a $50M CHIPS Act preliminary memorandum of terms."
+    },
+    {
+      "id": "fac-doe-nidc-ornl",
+      "company": "U.S. Department of Energy (NIDC / ORNL)",
+      "name": "National Isotope Development Center — Stable Isotope Hub",
+      "city": "Oak Ridge, Tennessee",
+      "country": "United States",
+      "lat": 35.93,
+      "lon": -84.31,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Enriched stable isotopes (⁸⁷Rb / ⁸⁵Rb) for national metrology, PNT & quantum science",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "g/yr",
+        "display": "Not disclosed (federal stable isotope production & national catalog distribution)",
+        "provenance": {
+          "sourceId": "sc-clk-doe-nidc",
+          "url": "https://www.isotopes.gov/",
+          "date": "2026",
+          "scope": "DOE Office of Isotope R&D and Production national hub managing enriched stable isotopes; batch inventories not publicly disclosed",
+          "status": "not-disclosed",
+          "locator": "DOE National Isotope Development Center (isotopes.gov)"
+        }
+      },
+      "notes": "Provides strategic U.S. sovereign access to isotopically enriched stable isotopes including ⁸⁷Rb for precision atomic frequency standards and quantum metrology."
+    },
+    {
+      "id": "fac-nist-boulder",
+      "company": "National Institute of Standards and Technology (NIST)",
+      "name": "Boulder Atomic Devices & Instrumentation Lab (CSAC Pioneer)",
+      "city": "Boulder, Colorado",
+      "country": "United States",
+      "lat": 39.99,
+      "lon": -105.26,
+      "stageId": "physics-package",
+      "secondaryStageIds": [
+        "gnss-telecom-integration"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "MEMS alkali vapor cells, VCSEL CPT chip-scale atomic clock & metrology standards",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units",
+        "display": "Federal metrology R&D lab (originator of MEMS CPT chip-scale atomic clock)",
+        "provenance": {
+          "sourceId": "sc-clk-nist-adi",
+          "url": "https://www.nist.gov/pml/time-and-frequency-division/atomic-devices-and-instrumentation",
+          "date": "2026",
+          "scope": "NIST Time and Frequency Division Atomic Devices and Instrumentation Group; research & U.S. primary timekeeping facility",
+          "status": "not-disclosed",
+          "locator": "NIST Atomic Devices & Instrumentation; NIST CSAC (2006/2007)"
+        }
+      },
+      "notes": "Invented the microfabricated alkali vapor-cell + VCSEL coherent population trapping (CPT) architecture that unlocked commercial milliwatt chip-scale atomic clocks."
+    },
+    {
+      "id": "fac-safran-neuchatel",
+      "company": "Safran Navigation & Timing (formerly SpectraTime)",
+      "name": "Neuchâtel Space Atomic Clock & RAFS Facility",
+      "city": "Neuchâtel",
+      "country": "Switzerland",
+      "lat": 46.99,
+      "lon": 6.93,
+      "stageId": "clock-assembly",
+      "secondaryStageIds": [
+        "physics-package"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Space-qualified Galileo RAFS (1.8 ns/12 h) & terrestrial SRO-100 rubidium clocks",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Not disclosed (Europe's sole space-qualified Galileo RAFS hub)",
+        "provenance": {
+          "sourceId": "sc-clk-safran-rafs",
+          "url": "https://safran-navigation-timing.com/product/rafs/",
+          "date": "2026",
+          "scope": "Manufactures space-qualified Rubidium Atomic Frequency Standards (RAFS) for Galileo and commercial SRO-100 rubidium oscillators; unit capacity not disclosed",
+          "status": "not-disclosed",
+          "locator": "Safran Navigation & Timing — RAFS; ESA Galileo's Clocks"
+        }
+      },
+      "notes": "Evolved from the Observatory of Neuchâtel and SpectraTime into Europe's sovereign supplier of space-qualified rubidium clocks for Galileo First and Second Generation satellites."
+    },
+    {
+      "id": "fac-microchip-beverly",
+      "company": "Microchip Technology Inc.",
+      "name": "Beverly Precision Timing & Atomic Clock Plant",
+      "city": "Beverly, Massachusetts",
+      "country": "United States",
+      "lat": 42.56,
+      "lon": -70.88,
+      "stageId": "clock-assembly",
+      "secondaryStageIds": [
+        "physics-package"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Chip-Scale Atomic Clocks (CSAC SA.45s / SA65), rubidium & cesium timing systems",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 52100,
+        "unit": "sq ft",
+        "display": "52,100 sq ft manufacturing facility (defense, telecom & CSAC timing)",
+        "provenance": {
+          "sourceId": "sc-clk-sec-mchp-2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+          "date": "2026-05-21",
+          "scope": "Beverly, MA manufacturing facility (52,100 sq ft) disclosed in Item 2; Item 1A explicitly notes industry reliance on cesium and rubidium raw materials",
+          "status": "reported",
+          "locator": "Microchip Technology FY2026 Form 10-K, Item 1A & Item 2"
+        }
+      },
+      "notes": "Core U.S. manufacturing hub (legacy Symmetricom/Microsemi lineage) for commercial/defense Chip-Scale Atomic Clocks and precision timing systems."
+    },
+    {
+      "id": "fac-srs-sunnyvale",
+      "company": "Stanford Research Systems, Inc. (SRS)",
+      "name": "Sunnyvale Rubidium Frequency Standard Facility",
+      "city": "Sunnyvale, California",
+      "country": "United States",
+      "lat": 37.41,
+      "lon": -122.02,
+      "stageId": "clock-assembly",
+      "secondaryStageIds": [
+        "physics-package"
+      ],
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "PRS10 10 MHz rubidium-disciplined crystal oscillators (20-yr lamp life, 72-hr Stratum 1)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Not disclosed (commercial PRS10 & FS725 Rb standards; 6.8347 GHz resonance)",
+        "provenance": {
+          "sourceId": "sc-clk-srs-prs10",
+          "url": "https://www.thinksrs.com/products/prs10.html",
+          "date": "2026",
+          "scope": "Manufactures PRS10 ultra-low phase noise (<-130 dBc/Hz at 10 Hz) 10 MHz Rb frequency standards with 20-year lamp life; annual volume not disclosed",
+          "status": "not-disclosed",
+          "locator": "Stanford Research Systems — PRS10"
+        }
+      },
+      "notes": "Widely deployed U.S. laboratory, telecom, and test-instrumentation rubidium standard manufacturer producing the PRS10 physics package and oscillator module."
+    },
+    {
+      "id": "fac-accubeat-jerusalem",
+      "company": "AccuBeat Ltd.",
+      "name": "Jerusalem Ruggedized Rubidium Atomic Clock Plant",
+      "city": "Jerusalem",
+      "country": "Israel",
+      "lat": 31.8,
+      "lon": 35.21,
+      "stageId": "clock-assembly",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "productForm": "Ruggedized rubidium atomic clocks & GNSS-disciplined rubidium frequency standards",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Not disclosed (aerospace, defense, telecom & GNSS ground-segment Rb clocks)",
+        "provenance": {
+          "sourceId": "sc-clk-accubeat",
+          "url": "https://www.accubeat.com/",
+          "date": "2026",
+          "scope": "Designs and manufactures rubidium atomic clocks and GPS-disciplined rubidium timing solutions; unit output not publicly disclosed",
+          "status": "not-disclosed",
+          "locator": "AccuBeat Corporate Portal"
+        }
+      },
+      "notes": "Specialized non-U.S./non-EU supplier of ruggedized rubidium oscillators for aerospace, telecommunications, defense anti-jamming PNT, and GNSS ground infrastructure."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-bikita-jiangxi-tailings",
+      "fromLabel": "Bikita Mine, Zimbabwe",
+      "fromCountry": "Zimbabwe",
+      "fromLat": -19.95,
+      "fromLon": 31.43,
+      "toLabel": "Yichun / Xinyu, Jiangxi, China",
+      "toCountry": "China",
+      "toLat": 27.81,
+      "toLon": 114.92,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "Pollucite/lepidolite tailings → refined Cs/Rb chemical salts",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-clk-mcs-cesium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+        "date": "2025",
+        "scope": "USGS MCS 2026 explicitly documents that recovery and processing of cesium from tailings at the Bikita Mine in Zimbabwe for shipment to China was restarted in recent years",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 69"
+      }
+    },
+    {
+      "id": "arc-tanco-langelsheim-alkali",
+      "fromLabel": "Bernic Lake (Tanco), Manitoba, Canada",
+      "fromCountry": "Canada",
+      "fromLat": 50.43,
+      "fromLon": -95.45,
+      "toLabel": "Langelsheim, Germany",
+      "toCountry": "Germany",
+      "toLat": 51.94,
+      "toLon": 10.33,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "Pegmatite pollucite/alkali concentrates & stockpiles → European Cs/Rb refining",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-clk-mcs-rubidium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+        "date": "2025",
+        "scope": "USGS MCS 2026 documents historical Canadian Tanco pollucite supply and downstream refining of rubidium/cesium compounds from stockpiles in Germany (Albemarle Langelsheim)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 pp. 69 & 163; Albemarle FY2025 10-K"
+      }
+    },
+    {
+      "id": "arc-sprucepine-hanau-hpq",
+      "fromLabel": "Spruce Pine, NC, United States",
+      "fromCountry": "United States",
+      "fromLat": 35.92,
+      "fromLon": -82.06,
+      "toLabel": "Hanau, Germany",
+      "toCountry": "Germany",
+      "toLat": 50.13,
+      "toLon": 8.92,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "Ultra-HPQ (>99.999% SiO₂) → optical fused silica lamp & vapor-cell glass",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-clk-mcs-quartz",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+        "date": "2025",
+        "scope": "USGS MCS 2026 notes Spruce Pine HPQ is shipped overseas for further processing into fused quartz, specialty glass, and high-temperature lamp tubing",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 154; Heraeus Covantics"
+      }
+    },
+    {
+      "id": "arc-china-sherman-ga",
+      "fromLabel": "China Primary Gallium Refineries",
+      "fromCountry": "China",
+      "fromLat": 31.23,
+      "fromLon": 121.47,
+      "toLabel": "Sherman, TX, United States",
+      "toCountry": "United States",
+      "toLat": 33.63,
+      "toLon": -96.61,
+      "fromStageId": "chemical-refining",
+      "toStageId": "physics-package",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "Primary gallium (99% China) → 6-inch GaAs VCSEL wafer epitaxy",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-clk-mcs-gallium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+        "date": "2025",
+        "scope": "China supplies 99% of primary low-purity gallium while the U.S. is 100% net import reliant for gallium metal/GaAs wafers feeding domestic VCSEL fabs (Coherent Sherman, TX)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 pp. 86–87; Coherent FY2026 Form 10-K"
+      }
+    },
+    {
+      "id": "arc-neuchatel-galileo-eu",
+      "fromLabel": "Neuchâtel, Switzerland",
+      "fromCountry": "Switzerland",
+      "fromLat": 46.99,
+      "fromLon": 6.93,
+      "toLabel": "Noordwijk / European Galileo Integration",
+      "toCountry": "Netherlands",
+      "toLat": 52.22,
+      "toLon": 4.42,
+      "fromStageId": "clock-assembly",
+      "toStageId": "gnss-telecom-integration",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "Space-qualified RAFS units (2 per satellite) → ESA Galileo payload integration",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-clk-esa-galileo-clocks",
+        "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+        "date": "2026",
+        "scope": "Safran Navigation & Timing (Neuchâtel) supplies space-qualified RAFS (1.8 ns/12 h) integrated into European Galileo navigation satellites managed by ESA/ESTEC",
+        "status": "reported",
+        "locator": "ESA Galileo's Clocks; Safran RAFS; EU JRC132889 p. 131"
+      }
+    },
+    {
+      "id": "arc-beverly-us-gnss-pnt",
+      "fromLabel": "Beverly, MA, United States",
+      "fromCountry": "United States",
+      "fromLat": 42.56,
+      "fromLon": -70.88,
+      "toLabel": "Colorado Springs / U.S. PNT & GNSS Segment",
+      "toCountry": "United States",
+      "toLat": 38.83,
+      "toLon": -104.82,
+      "fromStageId": "clock-assembly",
+      "toStageId": "gnss-telecom-integration",
+      "chemistries": [
+        "rubidium-clock"
+      ],
+      "materialForm": "CSAC & space/tactical Rb frequency standards → GPS, 5G & defense assured PNT",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-clk-sec-mchp-2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+        "date": "2026-05-21",
+        "scope": "Microchip Beverly, MA (52,100 sq ft) and U.S. RAFS/Rb oscillator hubs feed U.S. GPS/PNT timing infrastructure and 31-satellite MEO constellation",
+        "status": "reported",
+        "locator": "Microchip FY2026 Form 10-K, Item 2; GPS.gov Space Segment"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "United States",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Global GNSS, CSAC & HPQ leader (100% Rb/Cs/Ga import reliant)",
+      "summary": "Leads global satellite mass (70% in 2022), operates the 31-satellite GPS MEO rubidium clock constellation and 6 USNO Rb fountains, pioneered MEMS VCSEL CSACs (NIST Boulder), and dominates >99.999% HPQ (Spruce Pine NC) and domestic Rb clock assembly (Microchip, Excelitas, SRS)—yet relies 100% on imports for rubidium, cesium, and primary gallium.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 100000,
+            "unit": "t",
+            "display": "~100 kt HPQ (world #1) · 0% Rb/Cs/Ga mining",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-quartz",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+              "date": "2025",
+              "scope": "World leader in Spruce Pine HPQ (~100,000 t rounded); 100% import reliant on Rb, Cs, and primary Ga",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 68, 86, 154, 162"
+            }
+          },
+          "role": "Global leader in >99.999% HPQ; zero domestic Rb/Cs or primary Ga"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": 700000,
+            "unit": "sq ft",
+            "display": "DOE NIDC ⁸⁷Rb · Coherent Sherman 6-in GaAs · 100% Ga import",
+            "provenance": {
+              "sourceId": "sc-clk-sec-cohr-2026",
+              "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+              "date": "2026-08-14",
+              "scope": "Coherent 700,000 sq ft Sherman TX GaAs VCSEL fab, DOE NIDC isotope hub, and 1.1B m3 argon; 100% primary Ga & Rb import reliant",
+              "status": "reported",
+              "locator": "Coherent FY2026 10-K; DOE NIDC; USGS MCS 2026"
+            }
+          },
+          "role": "Strong in GaAs VCSEL epitaxy & isotope distribution; lacks primary Rb/Ga"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "NIST Boulder MEMS CPT pioneer · SRS/Microchip/Excelitas",
+            "provenance": {
+              "sourceId": "sc-clk-nist-csac-07",
+              "url": "https://www.nist.gov/publications/chip-scale-atomic-devices",
+              "date": "2007",
+              "scope": "Originated MEMS vapor-cell CPT CSACs and manufactures space RF-lamp & MEMS physics packages",
+              "status": "not-disclosed",
+              "locator": "NIST CSAC (2007); SRS PRS10; Microchip FY2026 10-K"
+            }
+          },
+          "role": "Global leader in both space RF-lamp and MEMS VCSEL physics packages"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "dominant",
+          "metric": {
+            "value": 52100,
+            "unit": "sq ft",
+            "display": "Microchip Beverly (52k sq ft) · Excelitas GPS · SRS PRS10",
+            "provenance": {
+              "sourceId": "sc-clk-sec-mchp-2026",
+              "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+              "date": "2026-05-21",
+              "scope": "Manufactures GPS RAFS (Excelitas), commercial CSACs (Microchip Beverly MA), and benchtop PRS10 (SRS Sunnyvale)",
+              "status": "reported",
+              "locator": "Microchip FY2026 10-K, Item 2; SRS PRS10; Excelitas"
+            }
+          },
+          "role": "Dominant supplier of GPS RAFS, CSACs, and terrestrial Rb oscillators"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "dominant",
+          "metric": {
+            "value": 70.0,
+            "unit": "%",
+            "display": "70% satellite mass (2022) · 31 GPS SVs · 6 USNO Rb fountains",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+              "date": "2022",
+              "scope": "70% (>700 t) of 2022 launched satellite mass; 31 operational GPS MEO satellites; 6 USNO rubidium fountain clocks",
+              "status": "reported",
+              "locator": "EU JRC132889 p. 139; GPS.gov; USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "Operates GPS global PNT constellation and major defense/5G timing base"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recycling (USGS: 'None') · MEO GPS unrecoverable",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "USGS reports 'None' for rubidium recycling; retired MEO GPS satellites disposed in graveyard orbits",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162; EU JRC132889 p. 142"
+            }
+          },
+          "role": "No rubidium recovery; PCB Au/Cu e-waste recovery on terrestrial units only"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Vertically integrated rare alkali, 99% Ga, piezo-quartz & BeiDou-3",
+      "summary": "Controls the upstream chemical chokepoints—Sinomine owns both Tanco (Canada) and Bikita (Zimbabwe) pollucite mines while refining Rb/Cs salts in Jiangxi, China produces 99% of primary gallium and supplies 89% of U.S. cultured piezoelectric quartz—and fields indigenous spaceborne rubidium clocks aboard the global BeiDou-3 constellation.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 99.0,
+            "unit": "%",
+            "display": "99% primary Ga · 89% U.S. piezo-quartz · Jiangxi pegmatites",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+              "date": "2025",
+              "scope": "99% primary Ga (900 t), 89% of U.S. cultured piezo-quartz imports, >35 Mt HPQ reserves announced Apr 2025, plus Yichun Jiangxi Cs/Rb pegmatites",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 69, 87 & 154–155"
+            }
+          },
+          "role": "Controls 99% primary Ga and owns global Tanco + Bikita pollucite assets"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 99.0,
+            "unit": "%",
+            "display": "99% primary Ga · major stockpile-fed Rb/Cs salt refiner",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "USGS MCS 2026 identifies China as a primary global producer of refined rubidium/cesium compounds from stockpiles & Bikita tailings",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 69, 87 & 162–163"
+            }
+          },
+          "role": "Dominant global rare-alkali salt and primary gallium refiner"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Indigenous BeiDou-3 Rb cells & MEMS CPT atomic devices",
+            "provenance": {
+              "sourceId": "sc-clk-pmc-csac-2024",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+              "date": "2024",
+              "scope": "Domestic vapor-cell, RF-lamp, and MEMS chip-scale hot-atom quantum metrology fabrication",
+              "status": "not-disclosed",
+              "locator": "Micromachines 2024 (PMC11434288)"
+            }
+          },
+          "role": "Produces indigenous spaceborne vapor cells and MEMS CPT prototypes"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Domestic spaceborne BeiDou-3 Rb clocks & telecom oscillators",
+            "provenance": {
+              "sourceId": "sc-clk-pmc-bds3-2026",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165971/",
+              "date": "2026",
+              "scope": "Indigenous spaceborne rubidium atomic frequency standards deployed across BeiDou-3",
+              "status": "not-disclosed",
+              "locator": "Sensors 2026 (PMC13165971)"
+            }
+          },
+          "role": "Sovereign space-clock manufacturing for BeiDou-3 and grid/5G timing"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "major",
+          "metric": {
+            "value": 17.3,
+            "unit": "%",
+            "display": "17.3% (173 t) 2022 satellite mass · BeiDou-3 global GNSS",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+              "date": "2022",
+              "scope": "173 t launched spacecraft mass in 2022 (~17.3% of implied total) and full global BeiDou-3 operation since 2020",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 139; PMC13165971"
+            }
+          },
+          "role": "#2 global satellite builder operating global BeiDou-3 PNT constellation"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recycling · MEO BeiDou-3 graveyard disposal",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+              "date": "2023",
+              "scope": "No reported rubidium recycling; MEO/GEO BeiDou-3 spacecraft unrecoverable",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162; EU JRC132889 p. 142"
+            }
+          },
+          "role": "Linear material lifecycle; no dedicated ⁸⁷Rb recovery"
+        }
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stage 4 · Europe's sovereign Galileo RAFS atomic clock hub",
+      "summary": "With zero domestic alkali mining or gallium refining, Switzerland's horological heritage makes Neuchâtel—home to Safran Navigation & Timing (formerly SpectraTime)—the indispensable European hub for space-qualified Galileo Rubidium Atomic Frequency Standards (1.8 ns/12 h) and commercial rubidium oscillators.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb, Cs, HPQ or Ga extraction",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "No domestic extraction of alkali pegmatites or gallium",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "100% import reliant on ultra-pure Rb-87, silica glass, and buffer gases"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Imports refined ⁸⁷Rb, fused silica & UHP rare gases",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "Imports ultra-pure refined rubidium and optical glass inputs",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 163"
+            }
+          },
+          "role": "Sources refined alkali isotopes and specialty glass internationally"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "dominant",
+          "metric": {
+            "value": 1.8,
+            "unit": "ns/12h",
+            "display": "Neuchâtel space-grade ⁸⁷Rb vapor cells & RF lamps",
+            "provenance": {
+              "sourceId": "sc-clk-esa-galileo-clocks",
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+              "date": "2011-08-01",
+              "scope": "Space-qualified rubidium physics packages delivering 1.8 ns/12 h stability on Galileo",
+              "status": "reported",
+              "locator": "ESA Galileo's Clocks; Safran RAFS"
+            }
+          },
+          "role": "Premier European spaceflight rubidium physics-package center"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Safran (SpectraTime) Neuchâtel Galileo RAFS & SRO-100",
+            "provenance": {
+              "sourceId": "sc-clk-safran-rafs",
+              "url": "https://safran-navigation-timing.com/product/rafs/",
+              "date": "2026",
+              "scope": "Europe's sovereign supplier of Galileo RAFS units and commercial rubidium oscillators; unit volume not disclosed",
+              "status": "not-disclosed",
+              "locator": "Safran Navigation & Timing — RAFS"
+            }
+          },
+          "role": "Supplies Galileo RAFS and high-reliability space/telecom Rb standards"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "ESA member supplying Galileo payload clocks",
+            "provenance": {
+              "sourceId": "sc-clk-esa-galileo-clocks",
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+              "date": "2026",
+              "scope": "Delivers flight-qualified RAFS payloads to EU prime satellite integrators",
+              "status": "not-disclosed",
+              "locator": "ESA Galileo's Clocks"
+            }
+          },
+          "role": "Exports space clocks to European Galileo satellite assembly sites"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery (space RAFS disposed in MEO)",
+            "provenance": {
+              "sourceId": "sc-clk-esa-debris",
+              "url": "https://www.esa.int/articles/mitigating-space-debris-generation",
+              "date": "2026",
+              "scope": "Spaceflight RAFS remain in non-recoverable Galileo MEO disposal orbits",
+              "status": "reported",
+              "locator": "ESA Space Debris; USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "No closed-loop rubidium recycling"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Rare-alkali refining, optical fused silica & Galileo integration",
+      "summary": "Serves as Europe's critical Stage 2/3 materials pillar—combining stockpile-fed cesium/rubidium refining (Albemarle Langelsheim), optical fused silica and specialty glass (Heraeus Covantics Hanau, Schott Mainz), and European satellite integration (OHB, Airbus)—while lacking domestic pegmatite mining.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% commercial Rb/Cs mining · ceased primary Ga 2016",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=86",
+              "date": "2025",
+              "scope": "Ceased primary low-purity Ga in 2016; no commercial Rb/Cs ore mining",
+              "status": "reported",
+              "locator": "USGS MCS 2026 pp. 86 & 163"
+            }
+          },
+          "role": "Imports pegmatite/alkali feedstocks and HPQ sand"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "t",
+            "display": "Albemarle Langelsheim Cs/Rb · Heraeus Hanau & Schott glass",
+            "provenance": {
+              "sourceId": "sc-clk-sec-alb-2025",
+              "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+              "date": "2026-02-11",
+              "scope": "USGS MCS 2026 cites Germany as a primary stockpile-fed Rb/Cs refiner alongside Heraeus fused silica and Schott glass",
+              "status": "not-disclosed",
+              "locator": "Albemarle FY2025 10-K; USGS MCS 2026 p. 163; Heraeus; Schott"
+            }
+          },
+          "role": "Key Western rare-alkali refiner and optical fused-silica glass hub"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Optical lamp glass, specialty VCSEL photonics & MEMS R&D",
+            "provenance": {
+              "sourceId": "sc-clk-heraeus",
+              "url": "https://www.heraeus-covantics.com/",
+              "date": "2026",
+              "scope": "Supplies lamp/cell silica optics and specialty semiconductor photonics for atomic clocks",
+              "status": "not-disclosed",
+              "locator": "Heraeus Covantics; PMC11434288"
+            }
+          },
+          "role": "Supplies optical cell glass and specialty quantum-sensor photonics"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Metrological & optical-clock R&D (PTB); imports RAFS",
+            "provenance": {
+              "sourceId": "sc-clk-esa-galileo-clocks",
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+              "date": "2026",
+              "scope": "Relies on Swiss Safran RAFS for Galileo while advancing next-gen optical clocks",
+              "status": "not-disclosed",
+              "locator": "ESA Galileo's Clocks"
+            }
+          },
+          "role": "Metrology leader; imports commercial/space Rb clocks"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "major",
+          "metric": {
+            "value": 4.5,
+            "unit": "%",
+            "display": "Core EU Galileo integrator (OHB/Airbus; EU 4.5% mass)",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=131",
+              "date": "2023",
+              "scope": "Major European satellite prime site (OHB Bremen, Airbus); EU = 45 t (~4.5%) of 2022 global launched satellite mass",
+              "status": "estimated",
+              "locator": "EU JRC132889 pp. 131 & 139"
+            }
+          },
+          "role": "Integrates Galileo satellites and European 5G/grid timing systems"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery · WEEE electronics Au/Cu only",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "No rubidium recovery; standard WEEE electronics recycling for terrestrial hardware",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "Standard WEEE precious-metal recovery on retired ground units"
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · European GNSS prime integration & Safran parent hub",
+      "summary": "Hosts Europe's premier space prime contractors (Thales Alenia Space, Airbus Defence and Space, ArianeGroup) and Safran's corporate headquarters, integrating Swiss-built RAFS into Galileo navigation payloads and operating sovereign European launch infrastructure.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% primary Rb, Cs, HPQ or Ga extraction",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "No commercial rubidium, cesium, or gallium extraction",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Imports all upstream clock raw materials"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Industrial noble gases (Air Liquide); 0% primary Rb/Ga",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=134",
+              "date": "2023",
+              "scope": "Air Liquide supplies space-grade noble gases; relies on imports for Rb-87 and Ga",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 134"
+            }
+          },
+          "role": "Industrial gas purification for European space/electronics"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Space-grade photonics & cold-atom clock R&D (SYRTE/CNES)",
+            "provenance": {
+              "sourceId": "sc-clk-pmc-csac-2024",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+              "date": "2024",
+              "scope": "Advanced European atomic-sensor and micro-cell R&D",
+              "status": "not-disclosed",
+              "locator": "Micromachines 2024 (PMC11434288)"
+            }
+          },
+          "role": "Strong quantum-metrology and space-photonics research base"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Safran Group HQ (space RAFS built in Neuchâtel, CH)",
+            "provenance": {
+              "sourceId": "sc-clk-safran-rafs",
+              "url": "https://safran-navigation-timing.com/product/rafs/",
+              "date": "2026",
+              "scope": "Safran Navigation & Timing parent group headquarters with space RAFS production in Switzerland",
+              "status": "not-disclosed",
+              "locator": "Safran Navigation & Timing"
+            }
+          },
+          "role": "Industrial ownership and systems engineering of European timing"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "major",
+          "metric": {
+            "value": 4.5,
+            "unit": "%",
+            "display": "Airbus DS & Thales Alenia Space (EU 45 t / 4.5% mass)",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=131",
+              "date": "2023",
+              "scope": "Anchor European space prime contractors integrating Galileo payloads and ESA missions",
+              "status": "estimated",
+              "locator": "EU JRC132889 pp. 131 & 139"
+            }
+          },
+          "role": "Core European GNSS satellite integration and launch services"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery · MEO disposal orbits",
+            "provenance": {
+              "sourceId": "sc-clk-esa-debris",
+              "url": "https://www.esa.int/articles/mitigating-space-debris-generation",
+              "date": "2026",
+              "scope": "ESA debris mitigation relies on MEO graveyard orbits; zero orbital recovery",
+              "status": "reported",
+              "locator": "ESA Space Debris; EU JRC132889 p. 142"
+            }
+          },
+          "role": "No space-clock recovery; standard terrestrial WEEE only"
+        }
+      ]
+    },
+    {
+      "country": "Canada",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 2 · One of only two pollucite mines globally (Tanco, MB)",
+      "summary": "Hosts the historic Tanco LCT pegmatite mine at Bernic Lake, Manitoba (owned by Sinomine Resource Group)—one of only two pollucite-producing mines in the world—which reported intermittent 2025 cesium/alkali processing from ore and stockpiles.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "t",
+            "display": "Tanco Mine (Bernic Lake, MB): 1 of 2 pollucite mines globally",
+            "provenance": {
+              "sourceId": "sc-clk-tanco",
+              "url": "https://tancomine.com/",
+              "date": "2026",
+              "scope": "Intermittent 2025 cesium/alkali mining and stockpile processing at Tanco; exact tonnage withheld",
+              "status": "not-disclosed",
+              "locator": "Tanco Mine; USGS MCS 2026 p. 69"
+            }
+          },
+          "role": "Premier Western LCT pegmatite deposit for pollucite/cesium/rubidium"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "t",
+            "display": "On-site Tanco cesium/alkali chemical processing",
+            "provenance": {
+              "sourceId": "sc-clk-tanco",
+              "url": "https://tancomine.com/",
+              "date": "2026",
+              "scope": "Produces cesium carbonate, chloride, nitrate, hydroxide, and formate solutions; Rb tonnage withheld",
+              "status": "not-disclosed",
+              "locator": "Tanco Mine; USGS MCS 2026 p. 69"
+            }
+          },
+          "role": "Processes North American cesium/alkali salts from ore and stockpiles"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "No commercial space RAFS vapor-cell manufacturing",
+            "provenance": {
+              "sourceId": "sc-clk-esa-galileo-clocks",
+              "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+              "date": "2026",
+              "scope": "Not a commercial supplier of spaceborne Rb physics packages",
+              "status": "reported",
+              "locator": "ESA Galileo's Clocks"
+            }
+          },
+          "role": "Exports refined alkali chemicals rather than atomic physics packages"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "National metrology lab (NRC); imports commercial Rb clocks",
+            "provenance": {
+              "sourceId": "sc-clk-unoosa-icg",
+              "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+              "date": "2026",
+              "scope": "Metrology user without commercial volume Rb clock assembly",
+              "status": "not-disclosed",
+              "locator": "UNOOSA ICG"
+            }
+          },
+          "role": "Imports commercial and space-qualified atomic frequency standards"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "satellites",
+            "display": "Commercial LEO constellations (Telesat Lightspeed)",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+              "date": "2023",
+              "scope": "Planned commercial LEO constellations (Telesat/Kepler) using imported timing standards",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 Table 6, p. 139"
+            }
+          },
+          "role": "Active telecom/LEO satellite user reliant on GPS/Galileo PNT"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recycling",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "No rubidium recovery reported",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "No rubidium recycling"
+        }
+      ]
+    },
+    {
+      "country": "Zimbabwe",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · Historical Bikita pollucite tailings exported to China",
+      "summary": "Hosts the Bikita Mine (owned by Sinomine Resource Group), whose primary pollucite reserves were depleted in 2018 (USGS MCS 2026 p. 163) but where tailings recovery and processing for shipment to China was restarted to feed rare-alkali refining.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "t",
+            "display": "Bikita Mine: pollucite depleted 2018; tailings shipped to China",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-cesium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+              "date": "2025",
+              "scope": "Primary pollucite depleted 2018; tailings reprocessing restarted for export to China; tonnage withheld",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 pp. 69 & 163"
+            }
+          },
+          "role": "Legacy pollucite/lepidolite tailings feedstock exported to China"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "No domestic high-purity Rb metal or isotope refining",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "Exports tailings/concentrates to China for chemical refining",
+              "status": "reported",
+              "locator": "USGS MCS 2026 pp. 69 & 163"
+            }
+          },
+          "role": "Exports concentrates/tailings prior to high-purity refining"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "No vapor-cell or VCSEL fabrication",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "No downstream atomic-clock component fabrication"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "No atomic clock manufacturing",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "No atomic clock assembly"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent (end user of global GNSS signals)",
+            "provenance": {
+              "sourceId": "sc-clk-unoosa-icg",
+              "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+              "date": "2026",
+              "scope": "Downstream user of GPS/Galileo/BeiDou PNT signals",
+              "status": "reported",
+              "locator": "UNOOSA ICG"
+            }
+          },
+          "role": "End user of global navigation signals"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "No rubidium recycling",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "No rubidium recovery"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Sovereign GLONASS constellation, Rb refining & primary Ga",
+      "summary": "Maintains an autonomous vertical chain spanning estimated primary refined rubidium/cesium compounds (flagged in Microchip's FY2026 10-K supply-risk disclosures), 0.7% of primary gallium, domestic spaceborne atomic clocks, and the MEO GLONASS constellation (67 t total satellite mass launched in 2022).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 0.7,
+            "unit": "%",
+            "display": "0.7% primary Ga (6 t) · rare-metal pegmatite resources",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-gallium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+              "date": "2025",
+              "scope": "6,000 kg primary Ga (0.7% world) and identified Rb-bearing pegmatite resources",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 87 & 163"
+            }
+          },
+          "role": "Secondary primary gallium producer with domestic Rb/Cs resources"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "t",
+            "display": "Estimated primary producer of refined Rb & Cs compounds",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "USGS MCS 2026 lists Russia among estimated primary global Rb/Cs compound producers; U.S. sanctions restrict imports (Microchip 10-K)",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 pp. 68 & 162; Microchip FY2026 10-K"
+            }
+          },
+          "role": "Refines rubidium/cesium chemicals and rare gases; Western trade sanctioned"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Domestic GLONASS atomic vapor-cell & clock physics packages",
+            "provenance": {
+              "sourceId": "sc-clk-unoosa-icg",
+              "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+              "date": "2026",
+              "scope": "Sovereign space-clock physics package fabrication for GLONASS",
+              "status": "not-disclosed",
+              "locator": "UNOOSA ICG"
+            }
+          },
+          "role": "Captive domestic space-clock physics fabrication"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Sovereign GLONASS spaceborne frequency standards",
+            "provenance": {
+              "sourceId": "sc-clk-unoosa-icg",
+              "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+              "date": "2026",
+              "scope": "Domestic spaceborne atomic frequency standard assembly",
+              "status": "not-disclosed",
+              "locator": "UNOOSA ICG"
+            }
+          },
+          "role": "Builds spaceborne atomic clocks for GLONASS"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "major",
+          "metric": {
+            "value": 6.7,
+            "unit": "%",
+            "display": "6.7% (67 t) 2022 satellite mass · GLONASS MEO constellation",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=139",
+              "date": "2022",
+              "scope": "67 tonnes launched spacecraft mass in 2022 (~6.7% of implied total) and sovereign GLONASS GNSS",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 139; UNOOSA ICG"
+            }
+          },
+          "role": "Operates sovereign GLONASS global navigation satellite constellation"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery · MEO GLONASS graveyard disposal",
+            "provenance": {
+              "sourceId": "sc-clk-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=142",
+              "date": "2023",
+              "scope": "Zero end-of-life material recovery from retired MEO spacecraft",
+              "status": "reported",
+              "locator": "EU JRC132889 p. 142; USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "No rubidium recovery"
+        }
+      ]
+    },
+    {
+      "country": "Israel",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stage 4 · Ruggedized rubidium oscillators & assured-PNT timing (AccuBeat)",
+      "summary": "Despite zero domestic rubidium, HPQ, or gallium mining, Israel has built a specialized Stage 3–4 niche through AccuBeat (Jerusalem), supplying ruggedized rubidium atomic clocks and GNSS-disciplined standards for telecommunications, defense anti-jamming PNT, and European/international space ground segments.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb, Cs, HPQ or Ga extraction",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "No domestic extraction of atomic-clock mineral feedstocks",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Imports all upstream alkali, silica, and semiconductor materials"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% primary Rb/Ga refining",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+              "date": "2025",
+              "scope": "Imports refined ⁸⁷Rb and optical/quartz inputs",
+              "status": "reported",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Relies on imported ultra-pure rubidium and crystal oscillators"
+        },
+        {
+          "stageId": "physics-package",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "AccuBeat Jerusalem ruggedized Rb vapor-cell physics packages",
+            "provenance": {
+              "sourceId": "sc-clk-accubeat",
+              "url": "https://www.accubeat.com/",
+              "date": "2026",
+              "scope": "In-house rubidium oscillator physics-package engineering in Jerusalem",
+              "status": "not-disclosed",
+              "locator": "AccuBeat"
+            }
+          },
+          "role": "Builds ruggedized high-shock rubidium physics packages"
+        },
+        {
+          "stageId": "clock-assembly",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "AccuBeat rubidium atomic clocks & GPS-Rb standards",
+            "provenance": {
+              "sourceId": "sc-clk-accubeat",
+              "url": "https://www.accubeat.com/",
+              "date": "2026",
+              "scope": "Commercial/defense/aerospace rubidium clocks and GPS-disciplined rubidium standards",
+              "status": "not-disclosed",
+              "locator": "AccuBeat"
+            }
+          },
+          "role": "Specialized exporter of ruggedized rubidium clocks and PNT holdover units"
+        },
+        {
+          "stageId": "gnss-telecom-integration",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "units",
+            "display": "Defense PNT, telecom sync & space ground timing integration",
+            "provenance": {
+              "sourceId": "sc-clk-accubeat",
+              "url": "https://www.accubeat.com/",
+              "date": "2026",
+              "scope": "Integrates Rb timing into telecom, military anti-jamming, and space programs",
+              "status": "not-disclosed",
+              "locator": "AccuBeat; EU JRC132889 p. 187"
+            }
+          },
+          "role": "Active defense/telecom timing integrator"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% Rb recovery",
+            "provenance": {
+              "sourceId": "sc-clk-mcs-rubidium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=162",
+              "date": "2025",
+              "scope": "No rubidium recovery reported",
+              "status": "reported",
+              "locator": "USGS MCS 2026 p. 162"
+            }
+          },
+          "role": "No rubidium recovery"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-clk-mcs-rubidium",
+      "title": "Rubidium — Mineral Commodity Summaries 2026, v1.3",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=163",
+      "date": "2026-05-27",
+      "period": "2025 estimates; historical mine depletion and 2025 ampoule prices",
+      "scope": "Zero reported 2025 global Rb mine output (stockpile-fed in China/Germany/Russia), <200 kt reserves, 100% U.S. import reliance (<2,000 kg/yr), $138/g 99.75% Rb, 0% recycling, 6 USNO Rb fountains",
+      "license": "Public domain (U.S. Government).",
+      "notes": "PDF pp. 162–163 (printed pp. 158–159). Primary authoritative record establishing withheld/zero global rubidium mine output and stockpile depletion risk."
+    },
+    {
+      "id": "sc-clk-mcs-cesium",
+      "title": "Cesium — Mineral Commodity Summaries 2026, v1.3",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=69",
+      "date": "2026-05-27",
+      "period": "2025 estimates; co-occurring pollucite pegmatite operations",
+      "scope": "Tanco Mine (Canada) intermittent 2025 ore/stockpile processing, Bikita (Zimbabwe) tailings exported to China, Yichun Jiangxi deposits, <200 kt Cs2O reserves",
+      "license": "Public domain (U.S. Government).",
+      "notes": "PDF pp. 68–69 (printed pp. 64–65). Documents the pollucite co-production chain supplying rubidium."
+    },
+    {
+      "id": "sc-clk-mcs-quartz",
+      "title": "Quartz (High-Purity and Industrial Cultured Crystal) — Mineral Commodity Summaries 2026, v1.3",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+      "date": "2026-05-27",
+      "period": "2025 estimates; 2021–24 piezoelectric quartz import shares",
+      "scope": "U.S. Spruce Pine HPQ (~100,000 t 2025, >99.999% pure, world leader), China >35 Mt HPQ discovery Apr 2025, U.S. cultured piezoelectric quartz imports (China 89%, Denmark 3%, Japan 3%)",
+      "license": "Public domain (U.S. Government).",
+      "notes": "PDF pp. 154–155 (printed pp. 150–151). Supports optical vapor-cell silica feedstock and disciplined quartz-oscillator crystal supply."
+    },
+    {
+      "id": "sc-clk-mcs-gallium",
+      "title": "Gallium — Mineral Commodity Summaries 2026, v1.3",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=87",
+      "date": "2026-05-27",
+      "period": "2025 estimates; global low-purity primary gallium production",
+      "scope": "900,000 kg (900 t) global primary Ga (China 99%, Russia 0.7%, Japan 0.3%), 100% U.S. import reliance, China export controls and Nov 2025 1-year U.S. ban suspension",
+      "license": "Public domain (U.S. Government).",
+      "notes": "PDF pp. 86–87 (printed pp. 82–83). Quantifies GaAs VCSEL upstream vulnerability for chip-scale atomic clocks."
+    },
+    {
+      "id": "sc-clk-mcs-helium-rg",
+      "title": "Helium and Rare Gases — Mineral Commodity Summaries 2026, v1.3",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=101",
+      "date": "2026-05-27",
+      "period": "2025 estimates for argon and krypton rare gases",
+      "scope": "Global krypton (110M L; U.S. 93% net import reliance) and U.S. argon sales (1.1B m3); Ukraine/Russia rare-gas supply constraints",
+      "license": "Public domain (U.S. Government).",
+      "notes": "PDF pp. 100–101 (printed pp. 96–97). Supports Stage 2 vapor-cell UHP Ar/N2/Kr buffer-gas provenance."
+    },
+    {
+      "id": "sc-clk-jrc-132889",
+      "title": "Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU — A foresight study (JRC132889)",
+      "publisher": "European Commission Joint Research Centre (JRC)",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+      "date": "2023",
+      "period": "2022 global satellite manufacturing mass & space end-of-life disposal analysis",
+      "scope": "Section 2.15 Space launchers and satellites: 2022 launched mass (U.S. 70% >700 t, China 173 t, Russia 67 t, Europe 45 t), European space primes (Airbus, Thales, OHB, Safran), and non-recoverable MEO/GEO graveyard-orbit disposal",
+      "license": "CC BY 4.0 (European Union); DOI 10.2760/386650.",
+      "notes": "PDF pp. 131–142 (printed pp. 128–139). Verbatim basis for Stage 5 satellite manufacturing shares and Stage 6 MEO disposal-orbit lifecycle."
+    },
+    {
+      "id": "sc-clk-sec-mchp-2026",
+      "title": "Form 10-K Annual Report (FY2026)",
+      "publisher": "Microchip Technology Incorporated · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm",
+      "date": "2026-05-21",
+      "period": "Fiscal year ended March 31, 2026",
+      "scope": "Beverly, Massachusetts timing/atomic clock manufacturing facility (52,100 sq ft) and Item 1A supply-chain risk for cesium and rubidium from Russia/Eastern Europe",
+      "license": "Public SEC EDGAR corporate filing; factual asset and risk disclosures cited.",
+      "notes": "Item 1A explicitly highlights semiconductor/timing reliance on cesium and rubidium; Item 2 discloses the 52,100 sq ft Beverly, MA manufacturing site."
+    },
+    {
+      "id": "sc-clk-sec-alb-2025",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "Albemarle Corporation · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+      "date": "2026-02-11",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Langelsheim, Germany owned Specialties manufacturing plant producing cesium, lithium compounds, and special metals",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Item 2 Properties confirms owned Langelsheim facility producing cesium and special metals."
+    },
+    {
+      "id": "sc-clk-sec-cohr-2026",
+      "title": "Form 10-K Annual Report (FY2026)",
+      "publisher": "Coherent Corp. · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "date": "2026-08-14",
+      "period": "Fiscal year ended June 30, 2026",
+      "scope": "Vertically integrated 6-inch GaAs VCSEL manufacturing platform and 700,000 sq ft owned Sherman, TX facility ($50M CHIPS Act PMT)",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Item 1 and Item 2 document U.S. 6-inch GaAs VCSEL manufacturing capacity supporting optoelectronic and atomic-clock lasers."
+    },
+    {
+      "id": "sc-clk-tanco",
+      "title": "Tanco Mine — Tantalum Mining Corporation of Canada Ltd.",
+      "publisher": "Tantalum Mining Corporation of Canada Ltd. (Sinomine Resource Group)",
+      "url": "https://tancomine.com/",
+      "date": "2026",
+      "period": "Current corporate operations disclosure (inspected 2026-12-23)",
+      "scope": "Bernic Lake, Manitoba LCT pegmatite (>50 years operation); one of only two pollucite-producing mines globally alongside Bikita (Zimbabwe)",
+      "license": "Corporate operational disclosure; factual site attributes cited.",
+      "notes": "Documents Tanco's cesium/pollucite and lithium concentrate operations in Manitoba."
+    },
+    {
+      "id": "sc-clk-sibelco",
+      "title": "Sibelco News — High-Purity Quartz & $56M U.S. CHIPS Act LOI",
+      "publisher": "SCR-Sibelco N.V.",
+      "url": "https://www.sibelco.com/en/news",
+      "date": "2026-10-22",
+      "period": "October 2026 corporate announcement & Spruce Pine operations",
+      "scope": "Spruce Pine, NC high-purity quartz operations and October 22, 2026 Letter of Intent for up to $56M in CHIPS Act funding",
+      "license": "Corporate news release; factual disclosures cited.",
+      "notes": "Cross-referenced with USGS MCS 2026 pp. 154–155 Spruce Pine HPQ purity (>99.999%)."
+    },
+    {
+      "id": "sc-clk-heraeus",
+      "title": "Heraeus Covantics — Optical Fused Silica & Technical Lamp Applications",
+      "publisher": "Heraeus Covantics",
+      "url": "https://www.heraeus-covantics.com/",
+      "date": "2026",
+      "period": "Corporate product portfolio (inspected 2026-12-23)",
+      "scope": "Optical fused silica for photonics, technical lamps, specialty fibers, and semiconductor applications (Hanau, Germany)",
+      "license": "Corporate product disclosure; original paraphrases only.",
+      "notes": "Supports Stage 2 fused-silica optical ampoule and lamp-bulb pathway."
+    },
+    {
+      "id": "sc-clk-schott",
+      "title": "SCHOTT — Specialty Optical & Aerospace Glass Solutions",
+      "publisher": "SCHOTT AG",
+      "url": "https://www.schott.com/en-us",
+      "date": "2026",
+      "period": "Corporate product portfolio (inspected 2026-12-23)",
+      "scope": "Specialty aerospace, satellite, and optical glass/glass-ceramic components (Mainz, Germany)",
+      "license": "Corporate product disclosure; original paraphrases only.",
+      "notes": "Cross-referenced with EU JRC132889 p. 131 space optical glass citation."
+    },
+    {
+      "id": "sc-clk-doe-nidc",
+      "title": "National Isotope Development Center (NIDC) — U.S. DOE Isotope Program",
+      "publisher": "U.S. Department of Energy Office of Isotope R&D and Production",
+      "url": "https://www.isotopes.gov/",
+      "date": "2026",
+      "period": "Federal stable-isotope catalog and distribution portal (inspected 2026-12-23)",
+      "scope": "U.S. federal production and distribution hub (ORNL) for enriched stable isotopes including ⁸⁷Rb for metrology and quantum technologies",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Supports Stage 2 stable-isotope enrichment governance."
+    },
+    {
+      "id": "sc-clk-nist-adi",
+      "title": "Atomic Devices and Instrumentation Group — Time and Frequency Division",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/atomic-devices-and-instrumentation",
+      "date": "2026",
+      "period": "Official NIST research group charter (inspected 2026-12-23)",
+      "scope": "Miniature atomic clocks and sensors integrating precision atomic spectroscopy, semiconductor lasers (VCSELs), and MEMS vapor cells",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Boulder, CO federal laboratory originating chip-scale atomic clock technology."
+    },
+    {
+      "id": "sc-clk-nist-csac-06",
+      "title": "Chip-Scale Atomic Devices",
+      "publisher": "Kitching, Knappe et al. · NIST / Solid-State Sensors, Actuators & Microsystems Workshop",
+      "url": "https://www.nist.gov/publications/chip-scale-atomic-devices-0",
+      "date": "2006-06-04",
+      "period": "Foundational NIST MEMS alkali vapor-cell & CPT CSAC engineering paper",
+      "scope": "MEMS micromachined alkali vapor cell fabrication, semiconductor laser CPT interrogation, and milliwatt physics-package designs",
+      "license": "Public domain (U.S. Government / NIST).",
+      "notes": "Documents the convergence of MEMS, VCSEL semiconductor lasers, and Rb/Cs spectroscopy."
+    },
+    {
+      "id": "sc-clk-nist-csac-07",
+      "title": "Chip scale atomic devices",
+      "publisher": "Knappe, Schwindt, Gerginov, Shah, Hollberg & Kitching · NIST",
+      "url": "https://www.nist.gov/publications/chip-scale-atomic-devices",
+      "date": "2007",
+      "period": "NIST MEMS vapor-cell and low-power VCSEL CSAC integration review",
+      "scope": "Microfabricated alkali vapor cells integrated with low-power lasers, micro-optics, and microwave oscillators for battery-operated clocks",
+      "license": "Public domain (U.S. Government / NIST).",
+      "notes": "Complements NIST Clocks Galore for Stage 3 MEMS CPT architecture."
+    },
+    {
+      "id": "sc-clk-pmc-csac-2024",
+      "title": "Key Technologies in Developing Chip-Scale Hot Atomic Devices for Precision Quantum Metrology",
+      "publisher": "Micromachines 15(9):1095 (2024) · PubMed Central PMC11434288",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11434288/",
+      "date": "2024",
+      "period": "2024 peer-reviewed technical review of chip-scale hot-atom devices",
+      "scope": "Comparative analysis of single-mode VCSEL lasers, microfabricated alkali vapor cells, MEMS packaging, micro-heaters, and compact coils",
+      "license": "CC BY 4.0 (DOI 10.3390/mi15091095); abstract paraphrased.",
+      "notes": "Peer-reviewed reference for Stage 3 MEMS/VCSEL physics packages."
+    },
+    {
+      "id": "sc-clk-esa-galileo-clocks",
+      "title": "Galileo's clocks",
+      "publisher": "European Space Agency (ESA)",
+      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/navigation/galileo/galileo-s-clocks",
+      "date": "2011-08-01",
+      "period": "Official ESA Galileo onboard atomic clock technical specification",
+      "scope": "Dual clock architecture per satellite: Passive Hydrogen Maser (0.45 ns over 12 h) and independent Rubidium Atomic Frequency Standard (1.8 ns over 12 h)",
+      "license": "European Space Agency public documentation; original paraphrases only.",
+      "notes": "Primary technical authority for Galileo RAFS timing accuracy and redundancy."
+    },
+    {
+      "id": "sc-clk-esa-debris",
+      "title": "Mitigating space debris generation",
+      "publisher": "European Space Agency (ESA)",
+      "url": "https://www.esa.int/articles/mitigating-space-debris-generation",
+      "date": "2026",
+      "period": "Official ESA Space Safety end-of-mission disposal policy (inspected 2026-12-23)",
+      "scope": "End-of-mission disposal rules for orbiting spacecraft including re-orbiting to protected disposal/graveyard orbits",
+      "license": "European Space Agency public documentation; original paraphrases only.",
+      "notes": "Supports Stage 6 MEO GNSS non-recoverable lifecycle scope alongside JRC132889 p. 142."
+    },
+    {
+      "id": "sc-clk-gsc-galileo",
+      "title": "Galileo Constellation Information — System & Service Status",
+      "publisher": "European GNSS Service Centre (GSC / EUSPA)",
+      "url": "https://www.gsc-europa.eu/system-service-status/constellation-information",
+      "date": "2026",
+      "period": "Official European Union Galileo operational constellation status portal",
+      "scope": "Galileo MEO constellation status, orbital slots, and Galileo System Time service infrastructure",
+      "license": "European Union agency portal; original paraphrases only.",
+      "notes": "Official operational portal for Europe's Galileo GNSS constellation."
+    },
+    {
+      "id": "sc-clk-gps-space",
+      "title": "GPS Space Segment",
+      "publisher": "U.S. Government · National Coordination Office for Space-Based PNT (GPS.gov)",
+      "url": "https://www.gps.gov/space-segment",
+      "date": "2026",
+      "period": "Official U.S. Space Force GPS constellation architecture (inspected 2026-12-23)",
+      "scope": "31 operational GPS satellites routinely flown in 20,200 km MEO across 6 orbital planes (exceeding 24-slot baseline)",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Cross-referenced with NIST Clocks Galore stating modern GPS satellites carry rubidium atomic clocks."
+    },
+    {
+      "id": "sc-clk-gps-time",
+      "title": "GPS and Telling Time",
+      "publisher": "U.S. Government · National Coordination Office for Space-Based PNT (GPS.gov)",
+      "url": "https://www.gps.gov/gps-and-telling-time",
+      "date": "2026",
+      "period": "Official GPS timing infrastructure overview (inspected 2026-12-23)",
+      "scope": "Multiple onboard atomic clocks per GPS satellite enabling <100-nanosecond time dissemination across telecom, financial, and infrastructure networks",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Supports Stage 5 GNSS and terrestrial network synchronization scope."
+    },
+    {
+      "id": "sc-clk-safran-rafs",
+      "title": "RAFS — Rubidium Atomic Frequency Standard",
+      "publisher": "Safran Navigation & Timing (formerly SpectraTime, Neuchâtel)",
+      "url": "https://safran-navigation-timing.com/product/rafs/",
+      "date": "2026",
+      "period": "Product portfolio disclosure (inspected 2026-12-23)",
+      "scope": "Space-qualified RAFS (Galileo) and commercial SRO-100 / MIRA rubidium atomic clocks engineered in Neuchâtel, Switzerland",
+      "license": "Corporate product documentation; original paraphrases only.",
+      "notes": "Primary corporate source for Europe's sovereign space rubidium clock facility."
+    },
+    {
+      "id": "sc-clk-excelitas",
+      "title": "Excelitas Technologies — Space & Defense Photonics and Atomic Frequency Standards",
+      "publisher": "Excelitas Technologies Corp.",
+      "url": "https://www.excelitas.com/",
+      "date": "2026",
+      "period": "Corporate portal (inspected 2026-12-23)",
+      "scope": "Corporate successor to PerkinElmer/EG&G spaceflight RAFS lineage deployed across U.S. GPS navigation constellations",
+      "license": "Corporate disclosure; original paraphrases only.",
+      "notes": "Cross-referenced with NIST Clocks Galore and GPS.gov Space Segment."
+    },
+    {
+      "id": "sc-clk-srs-prs10",
+      "title": "PRS10 — Rubidium Frequency Standard",
+      "publisher": "Stanford Research Systems, Inc. (Sunnyvale, CA)",
+      "url": "https://www.thinksrs.com/products/prs10.html",
+      "date": "2026",
+      "period": "Current product specification (inspected 2026-12-23)",
+      "scope": "10 MHz Rb-disciplined oscillator locked to 6.834,682,612 GHz ⁸⁷Rb transition; <-130 dBc/Hz phase noise (10 Hz); 72-hr Stratum 1 holdover; 20-year RF lamp life",
+      "license": "Corporate datasheet/product page; factual engineering specs cited.",
+      "notes": "Verifies exact rubidium hyperfine frequency, optical dip (~0.1%), and 20-year terrestrial lamp lifecycle."
+    },
+    {
+      "id": "sc-clk-accubeat",
+      "title": "AccuBeat — Rubidium Atomic Clock and GPS-Rubidium Solutions",
+      "publisher": "AccuBeat Ltd. (Jerusalem, Israel)",
+      "url": "https://www.accubeat.com/",
+      "date": "2026",
+      "period": "Corporate product portal (inspected 2026-12-23)",
+      "scope": "Ruggedized rubidium atomic clocks and GPS-disciplined rubidium frequency standards for aerospace, defense, and telecom synchronization",
+      "license": "Corporate disclosure; original paraphrases only.",
+      "notes": "Documents Jerusalem rubidium oscillator manufacturing hub."
+    },
+    {
+      "id": "sc-clk-pmc-bds3-2026",
+      "title": "Prediction of BDS-3 Satellite Clock Bias Based on the Mamba-LSTM Model",
+      "publisher": "Sensors 26(9):2643 (2026) · PubMed Central PMC13165971",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13165971/",
+      "date": "2026",
+      "period": "2026 peer-reviewed analysis of BeiDou-3 onboard atomic clocks using IGS clock data",
+      "scope": "Documents BeiDou-3 (BDS-3) full global PNT operation since 2020 and onboard spaceborne atomic clock stability/prediction",
+      "license": "CC BY 4.0 (DOI 10.3390/s26092643); abstract paraphrased.",
+      "notes": "Open-access scholarly verification of China's operational BDS-3 spaceborne timing system."
+    },
+    {
+      "id": "sc-clk-unoosa-icg",
+      "title": "International Committee on Global Navigation Satellite Systems (ICG)",
+      "publisher": "United Nations Office for Outer Space Affairs (UNOOSA)",
+      "url": "https://www.unoosa.org/unoosa/en/ourwork/icg/icg.html",
+      "date": "2026",
+      "period": "Official UN GNSS provider coordination framework (inspected 2026-12-23)",
+      "scope": "Multilateral interoperability framework covering the four global GNSS constellations (GPS, GLONASS, Galileo, BeiDou) and regional systems",
+      "license": "United Nations public documentation; original paraphrases only.",
+      "notes": "Grounds global multi-constellation GNSS provider roster in Stage 4 and Stage 5."
+    }
+  ],
+  "methodologyNotes": [
+    "Every quantitative figure carries its reference date, scope, status (reported / estimated / announced / not-disclosed), source locator, and verified primary HTTPS URL.",
+    "USGS Mineral Commodity Summaries 2026 (pp. 162–163) reports zero official global rubidium mine production in 2025 because primary rubidium ore mining ceased worldwide over the past two decades and downstream refineries rely on existing stockpiles and tailings. All rubidium mine and refining country shares are therefore recorded honestly as not-disclosed (null) rather than fabricated.",
+    "Parallel quantitative chokepoints are sourced directly from USGS MCS 2026 (99% primary low-purity gallium in China for GaAs VCSELs; 89% of U.S. cultured piezoelectric quartz crystal imports from China; ~100,000 t U.S. >99.999% HPQ in Spruce Pine, NC) and EU JRC132889 (70% / >700 t U.S. share of 2022 launched satellite mass; China 173 t, Russia 67 t, Europe 45 t).",
+    "Stage 6 reflects verbatim primary lifecycle constraints: USGS MCS 2026 p. 162 reports 'None' for rubidium recycling, while EU JRC132889 (PDF p. 142) and ESA Space Debris Mitigation document that retired MEO GNSS satellites are boosted into non-recoverable graveyard orbits (0% material recovery)."
+  ]
+}

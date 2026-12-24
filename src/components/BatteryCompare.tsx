@@ -698,25 +698,45 @@ export function BatteryCompare({
         >
           <div className="study-section-title">
             <span>03 / Follow the material</span>
-            <button
-              className="text-button"
-              onClick={() =>
-                onPatch({
-                  view: "surface",
-                  geoLayer: "sites",
-                  batteryReturn: true,
-                  measure: activeMeasure,
-                  variant: ["iron", "phosphorus"].includes(selected.material)
-                    ? "lfp"
-                    : "nmc",
-                  component: selected.component,
-                  material: selected.material,
-                  autoRotate: false,
-                })
-              }
-            >
-              Open Earth view <ArrowUpRight size={14} />
-            </button>
+            <div className="study-section-actions">
+              <button
+                className="text-button"
+                onClick={() =>
+                  onPatch({
+                    view: "surface",
+                    geoLayer: "chain",
+                    supplyStage: "chemical-refining",
+                    supplyChem: ["iron", "phosphorus"].includes(selected.material)
+                      ? "lfp"
+                      : "all",
+                    supplyFacility: null,
+                    batteryReturn: true,
+                    autoRotate: false,
+                  })
+                }
+              >
+                Open 6-stage supply chain <ArrowUpRight size={14} />
+              </button>
+              <button
+                className="text-button"
+                onClick={() =>
+                  onPatch({
+                    view: "surface",
+                    geoLayer: "sites",
+                    batteryReturn: true,
+                    measure: activeMeasure,
+                    variant: ["iron", "phosphorus"].includes(selected.material)
+                      ? "lfp"
+                      : "nmc",
+                    component: selected.component,
+                    material: selected.material,
+                    autoRotate: false,
+                  })
+                }
+              >
+                Open Earth view <ArrowUpRight size={14} />
+              </button>
+            </div>
           </div>
           <div className="supply-heading">
             <div>
@@ -781,10 +801,24 @@ export function BatteryCompare({
                   : "No reviewed series"}
               </small>
             </button>
-            <button onClick={openEvidence}>
+            <button
+              onClick={() =>
+                onPatch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  supplyStage: "chemical-refining",
+                  supplyChem: ["iron", "phosphorus"].includes(selected.material)
+                    ? "lfp"
+                    : "all",
+                  supplyFacility: null,
+                  batteryReturn: true,
+                  autoRotate: false,
+                })
+              }
+            >
               <span>Battery-grade conversion</span>
-              <strong>Unavailable</strong>
-              <small>Not covered in this release</small>
+              <strong>6-stage atlas</strong>
+              <small>Li₂CO₃/LiOH, NiSO₄, CoSO₄, FePO₄ &amp; plants</small>
             </button>
             <button onClick={openEvidence}>
               <span>Supplier allocation</span>

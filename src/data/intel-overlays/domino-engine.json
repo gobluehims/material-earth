@@ -1,0 +1,781 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-23.2",
+  "reviewedAt": "2026-12-23",
+  "invisibleBadges": [
+    {
+      "id": "pfas-exposed",
+      "label": "PFAS-Exposed",
+      "shortLabel": "PFAS",
+      "color": "#f59e0b",
+      "headline": "3M Dec 31, 2025 Exit & EU REACH Universal PFAS Restriction (2026–2027)",
+      "summary": "3M halted all PFAS production on Dec 31, 2025 (ending Fluorinert & Novec chip cooling/cleaning fluids), while ECHA's RAC and SEAC delivered final universal PFAS opinions to the European Commission on Dec 14, 2026—exposing EV PVDF binders, PEM Nafion/PFSA membranes, and fab photoresists.",
+      "targets": [
+        {
+          "technologyId": "batteries",
+          "stageIds": [
+            "precursor-cam-aam",
+            "separators-electrolytes"
+          ]
+        },
+        {
+          "technologyId": "hydrogen",
+          "stageIds": [
+            "ccm-bipolar-plates",
+            "stack-manufacturing"
+          ]
+        },
+        {
+          "technologyId": "semiconductors",
+          "stageIds": [
+            "chemical-refining",
+            "lithography-fabs"
+          ]
+        },
+        {
+          "technologyId": "ai-datacenters",
+          "stageIds": [
+            "separators-electrolytes"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "dom-3m-pfas",
+        "url": "https://news.3m.com/2022-12-20-3M-to-Exit-PFAS-Manufacturing-by-the-End-of-2025",
+        "date": "2025-12-31",
+        "scope": "3M completed PFAS manufacturing exit Dec 31, 2025; paired with ECHA RAC/SEAC final universal PFAS opinions delivered to the European Commission Dec 14, 2026.",
+        "status": "reported",
+        "locator": "3M Exit Release & EC REACH Restrictions (2026)"
+      }
+    },
+    {
+      "id": "process-ip-restricted",
+      "label": "Process-IP Restricted",
+      "shortLabel": "Recipe-IP",
+      "color": "#ef4444",
+      "headline": "China July 2025 MOFCOM Technology Export Control Catalogue",
+      "summary": "Controlling the ore is no longer enough: China's July 2025 MOFCOM/MOST update placed LFP/LMFP cathode preparation technology, spodumene Li₂CO₃/LiOH extraction processes, and gallium refining know-how under state export-licensing restrictions.",
+      "targets": [
+        {
+          "technologyId": "batteries",
+          "stageIds": [
+            "chemical-refining",
+            "precursor-cam-aam"
+          ]
+        },
+        {
+          "technologyId": "semiconductors",
+          "stageIds": [
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "ai-datacenters",
+          "stageIds": [
+            "separators-electrolytes"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "dom-mofcom-2025",
+        "url": "https://english.mofcom.gov.cn/",
+        "date": "2025-07",
+        "scope": "July 2025 MOFCOM & MOST revised Catalogue of Technologies Prohibited or Restricted from Export adding LFP/LMFP cathode and spodumene lithium refining IP.",
+        "status": "reported",
+        "locator": "China MOFCOM Technology Export Catalogue (July 2025)"
+      }
+    },
+    {
+      "id": "isotope-locked",
+      "label": "Isotope-Locked",
+      "shortLabel": "Isotope",
+      "color": "#a855f7",
+      "headline": "Nuclear Stockpile Tritium Decay & Uranium Gas Centrifuges",
+      "summary": "Physics you literally cannot mine: superconducting quantum computers require tritium-decay Helium-3; spin-free Silicon-28 qubits and SMR HALEU fuel depend on uranium-style gas centrifuges; advanced CMOS relies on deuterium passivation.",
+      "targets": [
+        {
+          "technologyId": "quantum",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining",
+            "precursor-cam-aam"
+          ]
+        },
+        {
+          "technologyId": "ai-datacenters",
+          "stageIds": [
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "clocks",
+          "stageIds": [
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "semiconductors",
+          "stageIds": [
+            "chemical-refining"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "sc-q-doe-isotopes",
+        "url": "https://www.isotopes.gov/",
+        "date": "2026",
+        "scope": "DOE Isotope Program (³He & ²⁸Si), Urenco Stable Isotopes, Centrus HALEU, and Itoh & Watanabe (2014) / Ernst et al. (2024).",
+        "status": "reported",
+        "locator": "DOE Isotope Program & Ernst et al. (2024)"
+      }
+    },
+    {
+      "id": "byproduct-trapped",
+      "label": "Byproduct-Trapped",
+      "shortLabel": "Byproduct",
+      "color": "#14b8a6",
+      "headline": "Host-Metal Companionality & Oil-Waste Sulfuric Acid Dependency",
+      "summary": "Per Nassar et al. (2015, Science Advances) and Maslin et al. (2022, Geographical Journal), >80% of sulfuric acid (oil/gas waste), 100% of primary gallium (alumina/zinc), germanium (zinc), rhenium (Cu/Mo), cobalt (Cu/Ni), and helium (LNG) cannot scale independently of their host industries.",
+      "targets": [
+        {
+          "technologyId": "batteries",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "semiconductors",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "turbines",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "optics",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "magnets",
+          "stageIds": [
+            "raw-extraction"
+          ]
+        },
+        {
+          "technologyId": "quantum",
+          "stageIds": [
+            "raw-extraction"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "dom-nassar-2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640630/",
+        "date": "2015-04-03",
+        "scope": "Nassar, Graedel & Harper (2015, Science Advances, PMC4640630) companionality matrix paired with Maslin, Van Heerde & Day (2022) oil-waste sulfuric acid study.",
+        "status": "reported",
+        "locator": "Nassar et al. (2015) Sci. Adv. & Maslin et al. (2022)"
+      }
+    },
+    {
+      "id": "single-asset-machine",
+      "label": "Single-Asset Machine",
+      "shortLabel": "Single-Asset",
+      "color": "#38bdf8",
+      "headline": "Irreplaceable Mega-Machines, Single Valleys & Monolith Factories",
+      "summary": "Civilization bottlenecks tied to a single physical asset or town: Interforge 65k-ton & VSMPO 75k-ton presses, Phillips 66 Humber UK needle-coke refinery, Spruce Pine NC quartz valley, Cleveland-Cliffs Butler Works GOES mill, ASML Veldhoven EUV, and 3 subsea repeater builders.",
+      "targets": [
+        {
+          "technologyId": "aerospace",
+          "stageIds": [
+            "var-ingot-melting",
+            "forging-mill-products"
+          ]
+        },
+        {
+          "technologyId": "batteries",
+          "stageIds": [
+            "chemical-refining"
+          ]
+        },
+        {
+          "technologyId": "semiconductors",
+          "stageIds": [
+            "raw-extraction",
+            "lithography-fabs"
+          ]
+        },
+        {
+          "technologyId": "ai-datacenters",
+          "stageIds": [
+            "raw-extraction",
+            "chemical-refining",
+            "precursor-cam-aam"
+          ]
+        },
+        {
+          "technologyId": "optics",
+          "stageIds": [
+            "fiber-lenses"
+          ]
+        },
+        {
+          "technologyId": "robotics",
+          "stageIds": [
+            "precursor-cam-aam"
+          ]
+        },
+        {
+          "technologyId": "quantum",
+          "stageIds": [
+            "precursor-cam-aam"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "hc-src-aubert",
+        "url": "https://www.aubertduval.com/",
+        "date": "2026",
+        "scope": "Aubert & Duval / Interforge 65k-ton press, Phillips 66 Humber, Sibelco Spruce Pine, Cliffs Butler Works, and ASML Veldhoven disclosures.",
+        "status": "reported",
+        "locator": "Primary asset disclosures (2026)"
+      }
+    },
+    {
+      "id": "biological-vulnerability",
+      "label": "Biological Vulnerability",
+      "shortLabel": "Bio-Risk",
+      "color": "#84cc16",
+      "headline": "100% Natural-Rubber Aircraft Tires vs. South American Leaf Blight",
+      "summary": "Synthetic elastomers cannot match Hevea brasiliensis natural rubber's tear resistance and thermal dissipation during high-speed aircraft touchdowns. ~85%–90% grows in genetically uniform SE Asian plantations protected only because South American Leaf Blight (Pseudocercospora / Microcyclus ulei) has not crossed the Pacific.",
+      "targets": [
+        {
+          "technologyId": "aerospace",
+          "stageIds": [
+            "raw-extraction",
+            "airframe-assembly"
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceId": "dom-guyot-2017",
+        "url": "https://openalex.org/W2778366216",
+        "date": "2017",
+        "scope": "Guyot & Le Guen (2017, Plant Disease) review of South American Leaf Blight paired with FAO APPPC Asia-Pacific phytosanitary quarantine protocols.",
+        "status": "reported",
+        "locator": "Guyot & Le Guen (2017), Plant Disease & FAO APPPC"
+      }
+    }
+  ],
+  "byproductCascades": [
+    {
+      "id": "host-oil-gas",
+      "hostIndustry": "Crude Oil & Natural Gas Refining",
+      "hostSymbol": "Oil/Gas",
+      "accent": "#f59e0b",
+      "hostShareSummary": ">80% of global sulfuric acid (H₂SO₄) is scrubbed from fossil-fuel refining; delayed cokers also supply 100% of petroleum needle coke.",
+      "methodologyNote": "Grounded in Maslin, Van Heerde & Day (2022, The Geographical Journal) & Day et al. (2023, Nature Food) projecting a 100–320 Mt/yr H₂SO₄ deficit by 2040 under decarbonization, plus Phillips 66 Humber/Lake Charles needle-coke disclosures.",
+      "provenance": {
+        "sourceId": "dom-maslin-2022",
+        "url": "https://openalex.org/W4293075337",
+        "date": "2022-08-23",
+        "scope": "Maslin, Van Heerde & Day (2022): >80% of world sulfuric acid derives from oil/gas desulfurization; decarbonization collides EV metal leaching with crop fertilizers.",
+        "status": "reported",
+        "locator": "Maslin et al. (2022), Geogr. J. 188:498–505"
+      },
+      "ripples": [
+        {
+          "companionMaterial": "Sulfuric Acid (H₂SO₄)",
+          "companionalityDisplay": ">80% oil/gas refining byproduct (100–320 Mt/yr 2040 deficit risk)",
+          "affectedTechIds": [
+            "batteries",
+            "ai-datacenters",
+            "motors"
+          ],
+          "mechanism": "HPAL nickel leaching (Indonesia), DRC cobalt/copper SX-EW, and LFP purified phosphoric acid consume millions of tonnes of H₂SO₄—directly competing with global phosphate crop fertilizers.",
+          "impactSeverity": "critical"
+        },
+        {
+          "companionMaterial": "Specialty Petroleum Needle Coke",
+          "companionalityDisplay": "100% refinery delayed-coker derivative (Humber sole EU plant)",
+          "affectedTechIds": [
+            "batteries",
+            "ai-datacenters"
+          ],
+          "mechanism": "Declining heavy-crude refining squeezes low-sulfur decant oil feeding both synthetic graphite EV battery anodes and UHP graphite electrodes for EAF green steel.",
+          "impactSeverity": "high"
+        }
+      ]
+    },
+    {
+      "id": "host-alumina",
+      "hostIndustry": "Bauxite & Alumina Refining (Bayer Process)",
+      "hostSymbol": "Al₂O₃",
+      "accent": "#a855f7",
+      "hostShareSummary": "~100% of primary gallium is recovered as a trace byproduct of Bayer alumina liquor (with minor zinc residue recovery); China controls 99% of primary Ga.",
+      "methodologyNote": "Grounded in Nassar, Graedel & Harper (2015, Science Advances, PMC4640630) & USGS MCS 2026 Gallium chapter.",
+      "provenance": {
+        "sourceId": "dom-nassar-2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640630/",
+        "date": "2015-04-03",
+        "scope": "Nassar et al. (2015) classify gallium at 100% companionality tied to aluminum (bauxite/alumina) and zinc hosts; corroborated by USGS MCS 2026 (99% China).",
+        "status": "reported",
+        "locator": "Nassar et al. (2015), Sci. Adv. 1:e1400180"
+      },
+      "ripples": [
+        {
+          "companionMaterial": "Primary Gallium (Ga → 6N/7N Ga)",
+          "companionalityDisplay": "100% host-dependent companion metal (China 99% primary)",
+          "affectedTechIds": [
+            "semiconductors",
+            "ai-datacenters",
+            "clocks",
+            "optics"
+          ],
+          "mechanism": "Curtailed alumina refining reduces Bayer liquor bleed streams; cannot open a standalone gallium mine economically—hitting GaN power inverters, defense AESA radar, and VCSEL atomic-clock lasers.",
+          "impactSeverity": "critical"
+        }
+      ]
+    },
+    {
+      "id": "host-zinc",
+      "hostIndustry": "Zinc Smelting & Roasting",
+      "hostSymbol": "Zn",
+      "accent": "#ec4899",
+      "hostShareSummary": ">60%+ of primary germanium (remainder coal fly ash) and ~95%+ of indium are recovered strictly as zinc smelter byproducts.",
+      "methodologyNote": "Grounded in Nassar et al. (2015, Science Advances), USGS OFR 2004-1218 & USGS MCS 2026 Germanium chapter (Nyrstar Middle Tennessee care & maintenance).",
+      "provenance": {
+        "sourceId": "dom-nassar-2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640630/",
+        "date": "2015-04-03",
+        "scope": "Nassar et al. (2015) document germanium and indium as overwhelmingly zinc-host companion metals; Nyrstar TN zinc halt directly cut U.S. Ge feedstock.",
+        "status": "reported",
+        "locator": "Nassar et al. (2015), Sci. Adv. & USGS MCS 2026"
+      },
+      "ripples": [
+        {
+          "companionMaterial": "Germanium (GeCl₄ / Zone-Refined Ge)",
+          "companionalityDisplay": ">60% zinc-smelting byproduct (China ~90% refining)",
+          "affectedTechIds": [
+            "optics",
+            "quantum",
+            "ai-datacenters",
+            "semiconductors"
+          ],
+          "mechanism": "When zinc margins force smelter closures (e.g., Nyrstar Middle Tennessee paused), optical-fiber GeCl₄ dopants, IR thermal lenses, space satellite solar substrates, and SiGe spin-qubit layers lose primary feedstock.",
+          "impactSeverity": "critical"
+        },
+        {
+          "companionMaterial": "Indium (InP / ITO)",
+          "companionalityDisplay": "~95%+ zinc-smelting byproduct",
+          "affectedTechIds": [
+            "optics",
+            "semiconductors",
+            "ai-datacenters"
+          ],
+          "mechanism": "Indium phosphide (InP) lasers power high-speed AI data-center optical transceivers and subsea telecom amplifiers.",
+          "impactSeverity": "high"
+        }
+      ]
+    },
+    {
+      "id": "host-copper",
+      "hostIndustry": "Copper & Molybdenum Smelting",
+      "hostSymbol": "Cu/Mo",
+      "accent": "#ef9d6c",
+      "hostShareSummary": "Porphyry copper-molybdenum roasters supply >80% of primary rhenium, while DRC Cu-Co mines supply ~74.2% of mined cobalt plus tellurium/selenium.",
+      "methodologyNote": "Grounded in Nassar et al. (2015, Science Advances) & USGS MCS 2026 Rhenium (p. 161) and Cobalt (p. 75) chapters.",
+      "provenance": {
+        "sourceId": "dom-nassar-2015",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640630/",
+        "date": "2015-04-03",
+        "scope": "Nassar et al. (2015) classify rhenium (~80%+ Mo/Cu) and cobalt (~85%+ Cu/Ni) as companion metals whose output depends on host Cu/Ni economics.",
+        "status": "reported",
+        "locator": "Nassar et al. (2015), Sci. Adv. & USGS MCS 2026 pp. 75, 161"
+      },
+      "ripples": [
+        {
+          "companionMaterial": "Rhenium (NH₄ReO₄ / Re Pellets)",
+          "companionalityDisplay": ">80% porphyry Cu/Mo roaster flue-dust byproduct (Chile leader)",
+          "affectedTechIds": [
+            "turbines",
+            "ai-datacenters",
+            "aerospace"
+          ],
+          "mechanism": "Drops in Chilean/Andean Cu-Mo concentrate roasting starve single-crystal CMSX-4 jet-engine and AI heavy-duty gas turbine blades of 3–6 wt% rhenium creep resistance.",
+          "impactSeverity": "critical"
+        },
+        {
+          "companionMaterial": "Cobalt (Co(OH)₂ → CoSO₄)",
+          "companionalityDisplay": "~85%+ Cu/Ni mining companion (DRC 74.2% mine; Nov 30, 2026 ban)",
+          "affectedTechIds": [
+            "batteries",
+            "turbines"
+          ],
+          "mechanism": "Copper-belt disruptions or DRC export bans directly impact NMC811 EV cathodes and aerospace/turbine superalloy cobalt.",
+          "impactSeverity": "high"
+        }
+      ]
+    },
+    {
+      "id": "host-lng",
+      "hostIndustry": "Natural Gas & LNG Cryogenic Processing",
+      "hostSymbol": "LNG",
+      "accent": "#38bdf8",
+      "hostShareSummary": "100% of commercial Helium-4 is stripped as a trace byproduct of specific helium-rich natural-gas and LNG liquefaction streams (Qatar 33.2%–35%, U.S. 42.6%).",
+      "methodologyNote": "Grounded in USGS MCS 2026 Helium chapter (p. 100) & IEA GCMO 2026 (p. 56) documenting the March 2026 Ras Laffan LNG/helium outage.",
+      "provenance": {
+        "sourceId": "iea-gcmo-2026",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026-07",
+        "scope": "IEA GCMO 2026 p. 56 & USGS MCS 2026 p. 100: LNG/gas liquefaction halts at Ras Laffan remove ~1/3 of global helium instantly.",
+        "status": "reported",
+        "locator": "IEA GCMO 2026 p. 56 & USGS MCS 2026 p. 100"
+      },
+      "ripples": [
+        {
+          "companionMaterial": "Cryogenic Liquid Helium-4 (UN 1963)",
+          "companionalityDisplay": "100% natural-gas / LNG processing byproduct",
+          "affectedTechIds": [
+            "semiconductors",
+            "magnets",
+            "quantum",
+            "optics"
+          ],
+          "mechanism": "Outages at LNG trains or long-term fossil-gas decline cut wafer plasma-cooling gas, MRI cryostat refills, optical-fiber drawing cooling gas, and quantum pulse-tube ⁴He supply.",
+          "impactSeverity": "critical"
+        }
+      ]
+    }
+  ],
+  "dualShockPresets": [
+    {
+      "id": "dual-china-qatar",
+      "label": "China Refining + Qatar Helium",
+      "shortLabel": "China + Qatar He",
+      "shockA": "china-export-controls",
+      "shockB": "qatar-helium-shock",
+      "tagline": "Midstream refining freeze collides with 33.2% cryogenic helium halt across fabs, MRI & quantum"
+    },
+    {
+      "id": "dual-china-drc",
+      "label": "China Refining + DRC Nov 2026 Cobalt Re-Ban",
+      "shortLabel": "China + DRC Cobalt",
+      "shockA": "china-export-controls",
+      "shockB": "drc-cobalt-shock",
+      "tagline": "Simultaneous upstream DRC 74.2% cobalt ban + Chinese >75% CoSO₄ / 98% LFP lock"
+    },
+    {
+      "id": "dual-taiwan-netherlands",
+      "label": "Taiwan <10 nm Logic + Netherlands ASML EUV",
+      "shortLabel": "Taiwan + ASML EUV",
+      "shockA": "taiwan-logic-shock",
+      "shockB": "netherlands-euv-shock",
+      "tagline": "Concurrent loss of both current AI GPU fabrication and all future EUV scanner deliveries"
+    },
+    {
+      "id": "dual-japan-china",
+      "label": "Japan Substrates/Gears + China Refining",
+      "shortLabel": "Japan + China",
+      "shockA": "japan-chokepoint-shock",
+      "shockB": "china-export-controls",
+      "tagline": "East Asian industrial convergence: ABF/T-Glass/Reducers + REE/Graphite/Ga/Ge simultaneous freeze"
+    }
+  ],
+  "crossTechCollisions": [
+    {
+      "id": "col-ai-batteries",
+      "sourceTechId": "ai-datacenters",
+      "targetTechId": "batteries",
+      "sharedResource": "LFP Cathode (98% China), Synthetic Graphite & Petroleum Needle Coke (Phillips 66 Humber)",
+      "summary": "Utility-scale AI grid-firming Megapack BESS competes directly with passenger EV packs for LFP cells, Li₂CO₃/FePO₄ refining, and needle-coke synthetic graphite.",
+      "provenance": {
+        "sourceId": "sc-ai-iea-energy-ai",
+        "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+        "date": "2025-04",
+        "scope": "IEA Energy and AI (2025) & IEA GCMO 2026 linking grid BESS storage buildout to EV LFP supply chains.",
+        "status": "reported",
+        "locator": "IEA Energy and AI (2025) & IEA GCMO 2026"
+      }
+    },
+    {
+      "id": "col-ai-semiconductors",
+      "sourceTechId": "ai-datacenters",
+      "targetTechId": "semiconductors",
+      "sharedResource": "Spruce Pine HPQ, Ajinomoto ABF (>95%), Nittobo T-Glass (~90%+), ASML EUV & CoWoS Packaging",
+      "summary": "Giant multi-reticle AI GPUs consume multiples more ABF layers, T-Glass low-CTE cloth, and EUV mask steps per chip than conventional consumer CPUs.",
+      "provenance": {
+        "sourceId": "sc-ai-ajinomoto",
+        "url": "https://www.aft-website.com/en/",
+        "date": "2026",
+        "scope": "Ajinomoto ABF & Nittobo T-Glass allocation tightness driven by AI accelerator substrate demand.",
+        "status": "reported",
+        "locator": "Ajinomoto & Nittobo disclosures (2026)"
+      }
+    },
+    {
+      "id": "col-ai-turbines",
+      "sourceTechId": "ai-datacenters",
+      "targetTechId": "turbines",
+      "sharedResource": "Heavy-Duty HA/HL Gas Turbines, Single-Crystal CMSX-4 Rhenium Blades (Howmet / PCC Duopoly)",
+      "summary": "Behind-the-meter gas turbines powering hyperscale AI campuses compete directly with commercial jet engines for single-crystal nickel-rhenium blade casting slots at Howmet & PCC.",
+      "provenance": {
+        "sourceId": "sc-ai-gevernova",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001996810",
+        "date": "2026",
+        "scope": "GE Vernova & Siemens Energy surging gas-turbine backlogs driven by AI data-center power demand.",
+        "status": "reported",
+        "locator": "GE Vernova SEC Form 10-K & IEA Energy and AI (2025)"
+      }
+    },
+    {
+      "id": "col-ai-optics",
+      "sourceTechId": "ai-datacenters",
+      "targetTechId": "optics",
+      "sharedResource": "GeCl₄ Optical Fiber Preforms, InP Transceiver Lasers & 3-Company Subsea Repeaters (SubCom/NEC/ASN)",
+      "summary": "Interconnecting distributed AI training regions across oceans strains germanium-doped fiber preforms and the 3-company submarine optical repeater manufacturing triopoly.",
+      "provenance": {
+        "sourceId": "hc-src-subcom",
+        "url": "https://www.subcom.com/",
+        "date": "2026",
+        "scope": "Hyperscaler AI transoceanic subsea cable demand across SubCom, NEC, and ASN wet-plant capacity.",
+        "status": "reported",
+        "locator": "SubCom, NEC IR & ASN Disclosures (2026)"
+      }
+    }
+  ],
+  "ttsFramework": {
+    "firewallBanner": "SCENARIO SIMULATION — Parameterized network-propagation stress model inspired by Pichler et al. (JEDC 2022), Carvalho et al. (QJE 2021), and Simchi-Levi et al. (2015 TTS/TTR). Adjust assumptions below; outputs are illustrative scenario curves, NOT empirical forecasts.",
+    "defaultParams": {
+      "inventoryWeeks": 6,
+      "hoardingMultiplier": 1.35,
+      "substitutionEffectivenessPct": 25,
+      "pipelineDelayYears": 1.5
+    },
+    "phases": [
+      {
+        "id": "day-1-buffer",
+        "index": 0,
+        "label": "Day 1 – Week 6",
+        "shortLabel": "Day 1 Buffer",
+        "title": "Phase 1 · Inventory Buffer & Maritime Transit Cushion",
+        "mechanism": "Factory floors draw down on-hand safety stock and in-transit cargo already at sea. During the 2021 chip shortage, U.S. Commerce RFI found median critical-chip buffers had shrunk from 40 days to <5 days.",
+        "academicBasis": "Simchi-Levi et al. (2015) Time-to-Survive (TTS) inventory boundary; NIST/Commerce 2022 RFI (<5 days buffer).",
+        "provenance": {
+          "sourceId": "dom-simchi-2015",
+          "url": "https://openalex.org/W1815823489",
+          "date": "2015-10",
+          "scope": "Simchi-Levi et al. (2015) TTS inventory survival phase before assembly lines stall.",
+          "status": "reported",
+          "locator": "Simchi-Levi et al. (2015), Interfaces 45(5)"
+        }
+      },
+      {
+        "id": "month-3-cliff",
+        "index": 1,
+        "label": "Month 2 – Month 4",
+        "shortLabel": "Month 3 Cliff",
+        "title": "Phase 2 · Non-Linear Line-Stop Cliff (Leontief Bottleneck)",
+        "mechanism": "Once safety stock hits zero for a single unsubstitutable Tier-3 input (e.g., Renesas MCUs in 2011 Tohoku, or ABF / T-Glass / EUV / He-3), entire downstream assemblies halt even if 99% of other BOM parts are on hand.",
+        "academicBasis": "Carvalho et al. (2021, QJE) 3-tier propagation after 2011 Tohoku quake; Pichler et al. (2022, JEDC) Leontief critical-input cliffs.",
+        "provenance": {
+          "sourceId": "dom-pichler-2022",
+          "url": "https://doi.org/10.1016/j.jedc.2022.104527",
+          "date": "2022-11",
+          "scope": "Pichler et al. (2022, JEDC) dynamic input-output critical-input bottleneck propagation.",
+          "status": "reported",
+          "locator": "Pichler et al. (2022), JEDC 144:104527"
+        }
+      },
+      {
+        "id": "year-1-hoarding",
+        "index": 2,
+        "label": "Month 6 – Year 1",
+        "shortLabel": "Year 1 Hoarding",
+        "title": "Phase 3 · Double-Ordering, Hoarding & Engineering Substitution",
+        "mechanism": "Panic double-ordering inflates apparent shortages while CTO teams scramble to qualify drop-in escape hatches (e.g., LFP for NMC, EESM for NdFeB, sealed-He MRI). Automotive/aerospace requalification still takes 12–24 months.",
+        "academicBasis": "Carvalho et al. (2021, QJE) substitution elasticity & multi-quarter recovery asymmetry; IEA GCMO 2026 substitution timelines.",
+        "provenance": {
+          "sourceId": "dom-carvalho-2021",
+          "url": "https://openalex.org/W3112933685",
+          "date": "2021-05",
+          "scope": "Carvalho et al. (2021, QJE) empirical evidence on multi-quarter downstream contraction and slow supplier switching.",
+          "status": "reported",
+          "locator": "Carvalho et al. (2021), QJE 136(2):1255–1321"
+        }
+      },
+      {
+        "id": "year-3-5-pipeline",
+        "index": 3,
+        "label": "Year 3 – Year 5",
+        "shortLabel": "Year 3–5 Pipeline",
+        "title": "Phase 4 · Ex-Country Pipeline Ramp vs. Stalled Project Reality",
+        "mechanism": "New mines, chemical converters, and fabs require 3–10 years to permit, finance, and qualify—and real-world oversupply price crashes have already stalled 4 verified Western plants (Kemerton, Li-Cycle, Cummins, Nyrstar).",
+        "academicBasis": "IEA GCMO 2026 announced 2030F/2035F pipeline vs. verified SEC care-and-maintenance operational reality.",
+        "provenance": {
+          "sourceId": "iea-gcmo-2026",
+          "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+          "date": "2026-07",
+          "scope": "IEA GCMO 2026 comparing announced 2030/2035 diversification pipelines against real project delays and care-and-maintenance curtailments.",
+          "status": "reported",
+          "locator": "IEA GCMO 2026, Ch. 3 & SEC Filings"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "dom-carvalho-2021",
+      "title": "Supply Chain Disruptions: Evidence from the Great East Japan Earthquake",
+      "publisher": "Carvalho, Nirei, Saito & Tahbaz-Salehi · Quarterly Journal of Economics 136(2):1255–1321",
+      "url": "https://openalex.org/W3112933685",
+      "date": "2021-05",
+      "period": "Empirical network propagation study of the March 2011 Tohoku earthquake (DOI 10.1093/qje/qjaa044)",
+      "scope": "Quantifies upstream and downstream disruption propagation across 3+ supply-chain tiers in Japan (contributing ~0.47 pp drop in real GDP growth).",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed OpenAlex record (W3112933685; 1,628 citations)."
+    },
+    {
+      "id": "dom-pichler-2022",
+      "title": "Forecasting the propagation of pandemic shocks with a dynamic input-output model",
+      "publisher": "Pichler, Pangallo, del Rio-Chanona, Lafond & Farmer · Journal of Economic Dynamics and Control 144:104527",
+      "url": "https://doi.org/10.1016/j.jedc.2022.104527",
+      "date": "2022-11",
+      "period": "Dynamic input-output inventory & bottleneck shock propagation model (OpenAlex W4295981757)",
+      "scope": "Models how critical-input inventory buffers and Leontief bottlenecks trigger sharp non-linear production cliffs once safety stock runs dry.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed Open Access (Elsevier JEDC)."
+    },
+    {
+      "id": "dom-simchi-2015",
+      "title": "Identifying Risks and Mitigating Disruptions in the Automotive Supply Chain",
+      "publisher": "Simchi-Levi, Schmidt, Wei, Zhang et al. · INFORMS Journal on Applied Analytics (Interfaces) 45(5):375–390",
+      "url": "https://openalex.org/W1815823489",
+      "date": "2015-10",
+      "period": "Time-to-Recover (TTR) & Time-to-Survive (TTS) supply-chain exposure framework (DOI 10.1287/inte.2015.0804)",
+      "scope": "Introduces Time-to-Survive (TTS) vs. Time-to-Recover (TTR) showing low-spend Tier-2/3 single-source suppliers cause maximum revenue impact.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed OpenAlex record (W1815823489; 446 citations)."
+    },
+    {
+      "id": "dom-nassar-2015",
+      "title": "By-product metals are technologically essential but have problematic supply",
+      "publisher": "Nassar, Graedel & Harper · Science Advances 1(3):e1400180",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4640630/",
+      "date": "2015-04-03",
+      "period": "Peer-reviewed USGS/Yale companion-metal dependency matrix (DOI 10.1126/sciadv.1400180; OpenAlex W2322478948)",
+      "scope": "Quantifies companionality: gallium (100% Al/Zn byproduct), germanium (>60% Zn byproduct), rhenium (>80% Cu/Mo byproduct), cobalt (~85%+ Cu/Ni byproduct), tellurium/indium.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed Open Access (PMC4640630; 597 citations)."
+    },
+    {
+      "id": "dom-maslin-2022",
+      "title": "Sulfur: A potential resource crisis that could stifle green technology and threaten food security as the world decarbonises",
+      "publisher": "Maslin, Van Heerde & Day · The Geographical Journal 188(4):498–505",
+      "url": "https://openalex.org/W4293075337",
+      "date": "2022-08-23",
+      "period": "Peer-reviewed resource decarbonization study (DOI 10.1111/geoj.12475; OpenAlex W4293075337)",
+      "scope": "Documents that >80% of global sulfuric acid comes from crude-oil & natural-gas desulfurization; decarbonization projects a 100–320 Mt/yr H₂SO₄ shortfall by 2040 pitting EV battery/Cu leaching against phosphorus fertilizers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed OpenAlex record (W4293075337)."
+    },
+    {
+      "id": "dom-day-2023",
+      "title": "Energy decarbonization threatens food security by reducing the availability of cheap sulfur",
+      "publisher": "Day, Alexander & Maslin · Nature Food 4:442–444",
+      "url": "https://doi.org/10.1038/s43016-023-00782-1",
+      "date": "2023-06",
+      "period": "Peer-reviewed follow-up in Nature Food (OpenAlex W4379162796)",
+      "scope": "Quantifies price and fertilizer trade-offs when fossil-fuel-byproduct sulfur declines while green-tech acid leaching rises.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed Open Access."
+    },
+    {
+      "id": "dom-guyot-2017",
+      "title": "A Review of a Century of Studies on South American Leaf Blight of the Rubber Tree",
+      "publisher": "Guyot & Le Guen · Plant Disease 102(6):1052–1065",
+      "url": "https://openalex.org/W2778366216",
+      "date": "2017",
+      "period": "Peer-reviewed plant pathology review (DOI 10.1094/pdis-04-17-0592-fe; OpenAlex W2778366216)",
+      "scope": "Documents how Pseudocercospora ulei (formerly Microcyclus ulei) prevented Amazonian rubber plantations and threatens genetically narrow SE Asian Hevea brasiliensis supplying 100% of commercial aircraft tires.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Peer-reviewed OpenAlex record (W2778366216)."
+    },
+    {
+      "id": "dom-fao-apppc",
+      "title": "FAO Asia-Pacific Plant Protection Commission (APPPC) — Biosecurity & SALB Prevention",
+      "publisher": "Food and Agriculture Organization of the UN (FAO)",
+      "url": "https://www.fao.org/asiapacific/en/",
+      "date": "2026",
+      "period": "Regional phytosanitary standards preventing South American Leaf Blight entry into Asia-Pacific",
+      "scope": "Documents strict quarantine barriers protecting ~85–90% of global natural rubber grown in Southeast Asia.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Intergovernmental UN agency reference."
+    },
+    {
+      "id": "dom-3m-pfas",
+      "title": "3M to Exit PFAS Manufacturing by the End of 2025",
+      "publisher": "3M Company Newsroom & SEC Filings",
+      "url": "https://news.3m.com/2022-12-20-3M-to-Exit-PFAS-Manufacturing-by-the-End-of-2025",
+      "date": "2022-12-20",
+      "period": "Corporate exit completed December 31, 2025 (final orders March 31, 2025)",
+      "scope": "Ended 3M production of Fluorinert electronic cooling fluids, Novec semiconductor cleaning fluids, and Novec 1230 data-center fire suppression.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate press release."
+    },
+    {
+      "id": "dom-ec-reach",
+      "title": "European Commission REACH Restrictions — Universal PFAS Restriction Track",
+      "publisher": "European Commission (DG GROW) / ECHA RAC & SEAC",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/chemicals/reach/restrictions_en",
+      "date": "2026-12",
+      "period": "ECHA RAC (Mar 2026) & SEAC (Nov/Dec 2026) final opinions delivered Dec 14, 2026 → 2027 Commission drafting",
+      "scope": "Covers >10,000 PFAS substances including battery PVDF binders, PEM Nafion/PFSA membranes, and semiconductor fluoropolymers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 European Commission portal."
+    },
+    {
+      "id": "dom-mofcom-2025",
+      "title": "Ministry of Commerce (MOFCOM) — Export Technology Control Catalogue (July 2025 Update)",
+      "publisher": "Ministry of Commerce of the People's Republic of China (MOFCOM)",
+      "url": "https://english.mofcom.gov.cn/",
+      "date": "2025-07",
+      "period": "July 2025 revised Catalogue of Technologies Prohibited or Restricted from Export",
+      "scope": "Added LFP/LMFP cathode preparation technology, spodumene Li₂CO₃/LiOH extraction processes, and gallium refining know-how to export-license restrictions.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 official ministry portal."
+    },
+    {
+      "id": "dom-nist-chips",
+      "title": "CHIPS for America & Semiconductor Supply Chain Resilience (2020–2022 Post-Mortem)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/chips",
+      "date": "2025",
+      "period": "Federal semiconductor resilience program citing 2022 Commerce RFI (median chip inventory <5 days vs. 40 days in 2019)",
+      "scope": "Documents acute automotive & industrial fab bottlenecks during 2020–2022 COVID lockdowns and mature-node packaging halts.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Public domain U.S. Government."
+    },
+    {
+      "id": "dom-renesas",
+      "title": "Renesas Electronics — Manufacturing Footprint & Post-Tohoku BCP Resilience",
+      "publisher": "Renesas Electronics Corporation",
+      "url": "https://www.renesas.com/",
+      "date": "2026",
+      "period": "Corporate semiconductor manufacturing & Naka Fab disclosures",
+      "scope": "Naka Fab (Ibaraki, Japan) suffered severe disruption in March 2011 Tohoku quake, halting global automotive MCU assembly lines worldwide (Carvalho et al. QJE 2021).",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    }
+  ]
+}

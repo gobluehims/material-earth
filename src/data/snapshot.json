@@ -1,7 +1,7 @@
 {
   "meta": {
     "snapshotDate": "2026-09-06",
-    "revision": "2026-11-24.1",
+    "revision": "2026-12-23.1",
     "edition": "MCS 2026 v1.3 · MRDS historical snapshot",
     "eligibleMrds": {
       "tin": 2863,
@@ -400,6 +400,61 @@
       "scope": "Global terminology",
       "license": "Public domain (U.S. Government); third-party material excluded",
       "notes": "PDF pages 221–222: reserves concern economic recoverability; identified resources have geological evidence; undiscovered resources are postulated. These are not three additive slices of one known total."
+    },
+    {
+      "id": "iea-energy-ai",
+      "title": "Energy and AI (Special Report)",
+      "publisher": "IEA",
+      "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+      "date": "2025-04",
+      "period": "2024 baseline & 2030 Base Case",
+      "scope": "Global AI data-center power demand and grid bottlenecks",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Linked primary IEA report PDF."
+    },
+    {
+      "id": "doe-haleu",
+      "title": "HALEU Availability Program",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/ne/haleu-availability-program",
+      "date": "2025",
+      "period": "2025–2026 program",
+      "scope": "Domestic High-Assay Low-Enriched Uranium fuel supply",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "ifr-robotics",
+      "title": "World Robotics 2025",
+      "publisher": "International Federation of Robotics",
+      "url": "https://ifr.org/worldrobotics/",
+      "date": "2025-09",
+      "period": "2024 installations",
+      "scope": "Global industrial robot deployment and automation trends",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Linked primary IFR statistics."
+    },
+    {
+      "id": "nist-quantum",
+      "title": "Quantum Information Science",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/quantum-information-science",
+      "date": "2026",
+      "period": "Current metrology program",
+      "scope": "Superconducting, spin-qubit and cryogenic quantum hardware",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. Government."
+    },
+    {
+      "id": "doe-isotopes",
+      "title": "U.S. DOE Isotope Program",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.isotopes.gov/",
+      "date": "2026",
+      "period": "Federal isotope stewardship",
+      "scope": "Helium-3 (tritium decay) and enriched Silicon-28 for quantum computing",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
     }
   ],
   "materials": [
@@ -868,6 +923,49 @@
       "geology": "A manufactured polymer. No mineral deposit or country mineral statistic is attributed to it.",
       "sources": [
         "doe"
+      ]
+    },
+    {
+      "id": "uranium",
+      "name": "Uranium (HALEU)",
+      "symbol": "U",
+      "kind": "element",
+      "color": "#89c997",
+      "summary": "Enriched to 5%–19.75% U-235 (HALEU) to fuel compact baseload nuclear reactors for AI data centers.",
+      "geology": "Mined primarily in Kazakhstan, Canada, Namibia and Australia; commercial enrichment relies on gas centrifuges.",
+      "sources": [
+        "doe-haleu",
+        "iea-energy-ai"
+      ]
+    },
+    {
+      "id": "quartz",
+      "name": "Ultra-pure quartz",
+      "symbol": "SiO₂",
+      "kind": "mineral feedstock",
+      "color": "#d4e3ea",
+      "summary": "99.999%-pure pegmatite quartz forms crucibles for pulling silicon wafers and low-CTE T-Glass cloth for AI substrates.",
+      "geology": "Concentrated in unusually pure granitic pegmatites, anchored globally by the Spruce Pine district in North Carolina.",
+      "sources": [
+        "mcs",
+        "iea-energy-ai"
+      ]
+    },
+    {
+      "id": "peek",
+      "name": "PEEK / PAEK polymer",
+      "symbol": "PAEK",
+      "kind": "manufactured polymer",
+      "color": "#c9a8d8",
+      "summary": "High-strength polyaryletherketone resins replace heavy metals in humanoid robot frames, bearings and quiet precision gears.",
+      "geology": "Manufactured specialty fluorobenzene-derived engineering polymers anchored by European chemical producers (Arkema, Syensqo, Evonik).",
+      "sources": [
+        "ifr-robotics"
+      ],
+      "feedstocks": [
+        "carbon",
+        "fluorine",
+        "oxygen"
       ]
     }
   ],
@@ -2233,6 +2331,470 @@
                   "status": "required",
                   "sources": [
                     "nist"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenters",
+      "name": "AI data centers & grid",
+      "icon": "Server",
+      "purpose": "Power and cool frontier AI clusters across substrates, transformers, turbines, nuclear baseload and grid BESS.",
+      "variants": [
+        {
+          "id": "ai-hyperscale",
+          "name": "AI Hyperscale Compute & Substrates",
+          "label": "AI Hyperscale",
+          "description": "Representative AI accelerator substrate, quartz crucible, copper busbar and cooling architecture grounded in IEA Energy and AI (2025).",
+          "alternative": "Alternative architectures shift between air/direct-liquid cooling and glass-core vs. ABF organic substrates, while remaining tied to ultra-pure quartz and copper.",
+          "sources": [
+            "iea-energy-ai",
+            "mcs"
+          ],
+          "components": [
+            {
+              "id": "substrates",
+              "name": "IC Substrate & Quartz",
+              "description": "Multi-die AI packages depend on Spruce Pine ultra-pure quartz crucibles, Ajinomoto ABF dielectric film and Nittobo T-Glass cloth.",
+              "materials": [
+                {
+                  "material": "quartz",
+                  "role": "Ultra-pure quartz crucibles pull single-crystal silicon ingots and reinforce low-CTE AI substrate glass.",
+                  "status": "manufacturing input",
+                  "sources": [
+                    "mcs",
+                    "iea-energy-ai"
+                  ]
+                },
+                {
+                  "material": "silicon",
+                  "role": "Forms leading-edge logic/HBM silicon dies and interposers.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "Carries high-density substrate redistribution traces, busbars and rack power distribution.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs-copper"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "power-cooling",
+              "name": "Power Delivery & BESS",
+              "description": "Substation conductors, liquid cooling plates and utility-scale LFP battery energy storage firming AI campus loads.",
+              "materials": [
+                {
+                  "material": "copper",
+                  "role": "High-current busbars, transformer windings and HVDC interconnects.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs-copper"
+                  ]
+                },
+                {
+                  "material": "aluminum",
+                  "role": "Overhead transmission lines, server heatsinks and BESS enclosures.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai"
+                  ]
+                },
+                {
+                  "material": "lithium",
+                  "role": "Utility-scale LFP battery energy storage systems smoothing hyperscale grid loads.",
+                  "status": "optional",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs-lithium"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grid-power",
+          "name": "Grid Transformers, Gas Turbines & HALEU",
+          "label": "Grid & Baseload",
+          "description": "Bulk power hardware linking generation to AI campuses: GOES-core Large Power Transformers, heavy-duty gas turbines and HALEU-fueled SMRs.",
+          "alternative": "Amorphous-metal transformer cores reduce no-load losses in distribution units, while large bulk transformers remain tied to GOES steel and copper.",
+          "sources": [
+            "iea-energy-ai",
+            "doe-haleu"
+          ],
+          "components": [
+            {
+              "id": "transformers",
+              "name": "GOES Power Transformer",
+              "description": "Grain-oriented electrical steel cores and copper windings stepping bulk generation to campus distribution voltage.",
+              "materials": [
+                {
+                  "material": "iron",
+                  "role": "Primary Fe–3%Si grain-oriented electrical steel (GOES) magnetic core.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai"
+                  ]
+                },
+                {
+                  "material": "silicon",
+                  "role": "~3 wt% silicon alloying raises electrical resistivity to cut transformer eddy-current core losses.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "High-voltage primary and secondary transformer windings.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs-copper"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "baseload",
+              "name": "Nuclear HALEU & Gas Baseload",
+              "description": "24/7 baseload generation pairing HALEU-enriched SMRs with heavy-duty nickel-superalloy gas turbines.",
+              "materials": [
+                {
+                  "material": "uranium",
+                  "role": "Enriched to 5%–19.75% U-235 (HALEU) for compact next-generation nuclear baseload.",
+                  "status": "optional",
+                  "sources": [
+                    "doe-haleu",
+                    "iea-energy-ai"
+                  ]
+                },
+                {
+                  "material": "nickel",
+                  "role": "Nickel-base superalloy blades inside heavy-duty HA/HL-class gas turbines.",
+                  "status": "required",
+                  "sources": [
+                    "iea-energy-ai",
+                    "mcs-nickel"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics",
+      "name": "Humanoid & robotics",
+      "icon": "Bot",
+      "purpose": "Deliver zero-backlash multi-axis torque and precision motion across industrial arms and 20–30-joint humanoids.",
+      "variants": [
+        {
+          "id": "humanoid-robot",
+          "name": "Humanoid Multi-Axis Actuator System",
+          "label": "Humanoid",
+          "description": "Representative 20–30-joint bipedal humanoid combining miniature strain-wave reducers, frameless NdFeB torque actuators and PEEK/carbon composite links.",
+          "alternative": "Planetary and cycloidal actuators trade higher backlash for lower unit cost; quasi-direct-drive joints rely even more heavily on high-torque NdFeB magnets.",
+          "sources": [
+            "ifr-robotics",
+            "doe"
+          ],
+          "components": [
+            {
+              "id": "actuators",
+              "name": "Torque Actuator & Reducer",
+              "description": "High-torque frameless permanent-magnet motors coupled to zero-backlash strain-wave gear reducers.",
+              "materials": [
+                {
+                  "material": "neodymium",
+                  "role": "Sintered NdFeB rotor magnets maximize torque density inside compact limb joints.",
+                  "status": "required",
+                  "sources": [
+                    "doe",
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "dysprosium",
+                  "role": "Preserves magnet coercivity under sustained joint thermal loads.",
+                  "status": "optional",
+                  "sources": [
+                    "doe"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "High-fill-factor stator windings in frameless torque motors.",
+                  "status": "required",
+                  "sources": [
+                    "mcs-copper",
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "iron",
+                  "role": "Ultra-hardened alloy steel flexsplines and stator laminations.",
+                  "status": "required",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "frame-polymers",
+              "name": "PEEK & Carbon Skeleton",
+              "description": "Lightweight structural limbs, vibration-damping adhesive joints and thermal graphite drive cooling.",
+              "materials": [
+                {
+                  "material": "peek",
+                  "role": "High-strength PEEK/PEKK polymers cut moving limb inertia and form quiet precision gears.",
+                  "status": "optional",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "graphite",
+                  "role": "Isostatic thermal graphite dissipates heat from compact actuator inverters.",
+                  "status": "optional",
+                  "sources": [
+                    "mcs-graphite",
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "aluminum",
+                  "role": "Machined lightweight actuator housings and structural links.",
+                  "status": "required",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "industrial-robot",
+          "name": "6-Axis Industrial Articulated Robot",
+          "label": "Industrial Arm",
+          "description": "Representative factory articulated robot pairing heavy-duty cycloidal RV reducers (Nabtesco) and LM guides (THK) with AC servo motors.",
+          "alternative": "Collaborative robots swap heavy RV base reducers for lighter strain-wave gears and force-limited servos.",
+          "sources": [
+            "ifr-robotics",
+            "motor"
+          ],
+          "components": [
+            {
+              "id": "reducers",
+              "name": "Cycloidal RV Reducer",
+              "description": "Zero-backlash hardened bearing-steel cycloidal gear stages supporting high payload inertia.",
+              "materials": [
+                {
+                  "material": "iron",
+                  "role": "High-purity bearing-steel gear pins, cycloidal discs and housings.",
+                  "status": "required",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "chromium",
+                  "role": "Hardens bearing raceways and gear teeth against rolling contact fatigue.",
+                  "status": "required",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                },
+                {
+                  "material": "molybdenum",
+                  "role": "Increases toughness and hardenability in precision gear steels.",
+                  "status": "required",
+                  "sources": [
+                    "ifr-robotics"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "servo-drive",
+              "name": "AC Servo Drive",
+              "description": "Permanent-magnet synchronous servo motors and optical encoders driving each articulated axis.",
+              "materials": [
+                {
+                  "material": "neodymium",
+                  "role": "Permanent-magnet servo rotors delivering fast dynamic positioning.",
+                  "status": "required",
+                  "sources": [
+                    "motor",
+                    "doe"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "Multi-axis stator windings and power cabling.",
+                  "status": "required",
+                  "sources": [
+                    "mcs-copper",
+                    "motor"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum & cryogenics",
+      "icon": "Atom",
+      "purpose": "Isolate and control coherent quantum states using millikelvin Helium-3 dilution refrigerators or centrifuge-enriched Silicon-28.",
+      "variants": [
+        {
+          "id": "superconducting-qpu",
+          "name": "Superconducting QPU & Dilution Cryostat",
+          "label": "Superconducting",
+          "description": "Representative transmon superconducting quantum processor cooled to ~10 mK inside a ³He/⁴He dilution refrigerator sealed with UHV valves.",
+          "alternative": "Trapped-ion and neutral-atom processors operate at room or moderate cryogenic temperatures, trading dilution-fridge complexity for ultra-stable optical laser arrays.",
+          "sources": [
+            "nist-quantum",
+            "doe-isotopes"
+          ],
+          "components": [
+            {
+              "id": "cryostat",
+              "name": "10 mK Dilution Cryostat",
+              "description": "Closed-cycle ³He/⁴He mixing chamber, gold-plated OFHC copper thermal stages and pulse-tube ⁴He pre-coolers.",
+              "materials": [
+                {
+                  "material": "helium",
+                  "role": "Tritium-decay Helium-3 and natural-gas Helium-4 drive millikelvin evaporative phase cooling.",
+                  "status": "required",
+                  "sources": [
+                    "doe-isotopes",
+                    "mcs"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "Oxygen-free high-conductivity (OFHC) copper plates thermalize mixing stages.",
+                  "status": "required",
+                  "sources": [
+                    "nist-quantum",
+                    "mcs-copper"
+                  ]
+                },
+                {
+                  "material": "niobium",
+                  "role": "Superconducting NbTi cryogenic coaxial lines and low-loss microwave cavities.",
+                  "status": "required",
+                  "sources": [
+                    "nist-quantum",
+                    "mcs-niobium"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "qpu-chip",
+              "name": "Transmon QPU & UHV",
+              "description": "Josephson-junction superconducting circuit isolated inside ultra-high-vacuum chambers sealed by precision valves.",
+              "materials": [
+                {
+                  "material": "aluminum",
+                  "role": "Forms Al/AlOₓ/Al Josephson tunnel junctions defining transmon qubits.",
+                  "status": "required",
+                  "sources": [
+                    "nist-quantum"
+                  ]
+                },
+                {
+                  "material": "silicon",
+                  "role": "High-resistivity monocrystalline silicon substrate minimizing dielectric microwave loss.",
+                  "status": "required",
+                  "sources": [
+                    "nist-quantum",
+                    "mcs"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "spin-qubit",
+          "name": "Silicon-28 Spin Qubit Processor",
+          "label": "Si-28 Spin",
+          "description": "CMOS-compatible electron/nuclear spin qubit fabricated on gas-centrifuge-enriched >99.99% spin-free Silicon-28.",
+          "alternative": "Superconducting transmons avoid Si-28 centrifuge enrichment but require ~10 mK Helium-3 dilution cooling.",
+          "sources": [
+            "nist-quantum",
+            "doe-isotopes"
+          ],
+          "components": [
+            {
+              "id": "si28-wafer",
+              "name": "Enriched Si-28 Heterostructure",
+              "description": "Spin-free epitaxial ²⁸Si quantum well eliminating nuclear-spin decoherence from natural ²⁹Si.",
+              "materials": [
+                {
+                  "material": "silicon",
+                  "role": "Centrifuge-enriched >99.99% ²⁸Si removes magnetic ²⁹Si nuclei to preserve qubit coherence.",
+                  "status": "required",
+                  "sources": [
+                    "doe-isotopes",
+                    "nist-quantum"
+                  ]
+                },
+                {
+                  "material": "germanium",
+                  "role": "SiGe strain-engineered barrier layers confine electron spins in planar quantum dots.",
+                  "status": "optional",
+                  "sources": [
+                    "nist-quantum",
+                    "ge"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cryo-control",
+              "name": "Cryo-CMOS & Passivation",
+              "description": "Deuterium-passivated control electronics and ultra-high-vacuum epitaxial chamber interconnects.",
+              "materials": [
+                {
+                  "material": "copper",
+                  "role": "Low-resistance cryogenic microwave feedlines and thermal anchors.",
+                  "status": "required",
+                  "sources": [
+                    "nist-quantum",
+                    "mcs-copper"
+                  ]
+                },
+                {
+                  "material": "helium",
+                  "role": "Closed-cycle 1–4 K cryocoolers stabilize spin-qubit operating temperatures.",
+                  "status": "required",
+                  "sources": [
+                    "doe-isotopes",
+                    "mcs"
                   ]
                 }
               ]

@@ -1,0 +1,2484 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-23.1",
+  "technologyId": "quantum",
+  "title": "Quantum Computing & Cryogenics Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas where physics literally cannot be mined: nuclear tritium-decay Helium-3, uranium-centrifuge-enriched Silicon-28, deuterium passivation, Bluefors dilution refrigerators, and VAT Group UHV valves",
+  "reviewedAt": "2026-12-23",
+  "variants": [
+    {
+      "id": "superconducting-qpu",
+      "label": "Superconducting",
+      "name": "Superconducting Transmon QPU & 10 mK Dilution Refrigerator",
+      "formula": "³He / ⁴He (~10 mK) + Al/Nb Josephson Junctions + UHV Valves",
+      "marketShare": {
+        "value": null,
+        "unit": "systems",
+        "display": "Leading commercial modality (IBM, Google, Rigetti, IQM) · requires ~10 mK ³He/⁴He cryostats",
+        "provenance": {
+          "sourceId": "sc-q-bluefors",
+          "url": "https://bluefors.com/",
+          "date": "2026",
+          "scope": "Superconducting qubits represent the largest deployed cryogenics-bound quantum fleet globally; total commercial QPU unit shares not disclosed.",
+          "status": "not-disclosed",
+          "locator": "Bluefors & NIST Quantum Information Science (2026)"
+        }
+      },
+      "concentrationLabel": "Nuclear isotope & cryostat bottleneck",
+      "concentrationMetric": {
+        "value": null,
+        "unit": "L He-3",
+        "display": "³He sourced from nuclear-weapons tritium decay · Bluefors (Finland) dilution fridge leader",
+        "provenance": {
+          "sourceId": "sc-q-doe-isotopes",
+          "url": "https://www.isotopes.gov/",
+          "date": "2026",
+          "scope": "Terrestrial ³He comes overwhelmingly from radioactive decay of tritium in U.S. and Russian nuclear stockpiles; Finland's Bluefors leads commercial dilution refrigerators.",
+          "status": "not-disclosed",
+          "locator": "DOE Isotope Program, Savannah River Site & Bluefors (2026)"
+        }
+      },
+      "summary": "Superconducting quantum computers must run near ~10 millikelvin inside ³He/⁴He dilution refrigerators dominated by Finland's Bluefors (and UK's Oxford Instruments) sealed with Swiss VAT Group ultra-high-vacuum valves. Because terrestrial Helium-3 barely exists in nature, the quantum frontier depends directly on radioactive tritium decay inside nuclear weapons stockpiles."
+    },
+    {
+      "id": "spin-qubit",
+      "label": "Si-28 Spin",
+      "name": "Isotopically Enriched Silicon-28 Spin Qubit & Deuterium Passivation",
+      "formula": "99.999% ²⁸Si (Centrifuge SiF₄) + D₂ Passivation",
+      "marketShare": {
+        "value": 99.999,
+        "unit": "%",
+        "display": ">99.99%–99.999% ²⁸Si isotopic purity required (natural Si has 4.68% spin-noisy ²⁹Si)",
+        "provenance": {
+          "sourceId": "sc-q-itoh-2014",
+          "url": "https://doi.org/10.1557/mrc.2014.32",
+          "date": "2014-12",
+          "scope": "Natural silicon contains 4.68% ²⁹Si with nuclear spin 1/2 that destroys spin-qubit coherence; gas-centrifuge enrichment removes ²⁹Si to >99.99% ²⁸Si.",
+          "status": "reported",
+          "locator": "Itoh & Watanabe (2014), MRS Communications & Ernst et al. (2024)"
+        }
+      },
+      "concentrationLabel": "Uranium centrifuge isotope bottleneck",
+      "concentrationMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Gas centrifuge enrichment (Urenco NL, DOE ORNL/PNNL, Russia TENEX)",
+        "provenance": {
+          "sourceId": "sc-q-urenco",
+          "url": "https://www.urenco.com/",
+          "date": "2026",
+          "scope": "Commercial ²⁸SiF₄ enrichment requires gas centrifuges engineered for uranium enrichment (historically concentrated in Russia's ECP/TENEX and Europe's Urenco Almelo; U.S. DOE scaling domestic enrichment).",
+          "status": "not-disclosed",
+          "locator": "Urenco Stable Isotopes, ORNL & Ernst et al. (2024)"
+        }
+      },
+      "summary": "Silicon spin qubits promise CMOS-fab scalability—yet natural silicon's 4.68% ²⁹Si nuclear spin wrecks coherence. Isolating spin-free ²⁸Si requires uranium-style gas centrifuges (Urenco Almelo, Russia's ECP, and U.S. DOE ORNL), while advanced CMOS & cryogenic control transistors rely on heavy-hydrogen deuterium (D₂) interface passivation."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Nuclear & gas feed",
+      "name": "Stage 1 · Nuclear tritium decay, natural gas He-4 & SiF₄ precursors",
+      "accent": "#bdd0a1",
+      "tagline": "Isotopes you cannot mine: weapons tritium → ³He, Qatar/U.S. ⁴He & natural quartz/SiF₄",
+      "summary": "Quantum computing breaks traditional mining geography: Helium-3 is harvested from radioactive tritium decay (t½ = 12.32 yr) in U.S. (Savannah River Site) and Russian nuclear stockpiles rather than mines, while pre-cooling Helium-4 comes from natural gas processing led by the United States (42.6%) and Qatar (33.2%, USGS MCS 2026). Silicon-28 starts with silicon tetrafluoride (SiF₄) gas fed into enrichment centrifuges.",
+      "variantFocus": {
+        "superconducting-qpu": "Nuclear-stockpile tritium decay (³He) + natural-gas Helium-4 (U.S. 42.6%, Qatar 33.2%, Russia 9.5%, Algeria 5.8%) + ultra-pure Nb/Al/Cu.",
+        "spin-qubit": "Silicon tetrafluoride (SiF₄) natural isotope mixture (92.23% ²⁸Si, 4.68% ²⁹Si, 3.09% ³⁰Si) + heavy water (D₂O) for deuterium gas."
+      },
+      "bottleneckMetric": {
+        "value": 42.6,
+        "unit": "%",
+        "display": "U.S. 42.6% & Qatar 33.2% global ⁴He · ³He tied strictly to nuclear tritium decay",
+        "provenance": {
+          "sourceId": "sc-q-mcs-helium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+          "date": "2025",
+          "scope": "USGS MCS 2026 global Helium-4 production shares paired with DOE/SRS nuclear tritium-decay provenance for Helium-3.",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 p. 100 & DOE Isotope Program"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-helium4-supply",
+          "label": "Global Helium-4 production (pulse-tube cryocoolers & dilution pre-cooling)",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "materialId": "helium",
+          "unitNote": "2025 estimated global Helium-4 share (USGS MCS 2026 p. 100); Helium-3 stockpile volumes are classified/not disclosed",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 42.6,
+              "provenance": {
+                "sourceId": "sc-q-mcs-helium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+                "date": "2025",
+                "scope": "U.S. leads global ⁴He output (42.6%) and manages federal ³He tritium-decay inventory.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 100"
+              }
+            },
+            {
+              "country": "Qatar",
+              "sharePct": 33.2,
+              "provenance": {
+                "sourceId": "sc-q-mcs-helium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+                "date": "2025",
+                "scope": "Qatar Ras Laffan supplies 33.2% of world ⁴He (halted in March 2026).",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 100"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 9.5,
+              "provenance": {
+                "sourceId": "sc-q-mcs-helium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+                "date": "2025",
+                "scope": "Amur/Orenburg helium plus Russian nuclear-stockpile ³He (under Western sanctions).",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 100"
+              }
+            },
+            {
+              "country": "Algeria",
+              "sharePct": 5.8,
+              "provenance": {
+                "sourceId": "sc-q-mcs-helium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+                "date": "2025",
+                "scope": "Key LNG-associated helium supplier to Europe.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 100"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-mcs-helium",
+        "sc-q-doe-isotopes",
+        "sc-q-srs"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "Isotope separation",
+      "name": "Stage 2 · Tritium He-3 extraction, Si-28 gas centrifuges & D₂ passivation",
+      "accent": "#8ab9db",
+      "tagline": "Nuclear-grade isotope enrichment: ³He extraction, 99.999% ²⁸Si centrifuges & D₂ gas",
+      "summary": "Stage 2 is pure nuclear-physics infrastructure: extracting and purifying Helium-3 from tritium beds (DOE/SRS), running uranium-style gas centrifuges on SiF₄ to reach >99.99%–99.999% Silicon-28 (Urenco Almelo, ORNL EMIS/centrifuges, and historically Russia's ECP/TENEX), and refining heavy-hydrogen deuterium (D₂) to passivate CMOS Si–SiO₂ interfaces against hot-electron degradation.",
+      "variantFocus": {
+        "superconducting-qpu": "Ultra-pure Helium-3 extraction (Savannah River / DOE Isotope Program) + 5N cryogenic Helium-4.",
+        "spin-qubit": "Gas-centrifuge enrichment of ²⁸SiF₄ → ²⁸SiH₄ silane → epitaxial >99.999% ²⁸Si wafers (Urenco, ORNL) + D₂ passivation gas."
+      },
+      "bottleneckMetric": {
+        "value": 99.999,
+        "unit": "%",
+        "display": "99.999% ²⁸Si requires gas centrifuges · ³He capped by tritium decay",
+        "provenance": {
+          "sourceId": "sc-q-ernst-2024",
+          "url": "https://doi.org/10.3390/molecules29174222",
+          "date": "2024-09-05",
+          "scope": "Spin-free ²⁸Si (>99.99%–99.999%) relies on scarce gas-centrifuge capacity (Urenco Almelo, ORNL, Russia) while ³He supply is physically constrained by nuclear tritium inventories.",
+          "status": "reported",
+          "locator": "Ernst et al. (2024), Molecules 29:4222 & DOE Isotope Program"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-isotope-enrichment",
+          "label": "Quantum isotope enrichment infrastructure (³He & ²⁸Si)",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Sovereign commercial ³He and ²⁸Si output tonnages/liters are classified or not publicly disclosed; limited to 3 primary enrichment jurisdictions",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "DOE Isotope Program (Savannah River ³He + ORNL stable isotope enrichment).",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program (2026)"
+              }
+            },
+            {
+              "country": "Netherlands",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-urenco",
+                "url": "https://www.urenco.com/",
+                "date": "2026",
+                "scope": "Urenco Stable Isotopes in Almelo operates Europe's flagship non-Russian stable-isotope gas centrifuge cascades.",
+                "status": "not-disclosed",
+                "locator": "Urenco Group (2026)"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-itoh-2014",
+                "url": "https://doi.org/10.1557/mrc.2014.32",
+                "date": "2014-12",
+                "scope": "ECP/TENEX historically produced the majority of global research-grade ²⁸Si via gas centrifuges plus stockpile ³He.",
+                "status": "not-disclosed",
+                "locator": "Itoh & Watanabe (2014) & DOE"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "q-he3-tritium",
+          "name": "Nuclear Tritium Decay → Cryogenic Helium-3",
+          "feedstock": "Lithium-6 irradiated nuclear-weapons tritium (³H)",
+          "intermediate": "Radioactive beta decay (t½ = 12.32 yr) → trapped ³He gas",
+          "refinedForm": "Ultra-pure ³He mixing fluid for ~10 mK dilution refrigerators",
+          "formula": "³H → ³He + e⁻ + ν̄ₑ",
+          "chemistries": [
+            "superconducting-qpu"
+          ],
+          "materialId": "helium",
+          "summary": "Shrinking nuclear stockpiles and surging neutron-detector plus quantum dilution-refrigerator demand create chronic ³He scarcity—driving commercial lunar-regolith ³He agreements (e.g., Bluefors–Interlune).",
+          "leaderMetric": {
+            "value": null,
+            "unit": "L/yr",
+            "display": "Stockpile-capped (U.S. SRS & Russia) · exact annual liters not disclosed",
+            "provenance": {
+              "sourceId": "sc-q-srs",
+              "url": "https://www.srs.gov/",
+              "date": "2026",
+              "scope": "DOE manages U.S. ³He distribution from Savannah River tritium operations.",
+              "status": "not-disclosed",
+              "locator": "Savannah River Site & DOE Isotope Program"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "U.S. DOE Isotope Program allocates federal ³He to quantum & security users.",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "Russian nuclear complex is the other historical ³He reservoir.",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q-si28-centrifuge",
+          "name": "Gas-Centrifuge Enriched Silicon-28 (Spin-Free Qubits)",
+          "feedstock": "Natural silicon tetrafluoride gas (SiF₄, 4.68% ²⁹Si)",
+          "intermediate": "Uranium-style gas centrifuge cascade → >99.99% ²⁸SiF₄",
+          "refinedForm": "Isotopically enriched ²⁸SiH₄ silane & epitaxial ²⁸Si quantum wafers",
+          "formula": "²⁸SiF₄ → ²⁸SiH₄ → 99.999% ²⁸Si",
+          "chemistries": [
+            "spin-qubit"
+          ],
+          "materialId": "silicon",
+          "summary": "Eliminating magnetic ²⁹Si nuclei extends electron/nuclear spin coherence by orders of magnitude, but ties silicon quantum computing directly to uranium-enrichment centrifuge technology.",
+          "leaderMetric": {
+            "value": 99.999,
+            "unit": "%",
+            "display": ">99.99%–99.999% ²⁸Si isotopic enrichment required",
+            "provenance": {
+              "sourceId": "sc-q-ernst-2024",
+              "url": "https://doi.org/10.3390/molecules29174222",
+              "date": "2024-09-05",
+              "scope": "Ernst et al. (2024) & Itoh & Watanabe (2014) document the ²⁸SiF₄ centrifuge-to-silane pathway.",
+              "status": "reported",
+              "locator": "Ernst et al. (2024), Molecules 29:4222"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Netherlands",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-urenco",
+                "url": "https://www.urenco.com/",
+                "date": "2026",
+                "scope": "Urenco Almelo is the primary Western commercial stable-isotope centrifuge hub.",
+                "status": "not-disclosed",
+                "locator": "Urenco Group"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-ornl",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "DOE/ORNL electromagnetic & centrifuge domestic ²⁸Si enrichment program.",
+                "status": "not-disclosed",
+                "locator": "ORNL Isotope Science"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-itoh-2014",
+                "url": "https://doi.org/10.1557/mrc.2014.32",
+                "date": "2014-12",
+                "scope": "ECP/TENEX historical centrifuge supplier of ²⁸Si.",
+                "status": "not-disclosed",
+                "locator": "Itoh & Watanabe (2014)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "q-deuterium-passivation",
+          "name": "Deuterium (²H₂) CMOS & Cryo-Control Interface Passivation",
+          "feedstock": "Heavy water (D₂O) electrolysis → ultra-pure D₂ gas",
+          "intermediate": "Post-metallization deuterium annealing at Si–SiO₂ gate interface",
+          "refinedForm": "Hot-carrier-resistant advanced logic & cryo-CMOS control dies",
+          "formula": "Si–D (vs. Si–H)",
+          "chemistries": [
+            "spin-qubit",
+            "superconducting-qpu"
+          ],
+          "materialId": "silicon",
+          "summary": "Replacing normal hydrogen with heavier deuterium at silicon-oxide interfaces dramatically slows hot-electron bond breakage via the kinetic isotope effect—quietly underpinning modern CMOS reliability and quantum control electronics.",
+          "leaderMetric": {
+            "value": null,
+            "unit": "×",
+            "display": "Order-of-magnitude hot-carrier lifetime extension via Si–D bonds",
+            "provenance": {
+              "sourceId": "sc-q-vandewalle-1996",
+              "url": "https://openalex.org/W2013822429",
+              "date": "1996-10-14",
+              "scope": "Van de Walle & Jackson (1996, APL) explain the giant kinetic isotope effect suppressing hot-electron degradation in deuterium-annealed MOS transistors.",
+              "status": "reported",
+              "locator": "Van de Walle & Jackson (1996), APL 69:2441"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "Specialty gas & stable-isotope purifiers supply fab-grade D₂.",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "CANDU heavy-water infrastructure provides North American D₂O/D₂ feedstock.",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-doe-isotopes",
+        "sc-q-srs",
+        "sc-q-ornl",
+        "sc-q-urenco",
+        "sc-q-itoh-2014",
+        "sc-q-ernst-2024",
+        "sc-q-vandewalle-1996"
+      ]
+    },
+    {
+      "id": "precursor-cam-aam",
+      "order": 3,
+      "shortName": "Dilution fridges & UHV",
+      "name": "Stage 3 · Millikelvin dilution refrigerators & UHV vacuum valves",
+      "accent": "#d9b46c",
+      "tagline": "Bluefors (Finland), Oxford Instruments (UK) & VAT Group (Switzerland 50–70% UHV)",
+      "summary": "Cooling quantum processors to ~10 mK (colder than deep space) rests on a tiny European hardware oligopoly: Helsinki-based Bluefors dominates global commercial cryogen-free dilution refrigerators (alongside Oxford Instruments NanoScience in the UK), while Switzerland's VAT Group commands ~50%–70% of global ultra-high-vacuum (UHV) valves essential for both cryogenic chambers and semiconductor fab tools.",
+      "variantFocus": {
+        "superconducting-qpu": "Bluefors (Helsinki) and Oxford Instruments (Tubney Woods) dilution refrigerators + VAT Group UHV valves + gold-plated OFHC copper stages.",
+        "spin-qubit": "Compact dilution cryostats (0.1–1 K operation goal) + UHV epitaxial chamber valves (VAT Group)."
+      },
+      "bottleneckMetric": {
+        "value": 60,
+        "unit": "%",
+        "display": "VAT Group ~50–70% UHV vacuum valves · Bluefors global dilution-fridge leader",
+        "provenance": {
+          "sourceId": "sc-q-vat",
+          "url": "https://www.vatgroup.com/",
+          "date": "2026",
+          "scope": "VAT Group (Haag, Switzerland) holds ~50%–70% global share in high-end semiconductor/research UHV valves; Bluefors (Helsinki) dominates commercial dilution refrigerators.",
+          "status": "estimated",
+          "locator": "VAT Group & Bluefors disclosures (2026)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-uhv-cryostats",
+          "label": "Ultra-high-vacuum (UHV) valves & commercial dilution refrigerators",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "unitNote": "Estimated global market share in precision UHV valves (Switzerland VAT Group ~50–70%, midpoint 60% shown); exact dilution-fridge % split not disclosed by private maker Bluefors",
+          "countryShares": [
+            {
+              "country": "Switzerland",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-q-vat",
+                "url": "https://www.vatgroup.com/",
+                "date": "2026",
+                "scope": "VAT Group (Haag, Switzerland) commands ~50%–70% global share in precision vacuum valves for semiconductor & quantum UHV systems.",
+                "status": "estimated",
+                "locator": "VAT Group corporate disclosures (2026)"
+              }
+            },
+            {
+              "country": "Finland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-bluefors",
+                "url": "https://bluefors.com/",
+                "date": "2026",
+                "scope": "Bluefors Oy (Helsinki) is the global leader in commercial dilution refrigerators for quantum computing; exact unit % not disclosed.",
+                "status": "not-disclosed",
+                "locator": "Bluefors corporate disclosures (2026)"
+              }
+            },
+            {
+              "country": "United Kingdom",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-oxinst",
+                "url": "https://nanoscience.oxinst.com/",
+                "date": "2026",
+                "scope": "Oxford Instruments NanoScience (Tubney Woods) is the #2 Western dilution-refrigerator manufacturer.",
+                "status": "not-disclosed",
+                "locator": "Oxford Instruments NanoScience (2026)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-bluefors",
+        "sc-q-oxinst",
+        "sc-q-vat",
+        "sc-q-cheng-2024"
+      ]
+    },
+    {
+      "id": "separators-electrolytes",
+      "order": 4,
+      "shortName": "QPUs & cryo-coax",
+      "name": "Stage 4 · Qubit wafer fabrication, cryo-coax & microwave control",
+      "accent": "#e59866",
+      "tagline": "Josephson-junction transmons, ²⁸Si spin dies & superconducting NbTi coax looms",
+      "summary": "Fabricating coherent qubits combines cleanroom nanofabrication (Al/Nb Josephson junctions or ²⁸Si gate-defined quantum dots) with hundreds of thermalized superconducting NbTi cryogenic coaxial lines, attenuators, traveling-wave parametric amplifiers, and low-noise room-temperature/cryo microwave controllers.",
+      "variantFocus": {
+        "superconducting-qpu": "Al/AlOₓ/Al Josephson junctions on high-resistivity Si/sapphire + NbTi cryo-coax looms (IBM, Google, IQM, Rigetti).",
+        "spin-qubit": "CMOS-compatible 300 mm ²⁸Si/SiGe heterostructure fabrication (Intel, QuTech/Delft, CEA-Leti)."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "qubits",
+        "display": "Specialized cleanroom QPU foundries (U.S., EU, Japan, China) + NbTi cryo-coax",
+        "provenance": {
+          "sourceId": "sc-q-nist",
+          "url": "https://www.nist.gov/quantum-information-science",
+          "date": "2026",
+          "scope": "QPU fabrication remains concentrated in bespoke corporate and national-lab cleanrooms rather than merchant high-volume foundries.",
+          "status": "not-disclosed",
+          "locator": "NIST Quantum Information Science & IBM/Google disclosures"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-qpu-fab",
+          "label": "Quantum processor (QPU) cleanroom fabrication & cryogenic wiring",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "unitNote": "Qualitative leadership across U.S., European Union, Japan, and China (commercial QPU wafer counts not disclosed)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-ibm",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+                "date": "2026",
+                "scope": "IBM (Yorktown Heights), Google Quantum AI (Santa Barbara), and NIST (Boulder) anchor U.S. superconducting & spin QPU R&D.",
+                "status": "not-disclosed",
+                "locator": "IBM SEC filings & Google Quantum AI"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-urenco",
+                "url": "https://www.urenco.com/",
+                "date": "2026",
+                "scope": "QuTech (Delft, Netherlands), IQM (Finland), and CEA-Leti (France) anchor European QPU fabrication.",
+                "status": "not-disclosed",
+                "locator": "European quantum hub disclosures"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-itoh-2014",
+                "url": "https://doi.org/10.1557/mrc.2014.32",
+                "date": "2014-12",
+                "scope": "RIKEN, Fujitsu, and AIST operate superconducting & Si-28 quantum hardware hubs.",
+                "status": "not-disclosed",
+                "locator": "Itoh & Watanabe (2014) & RIKEN"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-ibm",
+        "sc-q-google",
+        "sc-q-nist"
+      ]
+    },
+    {
+      "id": "cell-gigafactories",
+      "order": 5,
+      "shortName": "Quantum data centers",
+      "name": "Stage 5 · Integrated quantum systems & cloud data centers",
+      "accent": "#c896d6",
+      "tagline": "Utility-scale quantum installations clustering in the U.S., Europe, Japan & China",
+      "summary": "Integrated quantum computers assemble multi-stage dilution refrigerators, thousands of microwave control channels, and error-corrected QPU arrays into cloud-accessible quantum data centers—where scaling from ~100 to >10,000 physical qubits multiplies ³He charge, Bluefors cryostat footprint, and cryogenic wiring complexity.",
+      "variantFocus": {
+        "superconducting-qpu": "IBM Quantum Data Centers (Poughkeepsie, Ehningen), Google Santa Barbara, RIKEN Japan, and Origin Quantum China.",
+        "spin-qubit": "Higher-temperature (~1 K) silicon spin arrays targeting denser multi-qubit integration with lower cooling power per qubit."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "systems",
+        "display": "Scaling 100 → 10,000+ physical qubits directly stresses global ³He & dilution-fridge capacity",
+        "provenance": {
+          "sourceId": "sc-q-bluefors",
+          "url": "https://bluefors.com/",
+          "date": "2026",
+          "scope": "Bluefors KIDE modular cryostat platforms and lunar He-3 procurement reflect industry preparation for multi-thousand-qubit scaling.",
+          "status": "not-disclosed",
+          "locator": "Bluefors & IBM Quantum disclosures (2026)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-deployed-systems",
+          "label": "Deployed superconducting & silicon-spin quantum computing installations",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "unitNote": "Qualitative geographic footprint of deployed commercial/national-lab quantum systems",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-ibm",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+                "date": "2026",
+                "scope": "Largest fleet of deployed utility-scale superconducting systems (IBM, Google, national labs).",
+                "status": "not-disclosed",
+                "locator": "IBM SEC filings & Google Quantum AI"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-bluefors",
+                "url": "https://bluefors.com/",
+                "date": "2026",
+                "scope": "IBM Ehningen (Germany), EuroHPC quantum sites, Finland, and Netherlands.",
+                "status": "not-disclosed",
+                "locator": "Bluefors & European disclosures"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-nist",
+                "url": "https://www.nist.gov/quantum-information-science",
+                "date": "2026",
+                "scope": "Hefei (USTC / Origin Quantum) anchors China's superconducting quantum ecosystem.",
+                "status": "not-disclosed",
+                "locator": "NIST & public disclosures"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-ibm",
+        "sc-q-google",
+        "sc-q-bluefors"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "Closed-loop He-3",
+      "name": "Stage 6 · Hermetic closed-loop ³He recapture & isotope stewardship",
+      "accent": "#6ec8b2",
+      "tagline": "Modern dilution refrigerators recirculate ³He hermetically—but fleet expansion demands net new supply",
+      "summary": "Because Helium-3 costs thousands of dollars per liter and cannot be mined on Earth, cryogen-free dilution refrigerators operate as hermetically sealed closed-loop gas-handling systems that recapture ³He into dumps upon warm-up. Even near-100% recirculation inside existing fridges cannot supply the net new ³He inventory required to scale global quantum data centers.",
+      "variantFocus": {
+        "superconducting-qpu": "Closed-loop ³He gas-handling cabinets + dry pulse-tube ⁴He coolers eliminate liquid-helium boil-off loss.",
+        "spin-qubit": "Operating spin qubits at 1–4 K could eventually bypass ³He dilution stages altogether."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Hermetic closed-loop ³He recirculation · Net new fleet growth still tritium-capped",
+        "provenance": {
+          "sourceId": "sc-q-cheng-2024",
+          "url": "https://openalex.org/W4399782447",
+          "date": "2024",
+          "scope": "Closed-cycle dilution refrigerators preserve existing ³He charge, yet expanding machine fleets requires new ³He from nuclear tritium decay or alternative separation.",
+          "status": "not-disclosed",
+          "locator": "Cheng et al. (2024) & Bluefors disclosures"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "q-he3-closed-loop",
+          "label": "Closed-cycle ³He gas recovery & isotope reuse",
+          "chemistries": [
+            "superconducting-qpu",
+            "spin-qubit"
+          ],
+          "materialId": "helium",
+          "unitNote": "Closed-loop recirculation standard across modern Bluefors/Oxford Instruments systems; net recovery % per fleet not uniformly published",
+          "countryShares": [
+            {
+              "country": "Finland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-bluefors",
+                "url": "https://bluefors.com/",
+                "date": "2026",
+                "scope": "Bluefors automated closed-cycle gas handling minimizes ³He loss.",
+                "status": "not-disclosed",
+                "locator": "Bluefors"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-q-doe-isotopes",
+                "url": "https://www.isotopes.gov/",
+                "date": "2026",
+                "scope": "DOE Isotope Program enforces strict federal ³He allocation and recapture stewardship.",
+                "status": "not-disclosed",
+                "locator": "DOE Isotope Program"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-q-cheng-2024",
+        "sc-q-bluefors",
+        "sc-q-doe-isotopes"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-srs-tritium",
+      "company": "U.S. DOE / NNSA",
+      "name": "Savannah River Tritium Enterprise (He-3 Source)",
+      "city": "Aiken, SC",
+      "country": "United States",
+      "lat": 33.344,
+      "lon": -81.737,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "productForm": "Tritium-decay Helium-3 (³He) isotope recovery",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "L/yr",
+        "display": "Primary U.S. terrestrial Helium-3 source (stockpile volumes classified)",
+        "provenance": {
+          "sourceId": "sc-q-srs",
+          "url": "https://www.srs.gov/",
+          "date": "2026",
+          "scope": "Savannah River Site extracts tritium and recovers decay-product ³He managed via the DOE Isotope Program.",
+          "status": "not-disclosed",
+          "locator": "Savannah River Site & DOE Isotope Program"
+        }
+      },
+      "notes": "Physical singularity: terrestrial ³He exists primarily because nuclear weapons tritium decays with a 12.32-year half-life."
+    },
+    {
+      "id": "fac-ornl-isotopes",
+      "company": "Oak Ridge National Laboratory",
+      "name": "ORNL Isotope Enrichment & EMIS Complex",
+      "city": "Oak Ridge, TN",
+      "country": "United States",
+      "lat": 35.9311,
+      "lon": -84.3099,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "spin-qubit",
+        "superconducting-qpu"
+      ],
+      "productForm": "Electromagnetic & centrifuge enriched Silicon-28 (²⁸Si) & stable isotopes",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "kg/yr",
+        "display": "U.S. national stable-isotope enrichment hub (DOE Isotope Program)",
+        "provenance": {
+          "sourceId": "sc-q-ornl",
+          "url": "https://www.isotopes.gov/",
+          "date": "2026",
+          "scope": "ORNL leads U.S. domestic stable-isotope separation to reduce Russian ²⁸Si reliance.",
+          "status": "not-disclosed",
+          "locator": "ORNL & DOE Isotope Program"
+        }
+      },
+      "notes": "Strategic U.S. sovereign capability for quantum-grade Silicon-28."
+    },
+    {
+      "id": "fac-urenco-almelo",
+      "company": "Urenco Stable Isotopes",
+      "name": "Almelo Gas Centrifuge Stable-Isotope Facility",
+      "city": "Almelo",
+      "country": "Netherlands",
+      "lat": 52.3452,
+      "lon": 6.6881,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "spin-qubit"
+      ],
+      "productForm": "Gas-centrifuge-enriched ²⁸SiF₄ (>99.99% ²⁸Si) & medical isotopes",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "kg/yr",
+        "display": "Primary Western commercial stable-isotope gas centrifuge plant",
+        "provenance": {
+          "sourceId": "sc-q-urenco",
+          "url": "https://www.urenco.com/",
+          "date": "2026",
+          "scope": "Urenco Almelo repurposes uranium-centrifuge cascade physics for non-nuclear isotopes including ²⁸Si.",
+          "status": "not-disclosed",
+          "locator": "Urenco Stable Isotopes (2026)"
+        }
+      },
+      "notes": "Critical Western alternative to Russian ECP/TENEX Silicon-28 enrichment."
+    },
+    {
+      "id": "fac-bluefors-helsinki",
+      "company": "Bluefors",
+      "name": "Helsinki Dilution Refrigerator Headquarters & Factory",
+      "city": "Helsinki",
+      "country": "Finland",
+      "lat": 60.2239,
+      "lon": 24.8698,
+      "stageId": "precursor-cam-aam",
+      "secondaryStageIds": [
+        "recycling"
+      ],
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "productForm": "Cryogen-free ~10 mK ³He/⁴He dilution refrigerators (LD, XLD, KIDE)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems/yr",
+        "display": "Global market leader in quantum computing dilution refrigerators",
+        "provenance": {
+          "sourceId": "sc-q-bluefors",
+          "url": "https://bluefors.com/",
+          "date": "2026",
+          "scope": "Bluefors builds the majority of dilution refrigerators deployed by frontier superconducting quantum labs; signed Interlune lunar ³He offtake.",
+          "status": "not-disclosed",
+          "locator": "Bluefors corporate disclosures (2026)"
+        }
+      },
+      "notes": "University spinout turned single-city global chokepoint for millikelvin quantum computing."
+    },
+    {
+      "id": "fac-oxinst-tubney",
+      "company": "Oxford Instruments NanoScience",
+      "name": "Tubney Woods Cryogenics Plant",
+      "city": "Abingdon, Oxfordshire",
+      "country": "United Kingdom",
+      "lat": 51.6895,
+      "lon": -1.3638,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "productForm": "Proteox modular dilution refrigerators & superconducting magnets",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems/yr",
+        "display": "Major #2 global commercial dilution refrigerator builder",
+        "provenance": {
+          "sourceId": "sc-q-oxinst",
+          "url": "https://nanoscience.oxinst.com/",
+          "date": "2026",
+          "scope": "Oxford Instruments NanoScience manufactures Proteox cryostats in Oxfordshire.",
+          "status": "not-disclosed",
+          "locator": "Oxford Instruments NanoScience (2026)"
+        }
+      },
+      "notes": "Primary ex-Finland Western supplier of quantum cryostats."
+    },
+    {
+      "id": "fac-vat-haag",
+      "company": "VAT Group",
+      "name": "Haag Ultra-High-Vacuum Valve Plant",
+      "city": "Haag",
+      "country": "Switzerland",
+      "lat": 47.2073,
+      "lon": 9.4865,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "productForm": "Precision UHV gate, transfer & cryogenic vacuum valves",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 60,
+        "unit": "%",
+        "display": "~50%–70% global market share in precision UHV vacuum valves",
+        "provenance": {
+          "sourceId": "sc-q-vat",
+          "url": "https://www.vatgroup.com/",
+          "date": "2026",
+          "scope": "VAT Group Haag leads global UHV valves across semiconductor fabs, EUV, and quantum cryogenics.",
+          "status": "estimated",
+          "locator": "VAT Group corporate disclosures (2026)"
+        }
+      },
+      "notes": "Hidden Swiss monopoly linking both frontier chip fabs and quantum cryostats."
+    },
+    {
+      "id": "fac-ibm-yorktown",
+      "company": "IBM Quantum",
+      "name": "Yorktown Heights QPU Fab & Poughkeepsie Data Center",
+      "city": "Yorktown Heights, NY",
+      "country": "United States",
+      "lat": 41.2109,
+      "lon": -73.8027,
+      "stageId": "separators-electrolytes",
+      "secondaryStageIds": [
+        "cell-gigafactories"
+      ],
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "productForm": "Superconducting transmon QPUs & deployed quantum data centers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "Largest global fleet of deployed utility-scale superconducting QPUs",
+        "provenance": {
+          "sourceId": "sc-q-ibm",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+          "date": "2026",
+          "scope": "IBM fabricates Heron/Flamingo superconducting QPUs in NY and operates cloud quantum centers in NY & Germany.",
+          "status": "not-disclosed",
+          "locator": "IBM SEC Form 10-K (2026)"
+        }
+      },
+      "notes": "Heavy industrial consumer of Bluefors/custom dilution cryostats and closed-loop ³He."
+    },
+    {
+      "id": "fac-google-sb",
+      "company": "Google Quantum AI",
+      "name": "Santa Barbara Quantum Hardware Campus & Fab",
+      "city": "Santa Barbara, CA",
+      "country": "United States",
+      "lat": 34.4325,
+      "lon": -119.845,
+      "stageId": "separators-electrolytes",
+      "secondaryStageIds": [
+        "cell-gigafactories"
+      ],
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "productForm": "Willow-class superconducting transmon QPUs & cryogenic testbeds",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "Dedicated QPU cleanroom & dilution-refrigerator data center",
+        "provenance": {
+          "sourceId": "sc-q-google",
+          "url": "https://quantumai.google/",
+          "date": "2026",
+          "scope": "Google Quantum AI fabricates and tests superconducting error-corrected processors in Goleta/Santa Barbara.",
+          "status": "not-disclosed",
+          "locator": "Google Quantum AI (2026)"
+        }
+      },
+      "notes": "Demonstrated below-threshold quantum error correction inside millikelvin dilution fridges."
+    },
+    {
+      "id": "fac-qutech-delft",
+      "company": "QuTech (TU Delft / TNO)",
+      "name": "Delft Spin-Qubit & Quantum Engineering Hub",
+      "city": "Delft",
+      "country": "Netherlands",
+      "lat": 51.999,
+      "lon": 4.3736,
+      "stageId": "separators-electrolytes",
+      "chemistries": [
+        "spin-qubit",
+        "superconducting-qpu"
+      ],
+      "productForm": "Isotopically enriched ²⁸Si spin qubits & quantum network nodes",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "Flagship European Silicon-28 spin-qubit hardware research hub",
+        "provenance": {
+          "sourceId": "sc-q-urenco",
+          "url": "https://www.urenco.com/",
+          "date": "2026",
+          "scope": "Delft quantum researchers integrate centrifuge-enriched ²⁸Si wafers into CMOS spin-qubit arrays.",
+          "status": "not-disclosed",
+          "locator": "Urenco & Itoh/Watanabe literature"
+        }
+      },
+      "notes": "Direct downstream user of Urenco Almelo Silicon-28 isotope enrichment."
+    },
+    {
+      "id": "fac-nist-boulder",
+      "company": "NIST",
+      "name": "Boulder Quantum Measurement & Cryogenic Labs",
+      "city": "Boulder, CO",
+      "country": "United States",
+      "lat": 39.9953,
+      "lon": -105.2618,
+      "stageId": "separators-electrolytes",
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "productForm": "Quantum metrology, Josephson voltage standards & cryogenic amplifiers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "U.S. national quantum hardware metrology anchor",
+        "provenance": {
+          "sourceId": "sc-q-nist",
+          "url": "https://www.nist.gov/quantum-information-science",
+          "date": "2026",
+          "scope": "NIST Boulder develops foundational superconducting & ion-trap quantum standards.",
+          "status": "not-disclosed",
+          "locator": "NIST Quantum Information Science (2026)"
+        }
+      },
+      "notes": "Pioneered superconducting transition-edge and Josephson metrology."
+    },
+    {
+      "id": "fac-ibm-ehningen",
+      "company": "IBM Quantum",
+      "name": "Ehningen European Quantum Data Center",
+      "city": "Ehningen",
+      "country": "Germany",
+      "lat": 48.6606,
+      "lon": 8.9403,
+      "stageId": "cell-gigafactories",
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "productForm": "European utility-scale superconducting quantum computing center",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "Flagship European commercial quantum data center",
+        "provenance": {
+          "sourceId": "sc-q-ibm",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+          "date": "2026",
+          "scope": "IBM's first European Quantum Data Center housing multi-system dilution-cooled QPUs.",
+          "status": "not-disclosed",
+          "locator": "IBM SEC Form 10-K (2026)"
+        }
+      },
+      "notes": "Connects European cryogenic supply directly into enterprise quantum compute."
+    },
+    {
+      "id": "fac-riken-wako",
+      "company": "RIKEN / Fujitsu",
+      "name": "Wako Superconducting Quantum Center",
+      "city": "Wako, Saitama",
+      "country": "Japan",
+      "lat": 35.7785,
+      "lon": 139.6126,
+      "stageId": "cell-gigafactories",
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "productForm": "Domestic Japanese superconducting QPUs & Si-28 spin research",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "systems",
+        "display": "Japan flagship national quantum computing center",
+        "provenance": {
+          "sourceId": "sc-q-itoh-2014",
+          "url": "https://doi.org/10.1557/mrc.2014.32",
+          "date": "2014-12",
+          "scope": "RIKEN Wako and Keio/AIST anchor Japan's superconducting and isotopically pure silicon quantum programs.",
+          "status": "not-disclosed",
+          "locator": "Itoh & Watanabe (2014) & public disclosures"
+        }
+      },
+      "notes": "Relies on imported Bluefors dilution cryostats and isotope-enriched feedstocks."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-srs-he3-to-helsinki",
+      "fromLabel": "Savannah River, SC (Tritium ³He)",
+      "fromCountry": "United States",
+      "fromLat": 33.34,
+      "fromLon": -81.74,
+      "toLabel": "Helsinki (Bluefors Cryostats)",
+      "toCountry": "Finland",
+      "toLat": 60.22,
+      "toLon": 24.87,
+      "fromStageId": "raw-extraction",
+      "toStageId": "precursor-cam-aam",
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "materialForm": "Tritium-decay Helium-3 (³He) charge for 10 mK dilution fridges",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-doe-isotopes",
+        "url": "https://www.isotopes.gov/",
+        "date": "2026",
+        "scope": "Federal/nuclear tritium-decay ³He feeds dilution refrigerator testing and charging worldwide.",
+        "status": "reported",
+        "locator": "DOE Isotope Program & Bluefors"
+      }
+    },
+    {
+      "id": "arc-almelo-si28-to-us-eu",
+      "fromLabel": "Almelo, Netherlands (Urenco ²⁸Si)",
+      "fromCountry": "Netherlands",
+      "fromLat": 52.35,
+      "fromLon": 6.69,
+      "toLabel": "Delft / U.S. Spin-Qubit Fabs",
+      "toCountry": "United States",
+      "toLat": 37.39,
+      "toLon": -122.08,
+      "fromStageId": "chemical-refining",
+      "toStageId": "separators-electrolytes",
+      "chemistries": [
+        "spin-qubit"
+      ],
+      "materialForm": "Centrifuge-enriched 99.999% ²⁸SiF₄ → epitaxial quantum silicon",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-urenco",
+        "url": "https://www.urenco.com/",
+        "date": "2026",
+        "scope": "Urenco Stable Isotopes supplies Western centrifuge-enriched Silicon-28 for quantum chips.",
+        "status": "reported",
+        "locator": "Urenco Stable Isotopes & Ernst et al. (2024)"
+      }
+    },
+    {
+      "id": "arc-helsinki-bluefors-to-us",
+      "fromLabel": "Helsinki (Bluefors Dilution Fridges)",
+      "fromCountry": "Finland",
+      "fromLat": 60.22,
+      "fromLon": 24.87,
+      "toLabel": "New York & California QPU Centers",
+      "toCountry": "United States",
+      "toLat": 41.21,
+      "toLon": -73.8,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "materialForm": "10 mK cryogen-free dilution refrigerators (XLD / KIDE)",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-bluefors",
+        "url": "https://bluefors.com/",
+        "date": "2026",
+        "scope": "Bluefors exports dilution refrigerators from Helsinki to U.S. quantum data centers.",
+        "status": "reported",
+        "locator": "Bluefors & IBM/Google disclosures"
+      }
+    },
+    {
+      "id": "arc-vat-haag-to-cryo-fabs",
+      "fromLabel": "Haag, Switzerland (VAT UHV Valves)",
+      "fromCountry": "Switzerland",
+      "fromLat": 47.21,
+      "fromLon": 9.49,
+      "toLabel": "Helsinki & Oxfordshire Cryostats",
+      "toCountry": "Finland",
+      "toLat": 60.22,
+      "toLon": 24.87,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "precursor-cam-aam",
+      "chemistries": [
+        "superconducting-qpu",
+        "spin-qubit"
+      ],
+      "materialForm": "Ultra-high-vacuum isolation & cryogenic valves (~50–70% global share)",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-vat",
+        "url": "https://www.vatgroup.com/",
+        "date": "2026",
+        "scope": "VAT Group supplies precision UHV valves to global cryogenic & fab OEMs.",
+        "status": "reported",
+        "locator": "VAT Group disclosures"
+      }
+    },
+    {
+      "id": "arc-qatar-he4-to-cryo",
+      "fromLabel": "Ras Laffan, Qatar (33.2% ⁴He)",
+      "fromCountry": "Qatar",
+      "fromLat": 25.9,
+      "fromLon": 51.55,
+      "toLabel": "Europe & Japan Cryogenics",
+      "toCountry": "Germany",
+      "toLat": 48.66,
+      "toLon": 8.94,
+      "fromStageId": "raw-extraction",
+      "toStageId": "precursor-cam-aam",
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "materialForm": "Liquid Helium-4 (UN 1963 ISO tanks) for pulse-tube & cryo circuits",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-mcs-helium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+        "date": "2025",
+        "scope": "Qatar supplies 33.2% of global ⁴He; March 2026 outage highlighted cryogenic exposure.",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 100"
+      }
+    },
+    {
+      "id": "arc-helsinki-to-japan-quantum",
+      "fromLabel": "Helsinki (Bluefors Dilution Fridges)",
+      "fromCountry": "Finland",
+      "fromLat": 60.22,
+      "fromLon": 24.87,
+      "toLabel": "Wako / Tokyo Quantum Labs",
+      "toCountry": "Japan",
+      "toLat": 35.78,
+      "toLon": 139.61,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "superconducting-qpu"
+      ],
+      "materialForm": "10 mK dilution refrigerators for RIKEN / Fujitsu systems",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-q-bluefors",
+        "url": "https://bluefors.com/",
+        "date": "2026",
+        "scope": "Bluefors supplies dilution cryostats globally including Japan's national quantum labs.",
+        "status": "reported",
+        "locator": "Bluefors disclosures"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "United States",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 1–6 · ⁴He, Tritium ³He, ORNL & IBM/Google QPUs",
+      "summary": "Holds 42.6% of global ⁴He, federal Savannah River tritium-decay ³He, ORNL Silicon-28 enrichment, and the largest fleet of superconducting quantum computers (IBM, Google, NIST) — yet imports Helsinki Bluefors dilution fridges and Swiss VAT valves.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 42.6,
+            "unit": "%",
+            "display": "42.6% global ⁴He + Savannah River ³He",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "World #1 Helium-4 and primary Western tritium-decay ³He source.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 100 & SRS"
+            }
+          },
+          "role": "Global ⁴He & Western ³He anchor"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "DOE Isotope Program (SRS ³He + ORNL ²⁸Si)",
+            "provenance": {
+              "sourceId": "sc-q-ornl",
+              "url": "https://www.isotopes.gov/",
+              "date": "2026",
+              "scope": "Scaling domestic Silicon-28 enrichment and managing ³He allocation.",
+              "status": "not-disclosed",
+              "locator": "ORNL & DOE Isotope Program"
+            }
+          },
+          "role": "Federal isotope separation"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Relies heavily on Finnish Bluefors & Swiss VAT",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Limited domestic commercial dilution-fridge volume vs. Europe.",
+              "status": "not-disclosed",
+              "locator": "Bluefors & VAT disclosures"
+            }
+          },
+          "role": "Cryostat & UHV valve importer"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "IBM, Google, Rigetti & NIST QPU cleanrooms",
+            "provenance": {
+              "sourceId": "sc-q-ibm",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+              "date": "2026",
+              "scope": "Global leader in error-corrected QPU fabrication.",
+              "status": "not-disclosed",
+              "locator": "IBM, Google & NIST"
+            }
+          },
+          "role": "Global #1 QPU fabrication"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Largest deployed cloud quantum fleet",
+            "provenance": {
+              "sourceId": "sc-q-google",
+              "url": "https://quantumai.google/",
+              "date": "2026",
+              "scope": "Anchors utility-scale quantum computing centers.",
+              "status": "not-disclosed",
+              "locator": "IBM & Google Quantum AI"
+            }
+          },
+          "role": "Quantum cloud leader"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "DOE federal ³He stewardship & recapture",
+            "provenance": {
+              "sourceId": "sc-q-doe-isotopes",
+              "url": "https://www.isotopes.gov/",
+              "date": "2026",
+              "scope": "Strict closed-loop ³He conservation.",
+              "status": "not-disclosed",
+              "locator": "DOE Isotope Program"
+            }
+          },
+          "role": "Isotope stewardship"
+        }
+      ]
+    },
+    {
+      "country": "Finland",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 3–6 · Bluefors Dilution Refrigerator Monopoly",
+      "summary": "A single Helsinki company (Bluefors) dominates global millikelvin dilution refrigerators essential for virtually every superconducting quantum computer, alongside IQM QPU manufacturing.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports ³He & ⁴He",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Depends on imported tritium-decay ³He (signed Interlune lunar He-3 deal).",
+              "status": "not-disclosed",
+              "locator": "Bluefors"
+            }
+          },
+          "role": "Isotope importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No domestic isotope enrichment",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Imports purified isotopes.",
+              "status": "not-disclosed",
+              "locator": "Bluefors"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Bluefors Oy — global #1 dilution refrigerator builder",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Single-city global chokepoint for ~10 mK quantum cryostats.",
+              "status": "not-disclosed",
+              "locator": "Bluefors corporate disclosures"
+            }
+          },
+          "role": "Global dilution-refrigerator anchor"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "IQM superconducting QPU fab (Espoo)",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "European superconducting QPU manufacturing.",
+              "status": "not-disclosed",
+              "locator": "European quantum disclosures"
+            }
+          },
+          "role": "European QPU fab"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "VTT / LUMI hybrid HPC-quantum systems",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Nordic quantum-HPC integration.",
+              "status": "not-disclosed",
+              "locator": "Bluefors"
+            }
+          },
+          "role": "Quantum-HPC hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Closed-cycle automated ³He gas handling",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Industry-standard closed-loop ³He recirculation cabinets.",
+              "status": "not-disclosed",
+              "locator": "Bluefors"
+            }
+          },
+          "role": "Closed-loop ³He hardware"
+        }
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "furthestStageOrder": 3,
+      "furthestStageLabel": "Stage 3 · VAT Group 50–70% UHV Valve Monopoly",
+      "summary": "Haag-based VAT Group commands ~50%–70% of global precision ultra-high-vacuum (UHV) valves—an irreplaceable mechanical bottleneck inside both quantum cryostats and EUV chip fabs.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No raw isotope extraction",
+            "provenance": {
+              "sourceId": "sc-q-vat",
+              "url": "https://www.vatgroup.com/",
+              "date": "2026",
+              "scope": "Precision hardware exporter.",
+              "status": "not-disclosed",
+              "locator": "VAT Group"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No isotope enrichment",
+            "provenance": {
+              "sourceId": "sc-q-vat",
+              "url": "https://www.vatgroup.com/",
+              "date": "2026",
+              "scope": "Precision engineering hub.",
+              "status": "not-disclosed",
+              "locator": "VAT Group"
+            }
+          },
+          "role": "None"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": 60,
+            "unit": "%",
+            "display": "VAT Group ~50%–70% global UHV vacuum valves",
+            "provenance": {
+              "sourceId": "sc-q-vat",
+              "url": "https://www.vatgroup.com/",
+              "date": "2026",
+              "scope": "Global monopoly on ultra-high-vacuum valves for quantum cryostats and fabs.",
+              "status": "estimated",
+              "locator": "VAT Group disclosures (2026)"
+            }
+          },
+          "role": "Global UHV valve monopoly"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Zurich Instruments quantum control electronics",
+            "provenance": {
+              "sourceId": "sc-q-nist",
+              "url": "https://www.nist.gov/quantum-information-science",
+              "date": "2026",
+              "scope": "Leading microwave qubit control instrumentation.",
+              "status": "not-disclosed",
+              "locator": "Industry disclosures"
+            }
+          },
+          "role": "Quantum control instruments"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "ETH Zurich & IBM Zurich quantum labs",
+            "provenance": {
+              "sourceId": "sc-q-ibm",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+              "date": "2026",
+              "scope": "Frontier academic & corporate quantum research.",
+              "status": "not-disclosed",
+              "locator": "IBM SEC filings"
+            }
+          },
+          "role": "Quantum R&D hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Precision valve refurbishment",
+            "provenance": {
+              "sourceId": "sc-q-vat",
+              "url": "https://www.vatgroup.com/",
+              "date": "2026",
+              "scope": "Global service & valve refurbishment.",
+              "status": "not-disclosed",
+              "locator": "VAT Group"
+            }
+          },
+          "role": "Valve service"
+        }
+      ]
+    },
+    {
+      "country": "Netherlands",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stage 2–4 · Urenco ²⁸Si Centrifuges & QuTech Delft",
+      "summary": "Hosts Urenco Stable Isotopes in Almelo—the West's premier commercial gas-centrifuge plant enriching spin-free Silicon-28—paired with QuTech Delft's spin-qubit leadership.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports SiF₄ gas",
+            "provenance": {
+              "sourceId": "sc-q-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Isotope enricher.",
+              "status": "not-disclosed",
+              "locator": "Urenco"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Urenco Almelo gas-centrifuge ²⁸Si enrichment",
+            "provenance": {
+              "sourceId": "sc-q-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Leading Western commercial stable-isotope centrifuge facility.",
+              "status": "not-disclosed",
+              "locator": "Urenco Stable Isotopes"
+            }
+          },
+          "role": "Western ²⁸Si centrifuge leader"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Leiden Cryogenics specialty dilution fridges",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Niche ultra-low-temperature dilution systems.",
+              "status": "not-disclosed",
+              "locator": "Cryogenics literature"
+            }
+          },
+          "role": "Specialty cryostats"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "QuTech Delft ²⁸Si spin-qubit & superconducting hub",
+            "provenance": {
+              "sourceId": "sc-q-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Premier European spin-qubit cleanroom.",
+              "status": "not-disclosed",
+              "locator": "European quantum disclosures"
+            }
+          },
+          "role": "Spin-qubit QPU leader"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Quantum Inspire cloud testbed",
+            "provenance": {
+              "sourceId": "sc-q-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "European open quantum testbed.",
+              "status": "not-disclosed",
+              "locator": "Delft disclosures"
+            }
+          },
+          "role": "European testbed"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Closed-loop lab cryostats",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Lab-level helium recovery.",
+              "status": "not-disclosed",
+              "locator": "Cryogenics literature"
+            }
+          },
+          "role": "Lab recovery"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stage 3 · Oxford Instruments Dilution Refrigerators",
+      "summary": "Oxford Instruments NanoScience (Tubney Woods) is the #2 Western manufacturer of modular dilution refrigerators (Proteox), providing vital diversification alongside Finland's Bluefors.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports ³He & ⁴He",
+            "provenance": {
+              "sourceId": "sc-q-oxinst",
+              "url": "https://nanoscience.oxinst.com/",
+              "date": "2026",
+              "scope": "Imports isotopes.",
+              "status": "not-disclosed",
+              "locator": "Oxford Instruments"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "UK enrichment & isotope R&D",
+            "provenance": {
+              "sourceId": "sc-q-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Urenco Capenhurst centrifuge engineering.",
+              "status": "not-disclosed",
+              "locator": "Urenco"
+            }
+          },
+          "role": "Centrifuge engineering"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Oxford Instruments Proteox dilution fridges",
+            "provenance": {
+              "sourceId": "sc-q-oxinst",
+              "url": "https://nanoscience.oxinst.com/",
+              "date": "2026",
+              "scope": "#2 global commercial quantum cryostat manufacturer.",
+              "status": "not-disclosed",
+              "locator": "Oxford Instruments NanoScience"
+            }
+          },
+          "role": "#2 global dilution cryostats"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Oxford Quantum Circuits & UK NQCC",
+            "provenance": {
+              "sourceId": "sc-q-oxinst",
+              "url": "https://nanoscience.oxinst.com/",
+              "date": "2026",
+              "scope": "Growing UK superconducting & trapped-ion ecosystem.",
+              "status": "not-disclosed",
+              "locator": "Oxford Instruments"
+            }
+          },
+          "role": "National quantum hub"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Harwell NQCC deployment",
+            "provenance": {
+              "sourceId": "sc-q-oxinst",
+              "url": "https://nanoscience.oxinst.com/",
+              "date": "2026",
+              "scope": "National Quantum Computing Centre.",
+              "status": "not-disclosed",
+              "locator": "Oxford Instruments"
+            }
+          },
+          "role": "National deployment"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Closed-cycle Proteox ³He recovery",
+            "provenance": {
+              "sourceId": "sc-q-oxinst",
+              "url": "https://nanoscience.oxinst.com/",
+              "date": "2026",
+              "scope": "Closed-loop gas handling.",
+              "status": "not-disclosed",
+              "locator": "Oxford Instruments"
+            }
+          },
+          "role": "Closed-loop ³He"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 1–2 · Historical ²⁸Si Centrifuge & ³He Stockpile",
+      "summary": "Historically supplied the majority of research-grade gas-centrifuge Silicon-28 (ECP/TENEX) alongside nuclear-stockpile ³He and 9.5% of global ⁴He—now largely decoupled from Western quantum supply chains.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 9.5,
+            "unit": "%",
+            "display": "9.5% global ⁴He + nuclear-stockpile ³He",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "Amur helium & tritium-decay stockpile.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 100"
+            }
+          },
+          "role": "He-4 & stockpile He-3"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Historical ECP/TENEX ²⁸Si centrifuge leader (sanctioned)",
+            "provenance": {
+              "sourceId": "sc-q-itoh-2014",
+              "url": "https://doi.org/10.1557/mrc.2014.32",
+              "date": "2014-12",
+              "scope": "Large legacy gas-centrifuge stable-isotope capacity.",
+              "status": "not-disclosed",
+              "locator": "Itoh & Watanabe (2014)"
+            }
+          },
+          "role": "Legacy ²⁸Si centrifuge hub"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Sanction-cut from Western cryostats",
+            "provenance": {
+              "sourceId": "sc-q-bluefors",
+              "url": "https://bluefors.com/",
+              "date": "2026",
+              "scope": "Restricted access to Western dilution refrigerators.",
+              "status": "not-disclosed",
+              "locator": "Public disclosures"
+            }
+          },
+          "role": "Restricted"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic lab prototypes only",
+            "provenance": {
+              "sourceId": "sc-q-nist",
+              "url": "https://www.nist.gov/quantum-information-science",
+              "date": "2026",
+              "scope": "Isolated domestic research.",
+              "status": "not-disclosed",
+              "locator": "NIST"
+            }
+          },
+          "role": "Domestic only"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic prototypes",
+            "provenance": {
+              "sourceId": "sc-q-nist",
+              "url": "https://www.nist.gov/quantum-information-science",
+              "date": "2026",
+              "scope": "Domestic only.",
+              "status": "not-disclosed",
+              "locator": "NIST"
+            }
+          },
+          "role": "Domestic only"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Not disclosed",
+            "provenance": {
+              "sourceId": "sc-q-doe-isotopes",
+              "url": "https://www.isotopes.gov/",
+              "date": "2026",
+              "scope": "Not disclosed.",
+              "status": "not-disclosed",
+              "locator": "DOE"
+            }
+          },
+          "role": "Not disclosed"
+        }
+      ]
+    },
+    {
+      "country": "Qatar",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · 33.2% Global Helium-4 Chokepoint",
+      "summary": "Ras Laffan LNG helium recovery supplies 33.2% of world Helium-4 (USGS MCS 2026), making Persian Gulf outages an immediate cryogenic supply shock across quantum labs, MRI magnets, and chip fabs.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 33.2,
+            "unit": "%",
+            "display": "33.2% of global ⁴He (Ras Laffan halted Mar 2026)",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "Second-largest global helium supplier.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 100"
+            }
+          },
+          "role": "Global #2 Helium-4 hub"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Liquid ⁴He purification & UN 1963 ISO tank loading",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "Liquefies bulk ⁴He for export; no ³He/²⁸Si isotope enrichment.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "LHe liquefaction"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Exports bulk liquid helium",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "No cryostat manufacturing.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Bulk exporter"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "None",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "No QPU fabrication.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "None"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "None",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "No deployed commercial quantum centers.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "None"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "None",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "Upstream supplier.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "None"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 4–5 · RIKEN/Fujitsu QPUs & Si-28 Pioneers",
+      "summary": "Pioneered isotopically enriched Silicon-28 quantum research (Keio/Itoh) and deploys sovereign superconducting quantum computers at RIKEN Wako while relying on European dilution refrigerators.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports ³He & ⁴He",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "100% helium importer (heavily exposed to Qatar/U.S.).",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "100% helium importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Epitaxial ²⁸Si wafer conversion R&D",
+            "provenance": {
+              "sourceId": "sc-q-itoh-2014",
+              "url": "https://doi.org/10.1557/mrc.2014.32",
+              "date": "2014-12",
+              "scope": "Pioneer of isotopically engineered Si-28 wafers.",
+              "status": "not-disclosed",
+              "locator": "Itoh & Watanabe (2014)"
+            }
+          },
+          "role": "Si-28 wafer science"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Sumitomo Heavy Industries pulse-tube cryocoolers",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Major global manufacturer of 4 K pulse-tube cryocoolers embedded inside dilution fridges.",
+              "status": "not-disclosed",
+              "locator": "Cryogenics literature"
+            }
+          },
+          "role": "4 K pulse-tube cryocoolers"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "RIKEN, Fujitsu & AIST superconducting QPUs",
+            "provenance": {
+              "sourceId": "sc-q-itoh-2014",
+              "url": "https://doi.org/10.1557/mrc.2014.32",
+              "date": "2014-12",
+              "scope": "Active national superconducting and spin-qubit cleanrooms.",
+              "status": "not-disclosed",
+              "locator": "Public disclosures"
+            }
+          },
+          "role": "National QPU cleanrooms"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "RIKEN Wako & IBM Kawasaki quantum centers",
+            "provenance": {
+              "sourceId": "sc-q-ibm",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+              "date": "2026",
+              "scope": "Commercial and national quantum systems.",
+              "status": "not-disclosed",
+              "locator": "IBM SEC filings"
+            }
+          },
+          "role": "Regional quantum hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "University/lab helium recovery networks",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Strict laboratory helium conservation.",
+              "status": "not-disclosed",
+              "locator": "Cryogenics literature"
+            }
+          },
+          "role": "Lab He recovery"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 2–5 · Domestic Centrifuge & Hefei Quantum Hub",
+      "summary": "Developing indigenous dilution refrigerators and CNNC stable-isotope centrifuge capacity to insulate its Hefei (USTC / Origin Quantum) superconducting quantum program from Western export controls.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Import-reliant for bulk ⁴He; domestic tritium",
+            "provenance": {
+              "sourceId": "sc-q-mcs-helium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+              "date": "2025",
+              "scope": "Heavily dependent on Qatar/Russia helium imports.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Helium importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "CNNC expanding stable-isotope gas centrifuges",
+            "provenance": {
+              "sourceId": "sc-q-ernst-2024",
+              "url": "https://doi.org/10.3390/molecules29174222",
+              "date": "2024-09-05",
+              "scope": "State centrifuge complex expanding domestic stable-isotope production.",
+              "status": "not-disclosed",
+              "locator": "Ernst et al. (2024) & WNA"
+            }
+          },
+          "role": "Indigenous centrifuge enrichment"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic dilution refrigerators (Origin Quantum)",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Rapid localization following Western cryostat export restrictions.",
+              "status": "not-disclosed",
+              "locator": "Cheng et al. (2024)"
+            }
+          },
+          "role": "Localizing cryostats"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Hefei (USTC / Origin Quantum) Zuchongzhi QPUs",
+            "provenance": {
+              "sourceId": "sc-q-nist",
+              "url": "https://www.nist.gov/quantum-information-science",
+              "date": "2026",
+              "scope": "Major state-backed superconducting & photonic quantum hardware.",
+              "status": "not-disclosed",
+              "locator": "Public research disclosures"
+            }
+          },
+          "role": "State QPU hardware"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Hefei national quantum computing centers",
+            "provenance": {
+              "sourceId": "sc-q-nist",
+              "url": "https://www.nist.gov/quantum-information-science",
+              "date": "2026",
+              "scope": "Scaling national superconducting cloud.",
+              "status": "not-disclosed",
+              "locator": "Public disclosures"
+            }
+          },
+          "role": "National quantum cloud"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Closed-cycle cryostat recapture",
+            "provenance": {
+              "sourceId": "sc-q-cheng-2024",
+              "url": "https://openalex.org/W4399782447",
+              "date": "2024",
+              "scope": "Standard closed-loop gas handling.",
+              "status": "not-disclosed",
+              "locator": "Cheng et al. (2024)"
+            }
+          },
+          "role": "Closed-loop recovery"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-q-doe-isotopes",
+      "title": "U.S. DOE Isotope Program (Helium-3 & Silicon-28)",
+      "publisher": "U.S. Department of Energy Office of Science",
+      "url": "https://www.isotopes.gov/",
+      "date": "2026",
+      "period": "Federal isotope production & distribution catalog",
+      "scope": "Manages U.S. Helium-3 (tritium decay inventory) and enriched Silicon-28 isotope availability for quantum science and national security",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "sc-q-srs",
+      "title": "Savannah River Site — Tritium Enterprise",
+      "publisher": "U.S. DOE / Savannah River Site",
+      "url": "https://www.srs.gov/",
+      "date": "2026",
+      "period": "U.S. nuclear-stockpile tritium extraction & He-3 decay source",
+      "scope": "Terrestrial Helium-3 is generated almost exclusively via radioactive beta decay of tritium (³H → ³He, t½ = 12.32 yr) in nuclear weapons stockpiles",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "sc-q-ornl",
+      "title": "Oak Ridge National Laboratory — Isotope Science & Enrichment",
+      "publisher": "Oak Ridge National Laboratory (ORNL)",
+      "url": "https://www.isotopes.gov/",
+      "date": "2026",
+      "period": "DOE stable-isotope enrichment (EMIS & centrifuge R&D)",
+      "scope": "Domestic U.S. electromagnetic and gas-centrifuge separation of spin-free Silicon-28 for quantum qubits",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "sc-q-nist",
+      "title": "NIST Quantum Information Science",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://www.nist.gov/quantum-information-science",
+      "date": "2026",
+      "period": "Quantum hardware metrology & cryogenic qubit standards",
+      "scope": "Federal quantum processor benchmarks across superconducting transmons, trapped ions, and silicon spin qubits",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. Government."
+    },
+    {
+      "id": "sc-q-mcs-helium",
+      "title": "Helium — Mineral Commodity Summaries 2026",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=100",
+      "date": "2026-05-27",
+      "period": "2025 estimates",
+      "scope": "Global Helium-4 supply (U.S. 42.6%, Qatar 33.2%, Russia 9.5%, Algeria 5.8%) feeding pulse-tube cryocoolers and dilution-refrigerator pre-cooling",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain USGS MCS 2026."
+    },
+    {
+      "id": "sc-q-bluefors",
+      "title": "Bluefors Dilution Refrigerators & Cryogenic Systems",
+      "publisher": "Bluefors Oy",
+      "url": "https://bluefors.com/",
+      "date": "2026",
+      "period": "Corporate product & Helium-3 supply disclosures",
+      "scope": "Helsinki, Finland global market leader in cryogen-free ³He/⁴He dilution refrigerators reaching ~10 mK for superconducting quantum computers (plus Interlune lunar He-3 supply agreement)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-q-oxinst",
+      "title": "Oxford Instruments NanoScience — Proteox Dilution Refrigerators",
+      "publisher": "Oxford Instruments plc",
+      "url": "https://nanoscience.oxinst.com/",
+      "date": "2026",
+      "period": "Corporate cryogenics disclosures",
+      "scope": "Tubney Woods (Oxfordshire, UK) major global manufacturer of modular Proteox dilution refrigerators for quantum computing",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-q-vat",
+      "title": "VAT Group — Ultra-High-Vacuum (UHV) Valves",
+      "publisher": "VAT Group AG",
+      "url": "https://www.vatgroup.com/",
+      "date": "2026",
+      "period": "FY2025/2026 corporate disclosures",
+      "scope": "Haag, Switzerland (~50%–70% global share) supplying UHV gate, pendulum, and cryogenic vacuum valves for semiconductor fabs and quantum cryostats",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-q-urenco",
+      "title": "Urenco Stable Isotopes (Almelo Gas Centrifuges)",
+      "publisher": "Urenco Group",
+      "url": "https://www.urenco.com/",
+      "date": "2026",
+      "period": "Corporate Stable Isotopes division disclosure",
+      "scope": "Almelo, Netherlands gas centrifuges adapted from uranium enrichment to enrich Silicon-28 (SiF₄) and other stable medical/quantum isotopes",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-q-ibm",
+      "title": "IBM Quantum Computing Systems & SEC Filings",
+      "publisher": "IBM Corporation (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0000051143",
+      "date": "2026",
+      "period": "FY2025 Form 10-K & IBM Quantum disclosures",
+      "scope": "Yorktown Heights & Poughkeepsie, NY superconducting quantum processor fabrication and Heron/Flamingo dilution-cooled systems",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-q-google",
+      "title": "Google Quantum AI (Alphabet SEC Filings & Santa Barbara)",
+      "publisher": "Alphabet Inc. / Google Quantum AI",
+      "url": "https://quantumai.google/",
+      "date": "2026",
+      "period": "Corporate quantum hardware disclosures",
+      "scope": "Santa Barbara, CA superconducting transmon QPU fabrication (Willow processor) operating inside millikelvin dilution refrigerators",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-q-itoh-2014",
+      "title": "Isotope engineering of silicon and diamond for quantum computing and sensing applications",
+      "publisher": "Itoh & Watanabe, MRS Communications 4:143–157",
+      "url": "https://doi.org/10.1557/mrc.2014.32",
+      "date": "2014-12",
+      "period": "Peer-reviewed Open Access review (OpenAlex W2963579513)",
+      "scope": "Natural silicon contains 4.68% ²⁹Si (nuclear spin 1/2) causing spin-qubit decoherence; centrifuge enrichment to >99.99% ²⁸Si dramatically extends coherence times",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Peer-reviewed Open Access."
+    },
+    {
+      "id": "sc-q-ernst-2024",
+      "title": "Silicon-28-Tetrafluoride as an Educt of Isotope-Engineered Silicon Compounds and Bulk Materials for Quantum Systems",
+      "publisher": "Ernst et al., Molecules 29(17):4222",
+      "url": "https://doi.org/10.3390/molecules29174222",
+      "date": "2024-09-05",
+      "period": "Peer-reviewed Open Access (OpenAlex W4402271628)",
+      "scope": "Chemical conversion pathway from gas-centrifuge-enriched ²⁸SiF₄ to isotopically pure ²⁸SiH₄ silane and epitaxial quantum wafers",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Peer-reviewed Open Access (CC BY 4.0)."
+    },
+    {
+      "id": "sc-q-cheng-2024",
+      "title": "Thermodynamic analysis and optimization of a condensation-driven dilution refrigerator",
+      "publisher": "Cheng, Zu, Li & Wang, Journal of Applied Physics",
+      "url": "https://openalex.org/W4399782447",
+      "date": "2024",
+      "period": "Peer-reviewed cryogenics study (OpenAlex W4399782447)",
+      "scope": "Thermodynamics of ³He/⁴He mixing-chamber phase separation reaching ~10 mK in closed-cycle dilution refrigerators",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Peer-reviewed OpenAlex record."
+    },
+    {
+      "id": "sc-q-vandewalle-1996",
+      "title": "Comment on 'Reduction of hot electron degradation in metal oxide semiconductor transistors by deuterium processing'",
+      "publisher": "Van de Walle & Jackson, Applied Physics Letters 69:2441",
+      "url": "https://openalex.org/W2013822429",
+      "date": "1996-10-14",
+      "period": "Peer-reviewed semiconductor isotope physics (OpenAlex W2013822429)",
+      "scope": "Kinetic isotope effect of deuterium (²H) passivation at Si–SiO₂ interfaces suppressing hot-electron bond dissociation in advanced CMOS and cryogenic control electronics",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Peer-reviewed OpenAlex record."
+    }
+  ],
+  "methodologyNotes": [
+    "Helium-4 sovereign production shares (U.S. 42.6%, Qatar 33.2%, Russia 9.5%, Algeria 5.8%) follow USGS MCS 2026 p. 100. Helium-3 stockpile volumes and Silicon-28 commercial centrifuge tonnages are classified or proprietary and are strictly recorded as 'not-disclosed' with null numeric values.",
+    "Isotope physics and cryogenics claims cite peer-reviewed OpenAlex literature (Itoh & Watanabe 2014 MRS Communications; Ernst et al. 2024 Molecules; Cheng et al. 2024 JAP; Van de Walle & Jackson 1996 APL) alongside U.S. DOE Isotope Program, Savannah River Site, ORNL, NIST, Bluefors, Oxford Instruments, Urenco, and VAT Group."
+  ]
+}

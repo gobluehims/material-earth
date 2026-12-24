@@ -19,9 +19,14 @@ import {
 } from "../data";
 import { Diagram } from "./Diagram";
 import { Statistics } from "./Statistics";
+import { GlobalIntelInspector } from "./GlobalIntelInspector";
 export function Inspector({
   state,
   dispatch,
+  onPatch,
+  onJumpToStage,
+  onOpenBriefings,
+  onOpenBoardroom,
   onSource,
   onUsed,
   onSites,
@@ -30,12 +35,34 @@ export function Inspector({
 }: {
   state: State;
   dispatch: Dispatch<Action>;
+  onPatch: (patch: Partial<State>) => void;
+  onJumpToStage: (
+    technologyId: string,
+    variantId: string,
+    stageId: string,
+    facilityId?: string | null,
+  ) => void;
+  onOpenBriefings: () => void;
+  onOpenBoardroom?: () => void;
   onSource: (ids: string[]) => void;
   onUsed: () => void;
   onSites: () => void;
   onMotorExplainer?: () => void;
   materialHeadingRef?: Ref<HTMLHeadingElement>;
 }) {
+  if (state.intelScope === "global") {
+    return (
+      <GlobalIntelInspector
+        mode="full"
+        state={state}
+        onPatch={onPatch}
+        onJumpToStage={onJumpToStage}
+        onSource={onSource}
+        onOpenBriefings={onOpenBriefings}
+        onOpenBoardroom={onOpenBoardroom}
+      />
+    );
+  }
   const { tech, variant } = variantById[state.variant];
   const c =
     variant.components.find((c) => c.id === state.component) ??
@@ -59,6 +86,15 @@ export function Inspector({
   return (
     <aside className="inspector" aria-label="Technology and material details">
       <div className="inspector-inner">
+        <GlobalIntelInspector
+          mode="pinned"
+          state={state}
+          onPatch={onPatch}
+          onJumpToStage={onJumpToStage}
+          onSource={onSource}
+          onOpenBriefings={onOpenBriefings}
+          onOpenBoardroom={onOpenBoardroom}
+        />
         <div className="section-line">
           <h2>{variant.name}</h2>
           <button

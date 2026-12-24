@@ -16,17 +16,74 @@ import type { State } from "../state";
 import { canonicalCountry, data } from "../data";
 import { groupProjectedSites, siteKind } from "../data/geography.mjs";
 import type { ProductRoute } from "../data/routes";
-import { createGlobeRoute, placeRouteLabels, vectorFor } from "./GlobeRoutes";
+import {
+  countryDepthProfile,
+  FACILITY_STATE_LABELS,
+  type GlobeCountryScore,
+  type SupplyChainStage,
+  type TechnologySupplyChain,
+} from "../data/supply-chains";
+import type {
+  EconomyDuelResult,
+  StressTestResult,
+} from "../data/supply-chains/atlas";
+import type {
+  HiddenChampion,
+  MaritimeChokepoint,
+} from "../data/intel-overlays";
+import {
+  createGlobeRoute,
+  createSupplyChainGlobeLayer,
+  placeRouteLabels,
+  vectorFor,
+  type GlobeArcLine,
+  type GlobeFacilityPoint,
+} from "./GlobeRoutes";
 import {
   GeographyPreview,
   SiteGroupPopover,
   type Preview,
 } from "./GeographyPreview";
 
+export interface SupplyChainMapOverlay {
+  mode: "tech-stage" | "global" | "stress" | "duel" | "champion-shock";
+  chain?: TechnologySupplyChain;
+  stage?: SupplyChainStage;
+  accent: string;
+  showShading: boolean;
+  showPlants: boolean;
+  showArcs: boolean;
+  showMaritime?: boolean;
+  chokepoints?: readonly MaritimeChokepoint[];
+  selectedChokepoint?: string | null;
+  onChokepoint?: (id: string | null) => void;
+  showHiddenChampions?: boolean;
+  champions?: readonly HiddenChampion[];
+  selectedChampion?: string | null;
+  championShockId?: string | null;
+  onChampion?: (id: string | null) => void;
+  shockSummaryLabel?: string;
+  facilities: GlobeFacilityPoint[];
+  arcs: GlobeArcLine[];
+  countryScores: Map<string, GlobeCountryScore>;
+  countryRoles?: StressTestResult["countryRoles"];
+  duelCountryRoles?: EconomyDuelResult["duelCountryRoles"];
+  duelLabels?: { countryA: string; countryB: string };
+  plantCountByCountry?: Map<string, number>;
+  subsegmentKey?: string;
+  activeSubsegmentLabel?: string;
+  legendSummary?: string;
+  selectedFacility: string | null;
+  focusCenter?: [number, number] | null;
+  onFacility: (atlasKey: string) => void;
+  onStage?: (stageId: string) => void;
+}
+
 type Props = {
   world: Countries | null;
   sites: Site[];
   route?: ProductRoute;
+  supplyChain?: SupplyChainMapOverlay;
   focusPoint?: { lat: number; lon: number; key: number } | null;
   state: State;
   color: string;
@@ -49,6 +106,9 @@ type Viewport = {
 export function Globe(props: Props) {
   const host = useRef<HTMLDivElement>(null);
   const markers = useRef<HTMLDivElement>(null);
+  const chainMarkers = useRef<HTMLDivElement>(null);
+  const maritimeMarkers = useRef<HTMLDivElement>(null);
+  const championMarkers = useRef<HTMLDivElement>(null);
   const routeLabels = useRef<HTMLDivElement>(null);
   const markerGroups = useRef(new Map<number, Site[]>());
   const dismissed = useRef(false);
@@ -164,6 +224,9 @@ export function Globe(props: Props) {
     props.state.view,
     props.state.material,
     props.state.measure,
+    props.state.geoLayer,
+    props.state.supplyStage,
+    props.state.supplyChem,
     props.sites,
     props.route,
   ]);
@@ -210,7 +273,36 @@ export function Globe(props: Props) {
     let routeVariant = live.current.state.variant;
     let routeLayer = route ? createGlobeRoute(route) : undefined;
     if (routeLayer) scene.add(routeLayer.object);
-    camera.position.copy(routeLayer?.center ?? home);
+    let lastChainKey = "";
+    let lastChainStageKey = "";
+    let chainLayer:
+      | ReturnType<typeof createSupplyChainGlobeLayer>
+      | undefined;
+    if (live.current.supplyChain) {
+      const sc = live.current.supplyChain;
+      lastChainKey = `${sc.mode}:${sc.chain?.technologyId ?? "global"}:${sc.stage?.id ?? "all"}:${sc.showPlants}:${sc.showArcs}:${sc.showMaritime ?? false}:${sc.selectedChokepoint ?? ""}:${sc.showHiddenChampions ?? false}:${sc.selectedChampion ?? ""}:${sc.championShockId ?? ""}:${sc.selectedFacility ?? ""}:${sc.focusCenter?.join(",") ?? ""}:${sc.facilities.map((f) => `${f.atlasKey}:${f.role}`).join(",")}:${sc.arcs.map((a) => a.atlasKey).join(",")}`;
+      lastChainStageKey = `${sc.mode}:${sc.chain?.technologyId ?? "global"}:${sc.stage?.id ?? "all"}:${sc.focusCenter?.join(",") ?? ""}`;
+      chainLayer = createSupplyChainGlobeLayer(
+        sc.arcs,
+        sc.facilities,
+        sc.accent,
+        sc.selectedFacility,
+        {
+          showArcs: sc.showArcs,
+          showPlants: sc.showPlants,
+          showMaritime: sc.showMaritime,
+          chokepoints: sc.chokepoints,
+          selectedChokepoint: sc.selectedChokepoint,
+          showHiddenChampions: sc.showHiddenChampions,
+          champions: sc.champions,
+          selectedChampion: sc.selectedChampion,
+          championShockId: sc.championShockId,
+          focusCenter: sc.focusCenter,
+        },
+      );
+      scene.add(chainLayer.object);
+    }
+    camera.position.copy(chainLayer?.center ?? routeLayer?.center ?? home);
     camera.lookAt(0, 0, 0);
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enablePan = false;
@@ -376,7 +468,7 @@ export function Globe(props: Props) {
       overlayMat,
     );
     scene.add(overlay);
-    let lastCountry: string | null | undefined;
+    let lastBoundaryKey = "__init__";
     let lastStyle = "";
     const configureProjection = (
       target: THREE.OrthographicCamera,
@@ -385,7 +477,8 @@ export function Globe(props: Props) {
     ) => {
       const aspect = width / Math.max(1, height);
       const extent =
-        (routeLayer ? 1.19 : width > 650 ? 1.1 : 1.16) / Math.min(1, aspect);
+        (routeLayer || chainLayer ? 1.13 : width > 650 ? 1.08 : 1.14) /
+        Math.min(1, aspect);
       target.left = -extent * aspect;
       target.right = extent * aspect;
       target.top = extent;
@@ -483,6 +576,80 @@ export function Globe(props: Props) {
         return;
       }
       if (live.current.state.autoRotate) live.current.onInteract();
+      if (live.current.supplyChain) {
+        const sc = live.current.supplyChain;
+        if (sc.mode === "duel") {
+          const role = sc.duelCountryRoles?.get(country);
+          setHover({
+            key: `intel-country-${country}`,
+            preview: {
+              kind: "intel-country",
+              country,
+              eyebrow: `Economy Duel · ${sc.duelLabels?.countryA ?? "A"} vs. ${sc.duelLabels?.countryB ?? "B"}`,
+              summary: role
+                ? role.label
+                : "Outside the two compared economies. Click to inspect.",
+              plantCount: role?.facilityCount ?? 0,
+            },
+            ...position(event.clientX, event.clientY),
+          });
+          return;
+        }
+        if (sc.mode === "stress" || sc.mode === "champion-shock") {
+          const role = sc.countryRoles?.get(country);
+          setHover({
+            key: `intel-country-${country}`,
+            preview: {
+              kind: "intel-country",
+              country,
+              eyebrow:
+                sc.mode === "champion-shock"
+                  ? "Single-Company Shock Cascade"
+                  : "Chokepoint stress-test",
+              summary: role
+                ? role.label
+                : "Not directly inside the disrupted hub or operating alternative set.",
+              plantCount: role?.facilityCount ?? 0,
+            },
+            ...position(event.clientX, event.clientY),
+          });
+          return;
+        }
+        if (sc.mode === "global") {
+          const count = sc.plantCountByCountry?.get(country) ?? 0;
+          setHover({
+            key: `intel-country-${country}`,
+            preview: {
+              kind: "intel-country",
+              country,
+              eyebrow: "Global 12-technology atlas",
+              summary:
+                count > 0
+                  ? `Active across mapped verified supply-chain infrastructure. Click to inspect ${country}.`
+                  : `Click to inspect ${country} across all 12 technologies.`,
+              plantCount: count,
+            },
+            ...position(event.clientX, event.clientY),
+          });
+          return;
+        }
+        if (sc.chain && sc.stage) {
+          const score = sc.countryScores.get(country);
+          const depth = countryDepthProfile(sc.chain, country);
+          setHover({
+            key: `chain-country-${country}`,
+            preview: {
+              kind: "chain-country",
+              country,
+              stageName: sc.stage.name,
+              score,
+              furthestStageLabel: depth?.furthestStageLabel,
+            },
+            ...position(event.clientX, event.clientY),
+          });
+          return;
+        }
+      }
       const row = data.statistics.find(
         (item) =>
           item.material === live.current.state.material &&
@@ -626,7 +793,7 @@ export function Globe(props: Props) {
         setHover(null);
         camera.zoom = 1;
         camera.updateProjectionMatrix();
-        target = (routeLayer?.center ?? home).clone();
+        target = (chainLayer?.center ?? routeLayer?.center ?? home).clone();
         requestRender();
       },
       focus: (lat, lon, zoomTo) => {
@@ -683,13 +850,68 @@ export function Globe(props: Props) {
           target = routeLayer.center.clone();
         }
       }
+      const sc = live.current.supplyChain;
+      const nextChainKey = sc
+        ? `${sc.mode}:${sc.chain?.technologyId ?? "global"}:${sc.stage?.id ?? "all"}:${sc.showPlants}:${sc.showArcs}:${sc.showMaritime ?? false}:${sc.selectedChokepoint ?? ""}:${sc.showHiddenChampions ?? false}:${sc.selectedChampion ?? ""}:${sc.championShockId ?? ""}:${sc.selectedFacility ?? ""}:${sc.focusCenter?.join(",") ?? ""}:${sc.facilities.map((f) => `${f.atlasKey}:${f.role}`).join(",")}:${sc.arcs.map((a) => a.atlasKey).join(",")}`
+        : "";
+      const nextChainStageKey = sc
+        ? `${sc.mode}:${sc.chain?.technologyId ?? "global"}:${sc.stage?.id ?? "all"}:${sc.focusCenter?.join(",") ?? ""}`
+        : "";
+      if (nextChainKey !== lastChainKey) {
+        if (chainLayer) {
+          scene.remove(chainLayer.object);
+          chainLayer.dispose();
+          chainLayer = undefined;
+        }
+        lastChainKey = nextChainKey;
+        const stageChanged = nextChainStageKey !== lastChainStageKey;
+        lastChainStageKey = nextChainStageKey;
+        if (sc) {
+          chainLayer = createSupplyChainGlobeLayer(
+            sc.arcs,
+            sc.facilities,
+            sc.accent,
+            sc.selectedFacility,
+            {
+              showArcs: sc.showArcs,
+              showPlants: sc.showPlants,
+              showMaritime: sc.showMaritime,
+              chokepoints: sc.chokepoints,
+              selectedChokepoint: sc.selectedChokepoint,
+              showHiddenChampions: sc.showHiddenChampions,
+              champions: sc.champions,
+              selectedChampion: sc.selectedChampion,
+              championShockId: sc.championShockId,
+              focusCenter: sc.focusCenter,
+            },
+          );
+          scene.add(chainLayer.object);
+          if (
+            stageChanged &&
+            !sc.selectedFacility &&
+            !sc.selectedChokepoint &&
+            !sc.selectedChampion
+          ) {
+            camera.zoom = 1;
+            target = chainLayer.center.clone();
+          }
+        }
+      }
       const routeAnimating = Boolean(
         routeLayer && !state.reducedMotion && animateRoute.current,
       );
+      const chainAnimating = Boolean(
+        chainLayer &&
+          sc?.showArcs &&
+          sc.arcs.length &&
+          !state.reducedMotion &&
+          animateRoute.current,
+      );
       const autoRotating = Boolean(
-        !route && state.autoRotate && !state.reducedMotion,
+        !route && !sc && state.autoRotate && !state.reducedMotion,
       );
       routeLayer?.update(delta, routeAnimating);
+      chainLayer?.update(delta, chainAnimating);
       siteIndex.clear();
       sites.forEach((site, index) => siteIndex.set(site.id, index));
       controls.enableDamping = !state.reducedMotion;
@@ -716,7 +938,7 @@ export function Globe(props: Props) {
       sphereMat.transparent = false;
       sphereMat.opacity = 1;
       sphereMat.depthWrite = true;
-      overlayMat.opacity = 0.45;
+      overlayMat.opacity = sc && sc.showShading ? 0.72 : 0.45;
       atmosphere.visible = true;
       if (state.basemap !== lastStyle || (natural && sphereMat.map === null)) {
         sphereMat.map =
@@ -725,21 +947,112 @@ export function Globe(props: Props) {
         sphereMat.needsUpdate = true;
         lastStyle = state.basemap;
       }
-      if (state.country !== lastCountry) {
+      const boundaryKey = sc
+        ? `intel:${sc.mode}:${sc.showShading}:${sc.stage?.id ?? "all"}:${sc.accent}:${sc.subsegmentKey ?? ""}:${state.country ?? ""}:${sc.countryScores.size}:${sc.countryRoles?.size ?? 0}:${sc.duelCountryRoles?.size ?? 0}:${sc.duelLabels?.countryA ?? ""}:${sc.duelLabels?.countryB ?? ""}:${sc.plantCountByCountry?.size ?? 0}:${sc.focusCenter?.join(",") ?? ""}`
+        : `std:${state.country ?? ""}`;
+      if (boundaryKey !== lastBoundaryKey) {
         boundaryContext.clearRect(0, 0, 2048, 1024);
         world.features.forEach((feature) => {
+          const countryName = canonicalCountry(feature.properties.name);
           boundaryContext.beginPath();
           boundaryPath(feature);
-          if (canonicalCountry(feature.properties.name) === state.country) {
-            boundaryContext.fillStyle = "#dcebb0";
-            boundaryContext.fill();
+          if (sc && sc.showShading) {
+            if (sc.mode === "duel" && sc.duelCountryRoles) {
+              const duelInfo = sc.duelCountryRoles.get(countryName);
+              if (duelInfo) {
+                boundaryContext.save();
+                boundaryContext.globalAlpha = 0.84;
+                boundaryContext.fillStyle =
+                  duelInfo.side === "A"
+                    ? "#4cc9f0"
+                    : duelInfo.side === "B"
+                      ? "#f4845f"
+                      : "#b388ff";
+                boundaryContext.fill();
+                boundaryContext.restore();
+                boundaryContext.strokeStyle =
+                  duelInfo.side === "A" ? "#ccf2ff" : "#ffd8cc";
+                boundaryContext.lineWidth = 2.0;
+                boundaryContext.stroke();
+                return;
+              }
+            } else if (
+              (sc.mode === "stress" || sc.mode === "champion-shock") &&
+              sc.countryRoles
+            ) {
+              const roleInfo = sc.countryRoles.get(countryName);
+              if (roleInfo) {
+                boundaryContext.save();
+                if (roleInfo.role === "disrupted") {
+                  boundaryContext.globalAlpha = 0.88;
+                  boundaryContext.fillStyle = "#e66f58";
+                } else if (roleInfo.role === "alternative-operating") {
+                  boundaryContext.globalAlpha = Math.min(
+                    0.78,
+                    0.34 + Math.sqrt(roleInfo.facilityCount) * 0.14,
+                  );
+                  boundaryContext.fillStyle = "#5ec48c";
+                } else {
+                  boundaryContext.globalAlpha = 0.52;
+                  boundaryContext.fillStyle = "#dfb560";
+                }
+                boundaryContext.fill();
+                boundaryContext.restore();
+                boundaryContext.strokeStyle =
+                  roleInfo.role === "disrupted" ? "#ffe0d6" : "#b8e6cb";
+                boundaryContext.lineWidth =
+                  roleInfo.role === "disrupted" ? 2.4 : 1.1;
+                boundaryContext.stroke();
+                return;
+              }
+            } else if (sc.mode === "global" && sc.plantCountByCountry) {
+              const count = sc.plantCountByCountry.get(countryName) ?? 0;
+              if (count > 0) {
+                boundaryContext.save();
+                boundaryContext.globalAlpha = Math.min(
+                  0.64,
+                  0.18 + Math.sqrt(count) * 0.08,
+                );
+                boundaryContext.fillStyle = "#6ec8b2";
+                boundaryContext.fill();
+                boundaryContext.restore();
+              }
+            } else {
+              const score = sc.countryScores.get(countryName);
+              if (score) {
+                boundaryContext.save();
+                boundaryContext.globalAlpha = Math.min(
+                  0.88,
+                  0.24 + 0.64 * Math.sqrt(score.sharePct / 100),
+                );
+                boundaryContext.fillStyle = sc.accent;
+                boundaryContext.fill();
+                boundaryContext.restore();
+              }
+            }
+            if (countryName === state.country) {
+              boundaryContext.save();
+              boundaryContext.globalAlpha = 0.45;
+              boundaryContext.fillStyle = "#dcebb0";
+              boundaryContext.fill();
+              boundaryContext.restore();
+            }
+            boundaryContext.strokeStyle =
+              countryName === state.country ? "#ffffff" : "#b8c7b7";
+            boundaryContext.lineWidth = countryName === state.country ? 2.4 : 0.7;
+            boundaryContext.stroke();
+          } else {
+            if (countryName === state.country) {
+              boundaryContext.fillStyle = "#dcebb0";
+              boundaryContext.fill();
+            }
+            boundaryContext.strokeStyle = "#c4d2bc";
+            boundaryContext.lineWidth = 0.8;
+            boundaryContext.stroke();
           }
-          boundaryContext.strokeStyle = "#c4d2bc";
-          boundaryContext.lineWidth = 0.8;
-          boundaryContext.stroke();
         });
         boundaryTexture.needsUpdate = true;
-        lastCountry = state.country;
+        lastBoundaryKey = boundaryKey;
       }
       const both = state.view === "both";
       const viewports = layout(both);
@@ -809,6 +1122,213 @@ export function Globe(props: Props) {
           count.textContent =
             group.members.length > 1 ? String(group.members.length) : "";
       });
+      const chainButtons =
+        chainMarkers.current?.querySelectorAll<HTMLButtonElement>(
+          ".chain-facility-marker",
+        );
+      if (chainButtons) {
+        const placedTags: { x: number; y: number }[] = [];
+        const facilities = sc?.showPlants ? sc.facilities : [];
+        const densePins = facilities.length > 24;
+        const minTagDist = densePins ? 128 : 92;
+        const maxTags = densePins ? 9 : 26;
+        // Two-pass ordering: place selected & stalled warning tags first so nearby regular tags yield cleanly
+        const orderedIndices = Array.from(
+          { length: chainButtons.length },
+          (_, idx) => idx,
+        ).sort((a, b) => {
+          const pa = facilities[a];
+          const pb = facilities[b];
+          const score = (pt?: GlobeFacilityPoint) => {
+            if (!pt || !sc) return 0;
+            if (
+              sc.selectedFacility === pt.atlasKey ||
+              sc.selectedFacility === pt.facility.id
+            )
+              return 3;
+            if (pt.role === "stalled") return 2;
+            if (pt.role === "disrupted") return 1;
+            return 0;
+          };
+          return score(pb) - score(pa);
+        });
+        for (const idx of orderedIndices) {
+          const button = chainButtons[idx];
+          const pt = facilities[idx];
+          if (!pt || !sc) {
+            button.style.display = "none";
+            continue;
+          }
+          const fac = pt.facility;
+          markerPosition.copy(vectorFor(fac.lat, fac.lon));
+          const near = markerPosition.dot(cameraDirection) >= 0;
+          const viewport = both
+            ? viewports[near ? 0 : 1]
+            : near
+              ? viewports[0]
+              : null;
+          if (!viewport) {
+            button.style.display = "none";
+            continue;
+          }
+          markerPosition.multiplyScalar(1.018).project(viewport.camera);
+          const x = viewport.x + (markerPosition.x * 0.5 + 0.5) * viewport.width;
+          const y =
+            viewport.y + (-markerPosition.y * 0.5 + 0.5) * viewport.height;
+          const inView =
+            x > viewport.x + 12 &&
+            x < viewport.x + viewport.width - 12 &&
+            y > viewport.y + 12 &&
+            y < viewport.y + viewport.height - 12;
+          if (!inView) {
+            button.style.display = "none";
+            continue;
+          }
+          button.style.display = "flex";
+          const isSelected =
+            sc.selectedFacility === pt.atlasKey ||
+            sc.selectedFacility === fac.id;
+          const flipLeft = x > viewport.x + viewport.width - 138;
+          button.style.transform = flipLeft
+            ? `translate(${x}px,${y}px) translateX(calc(-100% + 14px))`
+            : `translate(${x}px,${y}px)`;
+          button.classList.toggle("selected", isSelected);
+          button.classList.toggle("flip-left", flipLeft);
+          const label = button.querySelector<HTMLElement>(".chain-marker-tag");
+          if (label) {
+            const overlaps = placedTags.some(
+              (p) => Math.hypot(p.x - x, p.y - y) < minTagDist,
+            );
+            const crowded =
+              !isSelected &&
+              (overlaps || (pt.role !== "stalled" && placedTags.length >= maxTags));
+            label.style.display = crowded ? "none" : "inline";
+            if (!crowded) placedTags.push({ x, y });
+          }
+        }
+      }
+      const maritimeButtons =
+        maritimeMarkers.current?.querySelectorAll<HTMLButtonElement>(
+          ".maritime-strait-marker",
+        );
+      if (maritimeButtons) {
+        const cps = sc?.showMaritime ? (sc.chokepoints ?? []) : [];
+        maritimeButtons.forEach((button, idx) => {
+          const cp = cps[idx];
+          if (!cp || !sc) {
+            button.style.display = "none";
+            return;
+          }
+          markerPosition.copy(vectorFor(cp.lat, cp.lon));
+          const near = markerPosition.dot(cameraDirection) >= 0;
+          const viewport = both
+            ? viewports[near ? 0 : 1]
+            : near
+              ? viewports[0]
+              : null;
+          if (!viewport) {
+            button.style.display = "none";
+            return;
+          }
+          markerPosition.multiplyScalar(1.02).project(viewport.camera);
+          const x = viewport.x + (markerPosition.x * 0.5 + 0.5) * viewport.width;
+          const y =
+            viewport.y + (-markerPosition.y * 0.5 + 0.5) * viewport.height;
+          const inView =
+            x > viewport.x + 12 &&
+            x < viewport.x + viewport.width - 12 &&
+            y > viewport.y + 12 &&
+            y < viewport.y + viewport.height - 12;
+          if (!inView) {
+            button.style.display = "none";
+            return;
+          }
+          const isSelected = sc.selectedChokepoint === cp.id;
+          const flipLeft = x > viewport.x + viewport.width - 140;
+          button.style.display = "flex";
+          button.style.transform = flipLeft
+            ? `translate(${x}px,${y}px) translateX(calc(-100% + 14px))`
+            : `translate(${x}px,${y}px)`;
+          button.classList.toggle("selected", isSelected);
+          button.classList.toggle("flip-left", flipLeft);
+        });
+      }
+      const championButtons =
+        championMarkers.current?.querySelectorAll<HTMLButtonElement>(
+          ".champion-marker",
+        );
+      if (championButtons) {
+        const hcs = sc?.showHiddenChampions ? (sc.champions ?? []) : [];
+        const placedChampTags: { x: number; y: number }[] = [];
+        const orderedChamps = Array.from(
+          { length: championButtons.length },
+          (_, idx) => idx,
+        ).sort((a, b) => {
+          const ha = hcs[a];
+          const hb = hcs[b];
+          const rank = (h?: HiddenChampion) => {
+            if (!h || !sc) return 0;
+            if (sc.championShockId === h.id) return 3;
+            if (sc.selectedChampion === h.id) return 2;
+            return h.category === "accidental-monopolist" ? 1 : 0;
+          };
+          return rank(hb) - rank(ha);
+        });
+        for (const idx of orderedChamps) {
+          const button = championButtons[idx];
+          const hc = hcs[idx];
+          if (!hc || !sc) {
+            button.style.display = "none";
+            continue;
+          }
+          markerPosition.copy(vectorFor(hc.lat, hc.lon));
+          const near = markerPosition.dot(cameraDirection) >= 0;
+          const viewport = both
+            ? viewports[near ? 0 : 1]
+            : near
+              ? viewports[0]
+              : null;
+          if (!viewport) {
+            button.style.display = "none";
+            continue;
+          }
+          markerPosition.multiplyScalar(1.022).project(viewport.camera);
+          const x = viewport.x + (markerPosition.x * 0.5 + 0.5) * viewport.width;
+          const y =
+            viewport.y + (-markerPosition.y * 0.5 + 0.5) * viewport.height;
+          const inView =
+            x > viewport.x + 12 &&
+            x < viewport.x + viewport.width - 12 &&
+            y > viewport.y + 12 &&
+            y < viewport.y + viewport.height - 12;
+          if (!inView) {
+            button.style.display = "none";
+            continue;
+          }
+          const isSelected = sc.selectedChampion === hc.id;
+          const isShocked = sc.championShockId === hc.id;
+          const flipLeft = x > viewport.x + viewport.width - 140;
+          button.style.display = "flex";
+          button.style.transform = flipLeft
+            ? `translate(${x}px,${y}px) translateX(calc(-100% + 14px))`
+            : `translate(${x}px,${y}px)`;
+          button.classList.toggle("selected", isSelected);
+          button.classList.toggle("shocked", isShocked);
+          button.classList.toggle("flip-left", flipLeft);
+          const label = button.querySelector<HTMLElement>(".champion-marker-tag");
+          if (label) {
+            const overlaps = placedChampTags.some(
+              (p) => Math.hypot(p.x - x, p.y - y) < 108,
+            );
+            const hide =
+              !isSelected &&
+              !isShocked &&
+              (overlaps || placedChampTags.length >= 10);
+            label.style.display = hide ? "none" : "inline";
+            if (!hide) placedChampTags.push({ x, y });
+          }
+        }
+      }
       const coverageKey = `${groups.length}:${points.length}`;
       if (coverageKey !== lastCoverage) {
         lastCoverage = coverageKey;
@@ -839,6 +1359,7 @@ export function Globe(props: Props) {
         target !== null ||
         cameraMoved ||
         routeAnimating ||
+        chainAnimating ||
         autoRotating
       ) {
         last = time;
@@ -878,6 +1399,7 @@ export function Globe(props: Props) {
       starGeo.dispose();
       starMat.dispose();
       routeLayer?.dispose();
+      chainLayer?.dispose();
       renderer.dispose();
       renderer.domElement.remove();
       api.current = null;
@@ -885,6 +1407,42 @@ export function Globe(props: Props) {
   }, [props.world]);
 
   useEffect(() => {
+    if (props.supplyChain?.championShockId) {
+      const hc = props.supplyChain.champions?.find(
+        (item) => item.id === props.supplyChain?.championShockId,
+      );
+      if (hc) {
+        api.current?.focus(hc.lat, hc.lon, 1.55);
+        return;
+      }
+    }
+    if (props.supplyChain?.selectedChampion) {
+      const hc = props.supplyChain.champions?.find(
+        (item) => item.id === props.supplyChain?.selectedChampion,
+      );
+      if (hc) {
+        api.current?.focus(hc.lat, hc.lon, 1.55);
+        return;
+      }
+    }
+    if (props.supplyChain?.selectedChokepoint) {
+      const cp = props.supplyChain.chokepoints?.find(
+        (item) => item.id === props.supplyChain?.selectedChokepoint,
+      );
+      if (cp) {
+        api.current?.focus(cp.lat, cp.lon, 1.55);
+        return;
+      }
+    }
+    if (props.supplyChain?.selectedFacility) {
+      const pt = props.supplyChain.facilities.find(
+        (item) =>
+          item.atlasKey === props.supplyChain?.selectedFacility ||
+          item.facility.id === props.supplyChain?.selectedFacility,
+      );
+      if (pt) api.current?.focus(pt.facility.lat, pt.facility.lon, 1.55);
+      return;
+    }
     if (props.state.site) {
       const site = props.sites.find((item) => item.id === props.state.site);
       if (site) api.current?.focus(site.lat, site.lon);
@@ -898,37 +1456,64 @@ export function Globe(props: Props) {
         api.current?.focus(lat, lon);
       }
     }
-  }, [props.state.site, props.state.country, props.world, props.sites]);
+  }, [
+    props.state.site,
+    props.state.country,
+    props.supplyChain?.championShockId,
+    props.supplyChain?.selectedChampion,
+    props.supplyChain?.champions,
+    props.supplyChain?.selectedChokepoint,
+    props.supplyChain?.chokepoints,
+    props.supplyChain?.selectedFacility,
+    props.supplyChain?.facilities,
+    props.world,
+    props.sites,
+  ]);
 
   useEffect(() => {
     if (props.focusPoint) {
       api.current?.focus(
         props.focusPoint.lat,
         props.focusPoint.lon,
-        props.route ? 1.55 : undefined,
+        props.route || props.supplyChain ? 1.55 : undefined,
       );
     }
-  }, [props.focusPoint, props.route]);
+  }, [props.focusPoint, props.route, props.supplyChain]);
 
   useEffect(() => {
     api.current?.render();
-  }, [props.state, props.sites, props.route, props.hidden, playing]);
+  }, [
+    props.state,
+    props.sites,
+    props.route,
+    props.supplyChain,
+    props.hidden,
+    playing,
+  ]);
 
-  const motionActive = props.route
+  const hasFlowLayer = Boolean(props.route || props.supplyChain);
+  const motionActive = hasFlowLayer
     ? playing && !props.state.reducedMotion
     : props.state.autoRotate;
   return (
     <div
       className={`globe-stage ${props.state.view === "both" ? "both-sides" : ""}${failed ? " globe-unavailable" : ""}`}
       data-product-route={props.route ? props.state.variant : undefined}
+      data-supply-stage={props.supplyChain?.stage?.id ?? props.supplyChain?.mode}
+      data-intel-mode={props.supplyChain?.mode}
       data-route-motion={
-        props.route
+        hasFlowLayer
           ? motionActive && !failed
             ? "playing"
             : "static"
           : undefined
       }
-      style={{ display: props.hidden ? "none" : undefined }}
+      style={
+        {
+          display: props.hidden ? "none" : undefined,
+          "--stage-accent": props.supplyChain?.accent,
+        } as CSSProperties
+      }
     >
       <div className="globe-render" ref={host}>
         {props.route && (
@@ -990,6 +1575,196 @@ export function Globe(props: Props) {
             </button>
           ))}
         </div>
+        {props.supplyChain && props.supplyChain.showPlants && (
+          <div ref={chainMarkers} className="globe-chain-markers">
+            {props.supplyChain.facilities.map((pt) => {
+              const fac = pt.facility;
+              const isSelected =
+                props.supplyChain?.selectedFacility === pt.atlasKey ||
+                props.supplyChain?.selectedFacility === fac.id;
+              return (
+                <button
+                  key={pt.atlasKey}
+                  type="button"
+                  className={`chain-facility-marker${isSelected ? " selected" : ""}${pt.role === "stalled" ? " stalled" : ""}${pt.role === "disrupted" ? " disrupted" : ""}`}
+                  data-facility-id={pt.atlasKey}
+                  style={
+                    {
+                      "--stage-accent": pt.color,
+                    } as CSSProperties
+                  }
+                  aria-label={`${fac.company} — ${fac.name}, ${fac.city}, ${fac.country} (${pt.techShortLabel}, ${FACILITY_STATE_LABELS[fac.facilityState]}).`}
+                  onPointerEnter={(event) => {
+                    dismissed.current = false;
+                    setHover({
+                      key: `chain-fac-${pt.atlasKey}`,
+                      preview: {
+                        kind: "chain-facility",
+                        facility: fac,
+                        stageName: pt.stageName,
+                        techShortLabel: pt.techShortLabel,
+                      },
+                      ...position(event.clientX, event.clientY),
+                    });
+                  }}
+                  onPointerMove={(event) => {
+                    if (dismissed.current) return;
+                    setHover({
+                      key: `chain-fac-${pt.atlasKey}`,
+                      preview: {
+                        kind: "chain-facility",
+                        facility: fac,
+                        stageName: pt.stageName,
+                        techShortLabel: pt.techShortLabel,
+                      },
+                      ...position(event.clientX, event.clientY),
+                    });
+                  }}
+                  onPointerLeave={() => {
+                    dismissed.current = false;
+                    setHover(null);
+                  }}
+                  onFocus={(event) => {
+                    if (dismissed.current) return;
+                    const rect = event.currentTarget.getBoundingClientRect();
+                    setHover({
+                      key: `chain-fac-${pt.atlasKey}`,
+                      preview: {
+                        kind: "chain-facility",
+                        facility: fac,
+                        stageName: pt.stageName,
+                        techShortLabel: pt.techShortLabel,
+                      },
+                      ...position(
+                        rect.left + rect.width / 2,
+                        rect.top + rect.height / 2,
+                      ),
+                    });
+                  }}
+                  onBlur={() => {
+                    dismissed.current = false;
+                    setHover(null);
+                  }}
+                  onClick={() => {
+                    setHover(null);
+                    props.supplyChain?.onFacility(pt.atlasKey);
+                  }}
+                >
+                  <span className="chain-marker-dot" />
+                  <span className="chain-marker-tag">
+                    {fac.company
+                      .replace(
+                        /\s*(?:Corporation|Holdings Corp\.|Inc\.|S\.A\.|SE)\b/g,
+                        "",
+                      )
+                      .split("/")[0]
+                      .split("(")[0]
+                      .trim()}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+        {props.supplyChain &&
+          props.supplyChain.showMaritime &&
+          props.supplyChain.chokepoints && (
+            <div ref={maritimeMarkers} className="globe-maritime-markers">
+              {props.supplyChain.chokepoints.map((cp) => {
+                const isSelected = props.supplyChain?.selectedChokepoint === cp.id;
+                return (
+                  <button
+                    key={cp.id}
+                    type="button"
+                    className={`maritime-strait-marker${isSelected ? " selected" : ""}`}
+                    data-chokepoint-id={cp.id}
+                    aria-pressed={isSelected}
+                    aria-label={`${cp.name} maritime chokepoint (${cp.linkedArcIds.length} linked trade corridors)`}
+                    onPointerEnter={(event) => {
+                      dismissed.current = false;
+                      setHover({
+                        key: `strait-${cp.id}`,
+                        preview: { kind: "maritime-strait", chokepoint: cp },
+                        ...position(event.clientX, event.clientY),
+                      });
+                    }}
+                    onPointerMove={(event) => {
+                      if (dismissed.current) return;
+                      setHover({
+                        key: `strait-${cp.id}`,
+                        preview: { kind: "maritime-strait", chokepoint: cp },
+                        ...position(event.clientX, event.clientY),
+                      });
+                    }}
+                    onPointerLeave={() => {
+                      dismissed.current = false;
+                      setHover(null);
+                    }}
+                    onClick={() => {
+                      setHover(null);
+                      props.supplyChain?.onChokepoint?.(
+                        isSelected ? null : cp.id,
+                      );
+                    }}
+                  >
+                    <span className="maritime-strait-diamond" />
+                    <span className="maritime-strait-tag">{cp.shortName}</span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        {props.supplyChain &&
+          props.supplyChain.showHiddenChampions &&
+          props.supplyChain.champions && (
+            <div ref={championMarkers} className="globe-champion-markers">
+              {props.supplyChain.champions.map((hc) => {
+                const isSelected = props.supplyChain?.selectedChampion === hc.id;
+                const isShocked = props.supplyChain?.championShockId === hc.id;
+                return (
+                  <button
+                    key={hc.id}
+                    type="button"
+                    className={`champion-marker${isSelected ? " selected" : ""}${isShocked ? " shocked" : ""}`}
+                    data-champion-id={hc.id}
+                    aria-pressed={isSelected || isShocked}
+                    aria-label={`Hidden Champion: ${hc.company} (${hc.hqCity}, ${hc.country}) — ${hc.secretChokepoint}`}
+                    onPointerEnter={(event) => {
+                      dismissed.current = false;
+                      setHover({
+                        key: `champ-${hc.id}`,
+                        preview: { kind: "hidden-champion", champion: hc },
+                        ...position(event.clientX, event.clientY),
+                      });
+                    }}
+                    onPointerMove={(event) => {
+                      if (dismissed.current) return;
+                      setHover({
+                        key: `champ-${hc.id}`,
+                        preview: { kind: "hidden-champion", champion: hc },
+                        ...position(event.clientX, event.clientY),
+                      });
+                    }}
+                    onPointerLeave={() => {
+                      dismissed.current = false;
+                      setHover(null);
+                    }}
+                    onClick={() => {
+                      setHover(null);
+                      props.supplyChain?.onChampion?.(
+                        isSelected ? null : hc.id,
+                      );
+                    }}
+                  >
+                    <span className="champion-marker-diamond" />
+                    <span className="champion-marker-tag">
+                      {hc.company.split("(")[0].split("/")[0].trim()}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          )}
         <GeographyPreview
           id={previewId}
           preview={hover?.preview ?? null}
@@ -1004,7 +1779,11 @@ export function Globe(props: Props) {
           onSite={selectGroupSite}
           onClose={closeGroup}
         />
-        {!props.route && !loading && !failed && props.sites.length === 0 && (
+        {!props.route &&
+          !props.supplyChain &&
+          !loading &&
+          !failed &&
+          props.sites.length === 0 && (
           <div className="globe-empty-sites" role="status">
             <span>
               No historical MRDS sites are included for{" "}
@@ -1046,53 +1825,185 @@ export function Globe(props: Props) {
         )}
       </div>
       {!failed && (
-        <>
-          <div className="globe-controls">
-            <button aria-label="Zoom out" onClick={() => api.current?.zoom(-1)}>
-              <Minus size={18} />
-            </button>
-            <button aria-label="Zoom in" onClick={() => api.current?.zoom(1)}>
-              <Plus size={18} />
-            </button>
-            <button
-              aria-label="Reset globe"
-              onClick={() => api.current?.reset()}
-            >
-              <RotateCcw size={16} />
-            </button>
-            <button
-              aria-label={
-                props.route
-                  ? motionActive
-                    ? "Pause route animation"
-                    : "Play route animation"
-                  : motionActive
-                    ? "Pause rotation"
-                    : "Resume rotation"
-              }
-              aria-pressed={motionActive}
-              disabled={props.state.reducedMotion}
-              onClick={() =>
-                props.route
-                  ? setPlaying(!playing)
-                  : props.onPatch({ autoRotate: !props.state.autoRotate })
-              }
-            >
-              {motionActive ? <Pause size={15} /> : <Play size={15} />}
-            </button>
+        <div className="globe-bottom-dock">
+          <div className="globe-bottom-controls-row">
+            {props.supplyChain?.mode === "tech-stage" &&
+              props.supplyChain.chain &&
+              props.supplyChain.stage &&
+              props.supplyChain.onStage && (
+              <div
+                className="globe-stage-hud"
+                role="navigation"
+                aria-label="Quick stage switch on 3D globe"
+              >
+                {props.supplyChain.chain.stages.map((st) => {
+                  const active = st.id === props.supplyChain?.stage?.id;
+                  return (
+                    <button
+                      key={st.id}
+                      type="button"
+                      className={active ? "active" : ""}
+                      aria-pressed={active}
+                      style={{ "--hud-accent": st.accent } as CSSProperties}
+                      onClick={() => props.supplyChain?.onStage?.(st.id)}
+                    >
+                      <i />
+                      <span>S{st.order}</span>
+                      <b>{st.shortName}</b>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+            <div className="globe-controls">
+              <button aria-label="Zoom out" onClick={() => api.current?.zoom(-1)}>
+                <Minus size={16} />
+              </button>
+              <button aria-label="Zoom in" onClick={() => api.current?.zoom(1)}>
+                <Plus size={16} />
+              </button>
+              <button
+                aria-label="Reset globe"
+                onClick={() => api.current?.reset()}
+              >
+                <RotateCcw size={15} />
+              </button>
+              <button
+                aria-label={
+                  hasFlowLayer
+                    ? motionActive
+                      ? "Pause route animation"
+                      : "Play route animation"
+                    : motionActive
+                      ? "Pause rotation"
+                      : "Resume rotation"
+                }
+                aria-pressed={motionActive}
+                disabled={props.state.reducedMotion}
+                onClick={() =>
+                  hasFlowLayer
+                    ? setPlaying(!playing)
+                    : props.onPatch({ autoRotate: !props.state.autoRotate })
+                }
+              >
+                {motionActive ? <Pause size={14} /> : <Play size={14} />}
+              </button>
+            </div>
           </div>
           <div className="globe-hint">
-            {props.route
-              ? "Drag to rotate · Zoom to inspect stages"
-              : "Drag to rotate · Scroll to zoom · Enter selects centered country"}
-            {!props.route && coverage.records > coverage.symbols && (
+            {props.supplyChain?.mode === "duel" && props.supplyChain.duelLabels ? (
+              <span className="globe-chain-legend globe-stress-legend">
+                <span>
+                  <i className="dot duel-a" /> {props.supplyChain.duelLabels.countryA}
+                </span>
+                <span>
+                  <i className="dot duel-b" /> {props.supplyChain.duelLabels.countryB}
+                </span>
+                {props.supplyChain.showMaritime && (
+                  <span>
+                    <i className="dot maritime-dot" /> 6 Maritime Straits
+                  </span>
+                )}
+              </span>
+            ) : props.supplyChain?.mode === "champion-shock" ? (
+              <span className="globe-chain-legend globe-stress-legend">
+                <span>
+                  <i className="dot disrupted" />{" "}
+                  {props.supplyChain.shockSummaryLabel ??
+                    "Single-Company Chokepoint"}
+                </span>
+                <span>
+                  <i className="dot alt-pipe" /> Downstream exposed hubs
+                </span>
+                <span>
+                  <i className="dot champion-dot" />{" "}
+                  {props.supplyChain.champions?.length ?? 32} Hidden Champions
+                </span>
+              </span>
+            ) : props.supplyChain?.mode === "stress" ? (
+              <span className="globe-chain-legend globe-stress-legend">
+                <span>
+                  <i className="dot disrupted" />{" "}
+                  {props.supplyChain.shockSummaryLabel ?? "Disrupted hub"}
+                </span>
+                <span>
+                  <i className="dot alt-op" /> Operating ex-country
+                </span>
+                <span>
+                  <i className="dot alt-pipe" /> Ramping / planned
+                </span>
+                <span>
+                  <i className="dot stalled-plant" /> Stalled / paused
+                </span>
+                {props.supplyChain.showHiddenChampions && (
+                  <span>
+                    <i className="dot champion-dot" />{" "}
+                    {props.supplyChain.champions?.length ?? 32} Hidden Champions
+                  </span>
+                )}
+                {props.supplyChain.showMaritime && (
+                  <span>
+                    <i className="dot maritime-dot" /> 6 Maritime Straits
+                  </span>
+                )}
+              </span>
+            ) : props.supplyChain?.mode === "global" ? (
+              <span className="globe-chain-legend globe-stress-legend">
+                <span>
+                  <i className="dot active-plant" />{" "}
+                  {props.supplyChain.legendSummary ??
+                    `${props.supplyChain.facilities.length} plants · ${props.supplyChain.arcs.length} corridors`}
+                </span>
+                <span>
+                  <i className="dot stalled-plant" /> Care &amp; maint. / paused
+                </span>
+                {props.supplyChain.showHiddenChampions && (
+                  <span>
+                    <i className="dot champion-dot" />{" "}
+                    {props.supplyChain.champions?.length ?? 32} Hidden Champions
+                  </span>
+                )}
+                {props.supplyChain.showMaritime && (
+                  <span>
+                    <i className="dot maritime-dot" /> 6 Maritime Straits
+                  </span>
+                )}
+              </span>
+            ) : props.supplyChain ? (
+              <span className="globe-chain-legend">
+                <span className="globe-legend-ramp">
+                  <small>0%</small>
+                  <i />
+                  <small>100%</small>
+                </span>
+                <span>
+                  {props.supplyChain.activeSubsegmentLabel
+                    ? `${props.supplyChain.activeSubsegmentLabel} · `
+                    : ""}
+                  {props.supplyChain.showHiddenChampions
+                    ? `${props.supplyChain.champions?.length ?? 32} Hidden Champions ON · `
+                    : ""}
+                  {props.supplyChain.showMaritime
+                    ? "6 Maritime Straits ON · "
+                    : ""}
+                  Drag to rotate · Click countries or plants
+                </span>
+              </span>
+            ) : props.route ? (
+              "Drag to rotate · Zoom to inspect stages"
+            ) : (
+              "Drag to rotate · Scroll to zoom · Enter selects centered country"
+            )}
+            {!props.route &&
+              !props.supplyChain &&
+              coverage.records > coverage.symbols && (
               <span>
                 {coverage.symbols} symbols represent {coverage.records} records
                 at this scale; numbered symbols open member lists
               </span>
             )}
           </div>
-        </>
+        </div>
       )}
     </div>
   );

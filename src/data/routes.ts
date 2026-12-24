@@ -1,6 +1,6 @@
 import { geoDistance, geoInterpolate } from "d3-geo";
 
-export const routesRevision = "routes-2026-11-24.1";
+export const routesRevision = "routes-2026-12-23.1";
 
 export type RouteStop = {
   city: string;
@@ -365,6 +365,118 @@ export const productRoutes: Readonly<Record<string, ProductRoute>> = {
         url: "https://news.fnal.gov/2023/12/first-u-s-built-focusing-magnet-for-lhc-upgrade-arrives-at-cern/",
       },
     ],
+  },
+  "ai-hyperscale": {
+    title: "Ultra-pure quartz & ABF for AI accelerators",
+    kind: "illustrative",
+    stops: [
+      stop("Spruce Pine, United States", 35.92, -82.06, "Ultra-pure quartz"),
+      stop("Kawasaki, Japan", 35.53, 139.7, "Ajinomoto ABF dielectric film"),
+      stop("Hsinchu, Taiwan", 24.78, 121.0, "AI GPU packaging"),
+    ],
+    sources: [
+      {
+        label: "Sibelco Spruce Pine operations",
+        url: "https://www.sibelco.com/",
+      },
+      {
+        label: "Ajinomoto Fine-Techno ABF",
+        url: "https://www.aft-website.com/en/",
+      },
+    ],
+    note: "Illustrates how Spruce Pine quartz and Japanese ABF substrates feed frontier AI chip packaging.",
+  },
+  "grid-power": {
+    title: "GOES electrical steel to large power transformers",
+    kind: "illustrative",
+    stops: [
+      stop("Butler, United States", 40.86, -79.92, "Sole U.S. GOES steel mill"),
+      stop("South Boston, United States", 36.7, -78.9, "Large power transformer"),
+    ],
+    sources: [
+      {
+        label: "Cleveland-Cliffs SEC filings",
+        url: "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+      },
+      {
+        label: "Hitachi Energy transformers",
+        url: "https://www.hitachienergy.com/",
+      },
+    ],
+    note: "Representative U.S. GOES-to-LPT corridor; customer-specific utility deliveries are unspecified.",
+  },
+  "humanoid-robot": {
+    title: "Precision strain-wave reducers for humanoid actuators",
+    kind: "illustrative",
+    stops: [
+      stop("Azumino, Japan", 36.34, 137.88, "Strain-wave gear machining"),
+      stop("San Jose, United States", 37.39, -122.08, "Humanoid actuator integration"),
+    ],
+    sources: [
+      {
+        label: "Harmonic Drive Systems",
+        url: "https://www.hds.co.jp/english/",
+      },
+    ],
+    note: "Illustrates precision strain-wave gear supply into humanoid actuator assembly.",
+  },
+  "industrial-robot": {
+    title: "Cycloidal RV reducers to European robotics",
+    kind: "illustrative",
+    stops: [
+      stop("Tsu, Japan", 34.72, 136.51, "Cycloidal RV reducer"),
+      stop("Västerås, Sweden", 59.61, 16.54, "Articulated robot assembly"),
+    ],
+    sources: [
+      {
+        label: "Nabtesco precision reducers",
+        url: "https://www.nabtesco.com/en/",
+      },
+      {
+        label: "ABB Form 20-F (SEC EDGAR)",
+        url: "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+      },
+    ],
+    note: "Representative industrial robot reducer-to-OEM stage sequence.",
+  },
+  "superconducting-qpu": {
+    title: "Tritium-decay Helium-3 to dilution-cooled QPUs",
+    kind: "illustrative",
+    stops: [
+      stop("Aiken, United States", 33.34, -81.74, "Tritium-decay He-3 recovery"),
+      stop("Helsinki, Finland", 60.22, 24.87, "10 mK dilution refrigerator"),
+      stop("Yorktown Heights, United States", 41.21, -73.8, "Superconducting QPU"),
+    ],
+    sources: [
+      {
+        label: "U.S. DOE Isotope Program",
+        url: "https://www.isotopes.gov/",
+      },
+      {
+        label: "Bluefors cryogenics",
+        url: "https://bluefors.com/",
+      },
+    ],
+    note: "Illustrates nuclear-stockpile He-3, Finnish dilution cryostats and superconducting QPU stages.",
+  },
+  "spin-qubit": {
+    title: "Centrifuge-enriched Silicon-28 for spin qubits",
+    kind: "illustrative",
+    stops: [
+      stop("Almelo, Netherlands", 52.35, 6.69, "Gas-centrifuge Si-28 enrichment"),
+      stop("Delft, Netherlands", 52.0, 4.37, "Spin-qubit heterostructure"),
+    ],
+    sources: [
+      {
+        label: "Urenco Stable Isotopes",
+        url: "https://www.urenco.com/",
+      },
+      {
+        label: "Ernst et al. (2024), Molecules",
+        url: "https://doi.org/10.3390/molecules29174222",
+      },
+    ],
+    note: "Representative stable-isotope gas centrifuge to spin-free silicon qubit sequence.",
   },
 };
 

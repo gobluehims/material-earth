@@ -2,6 +2,17 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { formatValue, materialById, measureNames, sourceById } from "../data";
 import { siteKind, siteKindLabel } from "../data/geography.mjs";
+import {
+  FACILITY_STATE_LABELS,
+  STATUS_LABELS,
+  type GlobeCountryScore,
+  type SupplyChainFacility,
+} from "../data/supply-chains";
+import {
+  HIDDEN_CHAMPION_CATEGORY_LABELS,
+  type HiddenChampion,
+  type MaritimeChokepoint,
+} from "../data/intel-overlays";
 import type { Measure, Site, Statistic } from "../types";
 
 export type Preview =
@@ -12,6 +23,34 @@ export type Preview =
       material: string;
       measure: Measure;
       row?: Statistic;
+    }
+  | {
+      kind: "chain-facility";
+      facility: SupplyChainFacility;
+      stageName: string;
+      techShortLabel?: string;
+    }
+  | {
+      kind: "chain-country";
+      country: string;
+      stageName: string;
+      score?: GlobeCountryScore;
+      furthestStageLabel?: string;
+    }
+  | {
+      kind: "intel-country";
+      country: string;
+      eyebrow: string;
+      summary: string;
+      plantCount: number;
+    }
+  | {
+      kind: "maritime-strait";
+      chokepoint: MaritimeChokepoint;
+    }
+  | {
+      kind: "hidden-champion";
+      champion: HiddenChampion;
     };
 
 export function GeographyPreview({
@@ -116,6 +155,198 @@ export function GeographyPreview({
             Historical inventory; current operation is not verified. Select to
             inspect every member.
           </small>
+        )}
+      </div>
+    );
+  }
+  if (preview.kind === "chain-facility") {
+    const { facility, stageName, techShortLabel } = preview;
+    const facSource = sourceById[facility.capacity.provenance.sourceId];
+    return (
+      <div
+        ref={card}
+        id={id}
+        className="geography-preview"
+        role="tooltip"
+        style={placed}
+      >
+        <span className="preview-eyebrow">
+          {techShortLabel ? `${techShortLabel} · ` : ""}
+          {stageName} · {FACILITY_STATE_LABELS[facility.facilityState]}
+        </span>
+        <strong>
+          {facility.company} — {facility.name}
+        </strong>
+        <p>
+          {facility.city}, {facility.country}
+        </p>
+        <dl>
+          <div>
+            <dt>Product form</dt>
+            <dd>{facility.productForm}</dd>
+          </div>
+          <div>
+            <dt>Capacity / figure</dt>
+            <dd>
+              {facility.capacity.display} (
+              {STATUS_LABELS[facility.capacity.provenance.status]} ·{" "}
+              {facility.capacity.provenance.date})
+            </dd>
+          </div>
+          <div>
+            <dt>Scope</dt>
+            <dd>{facility.capacity.provenance.scope}</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd>
+              {facSource?.publisher ?? facility.capacity.provenance.sourceId} ·{" "}
+              {facility.capacity.provenance.locator}
+            </dd>
+          </div>
+        </dl>
+      </div>
+    );
+  }
+  if (preview.kind === "chain-country") {
+    const { country, stageName, score, furthestStageLabel } = preview;
+    const scoreSource = score
+      ? sourceById[score.provenance.sourceId]
+      : undefined;
+    return (
+      <div
+        ref={card}
+        id={id}
+        className="geography-preview"
+        role="tooltip"
+        style={placed}
+      >
+        <span className="preview-eyebrow">{stageName}</span>
+        <strong>{country}</strong>
+        {furthestStageLabel && (
+          <p>Value-chain depth: {furthestStageLabel}</p>
+        )}
+        {score ? (
+          <dl>
+            <div>
+              <dt>Stage share</dt>
+              <dd>
+                {score.display}
+                {score.isBloc && score.blocName
+                  ? ` (${score.blocName} regional aggregate)`
+                  : ""}
+              </dd>
+            </div>
+            <div>
+              <dt>Segment</dt>
+              <dd>{score.subsegmentLabel}</dd>
+            </div>
+            <div>
+              <dt>Date & status</dt>
+              <dd>
+                {score.provenance.date} ·{" "}
+                {STATUS_LABELS[score.provenance.status]}
+              </dd>
+            </div>
+            <div>
+              <dt>Source</dt>
+              <dd>
+                {scoreSource?.publisher ?? score.provenance.sourceId} ·{" "}
+                {score.provenance.locator}
+              </dd>
+            </div>
+          </dl>
+        ) : (
+          <p>No reported top-country share for this stage segment.</p>
+        )}
+      </div>
+    );
+  }
+  if (preview.kind === "maritime-strait") {
+    const cp = preview.chokepoint;
+    return (
+      <div
+        ref={card}
+        id={id}
+        className="geography-preview"
+        role="tooltip"
+        style={placed}
+      >
+        <span className="preview-eyebrow">
+          Maritime Chokepoint · {cp.region}
+        </span>
+        <strong>{cp.name}</strong>
+        <p>{cp.corridorRole}</p>
+        <dl>
+          <div>
+            <dt>Verified benchmark</dt>
+            <dd>{cp.metricDisplay}</dd>
+          </div>
+          <div>
+            <dt>Linked trade arcs</dt>
+            <dd>{cp.linkedArcIds.length} mapped cross-border corridors</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd>
+              {cp.provenance.locator} ({cp.provenance.date})
+            </dd>
+          </div>
+        </dl>
+      </div>
+    );
+  }
+  if (preview.kind === "hidden-champion") {
+    const hc = preview.champion;
+    return (
+      <div
+        ref={card}
+        id={id}
+        className="geography-preview champion-preview"
+        role="tooltip"
+        style={placed}
+      >
+        <span className="preview-eyebrow">
+          Hidden Champion · {HIDDEN_CHAMPION_CATEGORY_LABELS[hc.category]}
+        </span>
+        <strong>
+          {hc.company} ({hc.hqCity}, {hc.country})
+        </strong>
+        <dl>
+          <div>
+            <dt>Public identity</dt>
+            <dd>{hc.publicIdentity}</dd>
+          </div>
+          <div>
+            <dt>Secret chokepoint</dt>
+            <dd>{hc.secretChokepoint}</dd>
+          </div>
+          <div>
+            <dt>Verified share / scale</dt>
+            <dd>{hc.shareDisplay}</dd>
+          </div>
+        </dl>
+        <small>Click to open dossier &amp; 1-click Single-Company Shock.</small>
+      </div>
+    );
+  }
+  if (preview.kind === "intel-country") {
+    return (
+      <div
+        ref={card}
+        id={id}
+        className="geography-preview"
+        role="tooltip"
+        style={placed}
+      >
+        <span className="preview-eyebrow">{preview.eyebrow}</span>
+        <strong>{preview.country}</strong>
+        <p>{preview.summary}</p>
+        {preview.plantCount > 0 && (
+          <p className="preview-caveat">
+            {preview.plantCount} verified named plant
+            {preview.plantCount === 1 ? "" : "s"} mapped in {preview.country}.
+          </p>
         )}
       </div>
     );

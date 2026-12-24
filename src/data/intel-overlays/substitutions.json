@@ -1,0 +1,483 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-23.2",
+  "reviewedAt": "2026-12-23",
+  "substitutions": [
+    {
+      "id": "sub-bat-lfp",
+      "technologyId": "batteries",
+      "chokepointBypassed": "DRC Cobalt (74.2% mine / >75% China CoSO₄) & Indonesian Nickel (~65% mine)",
+      "baseline": "NMC811 (LiNi₀.₈Mn₀.₁Co₀.₁O₂)",
+      "alternative": "LFP (Lithium Iron Phosphate, LiFePO₄)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Eliminates 100% of cathode nickel (0.70 kg/kWh) and cobalt (0.09 kg/kWh) per Argonne Table 12, but requires ~11% more anode graphite (1.09 vs. 0.98 kg/kWh) and shifts dependence to China's 98% LFP CAM & 70% purified phosphoric acid.",
+      "performanceTradeOff": "Lower cell-level gravimetric energy density than high-nickel NMC (shorter pack range per kg), traded for higher thermal stability, longer cycle life, and lower BOM cost.",
+      "keyMetricDisplay": "0 kg Ni/Co per kWh · +11% graphite",
+      "provenance": {
+        "sourceId": "anl-battery-intensity",
+        "url": "https://publications.anl.gov/anlpubs/2024/03/187907.pdf#page=101",
+        "date": "2024-03",
+        "scope": "Argonne ANL-24/06 Table 12 (BatPaC intensities) paired with IEA GCMO 2026 p. 73 on China's LFP cathode concentration.",
+        "status": "reported",
+        "locator": "Argonne ANL-24/06 Table 12 p. 83 (PDF p. 101)"
+      }
+    },
+    {
+      "id": "sub-bat-naion",
+      "technologyId": "batteries",
+      "chokepointBypassed": "Lithium chemicals (~75% China refining) & Natural flake/spherical graphite (94% China)",
+      "baseline": "LFP / NMC Lithium-Ion",
+      "alternative": "Sodium-Ion (Na-ion, Layered Oxide / Prussian White + Hard Carbon)",
+      "maturity": "early-commercial",
+      "materialTradeOff": "Only commercial-track rechargeable EV chemistry free of lithium, cobalt, and copper anode foil (uses aluminum anode current collectors & hard carbon); however, >90% of announced Na-ion manufacturing capacity is also located in China (IEA).",
+      "performanceTradeOff": "Lower gravimetric & volumetric energy density than LFP/NMC and historically shorter cycle life; superior low-temperature discharge performance and potential 20%–30% cell cost advantage at scale when lithium prices are elevated (IEA; Yao et al. 2025).",
+      "keyMetricDisplay": "0% Li/Co · >90% planned capacity in China",
+      "provenance": {
+        "sourceId": "ov-yao-naion-2025",
+        "url": "https://doi.org/10.1038/s41560-024-01701-9",
+        "date": "2025-01-13",
+        "scope": "Techno-economic roadmap across >6,000 scenarios comparing Na-ion vs. Li-ion (Yao et al., Nature Energy 2025), corroborated by IEA Batteries 2024 pp. 27, 46, 79 & IEA GCMO 2026 p. 72.",
+        "status": "estimated",
+        "locator": "Yao et al. (2025), Nature Energy & IEA Batteries 2024 pp. 46, 79"
+      }
+    },
+    {
+      "id": "sub-mot-eesm",
+      "technologyId": "motors",
+      "chokepointBypassed": "China 85% Magnet REE Refining, 99% HREE (Dy/Tb) & 92% NdFeB Magnets",
+      "baseline": "Interior Permanent-Magnet Synchronous Motor (NdFeB + Dy/Tb)",
+      "alternative": "Externally Excited / Wound-Rotor Synchronous Motor (EESM & Inductive Brushless EESM)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "100% rare-earth-free rotor; replaces NdFeB permanent magnets with copper field windings and laminated electrical steel (increases copper intensity slightly while eliminating Nd/Pr/Dy/Tb).",
+      "performanceTradeOff": "Adjustable rotor field delivers high partial-load highway efficiency and zero drag losses at coast; traditional brushed designs add slip-ring wear, which rotary-transformer inductive excitation resolves at the cost of power-electronics complexity (Müller et al. 2023).",
+      "keyMetricDisplay": "0 g rare earths · active rotor excitation",
+      "provenance": {
+        "sourceId": "ov-muller-eesm-2023",
+        "url": "https://doi.org/10.3390/en16041657",
+        "date": "2023-02-07",
+        "scope": "Design, optimization, and measurement of brushless inductive electrically excited synchronous machine (EESM) for EVs; corroborated by US DOE Rare Earth Permanent Magnets Deep Dive (2022).",
+        "status": "reported",
+        "locator": "Müller et al. (2023), Energies 16(4):1657 & DOE Magnets 2022"
+      }
+    },
+    {
+      "id": "sub-mot-ferrite-im",
+      "technologyId": "motors",
+      "chokepointBypassed": "China/Myanmar Heavy & Light Rare Earth Permanent Magnets",
+      "baseline": "Sintered NdFeB Permanent-Magnet Traction Motor",
+      "alternative": "Ferrite-Assisted Synchronous Reluctance / Squirrel-Cage Induction Motor (IM)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Uses abundant iron-oxide ceramic ferrite or copper/aluminum squirrel-cage rotors with zero rare earths; already mature in secondary EV axles, industrial motors, and geared wind turbines (DOE Magnets 2022; IEA GCMO 2026 p. 185).",
+      "performanceTradeOff": "Lower magnetic flux density and torque density require larger, heavier motor frames for equivalent peak output; ferrite magnets are vulnerable to irreversible demagnetization at extreme cold temperatures, while induction rotors incur higher rotor I²R heat losses.",
+      "keyMetricDisplay": "0% REE · larger frame / lower torque density",
+      "provenance": {
+        "sourceId": "ov-podmiljsak-motors-2024",
+        "url": "https://doi.org/10.3390/ma17040848",
+        "date": "2024-02-09",
+        "scope": "Review of NdFeB vs. ferrite, induction, and rare-earth-free EV motor architectures (Podmiljšak et al., Materials 2024), paired with US DOE Magnets 2022 pp. 34–35 & IEA GCMO 2026 p. 185.",
+        "status": "reported",
+        "locator": "Podmiljšak et al. (2024), Materials 17(4):848 & IEA GCMO 2026 p. 185"
+      }
+    },
+    {
+      "id": "sub-mot-gbd",
+      "technologyId": "motors",
+      "chokepointBypassed": "China & Myanmar ~99% Heavy REE (Dysprosium & Terbium) Separation",
+      "baseline": "Conventional High-Dy NdFeB Traction Magnet (8.5–11 wt% HREE)",
+      "alternative": "Grain-Boundary-Diffused (GBD) Low-HREE NdFeB Magnet (~2 wt% HREE)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Concentrates Dy/Tb strictly on magnet grain surfaces rather than bulk volume, cutting HREE content from ~8.5–11 wt% toward ~2 wt% while still requiring NdPr light rare earths (IEA GCMO 2026 p. 185; DOE Magnets 2022 p. 35).",
+      "performanceTradeOff": "Maintains high-temperature coercivity in thin EV traction magnet blocks; less effective on thick wind-turbine magnets and constrained by IP licensing and diffusion throughput.",
+      "keyMetricDisplay": "~8.5–11% → ~2% HREE wt% in EV magnets",
+      "provenance": {
+        "sourceId": "iea-gcmo-2026",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026-07",
+        "scope": "IEA GCMO 2026 magnet innovation section: high-performance EV magnets use ~8.5–11% HREE vs. ~2% in latest GBD designs; Japan reduced total REE demand nearly 30% below 2010 levels via motor redesign.",
+        "status": "reported",
+        "locator": "IEA GCMO 2026, p. 185 & US DOE Magnets 2022 p. 35"
+      }
+    },
+    {
+      "id": "sub-semi-si-vs-wbg",
+      "technologyId": "semiconductors",
+      "chokepointBypassed": "China 99% Primary Gallium & 200 mm 4H-SiC PVT Boule Yield Constraints",
+      "baseline": "SiC MOSFET (800 V+ EV Traction) & GaN HEMT (Fast Power)",
+      "alternative": "Silicon IGBT / Superjunction MOSFET (Power Fallback) & GaN-on-Silicon Epitaxy",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Silicon IGBTs eliminate SiC boule bottlenecks and gallium completely using globally distributed 200/300 mm silicon fabs; GaN-on-Si uses only a ~1 µm thin epitaxial GaN layer on low-cost silicon wafers, consuming minimal gallium mass (DOE Semi 2022 p. 22).",
+      "performanceTradeOff": "Falling back from SiC/GaN to Silicon sacrifices 10×–100× switching speed, incurs higher inverter conduction/switching losses, and increases thermal heatsink and passive component weight (DOE Semi 2022 p. 12).",
+      "keyMetricDisplay": "~1 µm GaN-on-Si layer · Si fallback 10–100× slower",
+      "provenance": {
+        "sourceId": "ov-doe-semi-2022",
+        "url": "https://www.energy.gov/sites/default/files/2022-02/Semiconductor%20Supply%20Chain%20Report%20-%20Final.pdf",
+        "date": "2022-02",
+        "scope": "US DOE Semiconductor Supply Chain Deep Dive: WBG devices switch 10–100× faster than Si; GaN power devices use a ~1 µm GaN layer on non-gallium Si wafers (paired with Infineon WBG technical documentation).",
+        "status": "reported",
+        "locator": "US DOE Semiconductor Deep Dive (2022), pp. 12, 22"
+      }
+    },
+    {
+      "id": "sub-h2-alkaline",
+      "technologyId": "hydrogen",
+      "chokepointBypassed": "South Africa >80% Iridium, 70.6% Platinum & PFSA Fluoropolymer Membranes",
+      "baseline": "PEM Water Electrolyser (~300 kg Ir/GW + Pt + Ti PTL + PFSA)",
+      "alternative": "Alkaline Water Electrolyser (AWE / ALK — Liquid KOH + Ni Electrodes)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Eliminates 100% of iridium, platinum, titanium fiber PTLs, and fluorinated PFSA membranes using nickel-based electrodes and liquid KOH; however, shifts manufacturing exposure to China's 60% global electrolyser capacity dominated by ALK (IEA GHR 2026 p. 95–97).",
+      "performanceTradeOff": "Lower current density (~0.2–0.6 A/cm² vs. PEM ~1.5–3.0 A/cm²), larger physical plant footprint, and slower cold-start/dynamic load following for intermittent wind/solar (Shiva Kumar & Lim 2022; DOE Electrolyzers 2022).",
+      "keyMetricDisplay": "0 kg Ir/GW · 0.2–0.6 A/cm² current density",
+      "provenance": {
+        "sourceId": "ov-shivakumar-h2-2022",
+        "url": "https://doi.org/10.1016/j.egyr.2022.10.127",
+        "date": "2022-10-25",
+        "scope": "Comparative review of Alkaline, PEM, AEM, and SOEC water electrolysis (Energy Reports 2022), paired with IEA Global Hydrogen Review 2026 pp. 95–97, 186.",
+        "status": "reported",
+        "locator": "Shiva Kumar & Lim (2022), Energy Reports 8:13793–13813 & IEA GHR 2026 p. 97"
+      }
+    },
+    {
+      "id": "sub-h2-aem-lowir",
+      "technologyId": "hydrogen",
+      "chokepointBypassed": "Bushveld Iridium Scarcity (~7–8 t/yr Global Primary Supply)",
+      "baseline": "Commercial PEM Electrolyser (~300 kg Ir/GW in 2024–2025)",
+      "alternative": "Anion Exchange Membrane (AEM) & Ultra-Low-Ir PEM (≤100 kg Ir/GW)",
+      "maturity": "pilot-demonstration",
+      "materialTradeOff": "AEM uses an alkaline polymer membrane enabling PGM-free or trace-PGM non-precious catalysts (Ni/Fe/Co); advanced nanoporous/thin-film PEM catalysts cut iridium from 670 kg/GW (2020) → 300 kg/GW (2024) → 100 kg/GW 2030 target (Ohmium reported 56 kg/GW; IEA GHR 2026 p. 186).",
+      "performanceTradeOff": "AEM combines compact solid-polymer design with non-PGM catalysts but faces shorter membrane chemical lifetime and lower commercial stack scale than mature ALK or PEM.",
+      "keyMetricDisplay": "300 → 100 kg Ir/GW 2030 target (56 kg demo)",
+      "provenance": {
+        "sourceId": "sc-h2-iea-ghr-2026",
+        "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf",
+        "date": "2026",
+        "scope": "IEA Global Hydrogen Review 2026 Chapter 6: PEM iridium intensity trajectory (670 kg/GW in 2020 → 300 kg/GW in 2024–2025 → 100 kg/GW 2030 target; Ohmium 56 kg/GW demonstration).",
+        "status": "reported",
+        "locator": "IEA Global Hydrogen Review 2026, p. 170 & p. 186"
+      }
+    },
+    {
+      "id": "sub-mag-sealed-mri",
+      "technologyId": "magnets",
+      "chokepointBypassed": "Qatar Ras Laffan 33.2%–35% Liquid Helium Outages & UN 1963 ISO Tank Logistics",
+      "baseline": "Wet-Bath Liquid-Helium MRI Magnet (~1,500 L LHe + periodic refills)",
+      "alternative": "Sealed-for-Life Low-Helium MRI (Siemens DryCool 0.7 L / Philips BlueSeal 7 L)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Cuts hospital liquid-helium inventory by >99% (0.7 L to 7 L hermetically sealed for product life) and eliminates quench vent pipes, but still winds NbTi coils (retaining Brazil's 92.9% niobium exposure).",
+      "performanceTradeOff": "Commercialized at 0.55 T to 1.5 T clinical MRI field strengths with zero routine LHe boil-off refills; higher-field 3 T–7 T and accelerator magnets still require larger cryogenic inventories.",
+      "keyMetricDisplay": "0.7–7 L sealed He vs. ~1,500 L (>99% cut)",
+      "provenance": {
+        "sourceId": "sc-mag-siemens-dc",
+        "url": "https://www.siemens-healthineers.com/magnetic-resonance-imaging/technologies-and-innovations/drycool-technology",
+        "date": "2026",
+        "scope": "Siemens Healthineers DryCool (0.7 L sealed He) & Philips BlueSeal (7 L sealed He) clinical MRI magnet architectures vs. legacy ~1,500 L wet cryostats.",
+        "status": "reported",
+        "locator": "Siemens DryCool & Philips BlueSeal technical disclosures"
+      }
+    },
+    {
+      "id": "sub-mag-rebco-hts",
+      "technologyId": "magnets",
+      "chokepointBypassed": "Brazil 92.9% Pyrochlore Niobium (NbTi / Nb₃Sn) & 1.9–4.2 K Liquid Helium Baths",
+      "baseline": "Low-Temperature Superconductors (NbTi / Nb₃Sn at 1.9–4.2 K)",
+      "alternative": "2G REBCO High-Temperature Superconductor (HTS) Tape at ~20 K",
+      "maturity": "pilot-demonstration",
+      "materialTradeOff": "Eliminates niobium and deep 4.2 K liquid-helium bath cooling using rare-earth barium copper oxide (REBCO) coated conductor tape on Hastelloy substrate; shifts material exposure toward rare earths (Y/Gd/Eu), silver, and specialty tape manufacturing.",
+      "performanceTradeOff": "Enables >20 T magnetic fields at ~20 K cryocooler temperatures (MIT/CFS SPARC tokamak 20 T model coil; Creely et al. 2020), drastically shrinking fusion/accelerator magnet volume; trades high tape cost and slower normal-zone quench propagation.",
+      "keyMetricDisplay": "20 T at ~20 K · 0% niobium · LHe-free cryocooling",
+      "provenance": {
+        "sourceId": "ov-creely-sparc-2020",
+        "url": "https://doi.org/10.1017/s0022377820001257",
+        "date": "2020-09-29",
+        "scope": "SPARC compact high-field tokamak (B₀ = 12.2 T on axis, >20 T on coil) using REBCO HTS magnets (Creely et al., J. Plasma Physics 2020) & MIT/CFS Sept. 2021 20 T model coil demonstration.",
+        "status": "reported",
+        "locator": "Creely et al. (2020), J. Plasma Phys. 86(5) & MIT News (2021-09-08)"
+      }
+    },
+    {
+      "id": "sub-clk-csac-optical",
+      "technologyId": "clocks",
+      "chokepointBypassed": "Bulky Space-Qualified Rb-87 Discharge-Lamp RAFS Supply Bottlenecks",
+      "baseline": "Lamp-Pumped Rubidium Atomic Frequency Standard (RAFS, ~1–2 kg, ~10–15 W)",
+      "alternative": "Chip-Scale Atomic Clock (CSAC, CPT Micro-Cell) & Photonic Optical Atomic Clocks",
+      "maturity": "early-commercial",
+      "materialTradeOff": "CSAC shrinks alkali vapor volume to microgram-scale MEMS silicon/glass cells (Cs-133 or Rb-87) interrogated by a 795/894 nm VCSEL (retaining trace GaAs VCSEL exposure); optical atomic clocks replace microwave cavities with Sr/Yb/Rb optical transitions and silicon-photonic combs (Newman et al. 2019).",
+      "performanceTradeOff": "Commercial CSAC slashes size/power (<150 mW, ~17 cm³) for tactical holdover but has weaker long-term drift than GNSS RAFS due to VCSEL light shifts; laboratory optical clocks reach 18-digit accuracy while chip-scale optical integration remains prototype-stage.",
+      "keyMetricDisplay": "CSAC <150 mW · Lab optical clocks 10⁻¹⁸ accuracy",
+      "provenance": {
+        "sourceId": "ov-nist-optclock-2019",
+        "url": "https://www.nist.gov/publications/architecture-photonic-integration-optical-atomic-clock",
+        "date": "2019-05-20",
+        "scope": "Newman et al. (2019, Optica 6:680, NIST) chip-scale photonic optical atomic clock architecture (arXiv:1811.00616) paired with NIST CSAC documentation.",
+        "status": "reported",
+        "locator": "Newman et al. (2019), Optica 6(5):680 (NIST) & NIST CSAC"
+      }
+    },
+    {
+      "id": "sub-turb-rene-n4",
+      "technologyId": "turbines",
+      "chokepointBypassed": "Chile 48.4% Byproduct Rhenium & Zircon-Byproduct Hafnium Separation",
+      "baseline": "2nd-Gen Single-Crystal CMSX-4 (3.0 wt% Re, 0.1 wt% Hf)",
+      "alternative": "1st-Gen Rhenium-Free Single-Crystal Superalloy (René N4 — 0% Re, 0% Hf)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Completely eliminates rhenium (3.0 wt%) and hafnium (0.1 wt%), using 0.5 wt% niobium and higher molybdenum (2.0 vs. 0.6 wt%) for solid-solution strengthening (Harris et al. 1992 Tables I–II).",
+      "performanceTradeOff": "Lower high-temperature creep-rupture strength than 3%–6% Re 2nd/3rd-generation single crystals, imposing lower turbine entry temperatures, higher cooling air bleed, or shorter hot-section blade life (NASA TM-2009-215819).",
+      "keyMetricDisplay": "0 wt% Re · 0 wt% Hf (vs. 3.0% Re CMSX-4)",
+      "provenance": {
+        "sourceId": "superalloys",
+        "url": "https://www.tms.org/Superalloys/10.7449/1992/Superalloys_1992_297_306.pdf#page=2",
+        "date": "1992",
+        "scope": "Nominal single-crystal compositions comparing René N4 (0% Re, 0% Hf, 0.5% Nb) vs. CMSX-4 (3% Re, 0.1% Hf); paired with NASA TM-2009-215819.",
+        "status": "reported",
+        "locator": "Harris et al., TMS Superalloys 1992, Tables I–II pp. 298–299"
+      }
+    },
+    {
+      "id": "sub-turb-cmc",
+      "technologyId": "turbines",
+      "chokepointBypassed": "Nickel-Cobalt-Rhenium-Hafnium Superalloy Hot-Section Mass & Cooling Limits",
+      "baseline": "Cast Single-Crystal Ni-Re Superalloy Hot-Section Parts",
+      "alternative": "SiC/SiC Ceramic Matrix Composites (CMCs) with Environmental Barrier Coatings",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Replaces dense nickel-cobalt-rhenium superalloys with silicon-carbide fiber / SiC matrix composites in static hot-section shrouds, combustor liners, and nozzles (already flying on commercial narrowbody/widebody engines).",
+      "performanceTradeOff": "Significantly lower density (~1/3 of Ni superalloys) and higher uncooled temperature capability improve engine fuel burn; ceramic fracture sensitivity and moisture-recession EBC durability currently restrict CMCs primarily to static parts rather than rotating HPT blades (Shvydyuk et al. 2023).",
+      "keyMetricDisplay": "0% Ni/Co/Re in CMC shrouds · ~1/3 alloy density",
+      "provenance": {
+        "sourceId": "ov-shvydyuk-cmc-2023",
+        "url": "https://doi.org/10.3390/ceramics6010012",
+        "date": "2023-01-10",
+        "scope": "Review of ceramic matrix composites (SiC/SiC CMCs) and thermal/environmental barrier coatings in aeronautic propulsion (Ceramics 2023).",
+        "status": "reported",
+        "locator": "Shvydyuk et al. (2023), Ceramics 6(1):12"
+      }
+    },
+    {
+      "id": "sub-aero-cfrp-revert",
+      "technologyId": "aerospace",
+      "chokepointBypassed": "China 70.3% / Russia Kroll Titanium Sponge & High Buy-to-Fly Machining Waste",
+      "baseline": "Primary Kroll-Sponge Forged Ti-6Al-4V Airframe Structures",
+      "alternative": "CFRP Polymer Composites, Al-Li Alloys & Closed-Loop EBCHR Ti Revert",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "CFRP composites and Al-Li alloys replace metallic structural skins (cutting airframe weight), while EBCHR remelting of segregated 10:1 buy-to-fly Ti-6Al-4V swarf displaces primary Kroll sponge.",
+      "performanceTradeOff": "CFRP still requires titanium fasteners and fittings to prevent galvanic corrosion with carbon fibers (Parveez et al. 2022), while recycled Ti revert faces strict oxygen/interstitial certification limits for fracture-critical rotating engine disks.",
+      "keyMetricDisplay": "CFRP skin weight cut · 10:1 Ti revert loop",
+      "provenance": {
+        "sourceId": "ov-parveez-aero-2022",
+        "url": "https://doi.org/10.3390/polym14225007",
+        "date": "2022-11-18",
+        "scope": "Review of composite materials and Al/Ti metallic trade-offs in commercial aircraft structures (Polymers 2022), paired with USGS MCS 2026 Titanium scrap data.",
+        "status": "reported",
+        "locator": "Parveez et al. (2022), Polymers 14(22):5007 & USGS MCS 2026 p. 201"
+      }
+    },
+    {
+      "id": "sub-opt-chalc-znse",
+      "technologyId": "optics",
+      "chokepointBypassed": "China ~90%–94% Germanium Refining & Export Controls",
+      "baseline": "Diamond-Turned Single-Crystal Germanium (LWIR 8–14 µm Optics)",
+      "alternative": "Molded Chalcogenide Glass (Low/Zero-Ge Sulfide/Selenide), CVD ZnSe & Silicon (MWIR)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Precision-moldable chalcogenide glasses (Ge-As-Se or Ge-free As-Se / sulfide formulations) and CVD ZnSe sharply cut or eliminate single-crystal germanium per thermal lens, while pure silicon serves 3–5 µm MWIR optics (USGS OFR 2004-1218; Optical Materials: X 2022).",
+      "performanceTradeOff": "Lower refractive index than Ge (n ≈ 2.4–2.8 vs. Ge n ≈ 4.0) requires thicker or multi-element lens stacks; chalcogenide manufacturing involves toxic selenium/arsenic precursors, and ZnSe is softer and more scratch-prone in exposed military windows.",
+      "keyMetricDisplay": "Moldable LWIR lenses · lower n (2.4–2.8 vs. 4.0)",
+      "provenance": {
+        "sourceId": "ge",
+        "url": "https://pubs.usgs.gov/publication/ofr20041218",
+        "date": "2005-05-13",
+        "scope": "USGS Germanium Commodity Profile (IR optics substitution by ZnSe/chalcogenides/Si) paired with Optical Materials: X (2022) chalcogenide IR glass review.",
+        "status": "reported",
+        "locator": "USGS OFR 2004-1218 & Optical Materials: X 15 (2022):100168"
+      }
+    },
+    {
+      "id": "sub-ai-amorphous-cores",
+      "technologyId": "ai-datacenters",
+      "chokepointBypassed": "Single-Mill U.S. GOES Electrical Steel (Butler Works) & 48–60 mo LPT Queues",
+      "baseline": "Grain-Oriented Electrical Steel (GOES) Transformer Core",
+      "alternative": "Amorphous Metal Ribbon Cores (Distribution) & Glass-Core AI Substrates",
+      "maturity": "early-commercial",
+      "materialTradeOff": "Amorphous iron-boron-silicon ribbons cut distribution-transformer no-load core losses ~60–70% and bypass GOES mills, while glass-core IC substrates target reducing ABF/T-Glass warpage in ultra-large AI packages.",
+      "performanceTradeOff": "Amorphous cores have lower saturation flux density (making them bulky for >100 MVA bulk Large Power Transformers, which remain locked to GOES), and glass-core AI substrates face through-glass-via cracking yields.",
+      "keyMetricDisplay": "Distribution amorphous bypass · Bulk LPTs remain GOES-locked",
+      "provenance": {
+        "sourceId": "sc-ai-osti-lpt",
+        "url": "https://www.osti.gov/biblio/2335403",
+        "date": "2024",
+        "scope": "U.S. DOE/NREL transformer supply-chain assessment comparing GOES vs. amorphous metal cores across distribution vs. bulk LPT classes.",
+        "status": "reported",
+        "locator": "DOE OSTI 2335403 & DOE TRAC"
+      }
+    },
+    {
+      "id": "sub-rob-bmg-planetary",
+      "technologyId": "robotics",
+      "chokepointBypassed": "Harmonic Drive / Nabtesco Machined-Steel Reducer Wall & NdFeB Actuator Magnets",
+      "baseline": "Precision-Machined Alloy-Steel Strain-Wave Gear + Sintered NdFeB Motor",
+      "alternative": "Bulk Metallic Glass (BMG) Cast Strain-Wave Gears & Planetary / Quasi-Direct-Drive Actuators",
+      "maturity": "early-commercial",
+      "materialTradeOff": "Net-shape-cast Bulk Metallic Glass flexsplines (Hofmann et al. 2016) eliminate arduous precision gear-cutting of steel teeth, while planetary gearboxes trade lower precision for broader global machining supply.",
+      "performanceTradeOff": "Planetary reducers introduce measurable mechanical backlash unsuitable for high-accuracy wrists/surgical joints, while BMG gears remain niche in high-volume automotive-grade durability qualification.",
+      "keyMetricDisplay": "Net-shape BMG casting · Planetary trades backlash for scale",
+      "provenance": {
+        "sourceId": "sc-rob-hofmann-2016",
+        "url": "https://doi.org/10.1038/srep37773",
+        "date": "2016-11-29",
+        "scope": "Hofmann et al. (2016, Scientific Reports 6:37773) demonstrate castable Bulk Metallic Glass strain-wave gears to bypass conventional machined steel harmonic-drive cost and supply walls.",
+        "status": "reported",
+        "locator": "Hofmann et al. (2016), Sci. Rep. 6:37773 (OpenAlex W2555387050)"
+      }
+    },
+    {
+      "id": "sub-q-trapped-ion-photonic",
+      "technologyId": "quantum",
+      "chokepointBypassed": "Nuclear Tritium-Decay Helium-3 (³He) & ~10 mK Bluefors Dilution Refrigerators",
+      "baseline": "Superconducting Transmon QPU (~10 mK ³He/⁴He Dilution Fridge)",
+      "alternative": "Trapped-Ion / Neutral-Atom / Photonic QPUs & Higher-Temp (1–4 K) Si-28 Spin Qubits",
+      "maturity": "early-commercial",
+      "materialTradeOff": "Eliminates 100% of nuclear-weapons tritium-decay ³He and millikelvin dilution refrigerators by running ions/atoms in UHV chambers near room temperature or ~4 K pulse-tube cryostats—shifting bottlenecks to ultra-stable narrow-linewidth lasers, photonic chips, and VAT UHV valves.",
+      "performanceTradeOff": "Trapped-ion and neutral-atom gates typically run orders of magnitude slower than nanosecond superconducting gates, trading gate speed for longer coherence and zero ³He dependence.",
+      "keyMetricDisplay": "0 L Helium-3 · trades millikelvin cryo for optical/UHV control",
+      "provenance": {
+        "sourceId": "sc-q-nist",
+        "url": "https://www.nist.gov/quantum-information-science",
+        "date": "2026",
+        "scope": "NIST Quantum Information Science & Itoh/Watanabe (2014) compare cryogenic superconducting vs. trapped-ion, neutral-atom, photonic, and 1–4 K Si-28 modalities.",
+        "status": "reported",
+        "locator": "NIST Quantum Information Science (2026)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ov-yao-naion-2025",
+      "title": "Critically assessing sodium-ion technology roadmaps and scenarios for techno-economic competitiveness against lithium-ion batteries",
+      "publisher": "Yao, Benson & Chueh · Nature Energy",
+      "url": "https://doi.org/10.1038/s41560-024-01701-9",
+      "date": "2025-01-13",
+      "period": "Peer-reviewed OA study (Nature Energy, 2025)",
+      "scope": "Techno-economic competitiveness of sodium-ion vs. LFP/NMC across >6,000 mineral-price and engineering-floor scenarios.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (W4406110858)."
+    },
+    {
+      "id": "ov-muller-eesm-2023",
+      "title": "Inductive Electrically Excited Synchronous Machine for Electrical Vehicles—Design, Optimization and Measurement",
+      "publisher": "S. Müller, D. Maier & N. Parspour · Energies (MDPI)",
+      "url": "https://doi.org/10.3390/en16041657",
+      "date": "2023-02-07",
+      "period": "Peer-reviewed OA article (Energies 16(4):1657)",
+      "scope": "Brushless inductive EESM traction motor eliminating rare-earth magnets and slip rings while maintaining high partial-load efficiency.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex."
+    },
+    {
+      "id": "ov-podmiljsak-motors-2024",
+      "title": "The Future of Permanent-Magnet-Based Electric Motors: How Will Rare Earths Affect Electrification?",
+      "publisher": "Podmiljšak et al. · Materials (MDPI)",
+      "url": "https://doi.org/10.3390/ma17040848",
+      "date": "2024-02-09",
+      "period": "Peer-reviewed OA review (Materials 17(4):848)",
+      "scope": "Comparative analysis of NdFeB, ferrite, induction, and EESM electric traction motors under rare-earth constraints.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex."
+    },
+    {
+      "id": "ov-doe-magnets-2022",
+      "title": "Rare Earth Permanent Magnets: Supply Chain Deep Dive Assessment",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf",
+      "date": "2022-02",
+      "period": "EO 14017 Supply Chain Deep Dive",
+      "scope": "Rare-earth permanent magnet value chain, GBD HREE reduction, and magnet-free motor/generator alternatives.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Supports EESM, induction, ferrite, and GBD engineering substitution comparisons."
+    },
+    {
+      "id": "ov-doe-semi-2022",
+      "title": "Semiconductors: Supply Chain Deep Dive Assessment",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/sites/default/files/2022-02/Semiconductor%20Supply%20Chain%20Report%20-%20Final.pdf",
+      "date": "2022-02",
+      "period": "EO 14017 Supply Chain Deep Dive",
+      "scope": "Wide-bandgap SiC & GaN power electronics vs. silicon switching speed, voltage headroom, and thin ~1 µm GaN-on-Si wafer structure.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Supports Si vs. SiC vs. GaN engineering substitution trade-offs."
+    },
+    {
+      "id": "ov-shivakumar-h2-2022",
+      "title": "An overview of water electrolysis technologies for green hydrogen production",
+      "publisher": "Shiva Kumar & Lim · Energy Reports (Elsevier)",
+      "url": "https://doi.org/10.1016/j.egyr.2022.10.127",
+      "date": "2022-10-25",
+      "period": "Peer-reviewed OA review (Energy Reports 8:13793–13813)",
+      "scope": "Technical comparison of Alkaline, PEM, AEM, and SOEC electrolyser catalysts, current density, efficiency, and operating envelopes.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (2,010 citations)."
+    },
+    {
+      "id": "ov-creely-sparc-2020",
+      "title": "Overview of the SPARC tokamak",
+      "publisher": "Creely, Greenwald et al. · Journal of Plasma Physics (Cambridge)",
+      "url": "https://doi.org/10.1017/s0022377820001257",
+      "date": "2020-09-29",
+      "period": "Peer-reviewed OA article (J. Plasma Phys. 86(5))",
+      "scope": "Compact high-field tokamak physics and REBCO HTS magnet architecture operating near ~20 K vs. 4.2 K LTS.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (652 citations); corroborated by MIT/CFS 20 T test (2021-09-08)."
+    },
+    {
+      "id": "ov-mit-sparc-2021",
+      "title": "MIT-designed project achieves major advance toward fusion energy (20 T REBCO HTS magnet test)",
+      "publisher": "Massachusetts Institute of Technology (MIT News)",
+      "url": "https://news.mit.edu/2021/MIT-CFS-major-advance-toward-fusion-energy-0908",
+      "date": "2021-09-08",
+      "period": "September 2021 20-tesla REBCO toroidal field model coil demonstration",
+      "scope": "Full-scale REBCO HTS magnet demonstration at 20 T and ~20 K without liquid-helium bath cooling.",
+      "license": "Linked institutional press release; original paraphrases only.",
+      "notes": "Corroborates Creely et al. (2020) SPARC magnet pathway."
+    },
+    {
+      "id": "ov-nist-optclock-2019",
+      "title": "Architecture for the photonic integration of an optical atomic clock",
+      "publisher": "Newman, Maurice, Drake et al. · NIST / Optica",
+      "url": "https://www.nist.gov/publications/architecture-photonic-integration-optical-atomic-clock",
+      "date": "2019-05-20",
+      "period": "Peer-reviewed NIST publication (Optica 6(5):680; arXiv:1811.00616)",
+      "scope": "Compact silicon-photonic optical atomic clock architecture vs. legacy microwave rubidium standards.",
+      "license": "Public domain (NIST / U.S. Government contribution); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (782 citations)."
+    },
+    {
+      "id": "ov-shvydyuk-cmc-2023",
+      "title": "Review of Ceramic Composites in Aeronautics and Aerospace: A Multifunctional Approach for TPS, TBC and DBD Applications",
+      "publisher": "Shvydyuk, Nunes-Pereira et al. · Ceramics (MDPI)",
+      "url": "https://doi.org/10.3390/ceramics6010012",
+      "date": "2023-01-10",
+      "period": "Peer-reviewed OA review (Ceramics 6(1):12)",
+      "scope": "SiC/SiC ceramic matrix composites (CMCs) and barrier coatings substituting nickel-rhenium superalloys in hot turbine sections.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex."
+    },
+    {
+      "id": "ov-parveez-aero-2022",
+      "title": "Scientific Advancements in Composite Materials for Aircraft Applications: A Review",
+      "publisher": "Parveez, Kittur et al. · Polymers (MDPI)",
+      "url": "https://doi.org/10.3390/polym14225007",
+      "date": "2022-11-18",
+      "period": "Peer-reviewed OA review (Polymers 14(22):5007)",
+      "scope": "CFRP composites, Al-Li alloys, and titanium structural/galvanic interface trade-offs in modern commercial airframes.",
+      "license": "Open Access (CC BY); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (590 citations)."
+    },
+    {
+      "id": "ov-omx-chalc-2022",
+      "title": "(INVITED) Infrared luminescence of chalcogenide glasses doped with rare earth ions and their potential applications",
+      "publisher": "Nazabal & Adam · Optical Materials: X (Elsevier)",
+      "url": "https://doi.org/10.1016/j.omx.2022.100168",
+      "date": "2022-07-14",
+      "period": "Peer-reviewed OA review (Optical Materials: X, Vol. 15)",
+      "scope": "Chalcogenide infrared optical glass families and mid-/long-wave IR transmission characteristics.",
+      "license": "Open Access (CC BY-NC-ND); original paraphrases only.",
+      "notes": "Retrieved via OpenAlex (343 citations)."
+    }
+  ]
+}

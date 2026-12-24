@@ -1,0 +1,3957 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-22.1",
+  "technologyId": "optics",
+  "title": "Infrared Optics & Optical Fibre Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas from sphalerite zinc ores, lignite coal ash, and high-purity quartz to GeCl₄ preforms, subsea telecom cables, thermal imagers, and closed-loop germanium recycling",
+  "reviewedAt": "2026-12-22",
+  "variants": [
+    {
+      "id": "ir-optics",
+      "label": "IR optics",
+      "name": "Infrared Optics (LWIR / MWIR Thermal Imaging)",
+      "formula": "5N–6N Ge · CVD ZnSe · Ge-As-Se",
+      "marketShare": {
+        "value": null,
+        "unit": "%",
+        "display": "#2 U.S. germanium end use (after fiber optics; global share not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-germanium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+          "date": "2025",
+          "scope": "USGS ranks infrared optics second behind fiber optics among major U.S. germanium end uses; global percentage split is not publicly disclosed",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+        }
+      },
+      "concentrationLabel": "Primary Ge concentration",
+      "concentrationMetric": {
+        "value": 90.0,
+        "unit": "%",
+        "display": "90% primary Ge in China (JRC) · EU prices ~3× China (2026)",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+          "date": "2023",
+          "scope": "China accounts for 90% of global primary germanium production (Russia 5%); IEA GCMO 2026 p. 6 reports EU Ge prices almost 3× Chinese domestic levels",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 91 (PDF p. 94); IEA GCMO 2026 p. 6"
+        }
+      },
+      "summary": "Single-crystal germanium, CVD zinc selenide, and chalcogenide (Ge-As-Se) glasses transmit 8–14 µm thermal infrared radiation for defense ISTAR, night vision, firefighting, and industrial thermography—making them acutely exposed to Chinese germanium export controls."
+    },
+    {
+      "id": "fiber",
+      "label": "Optical fibre",
+      "name": "Telecommunications Optical Fibre (SMF & Subsea)",
+      "formula": "GeO₂-doped SiO₂ core (≤4 wt% GeO₂)",
+      "marketShare": {
+        "value": null,
+        "unit": "%",
+        "display": "#1 U.S. germanium end use · >1.5M km active subsea cables (2026)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-germanium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+          "date": "2025",
+          "scope": "Fiber optics is the #1 germanium end use in the U.S. (USGS 2026 p. 89); TeleGeography tracks >600 active/planned submarine cables (>1.5M km in service in 2026)",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 p. 89 (PDF p. 93); TeleGeography 2026"
+        }
+      },
+      "concentrationLabel": "Fibre & subsea leaders",
+      "concentrationMetric": {
+        "value": 43.0,
+        "unit": "%",
+        "display": "43% fibre cables in China · >60% subsea cables in EU (IT/FR)",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+          "date": "2023",
+          "scope": "Global optical fibre cable production (China 43%, Japan 23%, U.S. 16%) and submarine optical cables (EU Italy+France >60%, China 28%)",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+        }
+      },
+      "summary": "Forms the physical backbone of global internet, AI data centers, and intercontinental subsea links using ultra-pure silica glass cores doped with up to 4 wt% GeO₂ (via GeCl₄) for high refractive index and ultra-low chromatic dispersion."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Raw extraction",
+      "name": "Stage 1 · Raw extraction",
+      "accent": "#bdd0a1",
+      "tagline": "Sphalerite zinc ores, germanium-bearing lignite coal fly ash, and high-purity quartz / silica sand",
+      "summary": "Germanium is never mined as a primary ore: it occurs at trace concentrations (~0.003% in zinc ores per IEA 2026 p. 368) in sphalerite (ZnS) sulfide deposits and in organic-rich lignite coal seams (coal fly ash in China and Russia). Optical fibre simultaneously depends on abundant high-grade silica sand (U.S. 27.9%, China 21.4%, Netherlands 15.8%) and >99.999% natural high-purity quartz (Spruce Pine, NC) for optical furnace tubes and cladding.",
+      "variantFocus": {
+        "ir-optics": "Relies on byproduct germanium hosted in sphalerite zinc concentrates (China 31.5% of mined Zn, Peru 11.5%, Australia 8.5%, U.S. Red Dog 5.2%) and coal fly ash in China/Russia, plus copper-anode-slime selenium for ZnSe/chalcogenide IR glass.",
+        "fiber": "Combines trace zinc/coal-ash germanium feedstocks (for core GeO₂ dopant) with high-purity quartz (U.S. Spruce Pine ~100 kt/yr) and industrial silica sand (U.S. 120 Mt, China 92 Mt) for synthetic fused silica cladding."
+      },
+      "bottleneckMetric": {
+        "value": 31.5,
+        "unit": "%",
+        "display": "31.5% mined Zn in China (4.1 Mt) · 27.9% industrial silica sand in U.S.",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-zinc",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+          "date": "2025",
+          "scope": "2025 global mined zinc (4,100 / 13,000 kt) hosting sphalerite Ge and global industrial silica sand (120 / 430 Mt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 pp. 165 & 213 (PDF pp. 169 & 217)"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": 31.5,
+          "unit": "%",
+          "display": "31.5% mined Zn (China) · U.S. Red Dog 462.7 kt Zn (2025)",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-zinc",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+            "date": "2025",
+            "scope": "2025 global mined zinc production (Ge host) and Teck Red Dog Alaska 2025 zinc concentrate output",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 p. 213; Teck FY2025 MD&A p. 14"
+          }
+        },
+        "fiber": {
+          "value": 27.9,
+          "unit": "%",
+          "display": "27.9% silica sand (U.S.) · 21.4% China · Spruce Pine HPQ leader",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-sand",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+            "date": "2025",
+            "scope": "2025 global industrial sand and gravel output (120 / 430 Mt) plus U.S. Spruce Pine HPQ leadership",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 pp. 150 & 165 (PDF pp. 154 & 169)"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "zinc-ore-sphalerite",
+          "label": "Zinc ore mining (sphalerite host for byproduct germanium)",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Thousand metric tons contained Zn in concentrates; 2025 world total = 13,000 kt (only select sphalerite smelters recover trace Ge)",
+          "globalTotal": {
+            "value": 13000,
+            "unit": "kt Zn",
+            "display": "13,000 kt mined Zn (2025e)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-zinc",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+              "date": "2025",
+              "scope": "2025 estimated global zinc mine production (zinc content of concentrates)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 31.5,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total; major zinc-byproduct & coal-ash Ge source",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 4100,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Peru",
+              "sharePct": 11.5,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total (incl. Antamina)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 1500,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": 8.5,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 1100,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 6.7,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 870,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Mexico",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 780,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 5.2,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 U.S. zinc mine output (anchored by Ge-bearing Red Dog AK at 462.7 kt; Middle Tennessee suspended since Nov 2023)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 88 & 213; Teck FY2025 MD&A p. 14"
+              },
+              "volume": {
+                "value": 670,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Bolivia",
+              "sharePct": 3.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 500,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 3.3,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output (plus lignite coal-ash Ge recovery)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 89 & 213"
+              },
+              "volume": {
+                "value": 430,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Kazakhstan",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 360,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Sweden",
+              "sharePct": 1.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "2025 zinc mine output vs. 13,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 213 (PDF p. 217)"
+              },
+              "volume": {
+                "value": 230,
+                "unit": "kt Zn"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 15.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-zinc",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+                "date": "2025",
+                "scope": "Other countries zinc mine output vs. 13,000 kt world total (incl. DRC Ge-rich zinc tailings)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 89 & 213"
+              },
+              "volume": {
+                "value": 2000,
+                "unit": "kt Zn"
+              }
+            }
+          ]
+        },
+        {
+          "id": "industrial-silica-sand",
+          "label": "Industrial silica sand (SiO₂ glass & optical silica base)",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Thousand metric tons industrial sand and gravel; 2025 world total = 430,000 kt (optical-grade silica requires additional chemical chlorination or HPQ purification)",
+          "globalTotal": {
+            "value": 430000,
+            "unit": "kt SiO₂",
+            "display": "430,000 kt industrial silica sand (2025e)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-sand",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+              "date": "2025",
+              "scope": "2025 estimated global industrial sand and gravel production",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 165 (PDF p. 169)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 27.9,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total (7% glassmaking; major net exporter)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 pp. 164–165"
+              },
+              "volume": {
+                "value": 120000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 21.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 92000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Netherlands",
+              "sharePct": 15.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 68000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "France",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 13000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Italy",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 13000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 12000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": 2.1,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 9200,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 1.7,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-sand",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+                "date": "2025",
+                "scope": "2025 industrial silica sand output vs. 430,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 165"
+              },
+              "volume": {
+                "value": 7300,
+                "unit": "kt"
+              }
+            }
+          ]
+        },
+        {
+          "id": "hpq-optical-quartz",
+          "label": "High-purity quartz (>99.999% SiO₂ for optical fibre tubing & crucibles)",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Global HPQ tonnage is not compiled by USGS; U.S. Spruce Pine, NC is the estimated global leader (~100,000 t in 2025e)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+                "date": "2025",
+                "scope": "Estimated world leader in >99.999% HPQ (Spruce Pine, NC — Sibelco & The Quartz Corp) for fiber optics, semiconductors & specialty glass",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 150–151 (PDF pp. 154–155)"
+              },
+              "volume": {
+                "value": 100000,
+                "unit": "t HPQ"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+                "date": "2025",
+                "scope": "Announced >35 Mt HPQ reserves in Henan & Xinjiang in Apr 2025 (99.995–99.998% initial tests); output share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 151 (PDF p. 155)"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=155",
+                "date": "2025",
+                "scope": "Secondary global HPQ source; tonnage not publicly disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 151 (PDF p. 155)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ge-coal-ash-tailings",
+          "label": "Germanium-bearing lignite coal fly ash & zinc tailings",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "USGS MCS 2026 p. 89 notes substantial Ge-rich deposits/tailings in China, DRC, Russia, and U.S. without country-level reserve totals",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Operates lignite coal-ash and zinc-smelter Ge recovery districts (Inner Mongolia, Yunnan); reserves not publicly disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+              }
+            },
+            {
+              "country": "Democratic Republic of the Congo",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Substantial Ge-bearing copper-zinc tailings (Big Hill / Lubumbashi) in operation/development; reserves not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Far East lignite coal-ash germanium deposits; reserves not publicly disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Red Dog AK active & Middle Tennessee Zn-Ge-Ga mines suspended Nov 2023; reserves not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 88–89 & 213"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-mcs-zinc",
+        "sc-opt-mcs-sand",
+        "sc-opt-mcs-quartz",
+        "sc-opt-mcs-germanium",
+        "sc-opt-sec-teck-mda-2025",
+        "sc-opt-sibelco-hpq",
+        "sc-opt-nyrstar",
+        "sc-opt-iea-gcmo-2026"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "GeO₂, GeCl₄ & optical chlorides",
+      "name": "Stage 2 · GeO₂, GeCl₄ & optical chlorides",
+      "accent": "#d7b98e",
+      "tagline": "GeO₂ & zone-refined 5N–6N Ge metal, optical-grade GeCl₄ & SiCl₄/OMCTS, and CVD ZnSe / chalcogenide synthesis",
+      "summary": "Optical refining is the sharpest geopolitical bottleneck in photonics: China accounts for 90% of global primary germanium refining (JRC132889 p. 91) and restricted Ge exports in August 2023 before banning exports to the United States in December 2024. Chinese reported Ge metal exports plunged 80% from 36,656 kg (Jan–Sep 2023) to 7,520 kg (Jan–Sep 2025), driving European 5N Ge metal from $1,392/kg (2023) to $4,100/kg average in 2025 ($5,380/kg in Oct 2025) — nearly 3× Chinese domestic prices. Outside China, supply rests on Belgium (Umicore Olen), Canada (Teck Trail), the U.S. (Umicore Quapaw), Russia, and Korea Zinc's planned 54 t/yr Onsan refinery.",
+      "variantFocus": {
+        "ir-optics": "Requires H₂-reduced, zone-refined 5N–6N+ germanium metal (90% primary in China; Europe/U.S. prices tripled by 2026) and refined selenium (52.6% China, 16.8% Japan) for CVD ZnSe and Ge-As-Se chalcogenide substitutes.",
+        "fiber": "Requires ultra-pure distilled GeCl₄ (fiber-core dopant) and SiCl₄ or halide-free OMCTS (cladding silica precursor); U.S. GeO₂ imports (2021–24) came 57% from Belgium and 37% from Canada to feed Quapaw, OK GeCl₄ plants."
+      },
+      "bottleneckMetric": {
+        "value": 90.0,
+        "unit": "%",
+        "display": "90% primary Ge in China · 2025 EU 5N Ge price $4,100/kg (+106% YoY)",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+          "date": "2025",
+          "scope": "China 90% primary Ge share (JRC132889 p. 91); European 5N Ge metal average jumped from $1,991/kg (2024) to $4,100/kg (2025; $5,380/kg Oct 2025) after Dec 2024 China ban to U.S.",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 91 (PDF p. 94); USGS MCS 2026 pp. 88–89"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": 90.0,
+          "unit": "%",
+          "display": "90% primary Ge (China) · 52.6% refined Se (China, for ZnSe/chalcogenide)",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-germanium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+            "date": "2025",
+            "scope": "China 90% primary Ge (JRC p. 91) and 52.6% refined Se ex-U.S. (2,000 / 3,800 t, USGS p. 169); China Jan–Sep Ge metal exports fell to 7,520 kg in 2025",
+            "status": "estimated",
+            "locator": "EU JRC132889 p. 91; USGS MCS 2026 pp. 89 & 169"
+          }
+        },
+        "fiber": {
+          "value": 57.0,
+          "unit": "%",
+          "display": "Belgium 57% & Canada 37% of U.S. GeO₂ imports (2021–24) · 90% global Ge in China",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-germanium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+            "date": "2021–2024",
+            "scope": "U.S. GeO₂ import sources (Belgium 57%, Canada 37%, Japan 3%) feeding fiber-optic GeCl₄ plants; U.S. GeO₂ imports jumped 55% to 17,000 kg in 2025",
+            "status": "reported",
+            "locator": "USGS MCS 2026 pp. 88–89 (PDF pp. 92–93)"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "primary-ge-refining",
+          "label": "Primary germanium refining (GeO₂, GeCl₄ & 5N–6N Ge metal)",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Primary global share benchmark from EU JRC132889 p. 91 (China 90%, Russia 5%); USGS notes exact national production volumes are proprietary across Belgium, Canada, U.S., and Germany",
+          "globalTotal": {
+            "value": null,
+            "unit": "t Ge/yr",
+            "display": "Global refinery tonnage not publicly reported (China exports fell 80% 2023→2025)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+              "date": "2025",
+              "scope": "Most producers do not publicly report germanium output; China Jan–Sep Ge metal exports dropped from 36,656 kg (2023) to 18,787 kg (2024) to 7,520 kg (2025)",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 90.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+                "date": "2023",
+                "scope": "Dominant global primary germanium producer; 2025 Jan–Sep exports went to Russia (28%), Belgium (26%), Germany (26%), Japan (18%)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 91 (PDF p. 94); USGS MCS 2026 p. 89"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+                "date": "2023",
+                "scope": "#2 primary germanium producer in EU JRC supply chain assessment",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 91 (PDF p. 94)"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-umicore-crma",
+                "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+                "date": "2025",
+                "scope": "Umicore Olen is Europe's flagship Ge refiner/recycler (57% of U.S. GeO₂ & 27% of U.S. Ge metal imports 2021–24); exact global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Umicore CRMA Release; USGS MCS 2026 p. 88"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-teck-aif-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx991aif.htm",
+                "date": "2026-02-19",
+                "scope": "Teck Trail Operations recovers GeO₂ and GeCl₄ from Alaskan/North American zinc concentrates (37% of U.S. GeO₂ imports 2021–24); exact global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Teck FY2025 AIF p. 22; USGS MCS 2026 p. 88"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2025",
+                "scope": "Zero primary Ge refinery output; Quapaw OK produces GeCl₄ from imported & recycled Ge; Clarksville TN intermediate recovery paused with TN mine",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2025",
+                "scope": "Commercial processor/recycler (25% of U.S. Ge metal imports 2021–24 & 26% of China's 2025 Ge exports); exact global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 88–89"
+              }
+            }
+          ]
+        },
+        {
+          "id": "us-ge-import-benchmark",
+          "label": "U.S. germanium import corridor (combined Ge metal & GeO₂, 2021–24)",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Share of U.S. combined germanium metal + GeO₂ imports (2021–24, USGS MCS 2026 p. 88); U.S. >50% net import reliant (2025 imports: 7,000 kg Ge metal [-67%], 17,000 kg GeO₂ [+55%])",
+          "countryShares": [
+            {
+              "country": "Belgium",
+              "sharePct": 41.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2021–2024",
+                "scope": "41% of combined U.S. Ge imports (57% of GeO₂, 27% of Ge metal)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 23.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2021–2024",
+                "scope": "23% of combined U.S. Ge imports (41% of Ge metal before Dec 2024 export ban to U.S.)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 pp. 88–89 (PDF pp. 92–93)"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 17.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2021–2024",
+                "scope": "17% of combined U.S. Ge imports (37% of GeO₂ from Teck Trail BC)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": 14.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2021–2024",
+                "scope": "14% of combined U.S. Ge imports (25% of Ge metal)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2021–2024",
+                "scope": "Other import origins (incl. Russia 3% metal & Japan 3% GeO₂)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "refined-selenium-ir",
+          "label": "Refined selenium (CVD ZnSe & Ge-As-Se chalcogenide IR glass feedstock)",
+          "chemistries": [
+            "ir-optics"
+          ],
+          "unitNote": "Metric tons refined selenium (excl. withheld U.S. output); 2025 world ex-U.S. = 3,800 t (refinery capacity 5,100 t)",
+          "globalTotal": {
+            "value": 3800,
+            "unit": "t Se",
+            "display": "3,800 t refined Se (excl. U.S., 2025e)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-selenium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+              "date": "2025",
+              "scope": "2025 estimated global refined selenium production excluding withheld U.S. output (recovered >80% from copper anode slimes)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 52.6,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total (2,500 t capacity)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 2000,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 16.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 640,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 8.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 320,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": 5.3,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total (300 t reported capacity)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 200,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 3.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 130,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 2.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 90,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": 1.2,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium output vs. 3,800 t ex-U.S. world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169 (PDF p. 173)"
+              },
+              "volume": {
+                "value": 47,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=172",
+                "date": "2025",
+                "scope": "Crude selenium & anode slimes produced in TX & UT (withheld; >50% net import reliant; not refined domestically)",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 pp. 168–169"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "ge-residues-geo2-gecl4-zone",
+          "name": "Zinc refinery residues / coal ash → GeO₂ → zone-refined 5N–6N Ge metal & GeCl₄ (fiber dopant)",
+          "feedstock": "Sphalerite zinc-smelter roast-leach residues (≥0.5% Ge concentrate) & lignite coal fly ash",
+          "intermediate": "Crude GeCl₄ via HCl/Cl₂ chlorination → fractionally distilled optical-grade GeCl₄ & hydrolyzed hexagonal GeO₂",
+          "refinedForm": "Optical-grade GeCl₄ liquid (fibre preform core dopant) & H₂-reduced, zone-refined 5N–6N+ Ge metal (up to 13N at Umicore Olen)",
+          "formula": "Ge residue + 4HCl → GeCl₄ ⇄ GeO₂ + 2H₂ → Ge (5N–6N)",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "summary": "Both fiber optics and infrared optics pass through the identical GeCl₄ distillation bottleneck: crude zinc leachates or coal ash are chlorinated to volatile GeCl₄, purified by fractional distillation for direct vapor-phase fiber doping, or hydrolyzed to GeO₂ and H₂-reduced then zone-refined into ultra-pure IR/electronic germanium ingots.",
+          "leaderMetric": {
+            "value": 90.0,
+            "unit": "%",
+            "display": "China 90% primary Ge · Belgium (Olen) & Canada (Trail) lead ex-China",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+              "date": "2023",
+              "scope": "China 90% primary Ge refining (JRC p. 91); chemical route documented in USGS OFR 2004-1218 p. 6–7 & Umicore EOM",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 91; USGS OFR 2004-1218 pp. 6–7"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 90.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+                "date": "2023",
+                "scope": "Dominates global primary GeO₂, GeCl₄, and zone-refined Ge metal",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 91 (PDF p. 94)"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+                "date": "2023",
+                "scope": "Coal-ash and zinc-residue primary germanium refining",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 91 (PDF p. 94)"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-umicore-salt",
+                "url": "https://www.umicore.com/en/media/newsroom/germanium-is-the-salt-and-pepper-of-society/",
+                "date": "2025",
+                "scope": "Umicore Olen refines feedstocks down to 0.5% Ge up to 99.99999999999% (13N) purity; global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Umicore Electro-Optic Materials"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2025",
+                "scope": "Teck Trail Operations recovers GeO₂ and GeCl₄ from zinc concentrates; global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 88; Teck FY2025 AIF p. 22"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2025",
+                "scope": "Umicore Quapaw, OK produces GeCl₄ for fiber optics from imported & recycled Ge; global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "quartz-sicl4-omcts",
+          "name": "High-purity quartz → SiCl₄ / OMCTS ultra-pure fused silica precursors",
+          "feedstock": "High-purity quartz (SiO₂) & metallurgical-grade silicon metal (MG-Si)",
+          "intermediate": "Fractionally distilled silicon tetrachloride (SiCl₄) or halide-free octamethylcyclotetrasiloxane (OMCTS)",
+          "refinedForm": "Ultra-low-OH synthetic fused silica (SiO₂) glass soot for single-mode optical fibre cladding & DUV/HPFS optics",
+          "formula": "SiCl₄ + O₂ → SiO₂ + 2Cl₂ · OMCTS + O₂ → SiO₂",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "silicon",
+          "summary": "Telecom optical fibre requires sub-parts-per-billion transition-metal and hydroxyl purity so light attenuates by <0.2 dB/km over 100 km spans. Preform makers oxidize distilled SiCl₄ (or chlorine-free OMCTS in Corning's OVD process) alongside GeCl₄ into synthetic SiO₂ soot before sintering.",
+          "leaderMetric": {
+            "value": 87.0,
+            "unit": "%",
+            "display": "China 87.0% ex-U.S. MG-Si · U.S./JP/CN/EU synthesize optical SiCl₄/OMCTS",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-silicon",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=175",
+              "date": "2025",
+              "scope": "Upstream MG-Si feedstock share (4,000 / 4,600 kt ex-U.S.); downstream optical SiCl₄/OMCTS co-located at fiber preform makers in China, Japan, U.S., and Europe",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 171; Corning FY2025 10-K Item 1"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 87.0,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=175",
+                "date": "2025",
+                "scope": "2025 ex-U.S. MG-Si feedstock share feeding domestic SiCl₄ optical preform plants",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 171"
+              },
+              "volume": {
+                "value": 4000,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "Brazil",
+              "sharePct": 3.9,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=175",
+                "date": "2025",
+                "scope": "2025 ex-U.S. MG-Si feedstock share",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 171"
+              },
+              "volume": {
+                "value": 180,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "Norway",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=175",
+                "date": "2025",
+                "scope": "2025 ex-U.S. MG-Si feedstock share",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 171"
+              },
+              "volume": {
+                "value": 130,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-glw-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+                "date": "2026-02-12",
+                "scope": "Corning OVD/HPFS synthetic fused silica & U.S. MG-Si (withheld by USGS)",
+                "status": "not-disclosed",
+                "locator": "Corning FY2025 10-K Item 1; USGS MCS 2026 p. 170"
+              }
+            }
+          ]
+        },
+        {
+          "id": "znse-chalcogenide-ir-glass",
+          "name": "ZnSe / Chalcogenide (Ge-As-Se) infrared glass synthesis",
+          "feedstock": "High-purity zinc vapor + H₂Se gas (for CVD ZnSe) or 5N Ge, As, Se elements (for chalcogenide IR glass)",
+          "intermediate": "Chemical vapor deposition (CVD) polycrystalline ZnSe plates or vacuum-sealed melt-quenched Ge-As-Se / GASIR® glass",
+          "refinedForm": "Precision-moldable LWIR (8–14 µm) chalcogenide lens blanks & multispectral/CO₂-laser CVD ZnSe windows",
+          "formula": "Zn + H₂Se → ZnSe (CVD) · Ge-As-Se / Ge-Sb-Se",
+          "chemistries": [
+            "ir-optics"
+          ],
+          "materialId": "germanium",
+          "summary": "USGS MCS 2026 p. 89 identifies chalcogenide glass as the primary substitute for pure germanium metal in infrared optics, slashing germanium mass per lens while enabling precision molding—yet chalcogenides and CVD ZnSe remain exposed to refined selenium (52.6% China, 16.8% Japan) and high-purity arsenic/germanium.",
+          "leaderMetric": {
+            "value": 52.6,
+            "unit": "%",
+            "display": "China 52.6% refined Se (2.0 / 3.8 kt) · Japan 16.8% · Belgium 5.3%",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-selenium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+              "date": "2025",
+              "scope": "2025 refined selenium production ex-U.S. feeding ZnSe and chalcogenide IR glass synthesis",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 89 & 169 (PDF pp. 93 & 173)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 52.6,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium share (2,000 / 3,800 t ex-U.S.)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169"
+              },
+              "volume": {
+                "value": 2000,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 16.8,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium share (640 / 3,800 t ex-U.S.)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169"
+              },
+              "volume": {
+                "value": 640,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 8.4,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium share (320 / 3,800 t ex-U.S.)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169"
+              },
+              "volume": {
+                "value": 320,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": 5.3,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-selenium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+                "date": "2025",
+                "scope": "2025 refined selenium share (200 t; Umicore GASIR chalcogenide hub)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 169"
+              },
+              "volume": {
+                "value": 200,
+                "unit": "t Se"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-cohr-2026",
+                "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+                "date": "2026-08-14",
+                "scope": "Coherent Saxonburg (PA) CVD ZnSe/ZnS & Umicore Quapaw (OK) GASIR; U.S. Se withheld",
+                "status": "not-disclosed",
+                "locator": "Coherent FY2026 10-K Item 1 & Item 2; USGS MCS 2026 p. 168"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-mcs-germanium",
+        "sc-opt-mcs-selenium",
+        "sc-opt-mcs-silicon",
+        "sc-opt-usgs-ge-ofr",
+        "sc-opt-jrc-132889",
+        "sc-opt-iea-gcmo-2026",
+        "sc-opt-umicore-crma",
+        "sc-opt-umicore-salt",
+        "sc-opt-sec-teck-aif-2025",
+        "sc-opt-sec-glw-2025",
+        "sc-opt-sec-cohr-2026"
+      ]
+    },
+    {
+      "id": "preforms-crystals",
+      "order": 3,
+      "shortName": "Optical preforms & IR crystals",
+      "name": "Stage 3 · Optical preforms & IR crystals",
+      "accent": "#e5ae87",
+      "tagline": "OVD / VAD / MCVD GeO₂-doped optical fibre glass preforms, Czochralski single-crystal Ge ingots, and CVD ZnSe blanks",
+      "summary": "Preforms and optical crystals capture the highest technical IP in the optics chain. Telecommunications glass preforms (solid ultra-pure silica rods with a GeO₂-doped core deposited via Outside Vapor Deposition [Corning], Vapor Axial Deposition [Sumitomo/Furukawa], or Plasma/Modified CVD [YOFC/Prysmian]) anchor the China (43%), Japan (23%), and U.S. (16%) fibre hierarchy. Simultaneously, IR imaging depends on large-diameter Czochralski single-crystal Ge boules (Umicore Olen/Quapaw, China) and CVD ZnSe/ZnS plates (Coherent Saxonburg).",
+      "variantFocus": {
+        "ir-optics": "Czochralski pulling produces large low-dislocation optical Ge ingots (up to 300+ mm diameter) alongside CVD ZnSe/ZnS furnaces and molded chalcogenide (GASIR®) blanks.",
+        "fiber": "Glass preforms determine fiber attenuation, bend radius, and chromatic dispersion via precise GeO₂ core doping (≤4 wt% GeO₂ per USGS OFR 2004-1218 p. 9) and helium-assisted sintering."
+      },
+      "bottleneckMetric": {
+        "value": 43.0,
+        "unit": "%",
+        "display": "43% fibre/preform ecosystem in China · 23% Japan · 16% U.S. (JRC)",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+          "date": "2023",
+          "scope": "Global optical fibre production shares (vertically integrated with preform fabrication across YOFC, Corning, Sumitomo, Furukawa, and Prysmian)",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": null,
+          "unit": "%",
+          "display": "Czochralski Ge ingots (Umicore Olen/Quapaw, China) & CVD ZnSe (Coherent); shares not disclosed",
+          "provenance": {
+            "sourceId": "sc-opt-umicore-eom",
+            "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+            "date": "2025",
+            "scope": "Commercial single-crystal Ge boule and CVD ZnSe output volumes are proprietary and not reported by USGS",
+            "status": "not-disclosed",
+            "locator": "Umicore EOM; Coherent FY2026 10-K; USGS MCS 2026 p. 89"
+          }
+        },
+        "fiber": {
+          "value": 43.0,
+          "unit": "%",
+          "display": "43% China · 23% Japan · 16% U.S. (OVD/VAD/MCVD preform-to-fibre leaders)",
+          "provenance": {
+            "sourceId": "sc-opt-jrc-132889",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+            "date": "2023",
+            "scope": "Integrated optical fibre preform and drawing production concentration",
+            "status": "estimated",
+            "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "optical-fiber-preforms",
+          "label": "GeO₂-doped silica optical fibre preforms (OVD / VAD / MCVD)",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Vertically integrated preform/fibre production shares from EU JRC132889 p. 86 (China 43%, Japan 23%, U.S. 16%); helium shortage risk in preform consolidation highlighted by IEA 2026 p. 56",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 43.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Vertically integrated preform & fibre cable share (YOFC Wuhan, Hengtong, FiberHome)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 23.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "VAD/OVD preform & fibre leaders (Sumitomo Electric, Furukawa Electric, Fujikura)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Corning OVD preform hub (North Carolina) & OFS/Furukawa",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89); Corning FY2025 10-K"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "PCVD/OVD optical preforms in France, Italy, and Poland (Prysmian, Corning); exact % not separately printed",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ir-ge-znse-crystals",
+          "label": "Czochralski single-crystal Ge ingots, CVD ZnSe & chalcogenide blanks",
+          "chemistries": [
+            "ir-optics"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Crystal boule and CVD ZnSe tonnage shares by country are proprietary and not published in government statistics",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Largest primary Ge producer growing optical Ge ingots & blanks; share not publicly disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-umicore-eom",
+                "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+                "date": "2025",
+                "scope": "Umicore Olen single-crystal Ge substrates, IR blanks & GASIR chalcogenide; share not disclosed",
+                "status": "not-disclosed",
+                "locator": "Umicore Electro-Optic Materials"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-cohr-2026",
+                "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+                "date": "2026-08-14",
+                "scope": "Umicore Quapaw (OK) Ge ingots/GASIR & Coherent Saxonburg (PA) CVD ZnSe/ZnS; share not disclosed",
+                "status": "not-disclosed",
+                "locator": "Coherent FY2026 10-K; USGS MCS 2026 p. 88"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Specialty optical crystal and Ge processing hub; share not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-jrc-132889",
+        "sc-opt-mcs-germanium",
+        "sc-opt-usgs-ge-ofr",
+        "sc-opt-iea-gcmo-2026",
+        "sc-opt-umicore-eom",
+        "sc-opt-sec-cohr-2026",
+        "sc-opt-sec-glw-2025"
+      ]
+    },
+    {
+      "id": "fiber-lenses",
+      "order": 4,
+      "shortName": "Fibre drawing & IR optics",
+      "name": "Stage 4 · Fibre drawing & IR optics",
+      "accent": "#8ebec4",
+      "tagline": "Single-mode optical fibre drawing towers and single-point diamond-turned Ge, ZnSe & chalcogenide thermal lenses",
+      "summary": "In high-speed vertical drawing towers (>2,000 °C), glass preforms are drawn into hair-thin 125 µm silica cladding / 7–10 µm GeO₂-doped core fibers coated in acrylate and cabled for carrier, subsea, and GenAI datacenter links—a market led by China (43%), Japan (23%), and the United States (16%, where Corning Optical Communications surged 35% to $6,274M in FY2025). In parallel, infrared optics require precision single-point diamond turning (SPDT) and hard-carbon/anti-reflective thin-film coating of germanium, ZnSe, and chalcogenide lenses.",
+      "variantFocus": {
+        "ir-optics": "Precision single-point diamond turning (SPDT) of Ge ingots removes >50% of starting blank mass as swarf (routinely recycled), followed by multi-layer AR and diamond-like carbon (DLC) optical coatings.",
+        "fiber": "Global single-mode and ultra-bendable datacenter fiber drawing (e.g., Corning SMF-28e® ULL/Contour, Vascade® subsea fiber; YOFC Wuhan; Sumitomo; Furukawa; Prysmian) is led by China (43%), Japan (23%), and the U.S. (16%)."
+      },
+      "bottleneckMetric": {
+        "value": 43.0,
+        "unit": "%",
+        "display": "43% optical fibre cables in China · 23% Japan · 16% U.S. (JRC)",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+          "date": "2023",
+          "scope": "Global optical fibre cable production shares (top 3 countries account for 82%)",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": null,
+          "unit": "%",
+          "display": "Diamond-turned Ge/ZnSe/chalcogenide lenses (U.S./EU/CN); country % not disclosed",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-germanium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+            "date": "2025",
+            "scope": "IR lens machining and coating market shares by country are not compiled in USGS or JRC statistics",
+            "status": "not-disclosed",
+            "locator": "USGS MCS 2026 p. 88; Umicore EOM"
+          }
+        },
+        "fiber": {
+          "value": 43.0,
+          "unit": "%",
+          "display": "43% China · 23% Japan · 16% U.S. · Corning Optical $6.27B (2025)",
+          "provenance": {
+            "sourceId": "sc-opt-jrc-132889",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+            "date": "2023",
+            "scope": "Global optical fibre cable shares (JRC p. 86); Corning Optical Communications FY2025 net sales $6,274M (+35% YoY on GenAI demand)",
+            "status": "estimated",
+            "locator": "EU JRC132889 p. 86; Corning FY2025 10-K Item 7"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "optical-fiber-drawing",
+          "label": "Single-mode & datacenter optical fibre drawing & cabling",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Global optical fibre cable production share (EU JRC132889 p. 86); top 3 countries represent 82% of global output",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 43.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "World's largest optical fibre cable producer (YOFC, Hengtong, ZTT, FiberHome)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 23.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "#2 global optical fibre producer (Sumitomo Electric, Furukawa Electric, Fujikura)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "#3 global optical fibre producer (Corning NC drawing/cabling; OFS)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89); Corning FY2025 10-K"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-glw-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+                "date": "2026-02-12",
+                "scope": "Active regional fibre drawing & cabling in Poland (Corning Mszczonów), France & Italy (Prysmian); EU % not separately reported in JRC p. 86",
+                "status": "not-disclosed",
+                "locator": "Corning FY2025 10-K Item 1 p. 2; EU JRC132889 p. 86"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-glw-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+                "date": "2026-02-12",
+                "scope": "Growing optical fibre drawing base (Corning India, Sterlite/HFCL); exact % not separately reported in JRC p. 86",
+                "status": "not-disclosed",
+                "locator": "Corning FY2025 10-K Item 1 p. 2"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ir-lens-machining",
+          "label": "Diamond-turned Ge, ZnSe & chalcogenide IR lens fabrication",
+          "chemistries": [
+            "ir-optics"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Precision infrared lens machining and thin-film coating shares by country are not publicly reported",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-tdy-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+                "date": "2026-02-20",
+                "scope": "Teledyne FLIR, Coherent Saxonburg, and Umicore Quapaw IR optical fabrication; country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Teledyne FY2025 10-K; Coherent FY2026 10-K"
+              }
+            },
+            {
+              "country": "Belgium",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-umicore-eom",
+                "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+                "date": "2025",
+                "scope": "Umicore Olen precision molded chalcogenide (GASIR®) and Ge IR optics; country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Umicore Electro-Optic Materials"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Vertically integrated domestic IR lens fabrication backed by primary Ge supply; country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=177",
+                "date": "2023",
+                "scope": "European defense and industrial electro-optics base (France, Germany, Belgium); country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 174 (PDF p. 177)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-jrc-132889",
+        "sc-opt-sec-glw-2025",
+        "sc-opt-sec-tdy-2025",
+        "sc-opt-sec-cohr-2026",
+        "sc-opt-mcs-germanium",
+        "sc-opt-umicore-eom",
+        "sc-opt-yofc",
+        "sc-opt-furukawa"
+      ]
+    },
+    {
+      "id": "photonic-systems",
+      "order": 5,
+      "shortName": "Subsea cables & thermal imagers",
+      "name": "Stage 5 · Subsea cables & thermal imagers",
+      "accent": "#9ec5d6",
+      "tagline": "Transoceanic submarine cable systems, 800G/1.6T optical transceivers, and MWIR/LWIR thermal imaging cameras",
+      "summary": "Downstream photonic system integration flips upstream raw-material geography: whereas China dominates raw germanium (90%) and terrestrial fibre volume (43%), the European Union (Italy & France via Prysmian and Alcatel Submarine Networks) holds >60% of submarine cable production (vs. 28% China) and the United States dominates core network switches (64%), AI datacenter transceivers (Coherent $7.12B FY2026 revenue), and defense/industrial MWIR/LWIR thermal imaging (Teledyne Digital Imaging $3.16B FY2025 sales).",
+      "variantFocus": {
+        "ir-optics": "Integrates Ge/ZnSe/chalcogenide lens assemblies with uncooled microbolometers or cooled InSb/MCT focal-plane arrays into defense ISTAR, night-vision, UAV, and firefighting thermal cameras (Teledyne FLIR, Safran, Hensoldt); Teledyne notes China Ge/Ga export controls directly affect imaging supply chains.",
+        "fiber": "Over 600 active/planned submarine cable systems (>1.5M km in service in 2026 per TeleGeography) carry intercontinental internet traffic using erbium-doped fibre amplifiers (EDFAs) and specialized cable-laying vessels (ASN operates 7 vessels; >850,000 km deployed), alongside 800G/1.6T AI optical transceivers."
+      },
+      "bottleneckMetric": {
+        "value": 60.0,
+        "unit": "%",
+        "display": ">60% submarine cables in EU (IT/FR) · 28% China · 64% network switches in U.S.",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+          "date": "2023",
+          "scope": "Submarine optical cable production share (EU Italy & France >60%, China 28%) and network switches (U.S. 64%, China 10%)",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": 3163.9,
+          "unit": "$M",
+          "display": "$3,163.9M Teledyne Digital Imaging FY2025 sales (global IR share not disclosed)",
+          "provenance": {
+            "sourceId": "sc-opt-sec-tdy-2025",
+            "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+            "date": "2026-02-20",
+            "scope": "Teledyne Digital Imaging FY2025 net sales ($3,163.9M, incl. FLIR infrared thermal cameras; $645.5M U.S. Govt DI sales)",
+            "status": "reported",
+            "locator": "Teledyne Technologies FY2025 Form 10-K Items 1 & 7"
+          }
+        },
+        "fiber": {
+          "value": 60.0,
+          "unit": "%",
+          "display": ">60% subsea cables in EU · 28% China · >1.5M km active globally (2026)",
+          "provenance": {
+            "sourceId": "sc-opt-jrc-132889",
+            "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+            "date": "2023",
+            "scope": "EU (>60% Italy & France) and China (28%) submarine cable production share; >1.5M km in service globally in early 2026",
+            "status": "estimated",
+            "locator": "EU JRC132889 p. 86 (PDF p. 89); TeleGeography 2026"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "submarine-optical-cables",
+          "label": "Submarine optical cable systems & wet-plant repeaters",
+          "chemistries": [
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Global submarine cable production share (EU JRC132889 p. 86); $10–15B annual market (Table 5 p. 82); >600 active/planned systems & >1.5M km in service (TeleGeography 2026)",
+          "globalTotal": {
+            "value": 1500000,
+            "unit": "km in service",
+            "display": ">1.5M km submarine cables in service (>600 systems, 2026)",
+            "provenance": {
+              "sourceId": "sc-opt-telegeography",
+              "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+              "date": "2026",
+              "scope": "Over 1.5 million kilometers of submarine fiber-optic cables in service globally and >600 active and planned systems as of early 2026",
+              "status": "estimated",
+              "locator": "TeleGeography Submarine Cable FAQs (2026)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Italy and France together exceed 60% of global submarine cable production (ASN Calais >850,000 km cumulative & Prysmian)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89); ASN"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 28.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "China share of global submarine cable production (HMN Tech / Hengtong / ZTT)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-telegeography",
+                "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+                "date": "2026",
+                "scope": "Major turnkey transoceanic builder (SubCom Newington, NH) and hyperscaler cable owners (Google, Meta, Microsoft); exact % not broken out in JRC p. 86",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 pp. 86–88; TeleGeography 2026"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Major turnkey transoceanic supplier (NEC Corporation); exact % not broken out in JRC p. 86",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 86"
+              }
+            }
+          ]
+        },
+        {
+          "id": "network-switches-transceivers",
+          "label": "Core network switches & 800G/1.6T optical transceivers",
+          "chemistries": [
+            "fiber"
+          ],
+          "unitNote": "Global network switch production share (EU JRC132889 p. 86); Coherent FY2026 revenue = $7,118M led by Datacenter & Communications (+40% YoY)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 64.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Dominant global producer of core network switches (64% share) and hyperscale optical transceiver designers (Coherent)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89); Coherent FY2026 10-K"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+                "date": "2023",
+                "scope": "Global network switch production share (10%) plus major optical transceiver assembly base (Coherent 5.85M sq ft China footprint)",
+                "status": "estimated",
+                "locator": "EU JRC132889 p. 86 (PDF p. 89); Coherent FY2026 10-K p. 25"
+              }
+            }
+          ]
+        },
+        {
+          "id": "thermal-imaging-cameras",
+          "label": "MWIR/LWIR thermal imaging cameras & defense IR payloads",
+          "chemistries": [
+            "ir-optics"
+          ],
+          "materialId": "germanium",
+          "unitNote": "Country-level market shares for defense and industrial thermal imaging cameras are not published in public statistics",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-sec-tdy-2025",
+                "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+                "date": "2026-02-20",
+                "scope": "Teledyne FLIR ($3,163.9M Digital Imaging FY2025 sales; $1,203.6M U.S. Dept. of War total company sales); country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Teledyne FY2025 Form 10-K Items 1 & 7"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=177",
+                "date": "2023",
+                "scope": "European defense ISTAR and infrared electro-optics base (France, Germany, Italy, Sweden); country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 pp. 173–174 (PDF pp. 176–177)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-iea-gcmo-2026",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=206",
+                "date": "2025",
+                "scope": "Vertically integrated civilian and defense thermal camera makers backed by domestic Ge/Ga; country % not disclosed",
+                "status": "not-disclosed",
+                "locator": "IEA GCMO 2026 pp. 206–207"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-jrc-132889",
+        "sc-opt-telegeography",
+        "sc-opt-asn",
+        "sc-opt-sec-tdy-2025",
+        "sc-opt-sec-cohr-2026",
+        "sc-opt-iea-gcmo-2026"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "Ge scrap & optical glass recovery",
+      "name": "Stage 6 · Ge scrap & optical glass recovery",
+      "accent": "#8bc4a3",
+      "tagline": "Closed-loop germanium polishing swarf, decommissioned military IR lenses, fiber-preform Ge wastes, and silica cullet",
+      "summary": "Unlike gallium or silicon, germanium already operates one of the most circular supply loops among strategic minor minerals: ~30% of global germanium supply (25%–35% per USGS OFR 2004-1218 and ~30% per EU JRC132889 p. 91) comes from recycled scrap. More than half of germanium machined away during IR lens grinding is routinely captured as new scrap, decommissioned military IR windows are reclaimed, and Umicore derives over 50% of its germanium feedstock from secondary sources across Olen (Belgium — two EU CRMA Strategic Projects) and Quapaw (Oklahoma).",
+      "variantFocus": {
+        "ir-optics": "Over 50% of germanium used in IR lens blank cutting and diamond-turning returns as clean new scrap, supplemented by old-scrap lenses and windows from decommissioned military optical systems (USGS MCS 2026 p. 88).",
+        "fiber": "Germanium tetrachloride/dioxide wastes from fiber-preform vapor deposition flue gas are captured and re-refined (USGS MCS 2026 p. 88), whereas buried end-of-life telecom silica fibre cables see minimal glass recovery."
+      },
+      "bottleneckMetric": {
+        "value": 30.0,
+        "unit": "%",
+        "display": "~30% of global Ge supply from scrap · >50% of Umicore Ge feed recycled",
+        "provenance": {
+          "sourceId": "sc-opt-jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+          "date": "2023",
+          "scope": "Around 30% of global germanium supply originates from recycling (25–35% per USGS OFR 2004-1218 p. 6); Umicore derives >50% of its Ge supply from secondary sources",
+          "status": "estimated",
+          "locator": "EU JRC132889 p. 91 (PDF p. 94); USGS OFR 2004-1218 p. 6; Umicore CRMA Release"
+        }
+      },
+      "variantMetrics": {
+        "ir-optics": {
+          "value": 30.0,
+          "unit": "%",
+          "display": "~30% global Ge from scrap (>50% IR lens machining swarf returned + military windows)",
+          "provenance": {
+            "sourceId": "sc-opt-usgs-ge-ofr",
+            "url": "https://pubs.usgs.gov/of/2004/1218/2004-1218.pdf#page=6",
+            "date": "2025",
+            "scope": "More than half of germanium used in optical/electronic manufacturing returns as new scrap; decommissioned military IR lenses/windows also recycled",
+            "status": "estimated",
+            "locator": "USGS OFR 2004-1218 p. 6; USGS MCS 2026 p. 88; EU JRC132889 p. 91"
+          }
+        },
+        "fiber": {
+          "value": 30.0,
+          "unit": "%",
+          "display": "~30% global Ge from scrap (preform flue Ge recovered; buried silica fibre rarely recycled)",
+          "provenance": {
+            "sourceId": "sc-opt-mcs-germanium",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+            "date": "2025",
+            "scope": "Germanium is recycled from optical-fiber manufacturing wastes (preform deposition); bulk silica glass container cullet is ~33% in U.S. but end-of-life buried telecom fiber recycling is minimal",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 pp. 88 & 164 (PDF pp. 92 & 168); EU JRC132889 p. 91"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "germanium-closed-loop-recycling",
+          "label": "Closed-loop germanium swarf, fiber-waste & military IR lens recovery",
+          "chemistries": [
+            "ir-optics",
+            "fiber"
+          ],
+          "materialId": "germanium",
+          "unitNote": "~30% of global Ge supply derives from recycled scrap (JRC132889 p. 91; 25–35% USGS OFR 2004-1218); USGS MCS 2026 p. 88 states available data are inadequate to quantify secondary Ge output by country",
+          "globalTotal": {
+            "value": 30.0,
+            "unit": "% of global Ge supply",
+            "display": "~30% of global Ge supply from recycled scrap",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+              "date": "2023",
+              "scope": "Estimated share of global germanium supply derived from recycled new and old scrap",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 91 (PDF p. 94); USGS OFR 2004-1218 p. 6"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Belgium",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-umicore-crma",
+                "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+                "date": "2025",
+                "scope": "Umicore Olen derives >50% of its Ge feed from secondary streams (2 EU CRMA Strategic Projects selected); exact global % not disclosed",
+                "status": "not-disclosed",
+                "locator": "Umicore CRMA Release"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+                "date": "2025",
+                "scope": "Active new-scrap (IR lens swarf, fiber waste) & old-scrap (military IR lenses) recycling at Umicore Quapaw, OK & St. George, UT; tonnage not quantified by USGS",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Domestic Ge scrap recovery integrated with primary refineries; secondary tonnage not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-opt-mcs-germanium",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+                "date": "2025",
+                "scope": "Listed by USGS among the few commercial Ge processing and recycling nations; tonnage not disclosed",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 89"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-opt-jrc-132889",
+        "sc-opt-mcs-germanium",
+        "sc-opt-usgs-ge-ofr",
+        "sc-opt-umicore-crma",
+        "sc-opt-umicore-salt",
+        "sc-opt-eu-crm",
+        "sc-opt-mcs-sand"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "teck-red-dog-ak",
+      "company": "Teck Resources Limited",
+      "name": "Red Dog Zinc–Lead–Germanium Mine",
+      "city": "Red Dog, AK",
+      "country": "United States",
+      "lat": 68.0719,
+      "lon": -162.8756,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Germanium-bearing sphalerite zinc concentrates (462,700 t Zn in 2025)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 462700,
+        "unit": "t Zn/yr",
+        "display": "462,700 t Zn in concentrate (2025; down from 555.6 kt in 2024; Ge content not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-sec-teck-mda-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm",
+          "date": "2026-02-19",
+          "scope": "Red Dog Operations produced 462,700 t zinc in concentrate in 2025 (1.2M wet t Zn/Pb concentrates shipped); current mine life through 2031 with Red Dog MLE studies underway",
+          "status": "reported",
+          "locator": "Teck Resources FY2025 MD&A pp. 14–16 & AIF p. 26"
+        }
+      },
+      "notes": "One of the world's largest zinc mines and North America's flagship primary germanium ore source; exports a portion of its Ge-bearing zinc concentrates to Teck's Trail refinery in Canada."
+    },
+    {
+      "id": "nyrstar-middle-tn",
+      "company": "Nyrstar",
+      "name": "Middle Tennessee Zinc–Germanium Mines",
+      "city": "Gordonsville, TN",
+      "country": "United States",
+      "lat": 36.1784,
+      "lon": -85.9322,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Germanium- and gallium-bearing sphalerite zinc concentrates",
+      "facilityState": "care-and-maintenance",
+      "capacity": {
+        "value": null,
+        "unit": "t Zn/yr",
+        "display": "Suspended since Nov 2023 (drilling for Zn, Ge & Ga resources ongoing)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-zinc",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+          "date": "2025",
+          "scope": "Operations at the Middle Tennessee zinc mines have been suspended since Nov 2023; drilling conducted during closure to define additional Zn, Ge, and Ga resources",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 pp. 88 & 213 (PDF pp. 92 & 217)"
+        }
+      },
+      "notes": "Previously supplied germanium-rich zinc concentrates to Nyrstar's Clarksville, TN smelter for intermediate Ge leach concentrate recovery."
+    },
+    {
+      "id": "sibelco-spruce-pine-opt",
+      "company": "Sibelco",
+      "name": "Spruce Pine IOTA® High-Purity Quartz Operations",
+      "city": "Spruce Pine, NC",
+      "country": "United States",
+      "lat": 35.9154,
+      "lon": -82.0646,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "fiber"
+      ],
+      "productForm": ">99.999% SiO₂ high-purity quartz sand for optical fibre & fused quartz tubing",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Site tonnage not disclosed (U.S. Spruce Pine district ~100,000 t HPQ in 2025e)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-quartz",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+          "date": "2025",
+          "scope": "Two Spruce Pine HPQ producers supply >99.999% SiO₂ for optical fiber, semiconductors, and fused quartz; USGS rounds U.S. total to 100 kt in 2025e",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 pp. 150–151; Sibelco HPQ"
+        }
+      },
+      "notes": "Appalachian pegmatite quartz deposit anchoring ultra-pure natural silica feedstock for optical fiber processing tubes and specialty fused glass."
+    },
+    {
+      "id": "teck-trail-bc",
+      "company": "Teck Metals Ltd. (Teck Resources)",
+      "name": "Trail Operations Smelting & Germanium Refining Complex",
+      "city": "Trail, BC",
+      "country": "Canada",
+      "lat": 49.0998,
+      "lon": -117.7095,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Refined zinc plus byproduct GeO₂, GeCl₄, indium & antimony",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 229900,
+        "unit": "t refined Zn/yr",
+        "display": "229,900 t refined Zn (2025; ~300 ktpa capacity) · commercial GeO₂ & GeCl₄ recovery",
+        "provenance": {
+          "sourceId": "sc-opt-sec-teck-mda-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm",
+          "date": "2026-02-19",
+          "scope": "Trail Operations produced 229,900 t refined zinc in 2025 (256,000 t in 2024; 190–230 kt 2026 guidance) while prioritizing residue processing for Ge, In, Sb, and Ag; Ge tonnes not separately disclosed",
+          "status": "reported",
+          "locator": "Teck Resources FY2025 MD&A p. 17 & AIF p. 22; USGS MCS 2026 p. 88"
+        }
+      },
+      "notes": "North America's only commercial-scale primary zinc-to-germanium refinery, supplying 37% of U.S. GeO₂ imports (2021–24) largely from Red Dog Alaska concentrates."
+    },
+    {
+      "id": "nyrstar-clarksville-tn",
+      "company": "Nyrstar",
+      "name": "Clarksville Electrolytic Zinc Smelter",
+      "city": "Clarksville, TN",
+      "country": "United States",
+      "lat": 36.5171,
+      "lon": -87.3924,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Refined zinc & historical germanium intermediate leach concentrate",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t Ge/yr",
+        "display": "Primary U.S. zinc smelter (Ge leach recovery paused following Nov 2023 TN mine suspension)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-germanium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+          "date": "2025",
+          "scope": "Prior to the Nov 2023 Middle Tennessee mine suspension, Clarksville recovered germanium as an intermediate leach concentrate for export; Ge capacity not disclosed",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 p. 88 (PDF p. 92); Nyrstar Metals Processing"
+        }
+      },
+      "notes": "Sole primary electrolytic zinc smelter in the United States and focal site for U.S. critical-mineral byproduct Ge/Ga recovery expansion efforts."
+    },
+    {
+      "id": "korea-zinc-onsan-ge",
+      "company": "Korea Zinc Co., Ltd.",
+      "name": "Onsan Smelter — Planned Germanium & Gallium Refinery",
+      "city": "Ulsan",
+      "country": "South Korea",
+      "lat": 35.4357,
+      "lon": 129.349,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Planned refined germanium (54 t/yr) and gallium (44 t/yr) recovery circuit",
+      "facilityState": "under-construction",
+      "capacity": {
+        "value": 54,
+        "unit": "t Ge/yr",
+        "display": "54 t/yr planned germanium (+44 t/yr gallium; could double diversified ex-China Ge supply)",
+        "provenance": {
+          "sourceId": "sc-opt-iea-gcmo-2026",
+          "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=200",
+          "date": "2026",
+          "scope": "IEA GCMO 2026 highlights Korea Zinc's planned 54 t/yr Ge + 44 t/yr Ga refinery as capable of doubling diversified ex-China germanium supply",
+          "status": "announced",
+          "locator": "IEA GCMO 2026 p. 200"
+        }
+      },
+      "notes": "Landmark non-Chinese zinc-smelter byproduct recovery project illustrating IEA's finding that targeted minor-mineral refining projects can dramatically shift global concentration."
+    },
+    {
+      "id": "umicore-quapaw-ok",
+      "company": "Umicore Optical Materials USA Inc.",
+      "name": "Quapaw GeCl₄, Infrared Optics & Recycling Plant",
+      "city": "Quapaw, OK",
+      "country": "United States",
+      "lat": 36.952,
+      "lon": -94.7872,
+      "stageId": "preforms-crystals",
+      "secondaryStageIds": [
+        "chemical-refining",
+        "fiber-lenses",
+        "recycling"
+      ],
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Fiber-optic GeCl₄, Czochralski Ge ingots, GASIR® chalcogenide & closed-loop Ge recycling",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t Ge/yr",
+        "display": "Site tonnage not disclosed (key U.S. GeCl₄ fiber-dopant & IR optics hub)",
+        "provenance": {
+          "sourceId": "sc-opt-mcs-germanium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+          "date": "2025",
+          "scope": "Produces germanium tetrachloride for optical fibers and IR optical materials from imported and recycled germanium; tonnage proprietary",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 p. 88 (PDF p. 92); Umicore CRMA Release"
+        }
+      },
+      "notes": "North America's integrated germanium chemical, crystal-growth, IR optics, and closed-loop scrap recovery plant serving U.S. telecom fiber and defense customers."
+    },
+    {
+      "id": "coherent-saxonburg-pa",
+      "company": "Coherent Corp.",
+      "name": "Saxonburg Infrared Optics & Laser Materials Campus",
+      "city": "Saxonburg, PA",
+      "country": "United States",
+      "lat": 40.752,
+      "lon": -79.8117,
+      "stageId": "preforms-crystals",
+      "secondaryStageIds": [
+        "fiber-lenses"
+      ],
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "CVD ZnSe / ZnS infrared windows, laser optics & engineered photonics materials",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 235000,
+        "unit": "sq ft",
+        "display": "235,000 sq ft Industrial optics & engineered materials campus ($7,118M co. FY26 rev)",
+        "provenance": {
+          "sourceId": "sc-opt-sec-cohr-2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+          "date": "2026-08-14",
+          "scope": "Coherent Saxonburg, PA headquarters & Industrial manufacturing/R&D footprint (235,000 sq ft) as of June 30, 2026; produces ZnS/laser optics and 800G/1.6T transceivers globally",
+          "status": "reported",
+          "locator": "Coherent Corp. FY2026 Form 10-K Items 1, 2 & 7"
+        }
+      },
+      "notes": "Historic home of II-VI / Coherent infrared optics and CVD zinc selenide/sulfide laser optics, complemented by Coherent's high-volume AI datacenter optical transceiver plants."
+    },
+    {
+      "id": "corning-wilmington-nc",
+      "company": "Corning Incorporated",
+      "name": "Wilmington & Hickory Optical Fiber and Cabling Complex",
+      "city": "Wilmington, NC",
+      "country": "United States",
+      "lat": 34.265,
+      "lon": -77.8935,
+      "stageId": "fiber-lenses",
+      "secondaryStageIds": [
+        "preforms-crystals"
+      ],
+      "chemistries": [
+        "fiber"
+      ],
+      "productForm": "OVD GeO₂-doped preforms, SMF-28e® ULL / Contour & Vascade® subsea optical fiber",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 6274,
+        "unit": "$M segment sales (2025)",
+        "display": "$6,274M FY2025 Optical Communications sales (+35% YoY; site fiber-km not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-sec-glw-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+          "date": "2026-02-12",
+          "scope": "Corning Optical Communications generated $6,274M net sales in 2025 (38% of Corning total; up $1,617M on GenAI enterprise & carrier DCI demand); optical fiber plants in NC, China, India, Poland",
+          "status": "reported",
+          "locator": "Corning FY2025 Form 10-K Item 1 p. 2 & Item 7 p. 25"
+        }
+      },
+      "notes": "Flagship North Carolina preform and drawing cluster of the inventor of low-loss optical fiber (1970), anchoring U.S. carrier, subsea, and AI data center fiber supply."
+    },
+    {
+      "id": "corning-mszczonow-pl",
+      "company": "Corning Incorporated",
+      "name": "Mszczonów Optical Fiber & Cabling Plant",
+      "city": "Mszczonów",
+      "country": "Poland",
+      "lat": 51.9746,
+      "lon": 20.5262,
+      "stageId": "fiber-lenses",
+      "chemistries": [
+        "fiber"
+      ],
+      "productForm": "Single-mode optical fiber drawing and European telecom optical cables",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "M fkm/yr",
+        "display": "Major European fiber drawing & cabling hub (site fiber-km not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-sec-glw-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+          "date": "2026-02-12",
+          "scope": "Corning operates both optical fiber manufacturing and cabling operations in Poland serving European telecom and datacenter markets",
+          "status": "not-disclosed",
+          "locator": "Corning FY2025 Form 10-K Item 1 p. 2"
+        }
+      },
+      "notes": "Key European optical fiber drawing and cabling footprint mitigating transoceanic shipping costs for EU broadband and AI cloud networks."
+    },
+    {
+      "id": "yofc-wuhan",
+      "company": "Yangtze Optical Fibre and Cable (YOFC)",
+      "name": "Wuhan Integrated Optical Preform, Fibre & Cable Campus",
+      "city": "Wuhan",
+      "country": "China",
+      "lat": 30.4832,
+      "lon": 114.4167,
+      "stageId": "fiber-lenses",
+      "secondaryStageIds": [
+        "preforms-crystals"
+      ],
+      "chemistries": [
+        "fiber"
+      ],
+      "productForm": "PCVD/OVD/VAD optical preforms, single-mode & specialty fibres, optical cables",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "M fkm/yr",
+        "display": "Leading Chinese integrated preform-to-cable campus (site fkm not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-yofc",
+          "url": "https://en.yofc.com/",
+          "date": "2025",
+          "scope": "Flagship producer anchoring China's 43% global optical fibre cable share (EU JRC132889 p. 86)",
+          "status": "not-disclosed",
+          "locator": "YOFC Corporate Overview; EU JRC132889 p. 86"
+        }
+      },
+      "notes": "Cornerstone of China's Optics Valley (Wuhan), vertically integrating GeCl₄/SiCl₄ preform deposition with massive single-mode fiber drawing and cabling."
+    },
+    {
+      "id": "asn-calais-subsea",
+      "company": "Alcatel Submarine Networks (ASN)",
+      "name": "Calais Submarine Optical Cable Manufacturing Plant",
+      "city": "Calais",
+      "country": "France",
+      "lat": 50.9628,
+      "lon": 1.8587,
+      "stageId": "photonic-systems",
+      "chemistries": [
+        "fiber"
+      ],
+      "productForm": "Armored transoceanic submarine optical fiber cables & wet-plant repeaters",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 850000,
+        "unit": "km cumulative",
+        "display": ">850,000 km submarine optical systems deployed · 7 cable-laying vessels",
+        "provenance": {
+          "sourceId": "sc-opt-asn",
+          "url": "https://www.asn.com/",
+          "date": "2025",
+          "scope": "ASN has deployed >850,000 km of submarine optical systems globally and operates a 7-vessel marine fleet; anchors EU's >60% subsea cable share (JRC p. 86)",
+          "status": "reported",
+          "locator": "Alcatel Submarine Networks Overview; EU JRC132889 p. 86"
+        }
+      },
+      "notes": "One of the world's premier deep-water submarine cable factories and marine installation operators connecting intercontinental fiber backbones."
+    },
+    {
+      "id": "teledyne-flir-goleta",
+      "company": "Teledyne Technologies (Teledyne FLIR)",
+      "name": "Goleta / Santa Barbara Infrared Imaging Campus",
+      "city": "Goleta, CA",
+      "country": "United States",
+      "lat": 34.4358,
+      "lon": -119.8276,
+      "stageId": "photonic-systems",
+      "secondaryStageIds": [
+        "fiber-lenses"
+      ],
+      "chemistries": [
+        "ir-optics"
+      ],
+      "productForm": "MWIR/LWIR thermal imaging cameras, defense IR payloads & focal-plane arrays",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 3163.9,
+        "unit": "$M segment sales (2025)",
+        "display": "$3,163.9M FY2025 Digital Imaging sales ($645.5M U.S. Govt DI; unit count not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-sec-tdy-2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+          "date": "2026-02-20",
+          "scope": "Teledyne Digital Imaging segment (incl. FLIR infrared/thermal imaging) generated $3,163.9M FY2025 net sales; 10-K flags China Ge/Ga export controls as an active supply risk",
+          "status": "reported",
+          "locator": "Teledyne Technologies FY2025 Form 10-K Items 1, 1A p. 9 & Item 7"
+        }
+      },
+      "notes": "Global leader in commercial and defense thermal imaging systems dependent on germanium, chalcogenide, and specialty infrared optics."
+    },
+    {
+      "id": "umicore-olen-be",
+      "company": "Umicore S.A. (Electro-Optic Materials)",
+      "name": "Olen Germanium Recycling, Refining & IR Optics Hub",
+      "city": "Olen",
+      "country": "Belgium",
+      "lat": 51.1647,
+      "lon": 4.8632,
+      "stageId": "recycling",
+      "secondaryStageIds": [
+        "chemical-refining",
+        "preforms-crystals"
+      ],
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "productForm": "Closed-loop Ge recycling (>50% secondary feed), 13N Ge refining, GeCl₄ & GASIR® IR optics",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t Ge/yr",
+        "display": ">50% secondary Ge feed · up to 13N purity (2 EU CRMA Strategic Projects; tpa not disclosed)",
+        "provenance": {
+          "sourceId": "sc-opt-umicore-crma",
+          "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+          "date": "2025",
+          "scope": "Two Olen germanium recycling/refining projects selected in the first batch of EU Critical Raw Materials Act Strategic Projects; >50% of Umicore Ge supply derived from secondary sources",
+          "status": "not-disclosed",
+          "locator": "Umicore CRMA Newsroom Release & Germanium Overview"
+        }
+      },
+      "notes": "World's premier ex-China closed-loop germanium refinery, recovering Ge from residues down to 0.5% Ge content, IR lens swarf, fiber preform wastes, and end-of-life optics up to 99.99999999999% purity."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-red-dog-to-trail",
+      "fromLabel": "Teck Red Dog Mine (Alaska, U.S.)",
+      "fromCountry": "United States",
+      "fromLat": 68.0719,
+      "fromLon": -162.8756,
+      "toLabel": "Teck Trail Refinery (BC, Canada)",
+      "toCountry": "Canada",
+      "toLat": 49.0998,
+      "toLon": -117.7095,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "materialForm": "Germanium-bearing sphalerite zinc concentrates",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-opt-sec-teck-aif-2025",
+        "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx991aif.htm",
+        "date": "2026-02-19",
+        "scope": "Red Dog ships a portion of its Ge-bearing zinc concentrates to Teck's Trail Operations for zinc, GeO₂, and GeCl₄ recovery",
+        "status": "reported",
+        "locator": "Teck Resources FY2025 AIF p. 26; USGS MCS 2026 p. 88"
+      }
+    },
+    {
+      "id": "arc-trail-to-quapaw",
+      "fromLabel": "Teck Trail GeO₂ / GeCl₄ (Canada)",
+      "fromCountry": "Canada",
+      "fromLat": 49.0998,
+      "fromLon": -117.7095,
+      "toLabel": "Umicore Quapaw & U.S. Fiber/IR Plants",
+      "toCountry": "United States",
+      "toLat": 36.952,
+      "toLon": -94.7872,
+      "fromStageId": "chemical-refining",
+      "toStageId": "preforms-crystals",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "materialForm": "Refined GeO₂ (37% of U.S. imports) & GeCl₄ optical dopant",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-opt-mcs-germanium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+        "date": "2025",
+        "scope": "Canada supplied 37% of U.S. GeO₂ imports (2021–24); U.S. GeO₂ imports rose 55% to 17,000 kg in 2025",
+        "status": "reported",
+        "locator": "USGS MCS 2026 pp. 88–89 (PDF pp. 92–93)"
+      }
+    },
+    {
+      "id": "arc-china-ge-to-eu-jp",
+      "fromLabel": "China Primary Germanium (90%)",
+      "fromCountry": "China",
+      "fromLat": 25.0389,
+      "fromLon": 102.7183,
+      "toLabel": "Belgium (26%), Germany (26%) & Japan (18%)",
+      "toCountry": "Belgium",
+      "toLat": 51.1647,
+      "toLon": 4.8632,
+      "fromStageId": "chemical-refining",
+      "toStageId": "preforms-crystals",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "materialForm": "Primary Ge metal & GeO₂ under export licensing (7,520 kg Jan–Sep 2025)",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-opt-mcs-germanium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+        "date": "2025",
+        "scope": "Jan–Sep 2025 Chinese Ge metal exports (7,520 kg, down 80% vs. 2023) went mainly to Russia 28%, Belgium 26%, Germany 26%, and Japan 18%",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 89 (PDF p. 93)"
+      }
+    },
+    {
+      "id": "arc-olen-to-us-ge",
+      "fromLabel": "Umicore Olen GeO₂ / Ge (Belgium)",
+      "fromCountry": "Belgium",
+      "fromLat": 51.1647,
+      "fromLon": 4.8632,
+      "toLabel": "U.S. Optical Fiber & IR Optics Makers",
+      "toCountry": "United States",
+      "toLat": 34.265,
+      "toLon": -77.8935,
+      "fromStageId": "chemical-refining",
+      "toStageId": "fiber-lenses",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "materialForm": "GeO₂ (57% of U.S. imports) & Ge metal (27% of U.S. imports)",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-opt-mcs-germanium",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+        "date": "2021–2024",
+        "scope": "Belgium is the #1 supplier of combined U.S. germanium imports (41% total; 57% of GeO₂, 27% of Ge metal)",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+      }
+    },
+    {
+      "id": "arc-spruce-pine-to-corning",
+      "fromLabel": "Sibelco Spruce Pine HPQ (NC)",
+      "fromCountry": "United States",
+      "fromLat": 35.9154,
+      "fromLon": -82.0646,
+      "toLabel": "Corning Wilmington Optical Fiber (NC)",
+      "toCountry": "United States",
+      "toLat": 34.265,
+      "toLon": -77.8935,
+      "fromStageId": "raw-extraction",
+      "toStageId": "fiber-lenses",
+      "chemistries": [
+        "fiber"
+      ],
+      "materialForm": ">99.999% SiO₂ high-purity quartz for optical fiber tubing & glassmaking",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-opt-sibelco-hpq",
+        "url": "https://www.sibelco.com/en/materials/high-purity-quartz",
+        "date": "2025",
+        "scope": "North Carolina HPQ-to-optical-fiber corridor linking Spruce Pine quartz and Wilmington/Hickory drawing & cabling",
+        "status": "estimated",
+        "locator": "Sibelco HPQ Overview; USGS MCS 2026 p. 150; Corning FY2025 10-K"
+      }
+    },
+    {
+      "id": "arc-fiber-to-asn-subsea",
+      "fromLabel": "EU & U.S. Ultra-Low-Loss Optical Fiber",
+      "fromCountry": "Poland",
+      "fromLat": 51.9746,
+      "fromLon": 20.5262,
+      "toLabel": "ASN Calais Subsea Cable Factory (France)",
+      "toCountry": "France",
+      "toLat": 50.9628,
+      "toLon": 1.8587,
+      "fromStageId": "fiber-lenses",
+      "toStageId": "photonic-systems",
+      "chemistries": [
+        "fiber"
+      ],
+      "materialForm": "Single-mode ultra-low-loss optical fibers for armored submarine cables",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-opt-jrc-132889",
+        "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+        "date": "2023",
+        "scope": "European optical fiber drawing feeds Italy & France (>60% of global submarine optical cable production)",
+        "status": "estimated",
+        "locator": "EU JRC132889 p. 86 (PDF p. 89); ASN"
+      }
+    },
+    {
+      "id": "arc-ir-scrap-to-umicore",
+      "fromLabel": "U.S. & EU IR Optics & Fiber Preform Scrap",
+      "fromCountry": "United States",
+      "fromLat": 34.4358,
+      "fromLon": -119.8276,
+      "toLabel": "Umicore Quapaw & Olen Closed-Loop Ge Recovery",
+      "toCountry": "Belgium",
+      "toLat": 51.1647,
+      "toLon": 4.8632,
+      "fromStageId": "photonic-systems",
+      "toStageId": "recycling",
+      "chemistries": [
+        "ir-optics",
+        "fiber"
+      ],
+      "materialForm": "IR lens machining swarf, decommissioned military IR windows & preform Ge wastes",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-opt-umicore-crma",
+        "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+        "date": "2025",
+        "scope": "Closed-loop germanium scrap returns from IR optics, fiber optics, and military equipment supply ~30% of global Ge (>50% of Umicore's feed)",
+        "status": "reported",
+        "locator": "Umicore CRMA Release; USGS MCS 2026 p. 88; EU JRC132889 p. 91"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "China",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · Dominant primary Ge (90%), Se (52.6%) & optical fibre (43%)",
+      "summary": "Controls the decisive upstream and midstream optical choke points: 31.5% of mined zinc, 90% of primary germanium refining (under Aug 2023 export controls & Dec 2024 U.S. ban), 52.6% of refined selenium (for ZnSe/chalcogenides), 43% of global optical fibre cables (YOFC/Hengtong), and 28% of submarine optical cables.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 31.5,
+            "unit": "%",
+            "display": "31.5% mined Zn (4.1 Mt) · 21.4% silica sand · lignite coal-ash Ge",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-zinc",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+              "date": "2025",
+              "scope": "2025 China zinc mine output (4,100/13,000 kt), industrial sand (92/430 Mt), and coal-ash Ge deposits",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 89, 165, 213"
+            }
+          },
+          "role": "#1 global mined zinc and coal-ash germanium feedstock base"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 90.0,
+            "unit": "%",
+            "display": "90% primary Ge · 52.6% refined Se · exports -80% (2023→25)",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+              "date": "2025",
+              "scope": "90% primary Ge refining (JRC p. 91) and 52.6% ex-U.S. refined Se (2,000/3,800 t); active Ge export controls",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 91; USGS MCS 2026 pp. 89, 169"
+            }
+          },
+          "role": "Global near-monopoly in primary GeO₂, GeCl₄, 5N Ge metal, and Se"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "dominant",
+          "metric": {
+            "value": 43.0,
+            "unit": "%",
+            "display": "43% optical preform/fibre ecosystem + domestic Ge IR crystals",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "YOFC, Hengtong, and domestic single-crystal Ge boule growers",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+            }
+          },
+          "role": "#1 global volume producer of optical preforms and IR Ge ingots"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "dominant",
+          "metric": {
+            "value": 43.0,
+            "unit": "%",
+            "display": "43% global optical fibre cables (YOFC Wuhan, Hengtong, ZTT)",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "World's largest optical fibre drawing and terrestrial cabling base",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+            }
+          },
+          "role": "Dominant optical fibre drawing and civilian IR lens manufacturer"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "major",
+          "metric": {
+            "value": 28.0,
+            "unit": "%",
+            "display": "28% submarine cables · 10% network switches · optical transceivers",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "#2 global submarine optical cable builder (28%) and major datacenter transceiver assembly base",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86 (PDF p. 89); Coherent FY2026 10-K"
+            }
+          },
+          "role": "Major subsea cable, transceiver, and thermal camera integrator"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic Ge scrap recovery integrated with primary refineries",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+              "date": "2025",
+              "scope": "Pre-consumer Ge scrap recovery alongside primary production; secondary share not disclosed",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 89"
+            }
+          },
+          "role": "Integrated domestic Ge manufacturing scrap recovery"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · HPQ/silica leader, Corning fibre (16%), 64% switches & Teledyne FLIR",
+      "summary": "Combines world-leading silica/HPQ extraction (27.9% industrial sand; Spruce Pine >99.999% HPQ) and Red Dog Ge-bearing zinc (462.7 kt Zn) with elite downstream photonics—Corning optical fiber ($6.27B FY2025), Coherent CVD ZnSe & 800G/1.6T transceivers, 64% of global network switches, and Teledyne FLIR ($3.16B Digital Imaging)—yet has zero primary Ge refining (>50% net import reliant, exposed to China's Dec 2024 export ban).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 27.9,
+            "unit": "%",
+            "display": "27.9% silica sand (120 Mt) · HPQ leader (~100 kt) · 5.2% Zn (Red Dog)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-sand",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+              "date": "2025",
+              "scope": "#1 industrial silica sand, global HPQ leader (Spruce Pine NC), and Red Dog AK Ge-bearing zinc (462.7 kt Zn in 2025)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 150, 165, 213; Teck FY2025 MD&A"
+            }
+          },
+          "role": "Premier high-purity quartz, silica sand, and Ge-bearing zinc ore producer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "0% primary Ge refining (>50% NIR) · Quapaw OK GeCl₄ from imports/scrap",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2025",
+              "scope": "No domestic primary Ge refinery; Quapaw OK converts imported/recycled Ge to GeCl₄; $1B Aug 2025 DOE critical-minerals initiatives target Ge",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 pp. 88–89 (PDF pp. 92–93)"
+            }
+          },
+          "role": "Zero primary Ge smelting; converts imported/recycled Ge into optical GeCl₄"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "major",
+          "metric": {
+            "value": 16.0,
+            "unit": "%",
+            "display": "Corning OVD preforms (16% U.S. fibre) · Coherent Saxonburg ZnSe · Quapaw Ge",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "Corning NC OVD optical preforms, Umicore Quapaw Ge/GASIR, and Coherent Saxonburg (235k sq ft) CVD ZnSe",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86; Coherent FY2026 10-K; Corning FY2025 10-K"
+            }
+          },
+          "role": "World-class OVD glass preform, CVD ZnSe, and IR crystal production"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "major",
+          "metric": {
+            "value": 16.0,
+            "unit": "%",
+            "display": "16% global optical fibre (Corning $6.27B) · precision defense IR optics",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "#3 global optical fibre cable producer (Corning Wilmington/Concord/Hickory, OFS) and defense SPDT IR lens shops",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86; Corning FY2025 10-K"
+            }
+          },
+          "role": "Leading ultra-low-loss, AI datacenter, and defense IR optics manufacturer"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "dominant",
+          "metric": {
+            "value": 64.0,
+            "unit": "%",
+            "display": "64% network switches · Teledyne FLIR ($3.16B DI) · SubCom subsea",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "64% global network switches (JRC p. 86), Teledyne FLIR thermal imagers ($3,163.9M FY25 DI sales), and SubCom subsea systems",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86; Teledyne FY2025 10-K"
+            }
+          },
+          "role": "Global powerhouse in network switches, AI transceivers, and defense IR cameras"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Active IR swarf, military lens & fiber-waste Ge recycling (Quapaw OK, UT)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2025",
+              "scope": "Recycles both new (machining/fiber) and old (decommissioned military IR optics) Ge scrap; tonnage not quantified by USGS",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 88 (PDF p. 92)"
+            }
+          },
+          "role": "Major closed-loop germanium recycling hub for telecom and defense"
+        }
+      ]
+    },
+    {
+      "country": "Belgium",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 2–6 · Premier ex-China 13N Ge refiner & closed-loop recycler (Umicore Olen)",
+      "summary": "Despite zero domestic zinc or coal-ash mining, Belgium is the linchpin of Western germanium independence: Umicore's Olen complex refines residues down to 0.5% Ge into 13N Ge, GeCl₄, and GASIR® IR optics, supplies 41% of combined U.S. germanium imports (57% of U.S. GeO₂), and derives >50% of its feedstock from closed-loop recycling under two EU CRMA Strategic Projects.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No domestic zinc/Ge mining (imports zinc residues & scrap globally)",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-crma",
+              "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+              "date": "2025",
+              "scope": "Sources primary Ge from global zinc-industry waste streams and secondary Ge from optical/solar/fiber scrap",
+              "status": "not-disclosed",
+              "locator": "Umicore CRMA Release"
+            }
+          },
+          "role": "Imports zinc leach residues and optical scrap worldwide"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 41.0,
+            "unit": "%",
+            "display": "41% of U.S. Ge imports (57% GeO₂) · 5.3% refined Se · 13N Ge at Olen",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2021–2024",
+              "scope": "#1 supplier of U.S. Ge imports (57% GeO₂, 27% Ge metal), 26% of China's 2025 Ge exports, and 200 t refined Se (5.3%)",
+              "status": "reported",
+              "locator": "USGS MCS 2026 pp. 88–89 & 169; Umicore EOM"
+            }
+          },
+          "role": "World's premier ex-China GeO₂, GeCl₄, and ultra-pure Ge refiner"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Umicore Olen Czochralski Ge ingots, wafers & GASIR® chalcogenide",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-salt",
+              "url": "https://www.umicore.com/en/media/newsroom/germanium-is-the-salt-and-pepper-of-society/",
+              "date": "2025",
+              "scope": "Vertically integrated single-crystal Ge and molded chalcogenide IR blank production; global % not disclosed",
+              "status": "not-disclosed",
+              "locator": "Umicore Electro-Optic Materials"
+            }
+          },
+          "role": "Leading European producer of Ge substrates and chalcogenide IR blanks"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Finished coated GASIR® and Ge infrared lenses at Olen",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-eom",
+              "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+              "date": "2025",
+              "scope": "Precision molded and diamond-turned IR optical components; share not disclosed",
+              "status": "not-disclosed",
+              "locator": "Umicore Electro-Optic Materials"
+            }
+          },
+          "role": "Precision IR optical component fabrication"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Supplies lenses/GeCl₄ to European & global system OEMs",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-eom",
+              "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+              "date": "2025",
+              "scope": "Upstream materials & optics supplier rather than subsea cable or camera OEM",
+              "status": "not-disclosed",
+              "locator": "Umicore Electro-Optic Materials"
+            }
+          },
+          "role": "Critical component supplier to global camera and cable OEMs"
+        },
+        {
+          "stageId": "recycling",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": ">50% of Umicore Ge feed recycled · 2 EU CRMA Strategic Projects (Olen)",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-crma",
+              "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+              "date": "2025",
+              "scope": "Two Olen germanium recycling/refining projects designated EU CRMA Strategic Projects; >50% secondary Ge supply",
+              "status": "not-disclosed",
+              "locator": "Umicore CRMA Newsroom Release"
+            }
+          },
+          "role": "Global gold-standard closed-loop germanium recycling center"
+        }
+      ]
+    },
+    {
+      "country": "European Union",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 2–6 · >60% submarine optical cables (IT/FR) & Umicore Olen Ge recycling",
+      "summary": "Holds commanding leadership at the high-value downstream and circular ends of the optics chain: Italy and France together produce >60% of the world's submarine optical cables (ASN & Prysmian), while Belgium (Umicore Olen) and Germany anchor ex-China germanium refining and closed-loop recycling, offsetting just 3% EU share of upstream data-transmission raw materials.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": 3.0,
+            "unit": "%",
+            "display": "3% raw materials for DTN (JRC) · 1.8% mined Zn (SE) · 23.9% sand (NL/FR/IT/DE)",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=87",
+              "date": "2023",
+              "scope": "Domestic EU supply is just 3% of the 48 raw materials used in data transmission networks (JRC p. 84)",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 84 (PDF p. 87); USGS MCS 2026 pp. 165, 213"
+            }
+          },
+          "role": "Abundant silica sand but deeply import-dependent for Ge, Ga, and erbium"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 55.0,
+            "unit": "%",
+            "display": "55% of U.S. Ge imports (BE 41% + DE 14%) · 6.5% refined Se (BE/DE)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2021–2024",
+              "scope": "Belgium (41%) and Germany (14%) supply over half of U.S. germanium imports and anchor European GeO₂/GeCl₄ refining",
+              "status": "reported",
+              "locator": "USGS MCS 2026 pp. 88 & 169"
+            }
+          },
+          "role": "Core Western germanium refining, purification, and chalcogenide hub"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Umicore Olen Ge/GASIR crystals + Prysmian/Corning EU preforms",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-eom",
+              "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+              "date": "2025",
+              "scope": "Integrated IR crystal growth in Belgium and optical preform lines in France/Italy; exact EU % not disclosed",
+              "status": "not-disclosed",
+              "locator": "Umicore EOM; EU JRC132889 p. 86"
+            }
+          },
+          "role": "Strong regional IR crystal and specialty optical preform production"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Corning Poland + Prysmian France/Italy fiber · European defense IR optics",
+            "provenance": {
+              "sourceId": "sc-opt-sec-glw-2025",
+              "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+              "date": "2026-02-12",
+              "scope": "Major terrestrial fiber drawing & cabling in Poland, France, and Italy plus precision European IR lenses",
+              "status": "not-disclosed",
+              "locator": "Corning FY2025 10-K Item 1 p. 2; EU JRC132889 p. 86"
+            }
+          },
+          "role": "Regional telecom fiber drawing and high-spec defense IR lens shops"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "dominant",
+          "metric": {
+            "value": 60.0,
+            "unit": "%",
+            "display": ">60% global submarine optical cables (Italy & France) · defense ISTAR",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "EU (Italy & France) leads global submarine cable manufacturing (>60%) alongside European defense thermal imaging",
+              "status": "estimated",
+              "locator": "EU JRC132889 pp. 86 & 174 (PDF pp. 89 & 177)"
+            }
+          },
+          "role": "#1 global submarine optical cable manufacturer and marine installer"
+        },
+        {
+          "stageId": "recycling",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "2 EU CRMA Strategic Ge Recycling Projects at Umicore Olen (>50% recycled feed)",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-crma",
+              "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+              "date": "2025",
+              "scope": "EU CRMA prioritizes closed-loop germanium recovery from IR, fiber, and zinc waste streams at Olen",
+              "status": "not-disclosed",
+              "locator": "Umicore CRMA Release; EU CRM Act"
+            }
+          },
+          "role": "Policy-backed global leader in closed-loop germanium recovery"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stages 2–5 · #2 optical fibre (23%), #2 refined Se (16.8%) & NEC subsea cables",
+      "summary": "Holds the #2 global share in optical fibre preforms and drawing (23% via Sumitomo Electric, Furukawa Electric, and Fujikura), #2 in refined selenium (16.8% ex-U.S.), and top-tier turnkey submarine cable integration (NEC), while relying heavily on imported germanium (18% of China's 2025 Ge metal exports).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal domestic Zn/Ge mining (imports concentrates & refined Ge)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-zinc",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+              "date": "2025",
+              "scope": "Relies on imported zinc/copper concentrates and germanium metal",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 pp. 89 & 213"
+            }
+          },
+          "role": "Import-reliant for zinc, quartz, and primary germanium feedstocks"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 16.8,
+            "unit": "%",
+            "display": "16.8% refined Se (640 t) · 18% of China 2025 Ge exports · VAD SiCl₄/GeCl₄",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-selenium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=173",
+              "date": "2025",
+              "scope": "#2 ex-U.S. refined selenium producer (640 t / 800 t capacity) and major destination (18%) of China's 2025 Ge metal exports",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 89 & 169"
+            }
+          },
+          "role": "Major optical-chloride, selenium, and specialty glass chemical refiner"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "major",
+          "metric": {
+            "value": 23.0,
+            "unit": "%",
+            "display": "23% global optical preform & fibre base (Sumitomo, Furukawa, Fujikura)",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "Pioneered Vapor Axial Deposition (VAD) glass preforms and ultra-low-loss subsea cores",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86 (PDF p. 89); Furukawa Electric"
+            }
+          },
+          "role": "World-leading VAD optical preform and multi-core fiber innovator"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "major",
+          "metric": {
+            "value": 23.0,
+            "unit": "%",
+            "display": "23% global optical fibre cables + ultra-high-count ribbon cables",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "#2 global optical fibre producer exporting ultra-high-density datacenter and subsea fiber",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 86 (PDF p. 89)"
+            }
+          },
+          "role": "#2 global optical fibre and specialty fusion-splicer manufacturer"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "NEC turnkey transoceanic submarine cable systems & EDFAs",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "One of the three dominant global turnkey submarine telecom cable suppliers alongside ASN and SubCom; exact % not printed in JRC p. 86",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86; TeleGeography 2026"
+            }
+          },
+          "role": "Tier-1 transoceanic submarine cable and optical amplifier supplier"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Preform-flue Ge & optical-glass manufacturing scrap recovery",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2025",
+              "scope": "Internal fiber-preform Ge waste recycling at Japanese preform makers; national volume not disclosed",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 88"
+            }
+          },
+          "role": "Internal preform-stage GeCl₄ waste recovery"
+        }
+      ]
+    },
+    {
+      "country": "Canada",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 2 · North America's sole primary GeO₂/GeCl₄ refiner (Teck Trail, 37% U.S. GeO₂)",
+      "summary": "Anchors North American upstream optical mineral security through Teck's Trail Operations in British Columbia (229,900 t refined Zn in 2025), which processes Red Dog Alaska and North American zinc concentrates into refined GeO₂ and GeCl₄—supplying 37% of U.S. GeO₂ imports and 17% of combined U.S. germanium imports—plus 3.4% of global refined selenium.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 0.9,
+            "unit": "%",
+            "display": "0.9% industrial silica sand (3.8 Mt) + domestic Zn concentrates",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-sand",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+              "date": "2025",
+              "scope": "3.8 Mt industrial sand (84% of U.S. industrial sand imports) plus Canadian zinc concentrates",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 164–165"
+            }
+          },
+          "role": "Supplies industrial silica sand and zinc concentrates to Trail"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 37.0,
+            "unit": "%",
+            "display": "37% of U.S. GeO₂ imports (Teck Trail BC) · 3.4% refined Se (130 t)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2021–2024",
+              "scope": "Teck Trail Operations is North America's sole commercial primary GeO₂/GeCl₄ refinery (37% of U.S. GeO₂ imports, 17% combined Ge); 130 t refined Se",
+              "status": "reported",
+              "locator": "USGS MCS 2026 pp. 88 & 169; Teck FY2025 AIF p. 22"
+            }
+          },
+          "role": "Critical North American primary GeO₂, GeCl₄, In, and Se refinery"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Specialty compound-semiconductor refining (5N Plus); exports GeO₂ to U.S.",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+              "date": "2025",
+              "scope": "Exports majority of Trail GeO₂/GeCl₄ into U.S. optical fiber and IR crystal makers",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 88"
+            }
+          },
+          "role": "Specialty compound materials; exports optical GeO₂ southward"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Niche specialty optical components; no major volume drawing towers",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "No top-tier commercial volume share reported",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "Niche photonic and IR component fabrication"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Optical networking & defense imaging engineering (Ciena/Teledyne sites)",
+            "provenance": {
+              "sourceId": "sc-opt-sec-tdy-2025",
+              "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+              "date": "2026-02-20",
+              "scope": "Active optical networking R&D and digital imaging operations; global share not disclosed",
+              "status": "not-disclosed",
+              "locator": "Teledyne FY2025 10-K"
+            }
+          },
+          "role": "Optical networking R&D and specialized imaging payloads"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": 23500,
+            "unit": "t/yr",
+            "display": "23,500 t/yr metallurgical e-waste/battery recycling at Teck Trail (2025)",
+            "provenance": {
+              "sourceId": "sc-opt-sec-teck-mda-2025",
+              "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm",
+              "date": "2026-02-19",
+              "scope": "Teck Trail treated 23,500 t recycled material in 2025 (29,000 t planned 2026); Ge-specific scrap volume not separately broken out",
+              "status": "reported",
+              "locator": "Teck Resources FY2025 MD&A p. 17"
+            }
+          },
+          "role": "Metallurgical residue and secondary feed recovery at Trail"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stages 1–4 · #2 primary Ge (5%), #3 refined Se (8.4%) & domestic IR optics",
+      "summary": "Holds the #2 global share in primary germanium refining (5% per EU JRC132889, sourced from Far East lignite coal ash and zinc residues) and #3 in ex-U.S. refined selenium (8.4%, 320 t), while absorbing 28% of China's sharply reduced 2025 germanium metal exports for domestic defense thermal optics and telecom fiber.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 3.3,
+            "unit": "%",
+            "display": "3.3% mined Zn (430 kt) · 1.7% silica sand · lignite coal-ash Ge",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-zinc",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=217",
+              "date": "2025",
+              "scope": "430 kt mined zinc, 7.3 Mt industrial silica sand, and substantial Ge-bearing coal deposits",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 pp. 89, 165, 213"
+            }
+          },
+          "role": "Domestic lignite coal-ash and zinc-ore germanium feedstock base"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": 5.0,
+            "unit": "%",
+            "display": "5% global primary Ge (JRC) · 8.4% refined Se (320 t) · 28% of China 2025 Ge exports",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=94",
+              "date": "2025",
+              "scope": "#2 primary Ge producer (5%, JRC p. 91), 320 t refined Se, and #1 destination (28%) for China's Jan–Sep 2025 Ge metal exports",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 91; USGS MCS 2026 pp. 89, 169"
+            }
+          },
+          "role": "Commercial GeO₂, Ge metal, and refined selenium producer"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic Czochralski Ge ingots & specialty optical preforms",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+              "date": "2025",
+              "scope": "Commercial Ge processing for domestic IR and telecom applications; sanctioned from Western markets",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 89"
+            }
+          },
+          "role": "Captive domestic optical Ge crystal growth"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic optical fibre drawing & defense IR lenses; isolated from Western trade",
+            "provenance": {
+              "sourceId": "sc-opt-sec-tdy-2025",
+              "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+              "date": "2026-02-20",
+              "scope": "Sanctions ban Western commercial optical activity with Russia; domestic capacity share not disclosed",
+              "status": "not-disclosed",
+              "locator": "Teledyne FY2025 10-K Item 1A p. 9"
+            }
+          },
+          "role": "Sanctioned domestic optical fiber and defense lens manufacturing"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic military thermal imaging; minimal subsea export share",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "No major commercial global subsea cable or network switch share",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "Captive domestic defense electro-optics"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Internal domestic Ge scrap recovery (volume not disclosed)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+              "date": "2025",
+              "scope": "Listed among commercial Ge processing/recycling nations; volume not disclosed",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 89"
+            }
+          },
+          "role": "Internal defense/industrial Ge scrap recovery"
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stages 2–5 · Planned 54 t/yr Korea Zinc Ge refinery (doubling ex-China Ge)",
+      "summary": "Historically dependent on imported germanium for optical telecoms and semiconductors, South Korea is emerging as the single largest new source of non-Chinese primary germanium refining via Korea Zinc's planned 54 t/yr Ge (+44 t/yr Ga) plant at Onsan—capable of doubling diversified global germanium supply per IEA GCMO 2026.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports zinc concentrates globally to feed Onsan smelter",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-zinc",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=216",
+              "date": "2025",
+              "scope": "Major zinc smelting importer (supplies 7% of U.S. zinc imports) without large domestic Zn mining",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 212"
+            }
+          },
+          "role": "Global importer of Ge-bearing zinc concentrates"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "emerging",
+          "metric": {
+            "value": 54,
+            "unit": "t Ge/yr",
+            "display": "54 t/yr planned Ge refinery at Korea Zinc Onsan (doubles ex-China Ge)",
+            "provenance": {
+              "sourceId": "sc-opt-iea-gcmo-2026",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=200",
+              "date": "2026",
+              "scope": "Planned Korea Zinc refinery (54 t/yr Ge + 44 t/yr Ga) can double diversified global Ge supply",
+              "status": "announced",
+              "locator": "IEA GCMO 2026 p. 200"
+            }
+          },
+          "role": "Breakout ex-China zinc-residue germanium & gallium refinery"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic optical fiber preform & telecom specialty glass makers",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "Regional optical preform capacity (LS Cable, Taihan); exact % not broken out in JRC",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "Regional telecom preform and specialty optical materials"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic telecom & datacenter optical cable drawing",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "Active Asian fiber cable producer; exact % not broken out in JRC p. 86",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "Active optical fiber cable manufacturing"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "5G optical networking, subsea power/telecom cables & defense optics",
+            "provenance": {
+              "sourceId": "sc-opt-iea-gcmo-2026",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=203",
+              "date": "2025",
+              "scope": "Major telecom infrastructure and defense electro-optics integrator",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026 p. 203"
+            }
+          },
+          "role": "Telecom optical systems and defense sensor integration"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Smelter residue circularity expanding with Onsan Ge/Ga line",
+            "provenance": {
+              "sourceId": "sc-opt-iea-gcmo-2026",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=200",
+              "date": "2026",
+              "scope": "Residue-recovery metallurgy expanding at Korea Zinc Onsan",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026 p. 200"
+            }
+          },
+          "role": "Industrial smelter-residue recovery"
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Global subsea optical cable leader (ASN Calais >850,000 km) & IR detectors",
+      "summary": "Pairs 3.0% of global industrial silica sand (13 Mt) and regional optical fiber drawing (Calais) with commanding downstream leadership in transoceanic submarine optical cable systems (Alcatel Submarine Networks >850,000 km deployed and 7 cable vessels, co-anchoring EU's >60% subsea share alongside Italy) and European defense infrared detector/camera systems.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 3.0,
+            "unit": "%",
+            "display": "3.0% industrial silica sand (13 Mt, 2025e)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-sand",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=169",
+              "date": "2025",
+              "scope": "13,000 kt industrial silica sand in 2025; no primary Ge mining",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 165 (PDF p. 169)"
+            }
+          },
+          "role": "Major European industrial silica sand producer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No primary Ge refinery (imports GeO₂/GeCl₄ from Belgium/China)",
+            "provenance": {
+              "sourceId": "sc-opt-mcs-germanium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=93",
+              "date": "2025",
+              "scope": "Not listed among primary Ge refiners; relies on EU/Belgian & global Ge supply",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 89"
+            }
+          },
+          "role": "Relies on Belgian and imported GeO₂/GeCl₄"
+        },
+        {
+          "stageId": "preforms-crystals",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Optical fiber preforms (Prysmian Calais/Douvrin) & IR detector substrates",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "European optical preform and IR detector material production; national % not broken out",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "European optical preform and IR sensor material base"
+        },
+        {
+          "stageId": "fiber-lenses",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Calais fiber drawing & European precision IR lenses",
+            "provenance": {
+              "sourceId": "sc-opt-jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=89",
+              "date": "2023",
+              "scope": "Supplies ultra-low-loss fibers to subsea and terrestrial telecom networks",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 86"
+            }
+          },
+          "role": "Optical fiber drawing and defense IR optics fabrication"
+        },
+        {
+          "stageId": "photonic-systems",
+          "level": "dominant",
+          "metric": {
+            "value": 850000,
+            "unit": "km",
+            "display": "ASN Calais >850,000 km subsea systems (co-leads EU >60% subsea share)",
+            "provenance": {
+              "sourceId": "sc-opt-asn",
+              "url": "https://www.asn.com/",
+              "date": "2025",
+              "scope": "ASN (France) and Prysmian (Italy) together drive >60% of global submarine cable production (JRC p. 86); French defense IR imaging hub",
+              "status": "reported",
+              "locator": "ASN Overview; EU JRC132889 pp. 86 & 174"
+            }
+          },
+          "role": "Global leader in turnkey transoceanic submarine cable systems & defense IR"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Routes Ge optical swarf to Umicore Olen (Belgium) closed loop",
+            "provenance": {
+              "sourceId": "sc-opt-umicore-crma",
+              "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+              "date": "2025",
+              "scope": "European IR optical scrap routes primarily to Umicore Olen, Belgium",
+              "status": "not-disclosed",
+              "locator": "Umicore CRMA Release"
+            }
+          },
+          "role": "Feeds pan-European Olen closed-loop germanium recycling"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-opt-mcs-germanium",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Germanium",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=92",
+      "date": "2026-05",
+      "period": "2021–2025e U.S. imports, European 5N prices, China export controls, and global review",
+      "scope": "U.S. import shares (Belgium 41%, China 23%, Canada 17%, Germany 14%), China Ge export drop (-80% 2023→2025), 5N Ge price surge ($4,100/kg), Red Dog/Trail/Quapaw/Clarksville sites, and Ge recycling",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 88–89 (PDF pp. 92–93): 2025 U.S. Ge metal imports fell 67% to 7,000 kg while GeO₂ rose 55% to 17,000 kg; EU 5N Ge hit $5,380/kg by Oct 2025."
+    },
+    {
+      "id": "sc-opt-usgs-ge-ofr",
+      "title": "Mineral Commodity Profiles — Germanium (Open-File Report 2004-1218)",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/of/2004/1218/2004-1218.pdf",
+      "date": "2004",
+      "period": "Foundational germanium chemistry, optical fiber doping, and scrap recycling benchmark",
+      "scope": "GeCl₄ chlorination/distillation → GeO₂ → H₂ reduction/zone refining; ≤4 wt% GeO₂ in silica optical fiber cores; 25–35% global supply from recycled scrap",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Pages 6–10 document exact germanium chemical pathways, >50% new-scrap return in IR/electronic manufacturing, and optical fiber doping chemistry."
+    },
+    {
+      "id": "sc-opt-mcs-zinc",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Zinc",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=216",
+      "date": "2026-05",
+      "period": "2021–2025e U.S. and global zinc mine production and refined output",
+      "scope": "Global zinc mining (13,000 kt; China 31.5%, Peru 11.5%, Australia 8.5%, U.S. 5.2%), Red Dog AK decline, and Middle Tennessee Zn-Ge-Ga mine suspension",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 212–213 (PDF pp. 216–217): global refined zinc forecast 13.8 Mt in 2025 (ILZSG)."
+    },
+    {
+      "id": "sc-opt-mcs-sand",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Sand and Gravel (Industrial)",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=168",
+      "date": "2026-05",
+      "period": "2021–2025e U.S. and global industrial silica sand production",
+      "scope": "Global industrial silica sand (430 Mt; U.S. 27.9%, China 21.4%, Netherlands 15.8%) and ~33% U.S. container glass cullet recycling",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 164–165 (PDF pp. 168–169)."
+    },
+    {
+      "id": "sc-opt-mcs-quartz",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Quartz (High-Purity and Industrial Cultured Crystal)",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=154",
+      "date": "2026-05",
+      "period": "2021–2025e U.S. Spruce Pine >99.999% HPQ overview",
+      "scope": "High-purity quartz (~100,000 t U.S. in 2025e) for fiber-optic cables, fused quartz crucibles, and specialty glass",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 150–151 (PDF pp. 154–155)."
+    },
+    {
+      "id": "sc-opt-mcs-selenium",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Selenium",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=172",
+      "date": "2026-05",
+      "period": "2021–2025e global refined selenium production and capacity",
+      "scope": "Refined selenium (3,800 t ex-U.S.; China 52.6%, Japan 16.8%, Russia 8.4%, Belgium 5.3%) feeding CVD ZnSe and chalcogenide IR glass",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 168–169 (PDF pp. 172–173); >80% recovered from electrolytic copper anode slimes."
+    },
+    {
+      "id": "sc-opt-mcs-silicon",
+      "title": "Mineral Commodity Summaries 2026 (v1.3) — Silicon",
+      "publisher": "U.S. Geological Survey (USGS)",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=174",
+      "date": "2026-05",
+      "period": "2024–2025e global metallurgical silicon metal output",
+      "scope": "Upstream MG-Si feedstock (4,600 kt ex-U.S.; China 87.0%) feeding optical SiCl₄/OMCTS silica precursors",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Report pp. 170–171 (PDF pp. 174–175)."
+    },
+    {
+      "id": "sc-opt-iea-gcmo-2026",
+      "title": "Global Critical Minerals Outlook 2026",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026-07",
+      "period": "2025–2026 strategic minor minerals, export controls, and helium disruptions",
+      "scope": "EU Ge prices ~3× China (p. 6), Qatar ~35% helium shock affecting fiber optics (p. 56), Korea Zinc 54 t/yr Ge refinery (p. 200), Ge in IR/defense/fiber (pp. 206–212), and 0.003% Zn ore Ge grade (p. 368)",
+      "license": "CC BY 4.0 (IEA); factual statistics transcribed with attribution.",
+      "notes": "Directly links germanium export controls, price divergence, and helium supply shocks to fiber optics and infrared imaging."
+    },
+    {
+      "id": "sc-opt-jrc-132889",
+      "title": "Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU — A foresight study (JRC132889)",
+      "publisher": "European Commission Joint Research Centre (JRC)",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+      "date": "2023",
+      "period": "2020–2023 data transmission networks, germanium, and aerospace/defense optics",
+      "scope": "Optical fibre cables (China 43%, Japan 23%, U.S. 16%), submarine cables (EU IT/FR >60%, China 28%), network switches (U.S. 64%, China 10%), primary Ge (China 90%, Russia 5%), and ~30% global recycled Ge supply",
+      "license": "CC BY 4.0 (European Union); DOI 10.2760/386650.",
+      "notes": "Section 2.9 (pp. 81–88 / PDF pp. 84–91), Section 2.10 (p. 91 / PDF p. 94), and Section 3.5 (pp. 173–175)."
+    },
+    {
+      "id": "sc-opt-sec-teck-aif-2025",
+      "title": "Form 40-F Exhibit 99.1 — 2025 Annual Information Form",
+      "publisher": "Teck Resources Limited · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx991aif.htm",
+      "date": "2026-02-19",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Red Dog Mine (Alaska) sphalerite orebody & Trail Operations (BC, Canada) ~300 ktpa zinc/lead/germanium metallurgical complex",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Pages 22–27 document Trail zinc/specialty-metal refining and Red Dog concentrate shipments to Trail."
+    },
+    {
+      "id": "sc-opt-sec-teck-mda-2025",
+      "title": "Form 40-F Exhibit 99.3 — 2025 Management's Discussion and Analysis",
+      "publisher": "Teck Resources Limited · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/886986/000088698626000004/teck-20251231xexx993mda.htm",
+      "date": "2026-02-19",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Red Dog 462,700 t Zn in concentrate (2025), Trail 229,900 t refined Zn (2025) & residue-focused germanium/indium/antimony recovery, 23,500 t Trail recycling",
+      "license": "Public SEC EDGAR corporate filing; factual production figures cited.",
+      "notes": "Pages 14–20 detail Red Dog end-of-mine-life grade profile, Red Dog MLE studies, and Trail profitability turnaround via byproduct metals."
+    },
+    {
+      "id": "sc-opt-sec-glw-2025",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "Corning Incorporated · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+      "date": "2026-02-12",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Optical Communications $6,274M FY2025 net sales (+35% YoY; 38% of Corning total), SMF-28e®/Vascade®/ClearCurve® fibers, and fiber/cabling plants in NC, China, India, and Poland",
+      "license": "Public SEC EDGAR corporate filing; factual disclosures cited.",
+      "notes": "Item 1 p. 2, Item 2 p. 20, and Item 7 p. 25."
+    },
+    {
+      "id": "sc-opt-sec-cohr-2026",
+      "title": "Form 10-K Annual Report (FY2026)",
+      "publisher": "Coherent Corp. · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+      "date": "2026-08-14",
+      "period": "Fiscal year ended June 30, 2026",
+      "scope": "$7,118M FY2026 revenue (+23% YoY; Datacenter & Communications +40% on 800G/1.6T transceivers), Saxonburg PA (235,000 sq ft) laser/IR optics & ZnS/ZnSe engineered materials",
+      "license": "Public SEC EDGAR corporate filing; factual disclosures cited.",
+      "notes": "Items 1, 2, and 7 document global photonics, laser optics, and datacenter optical connectivity footprint."
+    },
+    {
+      "id": "sc-opt-sec-tdy-2025",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "Teledyne Technologies Incorporated · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094285/000109428526000017/tdy-20251228.htm",
+      "date": "2026-02-20",
+      "period": "Fiscal year ended December 28, 2025",
+      "scope": "Digital Imaging (incl. FLIR thermal cameras) $3,163.9M FY2025 net sales ($645.5M U.S. Govt DI) and active supply-chain risk from Chinese export controls/sanctions",
+      "license": "Public SEC EDGAR corporate filing; factual disclosures cited.",
+      "notes": "Item 1, Item 1A p. 9, and Item 7 MD&A."
+    },
+    {
+      "id": "sc-opt-umicore-eom",
+      "title": "Electro-Optic Materials — Germanium & Infrared Optical Solutions",
+      "publisher": "Umicore S.A.",
+      "url": "https://www.umicore.com/en/about/specialty-materials/electro-optic-materials/",
+      "date": "2025",
+      "period": "Current corporate business unit disclosure",
+      "scope": "Integrated germanium refining, recycling, substrates, GeCl₄, and GASIR® chalcogenide IR optics at Olen (Belgium) and Quapaw (OK, U.S.)",
+      "license": "Corporate technical disclosure; factual scope cited.",
+      "notes": "Primary ex-China integrated germanium and infrared optics platform."
+    },
+    {
+      "id": "sc-opt-umicore-crma",
+      "title": "EU's selection of Umicore's germanium projects underline leadership in germanium recycling",
+      "publisher": "Umicore S.A.",
+      "url": "https://www.umicore.com/en/media/newsroom/eu-selection-of-umicore-germanium-projects/",
+      "date": "2025",
+      "period": "First batch of EU Critical Raw Materials Act Strategic Projects",
+      "scope": "Two Olen Belgian Ge refining/recycling Strategic Projects; >50% of Umicore's germanium supply derived from secondary sources (Olen & U.S.)",
+      "license": "Corporate press release; factual figures cited with attribution.",
+      "notes": "Confirms closed-loop recovery from fiber optics, solar cells, and infrared optics scrap."
+    },
+    {
+      "id": "sc-opt-umicore-salt",
+      "title": "Germanium is the salt and pepper of society",
+      "publisher": "Umicore S.A.",
+      "url": "https://www.umicore.com/en/media/newsroom/germanium-is-the-salt-and-pepper-of-society/",
+      "date": "2025",
+      "period": "Corporate technical feature on Olen germanium metallurgy",
+      "scope": "Pyrometallurgical/hydrometallurgical Ge extraction from feedstocks down to 0.5% Ge and zone refining up to 99.99999999999% (13N) purity",
+      "license": "Corporate technical publication; factual figures cited with attribution.",
+      "notes": "Documents Umicore's integrated germanium value chain since the 1950s."
+    },
+    {
+      "id": "sc-opt-sibelco-hpq",
+      "title": "High Purity Quartz (IOTA®) — Spruce Pine Operations",
+      "publisher": "SCR-Sibelco N.V.",
+      "url": "https://www.sibelco.com/en/materials/high-purity-quartz",
+      "date": "2025",
+      "period": "Current corporate product overview",
+      "scope": "Spruce Pine, NC >99.999% HPQ supplying optical fiber and fused quartz manufacturers",
+      "license": "Corporate disclosure; factual scope cited.",
+      "notes": "Cross-referenced with USGS MCS 2026 p. 150."
+    },
+    {
+      "id": "sc-opt-nyrstar",
+      "title": "Metals Processing Overview (Clarksville & Global Zinc Smelters)",
+      "publisher": "Nyrstar",
+      "url": "https://www.nyrstar.com/operations/metals-processing",
+      "date": "2025",
+      "period": "Corporate operations overview",
+      "scope": "Zinc smelting and critical minor-metal byproduct processing including Clarksville, TN",
+      "license": "Corporate operational disclosure; factual scope cited.",
+      "notes": "Cross-referenced with USGS MCS 2026 pp. 88 & 213 on Clarksville Ge leach concentrate and Middle Tennessee mine status."
+    },
+    {
+      "id": "sc-opt-yofc",
+      "title": "Yangtze Optical Fibre and Cable (YOFC) — Products & Optical Preform/Cable Portfolio",
+      "publisher": "Yangtze Optical Fibre and Cable Joint Stock Limited Company",
+      "url": "https://en.yofc.com/",
+      "date": "2025",
+      "period": "Current corporate overview",
+      "scope": "Wuhan integrated optical fiber preforms, single-mode and specialty optical fibers, and telecom cables",
+      "license": "Corporate disclosure; factual scope cited.",
+      "notes": "Flagship Chinese optical fiber manufacturer anchoring China's 43% global fiber cable share."
+    },
+    {
+      "id": "sc-opt-furukawa",
+      "title": "Furukawa Electric — Optical Fiber & Telecommunications Products",
+      "publisher": "Furukawa Electric Co., Ltd.",
+      "url": "https://www.furukawaelectric.com/en/product/",
+      "date": "2025",
+      "period": "Current corporate product overview",
+      "scope": "Optical fiber preforms, single-mode/specialty fibers, and OFS Fitel global operations",
+      "license": "Corporate product disclosure; factual scope cited.",
+      "notes": "Part of Japan's 23% global optical fiber production cluster (EU JRC132889 p. 86)."
+    },
+    {
+      "id": "sc-opt-asn",
+      "title": "Alcatel Submarine Networks — Global Submarine Optical Systems",
+      "publisher": "Alcatel Submarine Networks (ASN)",
+      "url": "https://www.asn.com/",
+      "date": "2025",
+      "period": "Current corporate fleet and deployment disclosure",
+      "scope": ">850,000 km of submarine optical cable systems deployed globally; 7 cable-laying vessels; Calais, France manufacturing",
+      "license": "Corporate disclosure; factual figures cited with attribution.",
+      "notes": "Co-anchors EU's >60% submarine optical cable share documented in EU JRC132889 p. 86."
+    },
+    {
+      "id": "sc-opt-telegeography",
+      "title": "Submarine Cable Frequently Asked Questions (2026 Edition)",
+      "publisher": "TeleGeography",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+      "date": "2026",
+      "period": "Early 2026 global submarine cable inventory",
+      "scope": ">600 active and planned submarine cable systems and >1.5 million km of submarine fiber-optic cables in service globally",
+      "license": "Public industry FAQ; factual statistics cited with attribution.",
+      "notes": "Primary global reference for submarine optical cable infrastructure scale."
+    },
+    {
+      "id": "sc-opt-eu-crm",
+      "title": "Critical Raw Materials Act — Strategic Projects & Policy",
+      "publisher": "European Commission",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en",
+      "date": "2025",
+      "period": "EU Critical Raw Materials Act implementation",
+      "scope": "EU strategic raw materials list (including germanium) and Strategic Projects designation",
+      "license": "CC BY 4.0 (European Union).",
+      "notes": "Framework under which Umicore's two Belgian Olen germanium recycling/refining projects were designated Strategic Projects."
+    }
+  ],
+  "methodologyNotes": [
+    "Every quantitative figure carries its reference date, scope, status (reported / estimated / announced / not-disclosed), source locator, and verified primary HTTPS URL.",
+    "Stage 1 raw extraction (zinc 13,000 kt, industrial silica sand 430 Mt, Spruce Pine HPQ ~100 kt) and Stage 2 germanium trade, European 5N price spikes ($4,100/kg avg 2025), and refined selenium (3,800 t ex-U.S.) are transcribed directly from USGS Mineral Commodity Summaries 2026 (v1.3, May 2026) and IEA Global Critical Minerals Outlook 2026 (July 2026).",
+    "Global primary germanium shares (China 90%, Russia 5%), optical fibre cable shares (China 43%, Japan 23%, U.S. 16%), submarine cable shares (EU Italy & France >60%, China 28%), network switch shares (U.S. 64%, China 10%), and ~30% global recycled germanium supply come directly from EU JRC132889 (2023) and USGS OFR 2004-1218.",
+    "Named facility figures reflect 2026 SEC EDGAR filings (Teck Resources FY2025 Form 40-F AIF & MD&A, Corning FY2025 Form 10-K, Coherent FY2026 Form 10-K, Teledyne FY2025 Form 10-K) and primary corporate disclosures (Umicore CRMA newsroom, ASN, TeleGeography).",
+    "Because USGS MCS 2026 explicitly notes that producer-level germanium output, single-crystal IR blank tonnages, and country-level secondary germanium volumes are proprietary or inadequately reported, those metrics are left null with status not-disclosed rather than estimated."
+  ]
+}

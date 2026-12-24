@@ -6,10 +6,12 @@ import type { Exchange } from "../data/ask";
 import { Modal } from "./Dialogs";
 
 const examples = [
-  "Australia lithium mine production",
-  "Compare Australia and Chile lithium production",
+  "How do TOTO, Ajinomoto, and CoorsTek choke modern AI chips?",
+  "What happens under a China + DRC Nov 2026 cobalt dual shock?",
+  "Why does oil-waste sulfuric acid collide with EV batteries?",
+  "Why do quantum computers depend on nuclear weapons decay?",
+  "Why does every jetliner depend on natural rubber & 65k-ton presses?",
   "How much cobalt is in a 75 kWh EV battery?",
-  "What is germanium used for?",
 ];
 
 export function AskDialog({
@@ -76,9 +78,12 @@ export function AskDialog({
         {!history.length && (
           <div className="ask-welcome">
             <p>
-              Source-backed lookup over Material Earth’s bundled USGS, MRDS and
-              Argonne records. Ask about a material, site, country figure,
-              two-country comparison, or battery capacity (1–200 kWh).
+              Source-backed lookup over Material Earth’s verified USGS, MRDS,
+              Argonne, IEA, US DOE, EU JRC, ECHA, ESA/CERN/ITER, OpenAlex
+              peer-reviewed literature, and SEC 10-K/20-F records across all 12
+              technologies, 188 named plants, and 32 Hidden Champions. Ask about
+              any 6-stage supply chain, dual-shock cascades, byproduct ripples,
+              invisible chokepoints, or battery capacity (1–200 kWh).
             </p>
             <div className="ask-examples" aria-label="Example questions">
               {examples.map((example) => (

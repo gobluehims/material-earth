@@ -1,0 +1,593 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-23.2",
+  "reviewedAt": "2026-12-23",
+  "chokepoints": [
+    {
+      "id": "strait-of-malacca",
+      "name": "Strait of Malacca",
+      "shortName": "Malacca",
+      "lat": 2.5,
+      "lon": 101.2,
+      "region": "Indian Ocean ↔ South China Sea",
+      "corridorRole": "Primary seaborne mineral & chemical gateway between Indian Ocean exporters (Australia, Africa, Middle East, Indonesia) and East Asian refineries (China, South Korea, Japan).",
+      "keyCommodities": [
+        "Australian spodumene & rutile",
+        "DRC Co(OH)₂ intermediates",
+        "Indonesian Ni MHP / matte",
+        "Middle East sulphur & liquid He",
+        "EU–Asia EV & magnet trade"
+      ],
+      "metricDisplay": "Primary Indian–Pacific mineral & tanker artery",
+      "provenance": {
+        "sourceId": "ov-imf-portwatch",
+        "url": "https://portwatch.imf.org/pages/chokepoints",
+        "date": "2026",
+        "scope": "Global AIS chokepoint monitoring covering container, bulk, and tanker transits through Malacca Strait.",
+        "status": "reported",
+        "locator": "IMF PortWatch Chokepoints Monitor — Malacca Strait"
+      },
+      "linkedArcIds": [
+        "arc-greenbushes-meishan",
+        "arc-pilgangoora-gwangyang",
+        "arc-drc-china-cobalt",
+        "arc-indonesia-china-nickel",
+        "arc-korea-poland-cells",
+        "arc-eu-korea-blackmass",
+        "arc-mtweld-kuantan",
+        "arc-china-eu-magnets",
+        "arc-mz-cn-ilmenite",
+        "arc-china-ge-to-eu-jp",
+        "arc-bikita-jiangxi-tailings",
+        "arc-cn-ndfeb-to-jp-servos",
+        "arc-qatar-he4-to-cryo"
+      ]
+    },
+    {
+      "id": "strait-of-hormuz",
+      "name": "Strait of Hormuz",
+      "shortName": "Hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "region": "Persian Gulf ↔ Gulf of Oman",
+      "corridorRole": "Sole maritime exit for Persian Gulf energy, cryogenic liquid helium ISO tanks from Ras Laffan (Qatar), ~8% of global aluminium, and half of global seaborne sulphur trade feeding sulphuric-acid leaching.",
+      "keyCommodities": [
+        "Qatar Ras Laffan liquid He (33.2%–35% global)",
+        "50% of global seaborne sulphur (H₂SO₄ leaching)",
+        "~8% of global primary aluminium",
+        "Gulf energy feedstocks"
+      ],
+      "metricDisplay": "50% global seaborne sulphur · ~33–35% global He",
+      "provenance": {
+        "sourceId": "iea-gcmo-2026",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026-07",
+        "scope": "Middle East accounts for ~8% of global aluminium, ~25% of global sulphur, 50% of seaborne sulphur trade via Hormuz, and ~35% of global helium; Hormuz disruption cascaded into China's May 2026 sulphuric acid export curbs.",
+        "status": "reported",
+        "locator": "IEA GCMO 2026, Executive Summary p. 8 & p. 56"
+      },
+      "linkedArcIds": [
+        "arc-indonesia-china-nickel",
+        "arc-drc-china-cobalt",
+        "arc-sa-us-sponge",
+        "arc-qatar-he4-to-cryo"
+      ]
+    },
+    {
+      "id": "bab-el-mandeb-suez",
+      "name": "Bab el-Mandeb & Suez Canal",
+      "shortName": "Red Sea / Suez",
+      "lat": 12.6,
+      "lon": 43.35,
+      "secondaryLat": 30.45,
+      "secondaryLon": 32.35,
+      "region": "Indian Ocean ↔ Red Sea ↔ Mediterranean",
+      "corridorRole": "Shortest Asia–Europe & Red Sea maritime lane linking Korean CAM, Chinese magnets/germanium, Saudi Yanbu titanium sponge, and European black mass — severely diverted around the Cape of Good Hope since late 2023.",
+      "keyCommodities": [
+        "Korean NMC CAM & cells → Poland",
+        "Chinese NdFeB magnets & Ge → Europe",
+        "Saudi Yanbu Ti sponge → U.S./EU",
+        "EU black mass → South Korea"
+      ],
+      "metricDisplay": "Shortest Asia–Europe corridor (diverted via Cape)",
+      "provenance": {
+        "sourceId": "ov-imf-portwatch",
+        "url": "https://portwatch.imf.org/pages/chokepoints",
+        "date": "2026",
+        "scope": "IMF PortWatch tracks Bab el-Mandeb and Suez Canal transit disruptions and vessel rerouting to the Cape of Good Hope.",
+        "status": "reported",
+        "locator": "IMF PortWatch Chokepoints Monitor — Bab el-Mandeb & Suez"
+      },
+      "linkedArcIds": [
+        "arc-korea-poland-cells",
+        "arc-eu-korea-blackmass",
+        "arc-china-eu-magnets",
+        "arc-lacq-eu-japan-hree",
+        "arc-sa-us-sponge",
+        "arc-china-ge-to-eu-jp",
+        "arc-jp-reducers-to-eu-robots",
+        "arc-qatar-he4-to-cryo",
+        "arc-helsinki-to-japan-quantum"
+      ]
+    },
+    {
+      "id": "panama-canal",
+      "name": "Panama Canal",
+      "shortName": "Panama",
+      "lat": 9.08,
+      "lon": -79.68,
+      "region": "Pacific Ocean ↔ Caribbean / Atlantic",
+      "corridorRole": "Trans-oceanic lock corridor linking South American lithium/copper/rhenium exports and U.S. Gulf/East Coast quartz & chemical shipments with East Asia and Pacific ports; sensitive to Gatun Lake drought draft limits.",
+      "keyCommodities": [
+        "Chilean Li₂CO₃ / LiOH & Re pellets",
+        "Spruce Pine HPQ → Japan wafer makers",
+        "U.S. Gulf / East Coast chemicals ↔ Asia",
+        "Pacific–Atlantic containerized tech cargo"
+      ],
+      "metricDisplay": "Trans-oceanic lock corridor (drought-sensitive)",
+      "provenance": {
+        "sourceId": "ov-imf-portwatch",
+        "url": "https://portwatch.imf.org/pages/chokepoints",
+        "date": "2026",
+        "scope": "IMF PortWatch monitors Panama Canal daily vessel transits, draft constraints, and Pacific–Atlantic trade spillovers.",
+        "status": "reported",
+        "locator": "IMF PortWatch Chokepoints Monitor — Panama Canal"
+      },
+      "linkedArcIds": [
+        "arc-atacama-asia",
+        "arc-chile-us-re",
+        "arc-spruce-pine-to-jp-wafers",
+        "arc-china-sherman-ga",
+        "arc-poway-iter-cs",
+        "arc-spruce-pine-to-fukushima-ai",
+        "arc-chile-cu-to-ai-grid",
+        "arc-japan-goes-to-us-lpt"
+      ]
+    },
+    {
+      "id": "taiwan-strait",
+      "name": "Taiwan Strait",
+      "shortName": "Taiwan Strait",
+      "lat": 24.2,
+      "lon": 119.5,
+      "region": "East China Sea ↔ South China Sea",
+      "corridorRole": "Core East Asian semiconductor & advanced-materials artery carrying 300 mm silicon wafers, EUV photoresists, gallium, tested dies, and battery materials among Taiwan, Japan, South Korea, China, and Southeast Asia.",
+      "keyCommodities": [
+        "Japan 300 mm wafers & resists → Taiwan fabs",
+        "Taiwan tested wafers → Malaysia/Vietnam OSAT",
+        "China primary Ga/Ge → Japan & Korea",
+        "Japan/Taiwan test wafers → reclaim"
+      ],
+      "metricDisplay": "69% <10 nm logic fab access corridor",
+      "provenance": {
+        "sourceId": "ov-imf-portwatch",
+        "url": "https://portwatch.imf.org/pages/chokepoints",
+        "date": "2026",
+        "scope": "IMF PortWatch AIS monitoring of Taiwan Strait container/cargo traffic; paired with SIA/BCG 2024 69% Taiwan <10 nm logic share.",
+        "status": "reported",
+        "locator": "IMF PortWatch Chokepoints Monitor — Taiwan Strait"
+      },
+      "linkedArcIds": [
+        "arc-jp-wafers-to-tsmc-tw",
+        "arc-tw-fabs-to-my-osat",
+        "arc-fabs-to-rs-reclaim",
+        "arc-china-ga-to-jp-gan",
+        "arc-japan-vietnam-magnets",
+        "arc-au-jp-rutile",
+        "arc-greenbushes-meishan",
+        "arc-japan-abf-tglass-to-tw-ai",
+        "arc-jp-reducers-to-cn-robots",
+        "arc-china-lfp-to-us-bess"
+      ]
+    },
+    {
+      "id": "cape-of-good-hope",
+      "name": "Cape of Good Hope",
+      "shortName": "Cape of Good Hope",
+      "lat": -34.36,
+      "lon": 18.47,
+      "region": "South Atlantic ↔ Indian Ocean",
+      "corridorRole": "Open-water primary diversion corridor when Bab el-Mandeb/Suez is unsafe, plus direct bulk/container gateway for Southern African PGMs (iridium/platinum), DRC cobalt, and Mozambique flake graphite & ilmenite.",
+      "keyCommodities": [
+        "South African Bushveld Pt & Ir → EU/UK",
+        "DRC cobalt intermediates → Nordics & China",
+        "Mozambique flake graphite → U.S. (Vidalia)",
+        "Rerouted Asia–Europe container & bulk ships"
+      ],
+      "metricDisplay": "Primary Red Sea bypass · Bushveld & DRC exit",
+      "provenance": {
+        "sourceId": "ov-imf-portwatch",
+        "url": "https://portwatch.imf.org/pages/chokepoints",
+        "date": "2026",
+        "scope": "IMF PortWatch tracks Cape of Good Hope transit volume surges during Red Sea/Suez diversions alongside Southern African bulk mineral exports.",
+        "status": "reported",
+        "locator": "IMF PortWatch Chokepoints Monitor — Cape of Good Hope"
+      },
+      "linkedArcIds": [
+        "arc-bushveld-eu-uk-pgm",
+        "arc-balama-vidalia",
+        "arc-drc-nordics-co",
+        "arc-drc-china-cobalt",
+        "arc-mz-cn-ilmenite",
+        "arc-korea-poland-cells",
+        "arc-china-eu-magnets",
+        "arc-jp-reducers-to-eu-robots",
+        "arc-helsinki-to-japan-quantum"
+      ]
+    }
+  ],
+  "handlingProfiles": [
+    {
+      "id": "haz-lioh-spodumene",
+      "technologyId": "batteries",
+      "pathwayId": "li-spodumene-brine",
+      "title": "Lithium Hydroxide (LiOH·H₂O) & Spodumene Concentrate",
+      "physicalForm": "Dry bulk SC6 spodumene ore (~6% Li₂O) vs. fine white corrosive crystalline LiOH·H₂O powder",
+      "unNumber": "UN 2680",
+      "hazardClass": "Class 8 (Corrosive), Packing Group II",
+      "airTransportRule": "Passenger aircraft max 15 kg; cargo aircraft max 50 kg; vessel stowage category A (49 CFR § 172.101).",
+      "massRatioNote": "Hard-rock spodumene concentrate (~6% Li₂O) requires shipping bulk gangue (~7–8 t concentrate per tonne of battery-grade lithium chemical equivalent) unless converted near the mine.",
+      "handlingReality": "Battery-grade LiOH·H₂O is strongly caustic, hygroscopic, and rapidly absorbs atmospheric CO₂ to form Li₂CO₃ impurities that degrade high-nickel NMC cathode cycling—requiring hermetically sealed moisture-barrier liners, dry inert purging, and strict shelf-life control.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entry UN2680 (Lithium hydroxide, Class 8, PG II); paired with NOAA CAMEO chemical reactivity record for moisture/CO₂ uptake.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN2680) & NOAA CAMEO #1001"
+      }
+    },
+    {
+      "id": "haz-lipf6-electrolyte",
+      "technologyId": "batteries",
+      "pathwayId": "fe-p-fepo4",
+      "title": "LiPF₆ Electrolyte Salt & Organic Carbonate Solutions",
+      "physicalForm": "White crystalline moisture-sensitive salt (LiPF₆) or blended flammable liquid electrolyte",
+      "unNumber": "UN 2923 / UN 3288",
+      "hazardClass": "Class 8 + 6.1 (Corrosive, toxic, n.o.s.) or Class 6.1 (Toxic solid, inorganic, n.o.s.), PG I",
+      "airTransportRule": "Strict quantity limits (1 kg passenger / 25 kg cargo for UN2923 PG I; 49 CFR § 172.101) and IMDG segregation.",
+      "massRatioNote": "High-purity dry-room chemical product; typically shipped in sealed stainless-steel cylinders or moisture-proof drums under inert nitrogen/argon.",
+      "handlingReality": "LiPF₆ hydrolyzes rapidly on contact with ambient humidity or water (LiPF₆ + H₂O → LiF + POF₃ + 2HF), liberating acutely toxic, glass-etching hydrogen fluoride (HF) gas—driving local co-location of electrolyte blenders near cell gigafactories.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entries UN2923 (Corrosive solids, toxic, n.o.s., PG I) and UN3288 (Toxic solid, inorganic, n.o.s., PG I); IMDG Code maritime rules.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN2923 / UN3288) & IMO IMDG Code"
+      }
+    },
+    {
+      "id": "haz-black-mass",
+      "technologyId": "batteries",
+      "pathwayId": "gr-spherical",
+      "title": "Spent Li-Ion Cells & Shredded Black Mass",
+      "physicalForm": "Fine conductive Ni/Co/Mn/Li/graphite powder (black mass) or whole spent EV modules",
+      "unNumber": "UN 3077 (Black Mass) / UN 3480 (Li-ion Cells)",
+      "hazardClass": "Class 9 (Environmentally hazardous solid, PG III / Lithium-ion batteries)",
+      "airTransportRule": "UN 3480 Lithium-ion batteries are FORBIDDEN on passenger aircraft (35 kg cargo limit; 49 CFR § 173.185 UN 38.3 testing & short-circuit protection required).",
+      "massRatioNote": "Mechanical shredding reduces module volume into dense metal-rich black mass, but residual trapped electrolyte solvents & LiPF₆ retain flammability and HF off-gassing risk.",
+      "handlingReality": "In March 2025, the European Union formally classified battery black mass as hazardous waste (Commission Delegated Decision (EU) 2025/934), banning exports to non-OECD countries; in the U.S., EPA regulates spent Li-ion batteries under RCRA universal-waste/recycling frameworks.",
+      "provenance": {
+        "sourceId": "ov-eu-blackmass-2025",
+        "url": "https://eur-lex.europa.eu/eli/dec_del/2025/934/oj",
+        "date": "2025-03",
+        "scope": "EU List of Waste update formally classifying battery black mass as hazardous waste (also documented in IEA GCMO 2026 p. 74), alongside PHMSA 49 CFR § 172.101 (UN3077/UN3480) & § 173.185.",
+        "status": "reported",
+        "locator": "Commission Delegated Decision (EU) 2025/934 & 49 CFR § 173.185"
+      }
+    },
+    {
+      "id": "haz-ni-co-intermediates",
+      "technologyId": "batteries",
+      "pathwayId": "ni-niso4",
+      "title": "MHP & Cobalt Hydroxide Intermediates vs. Battery Sulphates",
+      "physicalForm": "Moist hydroxide filter cakes (MHP / Co(OH)₂) vs. crystalline NiSO₄·6H₂O / CoSO₄·7H₂O",
+      "unNumber": "UN 3077",
+      "hazardClass": "Class 9 (Environmentally hazardous substance, solid, n.o.s. / Marine pollutant), PG III",
+      "airTransportRule": "Shipped predominantly by bulk vessel or containerized lined FIBC super-sacks under IMO IMDG marine-pollutant containment rules.",
+      "massRatioNote": "MHP filter cake (~30–40% dry Ni basis plus ~30–35% moisture) and Co(OH)₂ (~20–35% Co) move substantial water/gangue weight across the Strait of Malacca to Chinese sulphate refineries.",
+      "handlingReality": "Cobalt and nickel compounds trigger IMDG marine-pollutant and aquatic-toxicity packaging rules (UN 3077) plus strict moisture/dust containment to prevent caking and port runoff.",
+      "provenance": {
+        "sourceId": "ov-imo-imdg",
+        "url": "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+        "date": "2026",
+        "scope": "IMO International Maritime Dangerous Goods (IMDG) Code Class 9 marine pollutant provisions & 49 CFR § 172.101 UN3077.",
+        "status": "reported",
+        "locator": "IMO IMDG Code & 49 CFR § 172.101 (UN3077)"
+      }
+    },
+    {
+      "id": "haz-liquid-helium",
+      "technologyId": "magnets",
+      "pathwayId": "nbti-var-alloy",
+      "title": "Cryogenic Liquid Helium (4.2 K ISO Tanks from Ras Laffan)",
+      "physicalForm": "Cryogenic liquid helium at 4.2 K (−269 °C) inside liquid-nitrogen-shielded vacuum ISO tanks",
+      "unNumber": "UN 1963",
+      "hazardClass": "Class 2.2 (Non-flammable cryogenic gas)",
+      "airTransportRule": "Passenger aircraft max 50 kg; cargo max 500 kg; maritime portable tank code T75 / TP5, stowage category D (on-deck only; 49 CFR § 172.101).",
+      "massRatioNote": "Zero-boil-off is impossible over indefinite voyages: 40-ft cryogenic ISO tanks carry finite liquid-nitrogen thermal shielding, creating a hard countdown window before pressure relief vents helium.",
+      "handlingReality": "Qatar supplies 33.2%–35% of global helium from Ras Laffan via the Strait of Hormuz. Maritime rerouting around the Cape of Good Hope or port queues directly threaten ISO tank hold times, turning shipping delays into permanent physical loss of helium.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entry UN1963 (Helium, refrigerated liquid, Class 2.2, T75/TP5 portable cryogenic tanks, vessel stowage D); Qatar 33.2%–35% share per USGS MCS 2026 & IEA GCMO 2026 p. 56.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1963) & IEA GCMO 2026 p. 8, 56"
+      }
+    },
+    {
+      "id": "haz-ticl4-kroll",
+      "technologyId": "aerospace",
+      "pathwayId": "kroll-titanium-sponge",
+      "title": "Titanium Tetrachloride (TiCl₄) & Kroll Sponge",
+      "physicalForm": "Fuming colorless toxic liquid intermediate (TiCl₄) → porous metallic Ti sponge in argon-sealed drums",
+      "unNumber": "UN 1838",
+      "hazardClass": "Class 6.1 (Poison Inhalation Hazard, Zone B) + Class 8 (Corrosive), PG I",
+      "airTransportRule": "FORBIDDEN on both passenger and cargo aircraft; vessel stowage category D with codes 40, 53, 58 (49 CFR § 172.101).",
+      "massRatioNote": "Because TiCl₄ is a Zone B Poison Inhalation Hazard that hydrolyzes violently on contact with air moisture into dense HCl fumes, chlorination is integrated on-site while solid Ti sponge ships in sealed steel drums.",
+      "handlingReality": "Aerospace-grade Ti sponge must remain strictly isolated from oxygen, nitrogen, and moisture before Vacuum Arc Remelting (VAR) to avoid brittle alpha-case inclusions in rotating jet-engine parts.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entry UN1838 (Titanium tetrachloride, Class 6.1 + 8, PG I, PIH Special Provision 2, Forbidden on aircraft).",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1838)"
+      }
+    },
+    {
+      "id": "haz-bauxite-alumina",
+      "technologyId": "aerospace",
+      "pathwayId": "hall-heroult-aluminum",
+      "title": "Bauxite Ore → Alumina → Primary Aluminum Mass Ratio",
+      "physicalForm": "Bulk lateritic bauxite ore → sandy white Al₂O₃ powder → cast primary aluminum ingots",
+      "unNumber": "Non-regulated (solid ingot / ore; IMSBC bulk liquefaction rules apply to wet bauxite)",
+      "hazardClass": "IMO IMSBC Group A/C bulk moisture-limit cargo (bauxite)",
+      "airTransportRule": "Moved exclusively by Capesize/Panamax dry-bulk carriers (bauxite/alumina) and container/breakbulk vessels (ingot).",
+      "massRatioNote": "Verified 4 : 2 : 1 mass ratio — approximately 4 tonnes of metallurgical-grade bauxite yield 2 tonnes of Bayer alumina (Al₂O₃), which smelt via Hall-Héroult electrolysis into 1 tonne of primary aluminum (USGS MCS 2026).",
+      "handlingReality": "Bulk bauxite's 4× mass penalty drives alumina refining near mines or deepwater ports, while ~8% of global primary aluminum smelters cluster near Persian Gulf power and transit the Strait of Hormuz (IEA GCMO 2026 p. 8).",
+      "provenance": {
+        "sourceId": "sc-aero-mcs-bauxite",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=55",
+        "date": "2026-05",
+        "scope": "USGS Mineral Commodity Summaries 2026 Bauxite & Alumina conversion ratios paired with IEA GCMO 2026 p. 8 Middle East 8% aluminum Hormuz note.",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 55 & IEA GCMO 2026 p. 8"
+      }
+    },
+    {
+      "id": "haz-anhydrous-hf",
+      "technologyId": "hydrogen",
+      "pathwayId": "fluorspar-hf-pfsa",
+      "title": "Anhydrous Hydrogen Fluoride (HF) for PFSA Membranes & Fab Etch",
+      "physicalForm": "Acid-grade fluorspar (CaF₂, ≥97%) → liquefied toxic corrosive gas/liquid anhydrous HF (bp 19.5 °C)",
+      "unNumber": "UN 1052",
+      "hazardClass": "Class 8 (Corrosive) + Class 6.1 (Poison Inhalation Hazard), PG I",
+      "airTransportRule": "FORBIDDEN on both passenger and cargo aircraft; vessel stowage category D, codes 40, 53, 58 (49 CFR § 172.101).",
+      "massRatioNote": "Solid acid-grade fluorspar ships safely as bulk mineral (64% of U.S. imports from Mexico), whereas anhydrous HF requires specialized pressurized rail/ISO tanks near fluorochemical plants.",
+      "handlingReality": "Anhydrous HF penetrates skin and causes systemic hypocalcemia; strict PIH transport restrictions explain why PFSA ionomer (Nafion) and electronic-grade HF (e-HF) refining concentrate near captive Gulf Coast, EU, and East Asian chemical complexes.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entry UN1052 (Hydrogen fluoride, anhydrous, Class 8 + 6.1, PG I, PIH Special Provision 3, Forbidden on aircraft).",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1052)"
+      }
+    },
+    {
+      "id": "haz-trichlorosilane",
+      "technologyId": "semiconductors",
+      "pathwayId": "si-trichlorosilane-polysilicon",
+      "title": "Trichlorosilane (SiHCl₃) Polysilicon CVD Feedstock",
+      "physicalForm": "Volatile pyrophoric-adjacent water-reactive liquid (bp 31.8 °C) → solid 11N polysilicon rods",
+      "unNumber": "UN 1295",
+      "hazardClass": "Class 4.3 (Dangerous when wet) + Class 3 (Flammable) + Class 8 (Corrosive), PG I",
+      "airTransportRule": "FORBIDDEN on both passenger and cargo aircraft; vessel stowage category D with codes 21, 40, 49, 53, 58, 100 (49 CFR § 172.101).",
+      "massRatioNote": "Triple-hazard liquid SiHCl₃ is almost entirely synthesized and distilled in closed-loop Siemens CVD plants rather than shipped long-distance across oceans.",
+      "handlingReality": "Reacts violently with water and humid air to release flammable hydrogen and corrosive HCl gas (NOAA CAMEO #1692), forcing electronic-grade polysilicon plants (Hemlock, Wacker, Tokuyama) to co-locate chlorination, distillation, and CVD deposition.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "PHMSA Hazardous Materials Table entry UN1295 (Trichlorosilane, Class 4.3 + 3 + 8, PG I, Forbidden on aircraft) & NOAA CAMEO #1692.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1295) & NOAA CAMEO #1692"
+      }
+    },
+    {
+      "id": "haz-gallium-metal",
+      "technologyId": "semiconductors",
+      "pathwayId": "bayer-liquor-gallium-tmga",
+      "title": "Primary & 7N Gallium Metal (Aluminum Embrittlement Hazard)",
+      "physicalForm": "Low-melting silvery metal (mp 29.76 °C) shipped in polyethylene bottles inside secondary containment",
+      "unNumber": "UN 2803",
+      "hazardClass": "Class 8 (Corrosive), Packing Group III",
+      "airTransportRule": "Max 20 kg per package on passenger & cargo aircraft; vessel stowage B, code 25 (protected from heat sources; 49 CFR § 172.101).",
+      "massRatioNote": "High value-to-weight specialty metal (~50 ppm in bauxite Bayer liquor), making even small kg-scale air shipments strategically vital for GaN/GaAs epiwafer fabs.",
+      "handlingReality": "Gallium is regulated as Class 8 corrosive primarily because liquid gallium diffuses rapidly along aluminum grain boundaries, causing catastrophic structural embrittlement of aluminum aircraft hulls and cargo decks if a container leaks above 29.8 °C (NOAA CAMEO #20396).",
+      "provenance": {
+        "sourceId": "ov-cameo-ga",
+        "url": "https://cameochemicals.noaa.gov/chemical/20396",
+        "date": "2026",
+        "scope": "NOAA CAMEO Gallium datasheet & 49 CFR § 172.101 UN2803 (Class 8, PG III, 20 kg air package cap, stowage code 25).",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN2803) & NOAA CAMEO #20396"
+      }
+    },
+    {
+      "id": "haz-rubidium-metal",
+      "technologyId": "clocks",
+      "pathwayId": "rb87-isotope-refining",
+      "title": "Metallic Rubidium & Enriched ⁸⁷Rb Ampoules",
+      "physicalForm": "Soft silvery alkali metal (mp 39.3 °C) hermetically sealed inside evacuated borosilicate glass ampoules",
+      "unNumber": "UN 1423",
+      "hazardClass": "Class 4.3 (Dangerous when wet), Packing Group I",
+      "airTransportRule": "FORBIDDEN on passenger aircraft; max 15 kg cargo aircraft; vessel stowage category D, codes 13, 52, 148 (49 CFR § 172.101).",
+      "massRatioNote": "Milligram-to-gram quantities of isotopically enriched ⁸⁷Rb power entire GNSS satellite constellations, yet require PG I hazmat packaging.",
+      "handlingReality": "Ignites spontaneously in moist air and reacts explosively with water to evolve hydrogen gas and caustic RbOH (NOAA CAMEO #1372), requiring vacuum-sealed glass ampoules packed in cushioned metal overpacks.",
+      "provenance": {
+        "sourceId": "ov-cameo-rb",
+        "url": "https://cameochemicals.noaa.gov/chemical/1372",
+        "date": "2026",
+        "scope": "NOAA CAMEO Rubidium datasheet & 49 CFR § 172.101 UN1423 (Class 4.3, PG I, Forbidden on passenger aircraft).",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1423) & NOAA CAMEO #1372"
+      }
+    },
+    {
+      "id": "haz-haleu-uf6",
+      "technologyId": "ai-datacenters",
+      "pathwayId": "grid-haleu-enrichment",
+      "title": "Enriched Uranium Hexafluoride (HALEU UF₆)",
+      "physicalForm": "Crystalline solid inside heated steel 30B / DN30 cylinders (sublimes at 56.5 °C)",
+      "unNumber": "UN 2977 / UN 2978",
+      "hazardClass": "Class 7 (Radioactive, Fissile) · Subsidiary Class 8 (Corrosive) & Class 6.1 (Toxic)",
+      "airTransportRule": "Strictly regulated Type AF / Type B(U)F NRC/IAEA nuclear fissile packages; air transport generally prohibited for commercial UF₆ cylinders.",
+      "massRatioNote": "Higher ²³⁵U enrichment (5%–19.75% HALEU vs. <5% LEU) requires newly licensed DN30-X criticality-safe transport cylinders before commercial fleet scale-up.",
+      "handlingReality": "Reacts violently with atmospheric moisture to generate toxic hydrogen fluoride (HF) and uranyl fluoride (UO₂F₂); criticality-controlled transport cylinders themselves are a physical bottleneck.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "49 CFR § 172.101 Hazardous Materials Table entries for UN 2977 (Uranium hexafluoride, fissile) & UN 2978 paired with DOE HALEU transport program.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN2977/UN2978) & DOE HALEU"
+      }
+    },
+    {
+      "id": "haz-sif4-si28",
+      "technologyId": "quantum",
+      "pathwayId": "q-si28-centrifuge",
+      "title": "Isotopically Enriched Silicon-28 Tetrafluoride (²⁸SiF₄)",
+      "physicalForm": "Compressed colorless toxic gas in high-purity passivated steel cylinders",
+      "unNumber": "UN 1859",
+      "hazardClass": "Class 2.3 (Toxic Gas) · Subsidiary Class 8 (Corrosive)",
+      "airTransportRule": "Forbidden on passenger and cargo aircraft under 49 CFR § 172.101.",
+      "massRatioNote": "Centrifuge cascades process kilograms of ²⁸SiF₄ gas that must be converted to pyrophoric ²⁸SiH₄ silane (UN 2203) without isotopic re-contamination by natural ²⁹Si.",
+      "handlingReality": "Hydrolyzes immediately in moist air into corrosive HF and silica fumes; requires ultra-clean isotope-dedicated manifold plumbing from centrifuge to epitaxial CVD reactor.",
+      "provenance": {
+        "sourceId": "ov-ecfr-172-101",
+        "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+        "date": "2026",
+        "scope": "49 CFR § 172.101 Hazardous Materials Table entry for UN 1859 (Silicon tetrafluoride) & Ernst et al. (2024) Molecules.",
+        "status": "reported",
+        "locator": "49 CFR § 172.101 (UN1859) & Ernst et al. (2024)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "ov-imf-portwatch",
+      "title": "PortWatch — Global Maritime Chokepoints & Trade Disruption Monitor",
+      "publisher": "International Monetary Fund (IMF) & UN Global Platform",
+      "url": "https://portwatch.imf.org/pages/chokepoints",
+      "date": "2026",
+      "period": "Live & historical AIS satellite transit monitoring (2019–2026)",
+      "scope": "Global maritime chokepoints (Malacca, Hormuz, Bab el-Mandeb, Suez, Panama, Taiwan Strait, Cape of Good Hope).",
+      "license": "Open-access IMF / UN public platform; linked and paraphrased.",
+      "notes": "Monitors vessel transits and rerouting across strategic straits without synthetic freight-rate guesses."
+    },
+    {
+      "id": "ov-ecfr-172-101",
+      "title": "49 CFR § 172.101 — Purpose and Use of Hazardous Materials Table",
+      "publisher": "U.S. DOT Pipeline and Hazardous Materials Safety Administration (PHMSA) · eCFR",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-B/section-172.101",
+      "date": "2026",
+      "period": "Current U.S. Code of Federal Regulations (Title 49)",
+      "scope": "UN identification numbers, proper shipping names, hazard classes, packing groups, air caps, and vessel stowage codes.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Verified directly against live eCFR entries UN2680, UN1963, UN1838, UN1052, UN1295, UN2803, UN1423, UN3077, UN3480, UN2923, UN3288."
+    },
+    {
+      "id": "ov-ecfr-173-185",
+      "title": "49 CFR § 173.185 — Lithium Cells and Batteries",
+      "publisher": "U.S. DOT PHMSA · eCFR",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185",
+      "date": "2026",
+      "period": "Current U.S. Code of Federal Regulations (Title 49)",
+      "scope": "Packaging, UN 38.3 testing, short-circuit protection, and damaged/disposal transport rules for lithium cells and batteries.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Primary federal packaging & thermal-safety standard for UN3480/UN3481 lithium-ion shipments."
+    },
+    {
+      "id": "ov-imo-imdg",
+      "title": "International Maritime Dangerous Goods (IMDG) Code — Dangerous Goods Overview",
+      "publisher": "International Maritime Organization (IMO)",
+      "url": "https://www.imo.org/en/ourwork/safety/pages/dangerousgoods-default.aspx",
+      "date": "2026",
+      "period": "Mandatory international maritime dangerous-goods framework under SOLAS Chapter VII",
+      "scope": "Global seaborne classification, segregation, and marine-pollutant rules for packaged dangerous goods.",
+      "license": "Linked intergovernmental reference; original paraphrases only.",
+      "notes": "Governs maritime shipments of Class 2.2 cryogenics, Class 4.3 water-reactive chemicals, Class 8 corrosives, and Class 9 marine pollutants."
+    },
+    {
+      "id": "ov-eu-blackmass-2025",
+      "title": "Commission Delegated Decision (EU) 2025/934 — European List of Waste Update for Battery Waste & Black Mass",
+      "publisher": "European Commission · EUR-Lex Official Journal",
+      "url": "https://eur-lex.europa.eu/eli/dec_del/2025/934/oj",
+      "date": "2025-03",
+      "period": "Adopted March 2025; Official Journal of the European Union",
+      "scope": "Formal EU hazardous-waste classification of battery recycling black mass restricting non-OECD exports.",
+      "license": "Public EU legal text (EUR-Lex).",
+      "notes": "Corroborated in IEA Global Critical Minerals Outlook 2026 p. 74."
+    },
+    {
+      "id": "ov-epa-li-recycling",
+      "title": "Lithium-Ion Battery Recycling — RCRA Regulatory Framework",
+      "publisher": "U.S. Environmental Protection Agency (EPA)",
+      "url": "https://www.epa.gov/hw/lithium-ion-battery-recycling",
+      "date": "2025",
+      "period": "Current U.S. federal RCRA hazardous & universal waste guidance",
+      "scope": "U.S. hazardous waste handling, shredding, and black-mass recycling transport compliance.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Primary U.S. federal regulatory guidance on spent Li-ion battery recycling and black-mass classification."
+    },
+    {
+      "id": "ov-cameo-lioh",
+      "title": "CAMEO Chemicals Datasheet #1001 — Lithium Hydroxide",
+      "publisher": "NOAA Office of Response and Restoration",
+      "url": "https://cameochemicals.noaa.gov/chemical/1001",
+      "date": "2026",
+      "period": "Live federal chemical-hazard reactivity database",
+      "scope": "Corrosivity, CO₂ absorption, moisture sensitivity, and transport response guidance for UN2680.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Documents LiOH moisture/CO₂ reactivity and caustic handling hazards."
+    },
+    {
+      "id": "ov-cameo-ga",
+      "title": "CAMEO Chemicals Datasheet #20396 — Gallium",
+      "publisher": "NOAA Office of Response and Restoration",
+      "url": "https://cameochemicals.noaa.gov/chemical/20396",
+      "date": "2026",
+      "period": "Live federal chemical-hazard reactivity database",
+      "scope": "Liquid-metal embrittlement of aluminum and UN2803 Class 8 transport restrictions.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Documents aluminum corrosion hazard of molten gallium (>29.76 °C) in air transport."
+    },
+    {
+      "id": "ov-cameo-rb",
+      "title": "CAMEO Chemicals Datasheet #1372 — Rubidium",
+      "publisher": "NOAA Office of Response and Restoration",
+      "url": "https://cameochemicals.noaa.gov/chemical/1372",
+      "date": "2026",
+      "period": "Live federal chemical-hazard reactivity database",
+      "scope": "Spontaneous ignition in air/moisture and Class 4.3 PG I (UN1423) handling requirements.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Primary chemical-reactivity record for metallic rubidium ampoule transport."
+    },
+    {
+      "id": "ov-cameo-sihcl3",
+      "title": "CAMEO Chemicals Datasheet #1692 — Trichlorosilane",
+      "publisher": "NOAA Office of Response and Restoration",
+      "url": "https://cameochemicals.noaa.gov/chemical/1692",
+      "date": "2026",
+      "period": "Live federal chemical-hazard reactivity database",
+      "scope": "Water reactivity, flammability, HCl evolution, and Class 4.3/3/8 PG I (UN1295) transport rules.",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Primary chemical-reactivity record for electronic-grade polysilicon feedstock."
+    }
+  ]
+}

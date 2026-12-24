@@ -1,0 +1,1607 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-23.2",
+  "reviewedAt": "2026-12-23",
+  "champions": [
+    {
+      "id": "hc-coorstek",
+      "company": "CoorsTek",
+      "hqCity": "Golden, CO",
+      "country": "United States",
+      "lat": 39.7555,
+      "lon": -105.2211,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Coors Beer family (Prohibition-era porcelain pottery, 1910s)",
+      "secretChokepoint": "Ultra-pure plasma etch-chamber ceramics inside semiconductor fabs",
+      "whyIrreplaceable": "Over a century of proprietary alumina/yttria sintering tolerances resisting corrosive fluorine/chlorine plasma inside sub-5 nm wafer etch tools.",
+      "shareDisplay": "Global Tier-1 fab chamber ceramics leader",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Halts replacement ceramic chamber liners, rings, and shields across logic & memory etch fleets worldwide.",
+      "downstreamCascade": [
+        "Plasma Etch Equipment (Lam, Applied, TEL)",
+        "Leading-Edge AI & Logic Fabs",
+        "Grid Power Electronics"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-coorstek",
+        "url": "https://www.coorstek.com/",
+        "date": "2026",
+        "scope": "CoorsTek heritage from Adolph Coors' porcelain business into technical semiconductor ceramics.",
+        "status": "reported",
+        "locator": "CoorsTek Corporate Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-toto",
+      "company": "TOTO",
+      "hqCity": "Kitakyushu",
+      "country": "Japan",
+      "lat": 33.8833,
+      "lon": 130.8752,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Washlet heated bidet toilets & bathroom porcelain",
+      "secretChokepoint": "Electrostatic Chucks (ESCs) clamping 300 mm silicon wafers dead-still during plasma etching",
+      "whyIrreplaceable": "Porcelain kiln firing mastery scaled to nanometer dielectric flatness and thermal uniformity; multi-year wafer-fab requalification barrier.",
+      "shareDisplay": "Major global 300 mm NAND/logic ESC supplier",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Starves 3D NAND and advanced logic plasma-etch chambers of precision ceramic wafer chucks.",
+      "downstreamCascade": [
+        "300 mm Plasma Etch Tools",
+        "HBM & 3D NAND Memory",
+        "AI Accelerator Silicon"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-toto",
+        "url": "https://www.toto.com/en/",
+        "date": "2026",
+        "scope": "TOTO New Domain advanced ceramics business manufacturing semiconductor Electrostatic Chucks.",
+        "status": "reported",
+        "locator": "TOTO Global Business Disclosures (2026)"
+      }
+    },
+    {
+      "id": "hc-ajinomoto",
+      "company": "Ajinomoto Fine-Techno",
+      "hqCity": "Kawasaki",
+      "country": "Japan",
+      "lat": 35.5308,
+      "lon": 139.703,
+      "category": "accidental-monopolist",
+      "publicIdentity": "MSG umami food seasoning & frozen gyoza dumplings",
+      "secretChokepoint": "Ajinomoto Build-up Film (ABF) insulating virtually every frontier AI GPU & CPU package",
+      "whyIrreplaceable": "Accidentally discovered from amino-acid fermentation byproducts; unmatched low-warp dielectric reliability for multi-die FC-BGA substrates.",
+      "shareDisplay": ">95% global high-end ABF substrate film",
+      "affectedTechIds": [
+        "ai-datacenters",
+        "semiconductors"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "precursor-cam-aam",
+        "wafers-epitaxy"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Stops high-density FC-BGA IC substrate manufacturing globally within weeks—freezing NVIDIA, AMD, Intel, and hyperscaler AI server builds.",
+      "downstreamCascade": [
+        "Ibiden / Shinko / Unimicron IC Substrates",
+        "NVIDIA / AMD / TPU AI Accelerators",
+        "Hyperscale AI Data Centers"
+      ],
+      "provenance": {
+        "sourceId": "sc-ai-ajinomoto",
+        "url": "https://www.aft-website.com/en/",
+        "date": "2026",
+        "scope": "Ajinomoto Fine-Techno ABF electronic insulating film (>95% global share in high-end PC/server/AI substrates).",
+        "status": "estimated",
+        "locator": "Ajinomoto Fine-Techno Electronic Materials (2026)"
+      }
+    },
+    {
+      "id": "hc-wlgore",
+      "company": "W. L. Gore & Associates",
+      "hqCity": "Newark, DE",
+      "country": "United States",
+      "lat": 39.6837,
+      "lon": -75.7497,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Gore-Tex waterproof rain jackets & hiking boots",
+      "secretChokepoint": "Gore-Select reinforced ePTFE Proton Exchange Membranes (PEM) for green hydrogen & fuel cells",
+      "whyIrreplaceable": "Expanded PTFE fluoropolymer microstructure conducts protons while surviving brutal acidic electrochemical environments—also acutely exposed to EU universal PFAS regulation.",
+      "shareDisplay": "Global Tier-1 PEM reinforced membrane leader",
+      "affectedTechIds": [
+        "hydrogen"
+      ],
+      "affectedStageIds": [
+        "ccm-bipolar-plates",
+        "stack-manufacturing"
+      ],
+      "vulnerabilityBadges": [
+        "pfas-exposed"
+      ],
+      "shockSummary": "Stalls commercial PEM fuel-cell and electrolyzer membrane-electrode assembly (MEA) stack production.",
+      "downstreamCascade": [
+        "PEM Water Electrolysers",
+        "Heavy-Duty Hydrogen Fuel Cells",
+        "Green Steel & Ammonia Decarbonization"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-gore",
+        "url": "https://www.gore.com/",
+        "date": "2026",
+        "scope": "W. L. Gore ePTFE-reinforced PEM membranes for hydrogen fuel cells and electrolyzers.",
+        "status": "reported",
+        "locator": "W. L. Gore Hydrogen Technologies (2026)"
+      }
+    },
+    {
+      "id": "hc-bekaert",
+      "company": "Bekaert",
+      "hqCity": "Zwevegem",
+      "country": "Belgium",
+      "lat": 50.8126,
+      "lon": 3.3379,
+      "category": "accidental-monopolist",
+      "publicIdentity": "19th-century barbed wire, cattle fencing & steel tire cord",
+      "secretChokepoint": "Currento sintered Titanium Porous Transport Layers (PTLs) for PEM hydrogen electrolyzers",
+      "whyIrreplaceable": "Century of micron-scale wire drawing and fiber sintering adapted into corrosion-proof porous titanium felt separating acidic anode catalysts.",
+      "shareDisplay": "Leading Western PEM titanium PTL supplier",
+      "affectedTechIds": [
+        "hydrogen"
+      ],
+      "affectedStageIds": [
+        "ccm-bipolar-plates",
+        "stack-manufacturing"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Constrains GW-scale European and North American PEM electrolyzer stack fabrication.",
+      "downstreamCascade": [
+        "PEM Electrolyzer Stacks (Siemens, Nel, Plug)",
+        "Green Hydrogen Projects",
+        "Precision Solar Saw Wire"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-bekaert",
+        "url": "https://www.bekaert.com/",
+        "date": "2026",
+        "scope": "Bekaert Currento titanium porous transport layers for PEM hydrogen electrolysis.",
+        "status": "reported",
+        "locator": "Bekaert Corporate Disclosures (2026)"
+      }
+    },
+    {
+      "id": "hc-nippon-kayaku",
+      "company": "Nippon Kayaku",
+      "hqCity": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Japan's first dynamite & industrial explosives maker (1916)",
+      "secretChokepoint": "Ultra-high-reliability semiconductor epoxy encapsulation resins",
+      "whyIrreplaceable": "Century of specialty energetic/polymer chemistry converted into ultra-low-impurity moisture-proof epoxy molding compounds shielding microchips.",
+      "shareDisplay": "Global leader in high-reliability chip epoxy resins",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Disrupts OSAT chip packaging molding compounds for automotive, industrial, and AI semiconductors.",
+      "downstreamCascade": [
+        "Semiconductor Molding Compounds",
+        "OSAT Assembly & Packaging",
+        "Automotive & Server Electronics"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-nipponkayaku",
+        "url": "https://www.nipponkayaku.co.jp/english/",
+        "date": "2026",
+        "scope": "Nippon Kayaku functional materials epoxy resins for semiconductor encapsulation.",
+        "status": "reported",
+        "locator": "Nippon Kayaku Corporate Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-kureha",
+      "company": "Kureha Corporation",
+      "hqCity": "Iwaki, Fukushima",
+      "country": "Japan",
+      "lat": 37.0504,
+      "lon": 140.8877,
+      "category": "accidental-monopolist",
+      "publicIdentity": "New Krewrap household kitchen plastic wrap",
+      "secretChokepoint": "KF Polymer high-purity PVDF fluoropolymer binders for EV lithium-ion cathodes",
+      "whyIrreplaceable": "Binds active cathode powders onto aluminum foils without corroding in electrolyte; 12–18 month automotive requalification plus ECHA PFAS scrutiny.",
+      "shareDisplay": "Historically >70% in key high-grade PVDF cathode binders",
+      "affectedTechIds": [
+        "batteries",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "precursor-cam-aam",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "pfas-exposed"
+      ],
+      "shockSummary": "Hits EV and grid BESS cathode slurry coating outside China, amplifying 12–18 month binder requalification delays.",
+      "downstreamCascade": [
+        "NMC & LFP Cathode Coating",
+        "EV & Utility BESS Gigafactories",
+        "PFAS Fluoropolymer Transition"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-kureha",
+        "url": "https://www.kureha.co.jp/en/",
+        "date": "2026",
+        "scope": "Kureha KF Polymer PVDF binder business for lithium-ion batteries.",
+        "status": "reported",
+        "locator": "Kureha Corporation Disclosures (2026)"
+      }
+    },
+    {
+      "id": "hc-kao",
+      "company": "Kao Corporation",
+      "hqCity": "Wakayama",
+      "country": "Japan",
+      "lat": 34.2305,
+      "lon": 135.1708,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Biore face wash, Jergens lotion & laundry detergent",
+      "secretChokepoint": "CLEANTHROUGH ultra-pure semiconductor wafer cleaners & post-CMP surfactants",
+      "whyIrreplaceable": "Consumer interface/surfactant mastery scaled to parts-per-trillion cleanliness removing sub-nanometer fab particles with zero surface residue.",
+      "shareDisplay": "Global specialist in wafer cleaning & CMP surfactants",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Degrades wafer yield in advanced packaging and post-CMP semiconductor cleaning steps.",
+      "downstreamCascade": [
+        "Post-CMP Wafer Cleaning",
+        "Advanced Chiplet Packaging",
+        "300 mm Logic & Memory Yield"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-kao",
+        "url": "https://chemical.kao.com/global/electronics/cleanthrough/",
+        "date": "2026",
+        "scope": "Kao CLEANTHROUGH precision cleaning chemicals for semiconductor wafers and packaging.",
+        "status": "reported",
+        "locator": "Kao Chemicals Global Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-hoya",
+      "company": "HOYA Corporation",
+      "hqCity": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6938,
+      "lon": 139.7034,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Eyeglass lenses & contact lenses",
+      "secretChokepoint": "Extreme Ultraviolet (EUV) photomask glass blanks (tight global duopoly with AGC)",
+      "whyIrreplaceable": "Atomically flat 40-bilayer Mo/Si reflective glass blanks serve as the defect-free master canvas for every sub-7 nm chip pattern on Earth.",
+      "shareDisplay": "Global EUV mask blank duopoly (~65–80% Hoya)",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "wafers-epitaxy",
+        "precursor-cam-aam"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Blocks new sub-7 nm AI and smartphone chip tape-outs globally across TSMC, Samsung, and Intel.",
+      "downstreamCascade": [
+        "EUV Photomask Writing (DNP/Toppan)",
+        "Leading-Edge <7 nm Logic & HBM",
+        "Frontier AI GPU Tape-Outs"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-hoya",
+        "url": "https://www.hoya.com/en/it/",
+        "date": "2026",
+        "scope": "HOYA Information Technology EUV photomask blanks division.",
+        "status": "reported",
+        "locator": "HOYA IT Business Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-dnp-toppan",
+      "company": "DNP & Tekscend (Toppan)",
+      "hqCity": "Tokyo",
+      "country": "Japan",
+      "lat": 35.7023,
+      "lon": 139.7351,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Traditional book, magazine & packaging printing presses",
+      "secretChokepoint": "World-leading merchant EUV/2 nm semiconductor photomasks & OLED fine-metal shadow masks",
+      "whyIrreplaceable": "Centuries of precision printing micro-patterning evolved straight into nanometer electron-beam lithography masks for foundries and displays.",
+      "shareDisplay": "Global merchant photomask & FMM leaders",
+      "affectedTechIds": [
+        "semiconductors",
+        "optics",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "wafers-epitaxy",
+        "preforms-crystals",
+        "precursor-cam-aam",
+        "lithography-fabs",
+        "fiber-lenses",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Halts merchant photomask deliveries for automotive, logic, memory, and OLED smartphone displays.",
+      "downstreamCascade": [
+        "Merchant Foundry Mask Sets",
+        "2 nm / High-NA EUV Lithography",
+        "OLED Display Fabrication"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-dnp",
+        "url": "https://www.global.dnp/",
+        "date": "2026",
+        "scope": "Dai Nippon Printing & Tekscend Photomask (Toppan) merchant EUV photomask capabilities.",
+        "status": "reported",
+        "locator": "DNP Global & Tekscend Photomask (2026)"
+      }
+    },
+    {
+      "id": "hc-seiko-epson",
+      "company": "Seiko Epson",
+      "hqCity": "Suwa, Nagano",
+      "country": "Japan",
+      "lat": 36.0391,
+      "lon": 138.1142,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Seiko wristwatches & home inkjet printers",
+      "secretChokepoint": "Precision synthetic quartz crystal oscillators — the physical timing heartbeat of electronics",
+      "whyIrreplaceable": "Decades of horological quartz tuning-fork photolithography scaled into ultra-stable oscillators anchoring 5G base stations, automotive ECUs, and disciplined atomic clocks.",
+      "shareDisplay": "Global top-tier quartz timing oscillator titan",
+      "affectedTechIds": [
+        "clocks",
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "physics-package",
+        "wafers-epitaxy",
+        "precursor-cam-aam",
+        "clock-assembly",
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Disrupts precision clock oscillators across telecom networks, servers, EVs, and disciplined atomic timing modules.",
+      "downstreamCascade": [
+        "5G & Data-Center Timing Sync",
+        "Disciplined Rb-87 Atomic Clocks",
+        "Automotive & Industrial Microcontrollers"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-epson",
+        "url": "https://www5.epsondevice.com/en/",
+        "date": "2026",
+        "scope": "Seiko Epson Microdevices vertically integrated synthetic quartz crystal oscillators.",
+        "status": "reported",
+        "locator": "Seiko Epson Microdevices Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-corning-ule",
+      "company": "Corning (ULE Glass)",
+      "hqCity": "Canton, NY",
+      "country": "United States",
+      "lat": 44.5956,
+      "lon": -75.1691,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Pyrex kitchen bakeware & Corelle dinner plates",
+      "secretChokepoint": "EXTREME ULE (Ultra-Low Expansion) titania-silicate glass for ASML EUV mirrors & photomasks",
+      "whyIrreplaceable": "Near-zero thermal expansion under brutal >500 W 13.5 nm EUV laser bombardment; atomic thermal stability unmatched by standard glass.",
+      "shareDisplay": "Industry standard substrate for EUV mirrors & masks",
+      "affectedTechIds": [
+        "semiconductors",
+        "optics",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "wafers-epitaxy",
+        "preforms-crystals",
+        "precursor-cam-aam"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Starves Carl Zeiss SMT EUV projection mirrors and Hoya/AGC mask blanks of ultra-low-expansion substrates.",
+      "downstreamCascade": [
+        "Carl Zeiss SMT EUV Mirrors",
+        "HOYA / AGC EUV Mask Blanks",
+        "ASML EUV & High-NA Scanners"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-corning",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000024741",
+        "date": "2026",
+        "scope": "Corning SEC Form 10-K & Advanced Optics EXTREME ULE Glass disclosures.",
+        "status": "reported",
+        "locator": "Corning Inc. SEC EDGAR (2026)"
+      }
+    },
+    {
+      "id": "hc-fujifilm",
+      "company": "Fujifilm",
+      "hqCity": "Yoshida, Shizuoka",
+      "country": "Japan",
+      "lat": 34.7731,
+      "lon": 138.2544,
+      "category": "accidental-monopolist",
+      "publicIdentity": "35 mm camera film & disposable cameras",
+      "secretChokepoint": "Sub-3 nm EUV photoresists, metal-containing resists & ultra-pure lithography developers",
+      "whyIrreplaceable": "Pivoted dying silver-halide photo-emulsion chemistry into light-sensitive molecular coatings defining sub-3 nm transistor gates (tight Japanese oligopoly with TOK & Shin-Etsu).",
+      "shareDisplay": "Core member of ~70–90% Japanese photoresist oligopoly",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "pfas-exposed"
+      ],
+      "shockSummary": "Immediately curtails leading-edge EUV and ArF immersion wafer patterning at global logic & DRAM fabs.",
+      "downstreamCascade": [
+        "EUV & ArF Wafer Patterning",
+        "Sub-5 nm AI GPUs & Mobile SoCs",
+        "PFAS Photo-Acid Generator Transition"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-fujifilm",
+        "url": "https://www.fujifilm.com/us/en/business/semiconductor-materials",
+        "date": "2026",
+        "scope": "Fujifilm Semiconductor Materials EUV photoresist and CMP portfolio.",
+        "status": "reported",
+        "locator": "Fujifilm Electronic Materials (2026)"
+      }
+    },
+    {
+      "id": "hc-nittobo",
+      "company": "Nittobo (Nitto Boseki)",
+      "hqCity": "Fukushima",
+      "country": "Japan",
+      "lat": 37.7608,
+      "lon": 140.4747,
+      "category": "accidental-monopolist",
+      "publicIdentity": "100-year-old Japanese cotton & textile spinning mill",
+      "secretChokepoint": "T-Glass ultra-low-CTE woven fiberglass cloth inside AI GPU substrates & server PCBs",
+      "whyIrreplaceable": "Prevents giant multi-reticle AI processor packages from warping and shearing microscopic solder bumps under intense thermal cycling.",
+      "shareDisplay": "~90%+ global low-CTE T-Glass AI substrate share",
+      "affectedTechIds": [
+        "ai-datacenters",
+        "semiconductors"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "precursor-cam-aam",
+        "wafers-epitaxy"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Triggers immediate global AI server and GPU substrate shortages with multi-year furnace buildout lags.",
+      "downstreamCascade": [
+        "FC-BGA AI Substrates",
+        "AI Server Motherboards & Switches",
+        "Hyperscale GPU Deployments"
+      ],
+      "provenance": {
+        "sourceId": "sc-ai-nittobo",
+        "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+        "date": "2026",
+        "scope": "Nittobo Electronic Materials T-Glass and NE-Glass specialty fiberglass.",
+        "status": "estimated",
+        "locator": "Nittobo Electronic Materials (2026)"
+      }
+    },
+    {
+      "id": "hc-nitto-denko",
+      "company": "Nitto Denko",
+      "hqCity": "Ibaraki, Osaka",
+      "country": "Japan",
+      "lat": 34.8164,
+      "lon": 135.5683,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Industrial electrical & packaging adhesive tapes",
+      "secretChokepoint": "ELEP HOLDER cleanroom semiconductor back-grinding & wafer dicing tapes",
+      "whyIrreplaceable": "Holds ultra-thin 300 mm wafers intact under high-speed diamond-blade dicing and releases cleanly via UV/thermal trigger with zero chemical residue.",
+      "shareDisplay": "Global leader in wafer dicing & backgrinding tapes",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Stalls backend wafer thinning and singulation across OSAT packaging lines in Taiwan, Malaysia, and Korea.",
+      "downstreamCascade": [
+        "300 mm Wafer Back-Grinding & Dicing",
+        "HBM Stacked Memory Thinning",
+        "OSAT Packaging Plants"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-nitto-jpx",
+        "url": "https://www2.jpx.co.jp/tseHpFront/JJK020030Action.do",
+        "date": "2026",
+        "scope": "Nitto Denko Corp. (TSE 6988) semiconductor process tapes (ELEP HOLDER).",
+        "status": "reported",
+        "locator": "JPX TSE Prime Issuer Listing / Nitto Denko (2026)"
+      }
+    },
+    {
+      "id": "hc-toray",
+      "company": "Toray Industries",
+      "hqCity": "Masaki, Ehime",
+      "country": "Japan",
+      "lat": 33.784,
+      "lon": 132.711,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Uniqlo Heattech thermal apparel fabrics",
+      "secretChokepoint": "TORAYCA aerospace-grade carbon fiber fuselages & wings for Boeing 787/777X and Airbus A350",
+      "whyIrreplaceable": "Six decades of polyacrylonitrile (PAN) precursor spinning and carbonization qualified for primary structural flight loads (multi-year FAA/EASA certification).",
+      "shareDisplay": "Global #1 aerospace-grade carbon fiber supplier",
+      "affectedTechIds": [
+        "aerospace",
+        "robotics"
+      ],
+      "affectedStageIds": [
+        "var-ingot-melting",
+        "precursor-cam-aam",
+        "forging-mill-products",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Directly caps widebody commercial aircraft build rates (Boeing 787/777X, Airbus A350) and high-stiffness robotic arms.",
+      "downstreamCascade": [
+        "Boeing 787 / 777X Composite Airframes",
+        "Airbus A350 Wing & Fuselage",
+        "High-Pressure H₂ Tanks & Robotics"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-toray",
+        "url": "https://www.toraycma.com/",
+        "date": "2026",
+        "scope": "Toray Composite Materials America aerospace TORAYCA carbon fiber disclosures.",
+        "status": "reported",
+        "locator": "Toray CMA Corporate Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-asahi-kasei",
+      "company": "Asahi Kasei",
+      "hqCity": "Moriyama, Shiga",
+      "country": "Japan",
+      "lat": 35.0512,
+      "lon": 135.9943,
+      "category": "accidental-monopolist",
+      "publicIdentity": "Japanese Saran Wrap household food film",
+      "secretChokepoint": "Hipore wet-process microporous polyolefin EV lithium-ion battery separators",
+      "whyIrreplaceable": "Micro-engineered thermal-shutdown polyolefin membrane prevents internal short circuits while permitting rapid Li⁺ ion transport—vital ex-China separator anchor.",
+      "shareDisplay": "Global ex-China wet-process separator pioneer",
+      "affectedTechIds": [
+        "batteries"
+      ],
+      "affectedStageIds": [
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Tightens non-China EV battery separator availability for North American and Japanese gigafactories (China already holds 82.5% globally).",
+      "downstreamCascade": [
+        "Ex-China EV Cell Gigafactories",
+        "North America IRA-Compliant Cells",
+        "Utility Storage Safety Membranes"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-asahikasei",
+        "url": "https://www.asahi-kasei.com/",
+        "date": "2026",
+        "scope": "Asahi Kasei Hipore lithium-ion battery separator operations.",
+        "status": "reported",
+        "locator": "Asahi Kasei Corporate Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-zeiss-trumpf",
+      "company": "Carl Zeiss SMT & TRUMPF",
+      "hqCity": "Oberkochen / Ditzingen",
+      "country": "Germany",
+      "lat": 48.7852,
+      "lon": 10.0992,
+      "category": "micro-monopoly",
+      "publicIdentity": "Camera lenses & sheet-metal industrial cutting lasers",
+      "secretChokepoint": "100% sole global EUV Bragg projection mirrors (Zeiss) & pulsed CO₂ tin-plasma drive laser (TRUMPF)",
+      "whyIrreplaceable": "ASML's Veldhoven EUV scanner cannot function without Zeiss's sub-atomic mirrors and TRUMPF's 50,000-pulse/sec CO₂ drive laser — a true zero-substitute German singularity.",
+      "shareDisplay": "100% sole supplier pair for every EUV scanner",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters",
+        "optics"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes",
+        "fiber-lenses"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Halts 100% of global ASML EUV and High-NA EUV lithography scanner deliveries with zero drop-in alternative.",
+      "downstreamCascade": [
+        "ASML Veldhoven EUV Integration",
+        "TSMC / Intel / Samsung <7 nm Fabs",
+        "Global Frontier AI Compute"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-zeiss",
+        "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/home.html",
+        "date": "2026",
+        "scope": "Carl Zeiss SMT EUV projection optics & TRUMPF CO₂ drive laser amplifiers powering ASML EUV.",
+        "status": "reported",
+        "locator": "Carl Zeiss SMT & TRUMPF Portals (2026)"
+      }
+    },
+    {
+      "id": "hc-lasertec",
+      "company": "Lasertec Corporation",
+      "hqCity": "Yokohama",
+      "country": "Japan",
+      "lat": 35.5101,
+      "lon": 139.6177,
+      "category": "micro-monopoly",
+      "publicIdentity": "Niche confocal optical inspection microscope maker",
+      "secretChokepoint": "Near-100% global monopoly on ACTIS 13.5 nm actinic EUV photomask defect inspection tools",
+      "whyIrreplaceable": "Only commercial tool inspecting EUV photomasks at the exact 13.5 nm EUV wavelength to catch microscopic printable phase defects before wafers are ruined.",
+      "shareDisplay": "~100% global actinic EUV mask inspection share",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Blinds sub-5 nm and 2 nm EUV mask quality control worldwide, freezing new AI chip node ramps.",
+      "downstreamCascade": [
+        "EUV Photomask Qualification",
+        "2 nm & High-NA EUV Yield Ramp",
+        "Leading-Edge AI & Mobile Silicon"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-lasertec",
+        "url": "https://www.lasertec.co.jp/en/products/",
+        "date": "2026",
+        "scope": "Lasertec ACTIS A150/A200/A300 actinic EUV patterned mask inspection systems.",
+        "status": "reported",
+        "locator": "Lasertec Products Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-vat-group",
+      "company": "VAT Group",
+      "hqCity": "Haag",
+      "country": "Switzerland",
+      "lat": 47.2073,
+      "lon": 9.4865,
+      "category": "micro-monopoly",
+      "publicIdentity": "Quiet Swiss Alpine precision valve workshop",
+      "secretChokepoint": "~50%–70% global share of ultra-high-vacuum (UHV) valves inside chip fabs & quantum cryostats",
+      "whyIrreplaceable": "Zero-particle, leak-tight mechanical seals surviving millions of corrosive plasma cycles in etch, deposition, EUV scanners, and millikelvin quantum chambers.",
+      "shareDisplay": "~50%–70% global high-end UHV vacuum valves",
+      "affectedTechIds": [
+        "semiconductors",
+        "quantum",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "wafers-epitaxy",
+        "precursor-cam-aam",
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Simultaneously bottlenecks semiconductor fab tool builds (Applied, Lam, ASML, TEL) and quantum cryostat chambers.",
+      "downstreamCascade": [
+        "Etch, CVD & EUV Fab Tools",
+        "Bluefors & Oxford Quantum Cryostats",
+        "Global Semiconductor Capex"
+      ],
+      "provenance": {
+        "sourceId": "sc-q-vat",
+        "url": "https://www.vatgroup.com/",
+        "date": "2026",
+        "scope": "VAT Group precision vacuum valves across semiconductor and quantum research chambers.",
+        "status": "estimated",
+        "locator": "VAT Group Corporate Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-disco",
+      "company": "DISCO Corporation",
+      "hqCity": "Kure, Hiroshima",
+      "country": "Japan",
+      "lat": 34.2494,
+      "lon": 132.5653,
+      "category": "micro-monopoly",
+      "publicIdentity": "Abrasive grinding stone & cutting-wheel workshop (1937)",
+      "secretChokepoint": "~70%–80%+ global share of diamond-blade wafer dicing saws, grinders & polishers",
+      "whyIrreplaceable": "Mastery of 'Kiru, Kezuru, Migaku' (cut, grind, polish) slices brittle 300 mm silicon, HBM stacks, and ultra-hard SiC wafers with micron kerf accuracy.",
+      "shareDisplay": "~70%–80%+ global wafer dicing & grinding tools",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "lithography-fabs",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Halts wafer thinning and die singulation across HBM AI memory, logic OSAT, and SiC EV power modules.",
+      "downstreamCascade": [
+        "HBM3E/HBM4 Thinning & Stacking",
+        "SiC Power Wafer Slicing",
+        "Global OSAT Die Singulation"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-disco",
+        "url": "https://www.disco.co.jp/eg/",
+        "date": "2026",
+        "scope": "DISCO Corporation precision wafer dicing, grinding, and polishing equipment.",
+        "status": "estimated",
+        "locator": "DISCO Corporation Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-jx-metals",
+      "company": "JX Advanced Metals",
+      "hqCity": "Kitaibaraki, Ibaraki",
+      "country": "Japan",
+      "lat": 36.8019,
+      "lon": 140.7506,
+      "category": "micro-monopoly",
+      "publicIdentity": "Historic Japanese copper smelting & mining house",
+      "secretChokepoint": "~60% global share of ultra-pure semiconductor PVD sputtering targets",
+      "whyIrreplaceable": "Refines 6N-purity copper, tantalum, cobalt, and tungsten discs blasted atom-by-atom into nanometer chip interconnect wiring.",
+      "shareDisplay": "~60% global semiconductor PVD sputtering targets",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Starves wafer-fab metallization layers of ultra-pure copper and barrier-metal sputtering targets.",
+      "downstreamCascade": [
+        "300 mm Wafer PVD Metallization",
+        "AI GPU & Memory Interconnects",
+        "Advanced Packaging Redistribution"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-jx",
+        "url": "https://www.jx-nmm.com/english/products/sputtering/",
+        "date": "2026",
+        "scope": "JX Advanced Metals semiconductor sputtering target leadership (~60% global share).",
+        "status": "estimated",
+        "locator": "JX Advanced Metals Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-stella-chemifa",
+      "company": "Stella Chemifa",
+      "hqCity": "Sakai, Osaka",
+      "country": "Japan",
+      "lat": 34.5733,
+      "lon": 135.483,
+      "category": "micro-monopoly",
+      "publicIdentity": "Specialty inorganic fluorine chemical manufacturer",
+      "secretChokepoint": "12-nines ultra-high-purity liquid hydrogen fluoride (HF) for sub-7 nm wafer etching",
+      "whyIrreplaceable": "Parts-per-trillion metallic purity removes nanoscale silicon oxide layers without poisoning transistor gates (proved strategically sensitive during the 2019 Japan–Korea dispute).",
+      "shareDisplay": "Global leader in sub-7 nm ultra-pure liquid HF",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Immediately interrupts advanced logic and memory wet-etch lines in Taiwan, South Korea, and the U.S.",
+      "downstreamCascade": [
+        "Sub-7 nm Wet Oxide Etch",
+        "DRAM & 3D NAND Capacitor Etch",
+        "Fluorspar-to-Fab Chemical Chain"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-stella",
+        "url": "https://www.stella-chemifa.co.jp/english/",
+        "date": "2026",
+        "scope": "Stella Chemifa ultra-high-purity hydrofluoric acid for semiconductor manufacturing.",
+        "status": "reported",
+        "locator": "Stella Chemifa Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-tokuyama",
+      "company": "Tokuyama Corporation",
+      "hqCity": "Shunan, Yamaguchi",
+      "country": "Japan",
+      "lat": 34.0554,
+      "lon": 131.8065,
+      "category": "micro-monopoly",
+      "publicIdentity": "Legacy soda ash, caustic soda & cement maker",
+      "secretChokepoint": "11-nines (99.999999999%) electronic-grade polysilicon & semiconductor-grade IPA",
+      "whyIrreplaceable": "One of only ~3–4 plants globally achieving 11N purity for 300 mm prime silicon wafers, plus electronic-grade drying IPA.",
+      "shareDisplay": "Global Top-2/3 11N electronic polysilicon producer",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Tightens global 11N semiconductor polysilicon feedstock feeding Shin-Etsu and SUMCO 300 mm wafer pulling.",
+      "downstreamCascade": [
+        "300 mm Monocrystalline Silicon Ingots",
+        "Prime Wafer Supply (Shin-Etsu/SUMCO)",
+        "Fab Drying Solvents (IC-Grade IPA)"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-tokuyama",
+        "url": "https://www.tokuyama.co.jp/eng/",
+        "date": "2026",
+        "scope": "Tokuyama 11N electronic polysilicon and IC-grade isopropyl alcohol operations.",
+        "status": "reported",
+        "locator": "Tokuyama Corporation Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-phillips66-humber",
+      "company": "Phillips 66 (Humber Refinery)",
+      "hqCity": "Immingham, Lincolnshire",
+      "country": "United Kingdom",
+      "lat": 53.635,
+      "lon": -0.2512,
+      "category": "single-asset-singularity",
+      "publicIdentity": "Crude oil fuels refinery on England's Humber estuary",
+      "secretChokepoint": "Europe's ONLY producer of specialty petroleum needle coke for EV battery anodes & EAF steel electrodes",
+      "whyIrreplaceable": "Paired with Lake Charles (LA), Humber's delayed cokers produce low-sulfur needle coke essential for both ex-China synthetic graphite battery anodes and UHP electric-arc-furnace steel recycling electrodes.",
+      "shareDisplay": "100% of European specialty petroleum needle coke",
+      "affectedTechIds": [
+        "batteries",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine",
+        "byproduct-trapped"
+      ],
+      "shockSummary": "Severs Europe's sole domestic precursor for synthetic graphite EV anodes and Western UHP EAF steel electrodes.",
+      "downstreamCascade": [
+        "Ex-China Synthetic Graphite EV Anodes",
+        "HEG / Graphite India / GrafTech UHP Electrodes",
+        "Decarbonized EAF Recycled Steel"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-p66",
+        "url": "https://www.phillips66.com/refining/humber-refinery/",
+        "date": "2026",
+        "scope": "Phillips 66 Humber Refinery specialty graphite needle coke production.",
+        "status": "reported",
+        "locator": "Phillips 66 Humber Refinery Disclosure (2026)"
+      }
+    },
+    {
+      "id": "hc-mega-presses",
+      "company": "Interforge (65k-Ton) & VSMPO (75k-Ton)",
+      "hqCity": "Issoire / Verkhnyaya Salda",
+      "country": "France",
+      "lat": 45.5441,
+      "lon": 3.2494,
+      "category": "single-asset-singularity",
+      "publicIdentity": "1970s Cold War NKMZ 36-meter hydraulic forging monoliths",
+      "secretChokepoint": "Irreplaceable closed-die presses forging widebody jet titanium wing spars & landing gear",
+      "whyIrreplaceable": "Europe's 65,000-ton Interforge press (Issoire, 1976) and Russia's 75,000-ton VSMPO-AVISMA presses represent Cold War heavy-forging infrastructure taking a decade and billions to replicate.",
+      "shareDisplay": "Handful of ≥50k-ton aerospace closed-die presses on Earth",
+      "affectedTechIds": [
+        "aerospace",
+        "turbines"
+      ],
+      "affectedStageIds": [
+        "var-ingot-melting",
+        "master-alloy-ingots",
+        "forging-mill-products",
+        "sx-blade-casting"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Stops heavy titanium landing-gear and wing-box forgings for Airbus and Boeing commercial & defense fleets.",
+      "downstreamCascade": [
+        "Airbus A350 / A320neo Landing Gear",
+        "Boeing Titanium Wing Spars",
+        "Aerospace Defense Airframes"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-aubert",
+        "url": "https://www.aubertduval.com/",
+        "date": "2026",
+        "scope": "Aubert & Duval / Interforge 65,000-ton Issoire press & VSMPO-AVISMA 75,000-ton forging complex.",
+        "status": "reported",
+        "locator": "Aubert & Duval & VSMPO-AVISMA Portals (2026)"
+      }
+    },
+    {
+      "id": "hc-subsea-repeaters",
+      "company": "SubCom, NEC & ASN (Triopoly)",
+      "hqCity": "Eatontown, NJ / Tokyo / Calais",
+      "country": "United States",
+      "lat": 40.2962,
+      "lon": -74.051,
+      "category": "single-asset-singularity",
+      "publicIdentity": "Marine cable contractors laying fiber on the ocean floor",
+      "secretChokepoint": "Only 3 Western/Allied factories on Earth building 25-year deep-ocean optical repeaters",
+      "whyIrreplaceable": "Deep-sea erbium-doped optical repeaters must operate maintenance-free under crushing abyssal pressure for 25 years, carrying >95% of intercontinental internet & hyperscaler AI traffic.",
+      "shareDisplay": "3-company allied wet-plant repeater triopoly",
+      "affectedTechIds": [
+        "optics",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "fiber-lenses",
+        "separators-electrolytes",
+        "photonic-systems",
+        "cell-gigafactories"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Halts new transoceanic subsea fiber deployments linking global AI data-center regions.",
+      "downstreamCascade": [
+        "Transoceanic Hyperscaler AI Cables",
+        "Global Financial & Cloud Connectivity",
+        "Subsea Cable Repair & Resilience"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-subcom",
+        "url": "https://www.subcom.com/",
+        "date": "2026",
+        "scope": "SubCom (US), NEC (Japan), and Alcatel Submarine Networks (France) wet-plant repeater manufacturing.",
+        "status": "reported",
+        "locator": "SubCom, NEC IR & ASN Portals (2026)"
+      }
+    },
+    {
+      "id": "hc-hvdc-clvs",
+      "company": "Prysmian, NKT & Nexans (CLVs)",
+      "hqCity": "Pozzuoli / Karlskrona / Halden",
+      "country": "Italy",
+      "lat": 40.8428,
+      "lon": 14.0933,
+      "category": "single-asset-singularity",
+      "publicIdentity": "Legacy European electrical wire & cable manufacturers",
+      "secretChokepoint": ">€41B sold-out 525 kV HVDC subsea grid cables & scarce Cable-Laying Vessels (CLVs)",
+      "whyIrreplaceable": "200-meter vertical vulcanization towers extrude only ~1 km/day, and specialized 23,000-tonne-carousel CLVs (Leonardo da Vinci, NKT Eleonora, Nexans Electra) face shipyard drydock queues.",
+      "shareDisplay": ">€41B combined HVDC backlog sold out to 2028–2030",
+      "affectedTechIds": [
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "precursor-cam-aam",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Delays multi-gigawatt offshore wind and cross-border HVDC grid interconnectors powering European & Atlantic AI hubs.",
+      "downstreamCascade": [
+        "North Sea & UK Eastern Green Links",
+        "525 kV HVDC Grid Modernization",
+        "AI Campus Renewable Baseload Delivery"
+      ],
+      "provenance": {
+        "sourceId": "sc-ai-prysmian",
+        "url": "https://www.prysmian.com/",
+        "date": "2026",
+        "scope": "Prysmian (>€17B), NKT (~€13B), and Nexans (~€7.7B) HVDC order backlogs and specialized CLV fleets.",
+        "status": "reported",
+        "locator": "Prysmian, NKT & Nexans Disclosures (2025–2026)"
+      }
+    },
+    {
+      "id": "hc-gfl-ev",
+      "company": "Gujarat Fluorochemicals (GFCL EV)",
+      "hqCity": "Dahej, Gujarat",
+      "country": "India",
+      "lat": 21.7126,
+      "lon": 72.5818,
+      "category": "ex-china-challenger",
+      "publicIdentity": "Indian industrial refrigerant & PTFE producer",
+      "secretChokepoint": "Premier integrated ex-China challenger in battery-grade PVDF binders & LiPF₆ electrolyte salts",
+      "whyIrreplaceable": "Leverages integrated fluorspar-to-HF-to-fluoropolymer chemistry in Gujarat (and Oman expansion) to offer one of the few non-China commercial LiPF₆ and PVDF chains.",
+      "shareDisplay": "Key ex-China LiPF₆ & PVDF diversification anchor",
+      "affectedTechIds": [
+        "batteries"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "separators-electrolytes"
+      ],
+      "vulnerabilityBadges": [
+        "pfas-exposed"
+      ],
+      "shockSummary": "Removes one of the only scaled non-China commercial options for EV electrolyte salts and cathode binders.",
+      "downstreamCascade": [
+        "Ex-China LiPF₆ Electrolyte Formulations",
+        "Non-China PVDF Cathode Binders",
+        "U.S. & EU IRA/CRMA Battery Diversification"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-gfl",
+        "url": "https://www.gfl.co.in/",
+        "date": "2026",
+        "scope": "Gujarat Fluorochemicals battery-grade PVDF and LiPF₆ expansion disclosures.",
+        "status": "reported",
+        "locator": "Gujarat Fluorochemicals Portal (2026)"
+      }
+    },
+    {
+      "id": "hc-heg-graphite-india",
+      "company": "HEG & Graphite India",
+      "hqCity": "Mandideep, MP",
+      "country": "India",
+      "lat": 23.0977,
+      "lon": 77.5236,
+      "category": "ex-china-challenger",
+      "publicIdentity": "Indian industrial carbon & graphite block manufacturers",
+      "secretChokepoint": "Global non-China titans in Ultra-High-Power (UHP) graphite electrodes for EAF green steel",
+      "whyIrreplaceable": "HEG operates the world's largest single-site UHP graphite electrode plant (Mandideep); both firms turn needle coke into conductive electrodes melting scrap steel in low-carbon Electric Arc Furnaces.",
+      "shareDisplay": "Top global ex-China UHP EAF electrode exporters",
+      "affectedTechIds": [
+        "batteries",
+        "ai-datacenters"
+      ],
+      "affectedStageIds": [
+        "chemical-refining",
+        "precursor-cam-aam"
+      ],
+      "vulnerabilityBadges": [
+        "byproduct-trapped"
+      ],
+      "shockSummary": "Squeezes global EAF steel recycling electrodes while competing directly with EV synthetic graphite anodes for petroleum needle coke.",
+      "downstreamCascade": [
+        "Global EAF Green Steel Furnaces",
+        "Phillips 66 Needle Coke Allocation",
+        "EV Synthetic Graphite Anode Competition"
+      ],
+      "provenance": {
+        "sourceId": "hc-src-heg",
+        "url": "https://hegltd.com/",
+        "date": "2026",
+        "scope": "HEG Limited (Mandideep) & Graphite India Limited UHP graphite electrode operations.",
+        "status": "reported",
+        "locator": "HEG & Graphite India Portals (2026)"
+      }
+    },
+    {
+      "id": "hc-spruce-pine",
+      "company": "Sibelco & The Quartz Corp",
+      "hqCity": "Spruce Pine, NC",
+      "country": "United States",
+      "lat": 35.9154,
+      "lon": -82.0646,
+      "category": "single-asset-singularity",
+      "publicIdentity": "Small Appalachian mountain mining valley in North Carolina",
+      "secretChokepoint": "Single-valley ultra-high-purity quartz (HPQ) anchor for every silicon wafer crucible on Earth",
+      "whyIrreplaceable": "Unique 380-million-year-old pegmatite geology free of fluid inclusions yields 5N quartz sand required to melt ultra-pure silicon without contaminating ingots (briefly halted by Hurricane Helene in Sept 2024).",
+      "shareDisplay": "Global primary anchor for 5N semiconductor quartz crucibles",
+      "affectedTechIds": [
+        "semiconductors",
+        "ai-datacenters",
+        "clocks",
+        "optics"
+      ],
+      "affectedStageIds": [
+        "raw-extraction",
+        "chemical-refining"
+      ],
+      "vulnerabilityBadges": [
+        "single-asset-machine"
+      ],
+      "shockSummary": "Threatens single-crystal silicon ingot pulling globally across logic, memory, AI GPUs, and solar wafers.",
+      "downstreamCascade": [
+        "Czochralski Silicon Ingot Crucibles",
+        "300 mm Wafer Pullers (Shin-Etsu/SUMCO)",
+        "Global Semiconductor & Solar Output"
+      ],
+      "provenance": {
+        "sourceId": "sc-ai-sibelco",
+        "url": "https://www.sibelco.com/",
+        "date": "2026",
+        "scope": "Sibelco & The Quartz Corp Spruce Pine operations plus USGS MCS 2026 p. 154.",
+        "status": "reported",
+        "locator": "Sibelco, The Quartz Corp & USGS MCS 2026"
+      }
+    },
+    {
+      "id": "hc-bluefors",
+      "company": "Bluefors Oy",
+      "hqCity": "Helsinki",
+      "country": "Finland",
+      "lat": 60.2239,
+      "lon": 24.8698,
+      "category": "micro-monopoly",
+      "publicIdentity": "Aalto University low-temperature physics spinout (2008)",
+      "secretChokepoint": "Global leader in ~10 mK cryogen-free ³He/⁴He dilution refrigerators for quantum computing",
+      "whyIrreplaceable": "Virtually every frontier superconducting quantum processor (IBM, Google, IQM, national labs) relies on Bluefors cryostats and scarce tritium-decay Helium-3.",
+      "shareDisplay": "Dominant global commercial quantum dilution-fridge maker",
+      "affectedTechIds": [
+        "quantum"
+      ],
+      "affectedStageIds": [
+        "precursor-cam-aam",
+        "cell-gigafactories"
+      ],
+      "vulnerabilityBadges": [
+        "isotope-locked",
+        "single-asset-machine"
+      ],
+      "shockSummary": "Freezes global deployment of new superconducting quantum computers outside UK's Oxford Instruments.",
+      "downstreamCascade": [
+        "Superconducting QPU Data Centers",
+        "Tritium-Decay Helium-3 Procurement",
+        "Quantum Error-Correction R&D"
+      ],
+      "provenance": {
+        "sourceId": "sc-q-bluefors",
+        "url": "https://bluefors.com/",
+        "date": "2026",
+        "scope": "Bluefors Oy Helsinki dilution refrigerator manufacturing & lunar He-3 supply agreement.",
+        "status": "reported",
+        "locator": "Bluefors Corporate Disclosures (2026)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "hc-src-coorstek",
+      "title": "CoorsTek — Technical Ceramics & Semiconductor Solutions",
+      "publisher": "CoorsTek, Inc.",
+      "url": "https://www.coorstek.com/",
+      "date": "2026",
+      "period": "Corporate history & semiconductor ceramics portfolio",
+      "scope": "Founded by Adolph Coors (Coors Brewing family) as Herold China/Coors Porcelain during Prohibition; leading supplier of high-purity plasma etch-chamber ceramics.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-toto",
+      "title": "TOTO Global — New Domain / Advanced Ceramics (Electrostatic Chucks)",
+      "publisher": "TOTO Ltd.",
+      "url": "https://www.toto.com/en/",
+      "date": "2026",
+      "period": "Corporate business segment disclosures",
+      "scope": "Kitakyushu sanitaryware icon whose ceramic firing mastery powers Electrostatic Chucks (ESCs) holding 300 mm wafers during plasma etching.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-gore",
+      "title": "W. L. Gore & Associates — Fuel Cell & Hydrogen Membrane Technologies",
+      "publisher": "W. L. Gore & Associates, Inc.",
+      "url": "https://www.gore.com/",
+      "date": "2026",
+      "period": "Corporate ePTFE & PEM membrane disclosures",
+      "scope": "Creator of Gore-Tex waterproof fabrics; supplies reinforced ePTFE Proton Exchange Membranes (Gore-Select) inside fuel cells and PEM electrolyzers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-bekaert",
+      "title": "Bekaert — Currento Porous Transport Layers & Wire Transformation",
+      "publisher": "NV Bekaert SA",
+      "url": "https://www.bekaert.com/",
+      "date": "2026",
+      "period": "Corporate hydrogen & wire disclosures",
+      "scope": "19th-century barbed-wire pioneer leveraging ultra-fine metal-fiber drawing and sintering into titanium Porous Transport Layers (PTLs) for PEM electrolyzers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-nipponkayaku",
+      "title": "Nippon Kayaku — Functional Materials & Semiconductor Epoxy Resins",
+      "publisher": "Nippon Kayaku Co., Ltd.",
+      "url": "https://www.nipponkayaku.co.jp/english/",
+      "date": "2026",
+      "period": "Corporate history & semiconductor encapsulation portfolio",
+      "scope": "Founded 1916 as Japan's first industrial explosives/dynamite maker; dominant supplier of high-reliability epoxy encapsulation resins shielding microchips.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-kureha",
+      "title": "Kureha Corporation — KF Polymer PVDF Battery Binders",
+      "publisher": "Kureha Corporation",
+      "url": "https://www.kureha.co.jp/en/",
+      "date": "2026",
+      "period": "Corporate advanced materials disclosures",
+      "scope": "Maker of Japanese kitchen plastic wrap (New Krewrap); global pioneer and leading producer of high-purity KF Polymer PVDF binders for EV lithium-ion cathodes.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-kao",
+      "title": "Kao Chemicals — CLEANTHROUGH Semiconductor Wafer Cleaners",
+      "publisher": "Kao Corporation",
+      "url": "https://chemical.kao.com/global/electronics/cleanthrough/",
+      "date": "2026",
+      "period": "Corporate chemical business disclosures",
+      "scope": "Consumer soap/Biore giant scaling molecular surfactant chemistry into ultra-pure semiconductor wafer cleaners and post-CMP residue strippers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-hoya",
+      "title": "HOYA Corporation — Information Technology & EUV Mask Blanks",
+      "publisher": "HOYA Corporation",
+      "url": "https://www.hoya.com/en/it/",
+      "date": "2026",
+      "period": "Corporate IT division disclosures",
+      "scope": "Eyeglass/optical lens company forming a tight global duopoly (with AGC) supplying near-zero-defect EUV photomask glass blanks for sub-7 nm chips.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-dnp",
+      "title": "Dai Nippon Printing (DNP) — Semiconductor EUV Photomasks",
+      "publisher": "Dai Nippon Printing Co., Ltd.",
+      "url": "https://www.global.dnp/",
+      "date": "2026",
+      "period": "Corporate electronics & photomask disclosures",
+      "scope": "Century-old book & packaging printing press evolved into a premier merchant manufacturer of 2 nm/EUV semiconductor photomasks and OLED fine-metal masks.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-tekscend",
+      "title": "Tekscend Photomask (formerly Toppan Photomask)",
+      "publisher": "Tekscend Photomask Corp. / Toppan Holdings",
+      "url": "https://www.photomask.com/en/",
+      "date": "2026",
+      "period": "Corporate photomask division disclosure",
+      "scope": "Spun out from traditional printing house Toppan; global merchant leader in high-resolution semiconductor photomasks.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-epson",
+      "title": "Seiko Epson Microdevices — Quartz Crystal Oscillators",
+      "publisher": "Seiko Epson Corporation",
+      "url": "https://www5.epsondevice.com/en/",
+      "date": "2026",
+      "period": "Corporate microdevices disclosures",
+      "scope": "Horology & printer icon leveraging precision synthetic-quartz tuning-fork lithography into global leadership in timing crystal oscillators.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-corning",
+      "title": "Corning Inc. SEC Filings & EXTREME ULE EUV Glass",
+      "publisher": "Corning Incorporated (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0000024741",
+      "date": "2026",
+      "period": "FY2025 Form 10-K & Advanced Optics",
+      "scope": "Maker of Pyrex & Corelle; produces titania-silicate Ultra-Low Expansion (ULE) glass substrates essential for ASML EUV optics & photomasks.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 SEC EDGAR record."
+    },
+    {
+      "id": "hc-src-fujifilm",
+      "title": "Fujifilm Electronic Materials — EUV Photoresists",
+      "publisher": "FUJIFILM Holdings Corporation",
+      "url": "https://www.fujifilm.com/us/en/business/semiconductor-materials",
+      "date": "2026",
+      "period": "Corporate semiconductor materials portfolio",
+      "scope": "Pivoted photographic film silver-halide emulsion mastery into sub-3 nm EUV photoresists, developers, and CMP slurries.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-nitto-jpx",
+      "title": "Nitto Denko Corp. — Tokyo Stock Exchange Listed Issuer (6988)",
+      "publisher": "Japan Exchange Group (JPX) / Nitto Denko",
+      "url": "https://www2.jpx.co.jp/tseHpFront/JJK020030Action.do",
+      "date": "2026",
+      "period": "Official JPX TSE Prime issuer listing",
+      "scope": "Industrial tape leader manufacturing ELEP HOLDER cleanroom back-grinding and wafer dicing tapes protecting razor-thin semiconductor wafers.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 exchange issuer portal."
+    },
+    {
+      "id": "hc-src-toray",
+      "title": "Toray Composite Materials America — TORAYCA Aerospace Carbon Fiber",
+      "publisher": "Toray Industries, Inc.",
+      "url": "https://www.toraycma.com/",
+      "date": "2026",
+      "period": "Corporate aerospace composite disclosures",
+      "scope": "Textile giant behind Uniqlo Heattech supplying primary-structure TORAYCA carbon fiber for Boeing 787/777X and Airbus widebody airframes.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-asahikasei",
+      "title": "Asahi Kasei — Hipore Lithium-Ion Battery Separators",
+      "publisher": "Asahi Kasei Corporation",
+      "url": "https://www.asahi-kasei.com/",
+      "date": "2026",
+      "period": "Corporate separator business disclosures",
+      "scope": "Maker of Japanese Saran Wrap; pioneer of wet-process Hipore microporous polyolefin EV battery separators.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-zeiss",
+      "title": "Carl Zeiss SMT — EUV Lithography Mirror Optics",
+      "publisher": "Carl Zeiss SMT GmbH",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/home.html",
+      "date": "2026",
+      "period": "Corporate semiconductor optics disclosure",
+      "scope": "Oberkochen, Germany sole global maker of atomically smooth EUV Bragg-reflector projection optics inside every ASML EUV scanner.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-trumpf",
+      "title": "TRUMPF — High-Power CO₂ EUV Drive Laser Amplifiers",
+      "publisher": "TRUMPF SE + Co. KG",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/home.html",
+      "date": "2026",
+      "period": "Corporate EUV laser amplifier disclosures",
+      "scope": "Ditzingen, Germany sheet-metal laser icon building the sole commercial pulsed CO₂ laser amplifiers blasting tin droplets to generate 13.5 nm EUV light.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-lasertec",
+      "title": "Lasertec Corporation — ACTIS Actinic EUV Mask Inspection",
+      "publisher": "Lasertec Corporation",
+      "url": "https://www.lasertec.co.jp/en/products/",
+      "date": "2026",
+      "period": "Corporate inspection systems portfolio",
+      "scope": "Yokohama optical microscope specialist holding a near-100% global monopoly on 13.5 nm actinic EUV photomask defect inspection (ACTIS).",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-disco",
+      "title": "DISCO Corporation — Kiru, Kezuru, Migaku Wafer Dicing & Grinding",
+      "publisher": "DISCO Corporation",
+      "url": "https://www.disco.co.jp/eg/",
+      "date": "2026",
+      "period": "Corporate IR & equipment disclosures",
+      "scope": "Evolved from abrasive grinding wheels into ~70%–80%+ global dominance in diamond-blade wafer dicing saws and thinning grinders.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-jx",
+      "title": "JX Advanced Metals — Ultra-Pure Semiconductor Sputtering Targets",
+      "publisher": "JX Advanced Metals Corporation",
+      "url": "https://www.jx-nmm.com/english/products/sputtering/",
+      "date": "2026",
+      "period": "Corporate semiconductor materials disclosure",
+      "scope": "Spun from historic Japanese copper mining; commands ~60% global share of ultra-pure Cu/Ta/Co PVD sputtering targets for chip wiring.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-stella",
+      "title": "Stella Chemifa — Ultra-High-Purity Hydrofluoric Acid (HF)",
+      "publisher": "Stella Chemifa Corporation",
+      "url": "https://www.stella-chemifa.co.jp/english/",
+      "date": "2026",
+      "period": "Corporate semiconductor chemicals disclosure",
+      "scope": "Sakai, Osaka specialist producing 12-nines ultra-high-purity liquid HF essential for sub-7 nm semiconductor oxide etching.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-tokuyama",
+      "title": "Tokuyama Corporation — 11N Electronic-Grade Polysilicon & IPA",
+      "publisher": "Tokuyama Corporation",
+      "url": "https://www.tokuyama.co.jp/eng/",
+      "date": "2026",
+      "period": "Corporate electronic materials disclosure",
+      "scope": "Legacy soda-ash & cement producer turned global leader in 99.999999999% (11N) semiconductor polysilicon and electronic-grade isopropyl alcohol.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-p66",
+      "title": "Phillips 66 Humber Refinery & SEC Form 10-K (Specialty Needle Coke)",
+      "publisher": "Phillips 66 (SEC EDGAR & Humber)",
+      "url": "https://www.phillips66.com/refining/humber-refinery/",
+      "date": "2026",
+      "period": "Corporate refinery & SEC 10-K disclosures",
+      "scope": "Immingham, UK oil refinery — Europe's sole producer of specialty petroleum needle coke (paired with Lake Charles, LA) for synthetic graphite EV anodes & EAF electrodes.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-aubert",
+      "title": "Aubert & Duval / Interforge — 65,000-Ton Issoire Forging Press",
+      "publisher": "Aubert & Duval",
+      "url": "https://www.aubertduval.com/",
+      "date": "2026",
+      "period": "Corporate aerospace forging capabilities",
+      "scope": "Operates Europe's sole Cold War-era 65,000-metric-ton closed-die hydraulic press in Issoire, France forging titanium wing spars and landing gear.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-vsmpo",
+      "title": "VSMPO-AVISMA — 75,000-Ton Titanium Forging Complex",
+      "publisher": "VSMPO-AVISMA Corporation",
+      "url": "https://www.vsmpo.ru/en/",
+      "date": "2026",
+      "period": "Corporate metallurgy disclosures",
+      "scope": "Operates Cold War 75,000-ton NKMZ closed-die presses in Verkhnyaya Salda, Russia — the world's largest titanium aerospace forgings asset.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-subcom",
+      "title": "SubCom — Undersea Optical Repeater & Submarine Cable Systems",
+      "publisher": "SubCom, LLC",
+      "url": "https://www.subcom.com/",
+      "date": "2026",
+      "period": "Corporate wet-plant manufacturing disclosure",
+      "scope": "Eatontown, NJ / Newington, NH — one of only three manufacturers on Earth (with NEC and ASN) building deep-ocean submarine optical repeaters.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-nec",
+      "title": "NEC Corporation Investor Relations — Submarine Cable Systems",
+      "publisher": "NEC Corporation",
+      "url": "https://www.nec.com/en/global/ir/index.html",
+      "date": "2026",
+      "period": "Corporate IR & subsea telecom disclosures",
+      "scope": "Japanese member of the global 3-company submarine optical repeater triopoly carrying intercontinental cloud and AI traffic since 1968.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate IR portal."
+    },
+    {
+      "id": "hc-src-asn",
+      "title": "Alcatel Submarine Networks (ASN) — Subsea Repeaters & Fleet",
+      "publisher": "Alcatel Submarine Networks",
+      "url": "https://www.asn.com/",
+      "date": "2026",
+      "period": "Corporate subsea optical systems disclosure",
+      "scope": "Calais, France wet-plant hub forming the European leg of the 3-company global submarine optical repeater triopoly.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-nexans",
+      "title": "Nexans — High-Voltage Subsea Power Cables & Nexans Electra CLV",
+      "publisher": "Nexans S.A.",
+      "url": "https://www.nexans.com/",
+      "date": "2026",
+      "period": "FY2025/2026 annual disclosures",
+      "scope": "Halden, Norway / France HVDC subsea power cable powerhouse (~€7.7B backlog) completing Europe's >€41B HVDC & CLV triopoly with Prysmian and NKT.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-gfl",
+      "title": "Gujarat Fluorochemicals (GFL / GFCL EV) — Ex-China PVDF & LiPF₆",
+      "publisher": "Gujarat Fluorochemicals Limited",
+      "url": "https://www.gfl.co.in/",
+      "date": "2026",
+      "period": "Corporate EV battery chemicals disclosures",
+      "scope": "Dahej, Gujarat fluoropolymer specialist scaling one of the world's premier integrated ex-China PVDF binder and LiPF₆ electrolyte salt supply chains.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-heg",
+      "title": "HEG Limited — Ultra-High-Power (UHP) Graphite Electrodes",
+      "publisher": "HEG Limited",
+      "url": "https://hegltd.com/",
+      "date": "2026",
+      "period": "Corporate Mandideep plant disclosures",
+      "scope": "Operates the world's largest single-site UHP graphite electrode plant (Mandideep, India) essential for electric-arc-furnace (EAF) green steel recycling.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    },
+    {
+      "id": "hc-src-gil",
+      "title": "Graphite India Limited — UHP Graphite Electrodes",
+      "publisher": "Graphite India Limited",
+      "url": "https://www.graphiteindia.com/",
+      "date": "2026",
+      "period": "Corporate manufacturing disclosures",
+      "scope": "Durgapur & Nashik, India powerhouse supplying needle-coke-based UHP graphite electrodes to global EAF steelmakers alongside HEG.",
+      "license": "Linked primary disclosure; original paraphrases only.",
+      "notes": "Verified HTTP 200 corporate portal."
+    }
+  ]
+}

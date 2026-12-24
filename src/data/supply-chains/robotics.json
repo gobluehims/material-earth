@@ -1,0 +1,2428 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-23.1",
+  "technologyId": "robotics",
+  "title": "Humanoid & Precision Robotics Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas from rare-earth actuator magnets and European PEEK/PEKK polymer skeletons to Japan's Harmonic Drive / Nabtesco / THK precision motion bottleneck and global robot integration",
+  "reviewedAt": "2026-12-23",
+  "variants": [
+    {
+      "id": "humanoid-robot",
+      "label": "Humanoid",
+      "name": "Bipedal Humanoid Multi-Axis Actuator System (20–30+ Joints)",
+      "formula": "20–30× Strain-Wave Gears + NdFeB + PEEK/CF + LM Guides",
+      "marketShare": {
+        "value": null,
+        "unit": "joints/unit",
+        "display": "20–30 precision joints per humanoid (4–5× a 6-axis factory arm)",
+        "provenance": {
+          "sourceId": "sc-rob-hds",
+          "url": "https://www.hds.co.jp/english/",
+          "date": "2026",
+          "scope": "Traditional articulated robots use 5–6 precision reducers whereas bipedal humanoids require 20–30+ miniature strain-wave and planetary/linear actuators; global commercial humanoid unit volume remains nascent and not formally tallied by IFR.",
+          "status": "not-disclosed",
+          "locator": "Harmonic Drive Systems & IFR World Robotics (2025–2026)"
+        }
+      },
+      "concentrationLabel": "Actuator magnet & reducer wall",
+      "concentrationMetric": {
+        "value": 92,
+        "unit": "%",
+        "display": "China 92% NdFeB torque magnets · Japan Nabtesco (~60% RV) & HDSI strain-wave",
+        "provenance": {
+          "sourceId": "sc-rob-iea-gcmo26",
+          "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+          "date": "2026-07",
+          "scope": "High-torque frameless joint actuators require sintered NdFeB magnets (92% China) paired with zero-backlash Japanese precision reducers.",
+          "status": "estimated",
+          "locator": "IEA GCMO 2026 & Nabtesco/HDSI disclosures"
+        }
+      },
+      "summary": "Scaling humanoid robotics hits a twin physical wall: every humanoid multiplies precision zero-backlash joint demand 4–5× over a classic factory arm—colliding with Japan's precision reducer duopoly (Harmonic Drive Systems & Nabtesco) and China's 92% NdFeB actuator magnet dominance, while lightweight limbs rely on European PEEK/PEKK polymers (Arkema, Syensqo, Evonik), Sika adhesives, and Mersen/SGL thermal graphite."
+    },
+    {
+      "id": "industrial-robot",
+      "label": "Industrial Arm",
+      "name": "6-Axis Articulated Industrial Robot (Cycloidal RV + Servo)",
+      "formula": "6× RV/Strain-Wave Reducers + Alloy Steel + NdFeB Servos",
+      "marketShare": {
+        "value": 542000,
+        "unit": "units/yr",
+        "display": "542,000 industrial robot installations in 2024 (4.66M operational stock)",
+        "provenance": {
+          "sourceId": "sc-rob-ifr-2025",
+          "url": "https://ifr.org/worldrobotics/",
+          "date": "2025-09",
+          "scope": "IFR World Robotics 2025 reports ~542,000 industrial robot installations globally in 2024 and 4.66 million operational stock (China 54% of global installations).",
+          "status": "reported",
+          "locator": "IFR World Robotics 2025"
+        }
+      },
+      "concentrationLabel": "Cycloidal RV reducer bottleneck",
+      "concentrationMetric": {
+        "value": 60,
+        "unit": "%",
+        "display": "Japan ~60% global RV precision reducers (Nabtesco) · China 54% installations",
+        "provenance": {
+          "sourceId": "sc-rob-nabtesco",
+          "url": "https://www.nabtesco.com/en/",
+          "date": "2026",
+          "scope": "Nabtesco Tsu plant commands ~60% global market share in precision RV cycloidal reducers for medium-to-large industrial robots.",
+          "status": "estimated",
+          "locator": "Nabtesco corporate disclosures & IFR World Robotics 2025"
+        }
+      },
+      "summary": "Factory automation runs on Japanese precision mechanical engineering (Nabtesco RV reducers, Harmonic Drive strain-wave gears, THK LM guides) and Big Four integrators (Fanuc, Yaskawa, ABB, KUKA), even as China surged to 54% of global installations (295,000 units) and 57% domestic OEM market share in 2024."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Raw extraction",
+      "name": "Stage 1 · Rare earths, bearing-steel alloys & polymer feedstocks",
+      "accent": "#bdd0a1",
+      "tagline": "China 69% rare-earth mining, Cr/Mo bearing alloys & fluorobenzene polymer inputs",
+      "summary": "Precision robot actuators depend on rare-earth ores (China ~69% mined REE, Myanmar heavy REE) for compact high-torque motors, chromium-molybdenum-nickel alloying metals for ultra-hardened flexspline gear steels, and specialty aromatic/fluorinated petrochemical precursors for PEEK/PEKK structural composites.",
+      "variantFocus": {
+        "humanoid-robot": "Nd/Pr/Dy/Tb rare earths for ultra-compact frameless joint actuators, plus carbon/graphite and aromatic monomers for lightweight polymer skeletons.",
+        "industrial-robot": "High-purity Cr/Mo/Ni bearing steels for cycloidal RV teeth and NdFeB servo motors."
+      },
+      "bottleneckMetric": {
+        "value": 69,
+        "unit": "%",
+        "display": "China 69% global mined rare earths (USGS MCS 2026)",
+        "provenance": {
+          "sourceId": "sc-rob-mcs-ree",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+          "date": "2025",
+          "scope": "USGS MCS 2026 rare earth mine production share underpinning robotic servo & humanoid actuators.",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 p. 158"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-ree-mining",
+          "label": "Rare-earth ore mining for robotic torque actuators",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "materialId": "neodymium",
+          "unitNote": "2025 estimated global rare-earth oxide mine share (USGS MCS 2026 p. 158)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 69.0,
+              "provenance": {
+                "sourceId": "sc-rob-mcs-ree",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+                "date": "2025",
+                "scope": "China dominates global mined rare earths.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 158"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 11.5,
+              "provenance": {
+                "sourceId": "sc-rob-mcs-ree",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+                "date": "2025",
+                "scope": "MP Materials Mountain Pass, CA.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 158"
+              }
+            },
+            {
+              "country": "Myanmar",
+              "sharePct": 7.9,
+              "provenance": {
+                "sourceId": "sc-rob-mcs-ree",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+                "date": "2025",
+                "scope": "Critical heavy REE ion-adsorption clay supplier feeding China.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 158"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": 3.3,
+              "provenance": {
+                "sourceId": "sc-rob-mcs-ree",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+                "date": "2025",
+                "scope": "Lynas Mt Weld deposit.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 158"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-mcs-ree",
+        "sc-rob-iea-gcmo26"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "Magnets & PEEK polymers",
+      "name": "Stage 2 · Magnet REE refining, European PEEK/PEKK & thermal graphite",
+      "accent": "#8ab9db",
+      "tagline": "China 92% NdFeB magnets · Europe Arkema/Syensqo/Evonik PEEK · Sika & Mersen/SGL",
+      "summary": "Stage 2 splits cleanly between East Asia and Europe: China controls 85% of REE refining, 99% of Dy/Tb heavy REE separation, and 92% of sintered NdFeB magnets for torque motors, while European chemical champions (Arkema Kepstan PEKK, Syensqo KetaSpire PEEK, Evonik VESTAKEEP PEEK, Sika structural damping adhesives, and Mersen/SGL Carbon specialty graphite) anchor the lightweight polymer & thermal backbone of humanoid actuators.",
+      "variantFocus": {
+        "humanoid-robot": "Sintered NdFeB magnets (China 92%) + European PEEK/PEKK lightweight gears & structural links (Arkema, Syensqo, Evonik) + Sika adhesives + Mersen/SGL thermal graphite.",
+        "industrial-robot": "NdFeB servo magnets (China 92% / Japan ~7%) + vacuum-degassed bearing steel + SGL/Mersen specialty carbon."
+      },
+      "bottleneckMetric": {
+        "value": 92,
+        "unit": "%",
+        "display": "China 92% sintered NdFeB magnets · 99% HREE (Dy/Tb) separation",
+        "provenance": {
+          "sourceId": "sc-rob-iea-gcmo26",
+          "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+          "date": "2026-07",
+          "scope": "IEA GCMO 2026 reports China controls 92% of sintered NdFeB magnet production and 99% of heavy REE separation required for compact high-temperature servo/humanoid torque actuators.",
+          "status": "estimated",
+          "locator": "IEA GCMO 2026 pp. 176–185"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-ndfeb-magnets",
+          "label": "Sintered NdFeB permanent magnets for robotic torque & servo actuators",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "materialId": "neodymium",
+          "unitNote": "2025 estimated global sintered NdFeB magnet share (IEA GCMO 2026)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 92.0,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "China controls ~92% of global sintered NdFeB magnet output.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 p. 178"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 6.5,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "Proterial, TDK, and Shin-Etsu anchor high-coercivity ex-China servo magnets.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 p. 178"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": 1.0,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "Vacuumschmelze (Germany) and Neo/NPM (Estonia) supply niche Western magnets.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 p. 178"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "rob-ndfeb-actuator",
+          "name": "High-Torque NdFeB + Dy/Tb Actuator Magnets",
+          "feedstock": "Bastnäsite / ion-adsorption clay rare-earth concentrates",
+          "intermediate": "Separated NdPr + Dy/Tb oxides → strip-cast alloy",
+          "refinedForm": "Grain-boundary-diffused sintered NdFeB frameless rotor rings",
+          "formula": "Nd₂Fe₁₄B + Dy/Tb",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "materialId": "neodymium",
+          "summary": "Humanoid joints demand extreme torque-to-weight ratios inside cramped limb envelopes, locking actuators to sintered NdFeB magnets (92% China) with heavy REE coercivity additives (99% China).",
+          "leaderMetric": {
+            "value": 92,
+            "unit": "%",
+            "display": "China 92% NdFeB magnets · 99% HREE separation",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "IEA GCMO 2026 rare earth magnet manufacturing share.",
+              "status": "estimated",
+              "locator": "IEA GCMO 2026 p. 178"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 92.0,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "Sintered NdFeB magnet dominance.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 p. 178"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 6.5,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "High-grade servo magnet production.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 p. 178"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rob-peek-pekk",
+          "name": "PAEK / PEEK & PEKK Lightweight Polymer Skeletons",
+          "feedstock": "4,4'-difluorobenzophenone + hydroquinone / diphenyl ether monomers",
+          "intermediate": "High-temperature polycondensation PAEK resin",
+          "refinedForm": "Carbon-fiber-reinforced PEEK/PEKK actuator housings & quiet gears",
+          "formula": "[-O-Ph-O-Ph-CO-Ph-]ₙ",
+          "chemistries": [
+            "humanoid-robot"
+          ],
+          "materialId": "peek",
+          "summary": "European specialty chemical champions—Arkema (Kepstan PEKK), Syensqo (KetaSpire PEEK), and Evonik (VESTAKEEP PEEK)—anchor metal-replacing structural polymers that slash humanoid limb inertia.",
+          "leaderMetric": {
+            "value": null,
+            "unit": "%",
+            "display": "European specialty oligopoly (Arkema, Syensqo, Evonik + Victrex UK)",
+            "provenance": {
+              "sourceId": "sc-rob-arkema",
+              "url": "https://www.arkema.com/global/en/",
+              "date": "2026",
+              "scope": "PAEK/PEEK resin production is tightly concentrated among European chemical leaders (Arkema, Syensqo, Evonik, Victrex); exact sovereign % split not publicly disclosed.",
+              "status": "not-disclosed",
+              "locator": "Arkema, Evonik & Solvay/Syensqo disclosures (2026)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-evonik",
+                "url": "https://www.evonik.com/en.html",
+                "date": "2026",
+                "scope": "Arkema (France), Evonik (Germany), and Syensqo (Belgium) anchor continental PAEK/PEEK synthesis.",
+                "status": "not-disclosed",
+                "locator": "Evonik & Arkema disclosures"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-arkema",
+                "url": "https://www.arkema.com/global/en/",
+                "date": "2026",
+                "scope": "Arkema (Mobile, AL) and Syensqo (Augusta, GA) operate U.S. PAEK polymer plants.",
+                "status": "not-disclosed",
+                "locator": "Arkema disclosure"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rob-adhesives-graphite",
+          "name": "Structural Damping Adhesives & Specialty Thermal Graphite",
+          "feedstock": "Specialty polyurethanes/epoxies (Sika) & isostatic petroleum coke (Mersen/SGL)",
+          "intermediate": "Multi-material composite bonding systems & graphitized thermal blocks",
+          "refinedForm": "Vibration-damping robot joints & actuator heat-dissipation graphite",
+          "formula": "PU/Epoxy + Isostatic C",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "materialId": "graphite",
+          "summary": "Bonding carbon-PEEK links to metal bearings without fatigue requires Sika structural adhesives, while high-duty-cycle servo inverters rely on Mersen and SGL Carbon specialty graphite & cooling modules.",
+          "leaderMetric": {
+            "value": null,
+            "unit": "%",
+            "display": "European champions: Sika (CH), Mersen (FR), SGL Carbon (DE)",
+            "provenance": {
+              "sourceId": "sc-rob-mersen",
+              "url": "https://www.mersen.com/",
+              "date": "2026",
+              "scope": "Proprietary specialty chemical and isostatic graphite formulations; exact robotic-segment global % not disclosed.",
+              "status": "not-disclosed",
+              "locator": "Mersen, SGL Carbon & SIX/Sika disclosures"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Switzerland",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-sika",
+                "url": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0418792922CHF4.html",
+                "date": "2026",
+                "scope": "Sika AG leads industrial structural bonding and damping systems globally.",
+                "status": "not-disclosed",
+                "locator": "SIX Swiss Exchange / Sika AG"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-sgl",
+                "url": "https://www.sglcarbon.com/en/",
+                "date": "2026",
+                "scope": "Mersen (France) and SGL Carbon (Germany) lead European specialty graphite and carbon composites.",
+                "status": "not-disclosed",
+                "locator": "Mersen & SGL Carbon disclosures"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-iea-gcmo26",
+        "sc-rob-arkema",
+        "sc-rob-solvay",
+        "sc-rob-evonik",
+        "sc-rob-sika",
+        "sc-rob-mersen",
+        "sc-rob-sgl"
+      ]
+    },
+    {
+      "id": "precursor-cam-aam",
+      "order": 3,
+      "shortName": "Precision reducers",
+      "name": "Stage 3 · Strain-wave gears, cycloidal RV reducers & linear guides",
+      "accent": "#d9b46c",
+      "tagline": "The mechanical wall: Nabtesco (~60% RV), Harmonic Drive Systems & THK LM Guides",
+      "summary": "Precision speed reducers represent ~15%–25%+ of a robot's bill of materials and form robotics' tightest mechanical chokepoint. Japan's Nabtesco (~60% global RV cycloidal reducers), Harmonic Drive Systems (pioneer/leader in strain-wave gears), and THK (global #1 LM linear motion guides) dominate high-precision, zero-backlash joints—facing a massive scaling shock as humanoids jump from 5–6 joints per arm to 20–30+ joints per unit alongside rapidly scaling Chinese challengers (Leaderdrive).",
+      "variantFocus": {
+        "humanoid-robot": "20–30 miniature strain-wave gears (Harmonic Drive Systems) and planetary roller screws/linear guides (THK) per humanoid.",
+        "industrial-robot": "Heavy-duty cycloidal RV reducers (Nabtesco ~60% global share) for primary axes plus strain-wave wrist gears."
+      },
+      "bottleneckMetric": {
+        "value": 60,
+        "unit": "%",
+        "display": "Japan ~60% global RV reducers (Nabtesco) + HDSI strain-wave & THK #1 LM guides",
+        "provenance": {
+          "sourceId": "sc-rob-nabtesco",
+          "url": "https://www.nabtesco.com/en/",
+          "date": "2026",
+          "scope": "Nabtesco commands ~60% global share in precision RV cycloidal reducers while Harmonic Drive Systems and THK anchor strain-wave gears and LM linear guides.",
+          "status": "estimated",
+          "locator": "Nabtesco, HDSI & THK corporate disclosures (2026)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-precision-reducers",
+          "label": "Precision cycloidal RV & strain-wave gear reducers",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "unitNote": "Estimated global market share in precision robotic RV cycloidal reducers (Japan ~60% Nabtesco + Sumitomo/Nidec; China domestic share scaling rapidly in strain-wave)",
+          "countryShares": [
+            {
+              "country": "Japan",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-rob-nabtesco",
+                "url": "https://www.nabtesco.com/en/",
+                "date": "2026",
+                "scope": "Nabtesco (~60% RV global share), Harmonic Drive Systems (strain-wave leader), and THK (LM guides) anchor high-end robotics motion control.",
+                "status": "estimated",
+                "locator": "Nabtesco & HDSI disclosures (2026)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "Chinese reducer firms (e.g., Leaderdrive) rapidly expand domestic strain-wave share; unified global % not disclosed by IFR.",
+                "status": "not-disclosed",
+                "locator": "IFR World Robotics 2025"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-hofmann-2016",
+                "url": "https://doi.org/10.1038/srep37773",
+                "date": "2016-11-29",
+                "scope": "German/European precision gear & bearing specialists (Wittenstein, Schaeffler, Bosch Rexroth) hold niche precision share.",
+                "status": "not-disclosed",
+                "locator": "Hofmann et al. (2016) & corporate disclosures"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-nabtesco",
+        "sc-rob-hds",
+        "sc-rob-thk",
+        "sc-rob-hofmann-2016"
+      ]
+    },
+    {
+      "id": "separators-electrolytes",
+      "order": 4,
+      "shortName": "Actuators & servos",
+      "name": "Stage 4 · Frameless torque motors, servo drives, sensors & edge AI",
+      "accent": "#e59866",
+      "tagline": "Integrated actuator modules pairing NdFeB motors, encoders & AI inference chips",
+      "summary": "Stage 4 marries Japanese precision gears and Chinese NdFeB magnets with frameless brushless torque motors, optical/magnetic encoders, 6-axis force-torque sensors, and embedded AI vision/control SoCs—led globally by Japan (Yaskawa, Fanuc), Europe (ABB, Bosch Rexroth, Maxon), and U.S./Taiwanese AI compute.",
+      "variantFocus": {
+        "humanoid-robot": "Integrated quasi-direct-drive & strain-wave joint modules with onboard force sensing and GPU/NPU edge inference.",
+        "industrial-robot": "High-reliability multi-axis AC servo drives and CNC controllers (Fanuc, Yaskawa, ABB)."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Servo & controller oligopoly (Japan Fanuc/Yaskawa · Europe ABB/Siemens · China scaling)",
+        "provenance": {
+          "sourceId": "sc-rob-yaskawa",
+          "url": "https://www.yaskawa-global.com/",
+          "date": "2026",
+          "scope": "Servo motor and industrial motion controller shares vary by payload class; exact 2025 sovereign totals not publicly disclosed.",
+          "status": "not-disclosed",
+          "locator": "Yaskawa, Fanuc & ABB SEC filings"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-servos-actuators",
+          "label": "Industrial servo motors, CNC controllers & integrated joint actuators",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "unitNote": "Qualitative OEM leadership across Japan, Europe, United States, and China",
+          "countryShares": [
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-fanuc",
+                "url": "https://www.fanuc.co.jp/eindex.html",
+                "date": "2026",
+                "scope": "Fanuc and Yaskawa anchor global industrial servo and controller shipments.",
+                "status": "not-disclosed",
+                "locator": "Fanuc & Yaskawa disclosures"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-abb",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+                "date": "2026",
+                "scope": "ABB (Sweden/Switzerland), Siemens, and Bosch Rexroth lead European motion control.",
+                "status": "not-disclosed",
+                "locator": "ABB Form 20-F"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "U.S. leads embodied AI foundation models and edge GPU silicon for humanoids.",
+                "status": "not-disclosed",
+                "locator": "IFR World Robotics 2025"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-fanuc",
+        "sc-rob-yaskawa",
+        "sc-rob-abb"
+      ]
+    },
+    {
+      "id": "cell-gigafactories",
+      "order": 5,
+      "shortName": "Robot OEMs & deployment",
+      "name": "Stage 5 · Global robot assembly & factory/humanoid deployment",
+      "accent": "#c896d6",
+      "tagline": "542,000 installations in 2024 · China 54% of global market & 57% domestic OEM share",
+      "summary": "IFR World Robotics 2025 marks a historic inflection: China installed a record 295,000 industrial robots in 2024 (54% of all global installations, pushing operational stock past 2 million units) and domestic Chinese OEMs captured 57% of China's market—surpassing foreign suppliers for the first time—while Japan (44,500 units) and Europe (16% share; 267 density in Western Europe) anchor precision manufacturing.",
+      "variantFocus": {
+        "humanoid-robot": "Early pilot lines in the U.S. and China integrating Japanese/Chinese reducers, NdFeB actuators, and edge AI.",
+        "industrial-robot": "542,000 global annual installations (Asia 74%, Europe 16%, Americas 9%; China 54% alone)."
+      },
+      "bottleneckMetric": {
+        "value": 54,
+        "unit": "%",
+        "display": "China 54% of global industrial robot installations (295,000 of 542,000 in 2024)",
+        "provenance": {
+          "sourceId": "sc-rob-ifr-2025",
+          "url": "https://ifr.org/worldrobotics/",
+          "date": "2025-09",
+          "scope": "IFR World Robotics 2025: 542,000 global industrial installations in 2024; China 295,000 (54%), Japan 44,500 (8.2%), Europe 16%, Americas 9%.",
+          "status": "reported",
+          "locator": "IFR World Robotics 2025 Press Release"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-installations-2024",
+          "label": "Global industrial robot annual installations (2024)",
+          "chemistries": [
+            "industrial-robot",
+            "humanoid-robot"
+          ],
+          "unitNote": "Reported 2024 share of 542,000 global industrial robot installations (IFR World Robotics 2025)",
+          "globalTotal": {
+            "value": 542000,
+            "unit": "units",
+            "display": "542,000 units installed in 2024 (4.66M operational stock)",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "IFR World Robotics 2025 global total.",
+              "status": "reported",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 54.4,
+              "volume": {
+                "value": 295000,
+                "unit": "units"
+              },
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "China installed 295,000 units (54% global share) with 57% domestic supplier share.",
+                "status": "reported",
+                "locator": "IFR World Robotics 2025"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "Europe accounted for 16% of global installations; Western Europe density hit 267 per 10,000 workers.",
+                "status": "reported",
+                "locator": "IFR World Robotics 2025"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 8.2,
+              "volume": {
+                "value": 44500,
+                "unit": "units"
+              },
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "Japan installed 44,500 units (450,500 operational stock) and remains top robot exporter.",
+                "status": "reported",
+                "locator": "IFR World Robotics 2025"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 6.5,
+              "provenance": {
+                "sourceId": "sc-rob-ifr-2025",
+                "url": "https://ifr.org/worldrobotics/",
+                "date": "2025-09",
+                "scope": "Americas represented 9% of global installations, led by the United States.",
+                "status": "estimated",
+                "locator": "IFR World Robotics 2025"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-ifr-2025",
+        "sc-rob-fanuc",
+        "sc-rob-yaskawa",
+        "sc-rob-abb"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "Remanufacturing & EoL",
+      "name": "Stage 6 · Robot refurbishment, steel scrap & rare-earth recovery",
+      "accent": "#6ec8b2",
+      "tagline": "High OEM robot refurbishment vs. <1% end-of-life NdFeB actuator magnet recovery",
+      "summary": "Industrial robot arms are frequently remanufactured and redeployed across secondary factories, extending cast-iron and alloy-steel lifetimes; however, glued NdFeB actuator magnets and bonded carbon-PEEK humanoid frames face <1% global end-of-life rare-earth recycling rates (IEA GCMO 2026).",
+      "variantFocus": {
+        "humanoid-robot": "High-density glued NdFeB rotors and thermoset/PEEK composite joints complicate automated disassembly.",
+        "industrial-robot": "Active OEM remanufacturing markets (ABB, Fanuc, Yaskawa) plus alloy-steel scrap smelting."
+      },
+      "bottleneckMetric": {
+        "value": 1,
+        "unit": "%",
+        "display": "<1% global end-of-life NdFeB magnet recycling (IEA GCMO 2026)",
+        "provenance": {
+          "sourceId": "sc-rob-iea-gcmo26",
+          "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+          "date": "2026-07",
+          "scope": "End-of-life rare-earth permanent magnet recycling remains below 1% globally despite high actuator magnet density.",
+          "status": "estimated",
+          "locator": "IEA GCMO 2026 p. 186"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "rob-eol-magnets",
+          "label": "End-of-life NdFeB actuator magnet recovery & robot refurbishment",
+          "chemistries": [
+            "humanoid-robot",
+            "industrial-robot"
+          ],
+          "materialId": "neodymium",
+          "unitNote": "Global EoL NdFeB recycling remains <1% (IEA GCMO 2026); regional robot remanufacturing shares not disclosed",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "Largest swarf/manufacturing scrap REE magnet recycling capacity; EoL remains <1% globally.",
+                "status": "not-disclosed",
+                "locator": "IEA GCMO 2026"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-rob-abb",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+                "date": "2026",
+                "scope": "ABB operates formal industrial robot remanufacturing centers in Europe and globally.",
+                "status": "not-disclosed",
+                "locator": "ABB Form 20-F"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-rob-iea-gcmo26",
+        "sc-rob-abb"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-hds-azumino",
+      "company": "Harmonic Drive Systems",
+      "name": "Hotaka Strain-Wave Gear Plant",
+      "city": "Azumino, Nagano",
+      "country": "Japan",
+      "lat": 36.342,
+      "lon": 137.882,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "productForm": "Zero-backlash strain-wave (harmonic) gear reducers & mechatronic actuators",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Global pioneer & leading high-precision strain-wave gear plant",
+        "provenance": {
+          "sourceId": "sc-rob-hds",
+          "url": "https://www.hds.co.jp/english/",
+          "date": "2026",
+          "scope": "Flagship Nagano plant supplying precision strain-wave gears for cobots, surgical robots, and humanoid joints.",
+          "status": "not-disclosed",
+          "locator": "Harmonic Drive Systems corporate disclosure"
+        }
+      },
+      "notes": "100,000 humanoids require ~2–3 million precision joints, straining strain-wave capacity."
+    },
+    {
+      "id": "fac-nabtesco-tsu",
+      "company": "Nabtesco",
+      "name": "Tsu Precision RV Reducer Plant",
+      "city": "Tsu, Mie",
+      "country": "Japan",
+      "lat": 34.7186,
+      "lon": 136.5057,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "industrial-robot",
+        "humanoid-robot"
+      ],
+      "productForm": "Precision cycloidal RV speed reducers (heavy & compact RV-mini)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 60,
+        "unit": "%",
+        "display": "~60% global market share in precision robotic RV reducers",
+        "provenance": {
+          "sourceId": "sc-rob-nabtesco",
+          "url": "https://www.nabtesco.com/en/",
+          "date": "2026",
+          "scope": "Tsu plant anchors Nabtesco's ~60% global share in precision RV cycloidal reducers.",
+          "status": "estimated",
+          "locator": "Nabtesco corporate disclosures"
+        }
+      },
+      "notes": "Core mechanical bottleneck for Fanuc, Yaskawa, ABB, and KUKA articulated arms."
+    },
+    {
+      "id": "fac-thk-yamagata",
+      "company": "THK",
+      "name": "Yamagata LM Guide Manufacturing Complex",
+      "city": "Higashine, Yamagata",
+      "country": "Japan",
+      "lat": 38.4314,
+      "lon": 140.3911,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "productForm": "Linear Motion (LM) Guides, ball screws & linear robotic actuators",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Global #1 market leader in LM linear motion guides",
+        "provenance": {
+          "sourceId": "sc-rob-thk",
+          "url": "https://www.thk.com/",
+          "date": "2026",
+          "scope": "THK leads global LM guide production for robotics, semiconductor transfer, and CNC machinery.",
+          "status": "not-disclosed",
+          "locator": "THK Integrated Report (2026)"
+        }
+      },
+      "notes": "Linear counterpart to Nabtesco/HDSI rotational gear dominance."
+    },
+    {
+      "id": "fac-arkema-mobile",
+      "company": "Arkema",
+      "name": "Mobile Kepstan PEKK Polymer Facility",
+      "city": "Mobile, AL",
+      "country": "United States",
+      "lat": 30.6954,
+      "lon": -88.0399,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot"
+      ],
+      "productForm": "Kepstan PEKK ultra-high-performance polyaryletherketone resin",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Commercial-scale PEKK plant serving aerospace & robotics composites",
+        "provenance": {
+          "sourceId": "sc-rob-arkema",
+          "url": "https://www.arkema.com/global/en/",
+          "date": "2026",
+          "scope": "Arkema produces Kepstan PEKK in Mobile, AL alongside French R&D/production.",
+          "status": "not-disclosed",
+          "locator": "Arkema corporate disclosure"
+        }
+      },
+      "notes": "Metal-replacing structural polymer backbone for lightweight robot arms."
+    },
+    {
+      "id": "fac-evonik-marl",
+      "company": "Evonik",
+      "name": "Marl Chemical Park — VESTAKEEP PEEK",
+      "city": "Marl",
+      "country": "Germany",
+      "lat": 51.6836,
+      "lon": 7.1058,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot"
+      ],
+      "productForm": "VESTAKEEP PEEK resin for low-inertia precision gears & robot structures",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Flagship European PEEK polymerization complex",
+        "provenance": {
+          "sourceId": "sc-rob-evonik",
+          "url": "https://www.evonik.com/en.html",
+          "date": "2026",
+          "scope": "Evonik produces VESTAKEEP PEEK in Marl, Germany and Changchun, China.",
+          "status": "not-disclosed",
+          "locator": "Evonik corporate disclosure"
+        }
+      },
+      "notes": "Key European PEEK supplier alongside Syensqo and Victrex."
+    },
+    {
+      "id": "fac-syensqo-augusta",
+      "company": "Syensqo (ex-Solvay)",
+      "name": "Augusta KetaSpire PEEK Polymer Plant",
+      "city": "Augusta, GA",
+      "country": "United States",
+      "lat": 33.4735,
+      "lon": -82.0105,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot"
+      ],
+      "productForm": "KetaSpire PEEK specialty polymers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Major commercial PEEK production hub (Belgian HQ)",
+        "provenance": {
+          "sourceId": "sc-rob-solvay",
+          "url": "https://www.solvay.com/en/",
+          "date": "2026",
+          "scope": "Spun out of Solvay, Syensqo manufactures KetaSpire PEEK for robotics, aerospace, and semiconductors.",
+          "status": "not-disclosed",
+          "locator": "Solvay/Syensqo specialty polymer disclosure"
+        }
+      },
+      "notes": "Part of the European-headquartered PAEK structural polymer oligopoly."
+    },
+    {
+      "id": "fac-sika-dudingen",
+      "company": "Sika",
+      "name": "Düdingen Structural Adhesives Plant",
+      "city": "Düdingen",
+      "country": "Switzerland",
+      "lat": 46.8495,
+      "lon": 7.1877,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "productForm": "Sikaflex / SikaForce vibration-damping structural adhesives",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Swiss flagship industrial bonding & damping manufacturing site",
+        "provenance": {
+          "sourceId": "sc-rob-sika",
+          "url": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0418792922CHF4.html",
+          "date": "2026",
+          "scope": "Sika AG supplies structural multi-material adhesives globally from Swiss and regional plants.",
+          "status": "not-disclosed",
+          "locator": "SIX Swiss Exchange / Sika AG"
+        }
+      },
+      "notes": "Enables lightweight composite-to-metal actuator bonding without mechanical fasteners."
+    },
+    {
+      "id": "fac-mersen-gennevilliers",
+      "company": "Mersen",
+      "name": "Gennevilliers Specialty Graphite & Power Hub",
+      "city": "Gennevilliers",
+      "country": "France",
+      "lat": 48.9333,
+      "lon": 2.2933,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "productForm": "Isostatic thermal graphite & actuator power-electronics cooling",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Flagship European specialty graphite & electrical power site",
+        "provenance": {
+          "sourceId": "sc-rob-mersen",
+          "url": "https://www.mersen.com/",
+          "date": "2026",
+          "scope": "Mersen supplies isostatic graphite and power cooling modules for robotics, EVs, and SiC.",
+          "status": "not-disclosed",
+          "locator": "Mersen corporate disclosure"
+        }
+      },
+      "notes": "Thermal management partner for compact high-density motor drives."
+    },
+    {
+      "id": "fac-sgl-meitingen",
+      "company": "SGL Carbon",
+      "name": "Meitingen Graphite & Carbon Composites Site",
+      "city": "Meitingen",
+      "country": "Germany",
+      "lat": 48.5453,
+      "lon": 10.8542,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "productForm": "Specialty thermal graphite & carbon-fiber robotic arm composites",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Flagship German carbon & graphite engineering complex",
+        "provenance": {
+          "sourceId": "sc-rob-sgl",
+          "url": "https://www.sglcarbon.com/en/",
+          "date": "2026",
+          "scope": "SGL Carbon Meitingen produces specialty graphite and lightweight carbon-composite components.",
+          "status": "not-disclosed",
+          "locator": "SGL Carbon corporate disclosure"
+        }
+      },
+      "notes": "Reduces dynamic arm inertia in high-speed industrial & humanoid limbs."
+    },
+    {
+      "id": "fac-fanuc-oshino",
+      "company": "FANUC",
+      "name": "Oshino Robot & CNC Automated Factory",
+      "city": "Oshino, Yamanashi",
+      "country": "Japan",
+      "lat": 35.4623,
+      "lon": 138.8414,
+      "stageId": "cell-gigafactories",
+      "secondaryStageIds": [
+        "separators-electrolytes"
+      ],
+      "chemistries": [
+        "industrial-robot"
+      ],
+      "productForm": "Articulated industrial robots, AC servo motors & CNC systems",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Global Big Four robot headquarters (>1M cumulative robots shipped)",
+        "provenance": {
+          "sourceId": "sc-rob-fanuc",
+          "url": "https://www.fanuc.co.jp/eindex.html",
+          "date": "2026",
+          "scope": "Fanuc Oshino uses lights-out robotic lines to assemble industrial robots and servo drives.",
+          "status": "not-disclosed",
+          "locator": "FANUC corporate disclosure"
+        }
+      },
+      "notes": "Robots building robots at the foot of Mount Fuji."
+    },
+    {
+      "id": "fac-yaskawa-kitakyushu",
+      "company": "Yaskawa Electric",
+      "name": "Yawata-Nishi MOTOMAN & Servo Complex",
+      "city": "Kitakyushu",
+      "country": "Japan",
+      "lat": 33.8647,
+      "lon": 130.7426,
+      "stageId": "cell-gigafactories",
+      "secondaryStageIds": [
+        "separators-electrolytes"
+      ],
+      "chemistries": [
+        "industrial-robot"
+      ],
+      "productForm": "MOTOMAN industrial robots & AC servo drives",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Major global servo & articulated robot manufacturing hub",
+        "provenance": {
+          "sourceId": "sc-rob-yaskawa",
+          "url": "https://www.yaskawa-global.com/",
+          "date": "2026",
+          "scope": "Yaskawa Kitakyushu anchors servo motor and industrial robot output.",
+          "status": "not-disclosed",
+          "locator": "Yaskawa Electric disclosure"
+        }
+      },
+      "notes": "Located in the same industrial bay as TOTO's electrostatic-chuck ceramic hub."
+    },
+    {
+      "id": "fac-abb-vasteras",
+      "company": "ABB Robotics",
+      "name": "Västerås Global Robotics Campus & Remanufacturing",
+      "city": "Västerås",
+      "country": "Sweden",
+      "lat": 59.6099,
+      "lon": 16.5448,
+      "stageId": "cell-gigafactories",
+      "secondaryStageIds": [
+        "recycling"
+      ],
+      "chemistries": [
+        "industrial-robot",
+        "humanoid-robot"
+      ],
+      "productForm": "Industrial robots, cobots, Physical AI controllers & remanufacturing",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "European flagship robotics campus (paired with Shanghai & Auburn Hills)",
+        "provenance": {
+          "sourceId": "sc-rob-abb",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+          "date": "2026",
+          "scope": "ABB Form 20-F details Västerås campus expansion and Shanghai megafactory.",
+          "status": "not-disclosed",
+          "locator": "ABB Form 20-F (SEC EDGAR)"
+        }
+      },
+      "notes": "Anchor of European industrial automation and robot circularity."
+    },
+    {
+      "id": "fac-abb-shanghai",
+      "company": "ABB Robotics",
+      "name": "Shanghai Robotics Mega Factory",
+      "city": "Shanghai",
+      "country": "China",
+      "lat": 31.1135,
+      "lon": 121.608,
+      "stageId": "cell-gigafactories",
+      "chemistries": [
+        "industrial-robot"
+      ],
+      "productForm": "Industrial articulated robots serving China's 54% global demand",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "units/yr",
+        "display": "Flagship Asia robotics factory inside China's 295k/yr market",
+        "provenance": {
+          "sourceId": "sc-rob-abb",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+          "date": "2026",
+          "scope": "ABB Shanghai megafactory serves Asia's largest robot deployment market (295,000 units in 2024 per IFR).",
+          "status": "not-disclosed",
+          "locator": "ABB Form 20-F & IFR World Robotics 2025"
+        }
+      },
+      "notes": "Operates amid rising domestic Chinese OEM competition (57% domestic share in 2024)."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-cn-ndfeb-to-jp-servos",
+      "fromLabel": "China NdFeB Magnet Hubs (92%)",
+      "fromCountry": "China",
+      "fromLat": 29.87,
+      "fromLon": 121.55,
+      "toLabel": "Kitakyushu & Oshino (Servos)",
+      "toCountry": "Japan",
+      "toLat": 35.46,
+      "toLon": 138.84,
+      "fromStageId": "chemical-refining",
+      "toStageId": "separators-electrolytes",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "materialForm": "Sintered NdFeB + Dy/Tb torque magnets → robotic servos",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-iea-gcmo26",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026-07",
+        "scope": "China supplies 92% of global sintered NdFeB magnets feeding robotic actuator assembly.",
+        "status": "reported",
+        "locator": "IEA GCMO 2026 p. 178"
+      }
+    },
+    {
+      "id": "arc-jp-reducers-to-cn-robots",
+      "fromLabel": "Azumino & Tsu (HDSI + Nabtesco)",
+      "fromCountry": "Japan",
+      "fromLat": 35.5,
+      "fromLon": 137.2,
+      "toLabel": "Shanghai / Yangtze Robotics Belt",
+      "toCountry": "China",
+      "toLat": 31.11,
+      "toLon": 121.61,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "humanoid-robot",
+        "industrial-robot"
+      ],
+      "materialForm": "Precision RV cycloidal & strain-wave gear reducers",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-nabtesco",
+        "url": "https://www.nabtesco.com/en/",
+        "date": "2026",
+        "scope": "Japanese precision reducers ship to global and Chinese robot assemblers.",
+        "status": "reported",
+        "locator": "Nabtesco & IFR World Robotics 2025"
+      }
+    },
+    {
+      "id": "arc-jp-reducers-to-eu-robots",
+      "fromLabel": "Tsu & Yamagata (RV + LM Guides)",
+      "fromCountry": "Japan",
+      "fromLat": 36.5,
+      "fromLon": 138.5,
+      "toLabel": "Västerås / Germany Robot OEMs",
+      "toCountry": "Sweden",
+      "toLat": 59.61,
+      "toLon": 16.54,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "industrial-robot",
+        "humanoid-robot"
+      ],
+      "materialForm": "RV precision reducers & THK LM guides → European robot OEMs",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-thk",
+        "url": "https://www.thk.com/",
+        "date": "2026",
+        "scope": "Japanese reducers and linear guides supply European automation integrators.",
+        "status": "reported",
+        "locator": "THK & Nabtesco disclosures"
+      }
+    },
+    {
+      "id": "arc-jp-reducers-to-us-humanoids",
+      "fromLabel": "Azumino (Harmonic Drive Systems)",
+      "fromCountry": "Japan",
+      "fromLat": 36.34,
+      "fromLon": 137.88,
+      "toLabel": "U.S. Humanoid & Automation Hubs",
+      "toCountry": "United States",
+      "toLat": 37.39,
+      "toLon": -122.08,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "humanoid-robot"
+      ],
+      "materialForm": "Miniature strain-wave gears for 20–30 joint humanoid actuators",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-hds",
+        "url": "https://www.hds.co.jp/english/",
+        "date": "2026",
+        "scope": "Harmonic Drive Systems supplies precision strain-wave gears to North American robotics builders.",
+        "status": "reported",
+        "locator": "Harmonic Drive Systems disclosure"
+      }
+    },
+    {
+      "id": "arc-eu-peek-to-us-humanoids",
+      "fromLabel": "Marl / Gennevilliers / Düdingen (PEEK, Graphite, Adhesives)",
+      "fromCountry": "Germany",
+      "fromLat": 49.5,
+      "fromLon": 7.0,
+      "toLabel": "North America Robotics Assembly",
+      "toCountry": "United States",
+      "toLat": 42.68,
+      "toLon": -83.23,
+      "fromStageId": "chemical-refining",
+      "toStageId": "separators-electrolytes",
+      "chemistries": [
+        "humanoid-robot"
+      ],
+      "materialForm": "PEEK/PEKK polymers, Sika structural adhesives & Mersen/SGL graphite",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-evonik",
+        "url": "https://www.evonik.com/en.html",
+        "date": "2026",
+        "scope": "European specialty polymers, adhesives, and graphite supply global lightweight robotics frames.",
+        "status": "reported",
+        "locator": "Evonik, Arkema & Mersen disclosures"
+      }
+    },
+    {
+      "id": "arc-jp-robots-to-us-factories",
+      "fromLabel": "Oshino & Kitakyushu (Fanuc / Yaskawa)",
+      "fromCountry": "Japan",
+      "fromLat": 34.8,
+      "fromLon": 135.5,
+      "toLabel": "U.S. Automotive & Electronics Plants",
+      "toCountry": "United States",
+      "toLat": 42.33,
+      "toLon": -83.05,
+      "fromStageId": "cell-gigafactories",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "industrial-robot"
+      ],
+      "materialForm": "Finished 6-axis industrial robots & servo drives",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-rob-ifr-2025",
+        "url": "https://ifr.org/worldrobotics/",
+        "date": "2025-09",
+        "scope": "Japan is the world's #1 exporter of industrial articulated robots.",
+        "status": "reported",
+        "locator": "IFR World Robotics 2025"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "Japan",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 3–5 · Global Reducer & Robot Export Leader",
+      "summary": "Controls robotics' tightest mechanical chokepoint (Nabtesco ~60% RV reducers, Harmonic Drive Systems strain-wave gears, THK LM guides) plus Big Four robot OEMs Fanuc and Yaskawa.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports REE & alloying ores",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Feedstock importer.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Mineral importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 6.5,
+            "unit": "%",
+            "display": "~6.5% high-grade NdFeB servo magnets",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Proterial, TDK & Shin-Etsu servo magnets.",
+              "status": "estimated",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "High-coercivity servo magnets"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": 60,
+            "unit": "%",
+            "display": "Nabtesco ~60% RV · HDSI strain-wave · THK #1 LM",
+            "provenance": {
+              "sourceId": "sc-rob-nabtesco",
+              "url": "https://www.nabtesco.com/en/",
+              "date": "2026",
+              "scope": "Unrivaled global precision motion-control cluster.",
+              "status": "estimated",
+              "locator": "Nabtesco, HDSI & THK"
+            }
+          },
+          "role": "Global precision reducer & linear-guide monopoly"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Fanuc & Yaskawa global servo/CNC leaders",
+            "provenance": {
+              "sourceId": "sc-rob-fanuc",
+              "url": "https://www.fanuc.co.jp/eindex.html",
+              "date": "2026",
+              "scope": "Dominant servo motor and motion controller base.",
+              "status": "not-disclosed",
+              "locator": "Fanuc & Yaskawa"
+            }
+          },
+          "role": "Servo motors & CNC drives"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "dominant",
+          "metric": {
+            "value": 8.2,
+            "unit": "%",
+            "display": "44,500 domestic units (#2) · #1 global exporter",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "World's premier industrial robot manufacturing & export nation.",
+              "status": "reported",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "#1 global robot exporter"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "OEM robot refurbishment & alloy recycling",
+            "provenance": {
+              "sourceId": "sc-rob-fanuc",
+              "url": "https://www.fanuc.co.jp/eindex.html",
+              "date": "2026",
+              "scope": "Lifetime service and refurbishment programs.",
+              "status": "not-disclosed",
+              "locator": "Fanuc"
+            }
+          },
+          "role": "OEM refurbishment"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 1–5 · 92% Actuator Magnets & 54% Deployments",
+      "summary": "Dominates actuator NdFeB magnets (92%), rare-earth mining (69%), and global robot installations (54% / 295,000 units in 2024, with 57% domestic OEM share) while scaling domestic strain-wave reducers.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 69,
+            "unit": "%",
+            "display": "69% mined rare earths",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Global REE mining leader.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 158"
+            }
+          },
+          "role": "Dominant REE mining"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 92,
+            "unit": "%",
+            "display": "92% sintered NdFeB · 99% HREE separation",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Overwhelming global torque-magnet monopoly.",
+              "status": "estimated",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Global NdFeB torque magnet hub"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Fast-scaling domestic strain-wave gears (Leaderdrive)",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Closing precision reducer gap in domestic robotics.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Rapidly scaling reducer challenger"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Integrated humanoid actuator & servo cluster",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Broad domestic servo and frameless motor ecosystem.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "High-volume actuator cluster"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "dominant",
+          "metric": {
+            "value": 54.4,
+            "unit": "%",
+            "display": "54% global installations (295,000 units; 57% domestic OEMs)",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Surpassed 2M operational robot stock in 2024.",
+              "status": "reported",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "World #1 robot market & OEM scaler"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Magnet manufacturing swarf recovery (<1% EoL)",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Largest REE swarf recycler.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Magnet swarf recycling"
+        }
+      ]
+    },
+    {
+      "country": "European Union",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 2–6 · PEEK Polymers, Graphite & ABB/KUKA",
+      "summary": "Controls the hidden chemical & composite skeleton (Arkema PEKK, Syensqo/Evonik PEEK, Mersen/SGL thermal graphite) plus ABB/KUKA robotics and 267/10k Western European robot density.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Net importer of REE & alloy ores",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Relies on imported rare earths.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Arkema PEKK · Evonik/Syensqo PEEK · Mersen/SGL C",
+            "provenance": {
+              "sourceId": "sc-rob-evonik",
+              "url": "https://www.evonik.com/en.html",
+              "date": "2026",
+              "scope": "Global specialty polymer & thermal graphite leadership.",
+              "status": "not-disclosed",
+              "locator": "Evonik, Arkema, Mersen & SGL"
+            }
+          },
+          "role": "Hidden polymer & graphite skeleton"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Precision bearings & planetary gearboxes (Germany)",
+            "provenance": {
+              "sourceId": "sc-rob-hofmann-2016",
+              "url": "https://doi.org/10.1038/srep37773",
+              "date": "2016-11-29",
+              "scope": "High-precision gear and linear bearing suppliers.",
+              "status": "not-disclosed",
+              "locator": "Corporate disclosures"
+            }
+          },
+          "role": "Precision gearboxes & bearings"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "ABB, Siemens & Bosch Rexroth motion drives",
+            "provenance": {
+              "sourceId": "sc-rob-abb",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+              "date": "2026",
+              "scope": "Major industrial motion-control hub.",
+              "status": "not-disclosed",
+              "locator": "ABB Form 20-F"
+            }
+          },
+          "role": "Industrial motion control"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": 16,
+            "unit": "%",
+            "display": "16% global installations (267/10k W. Europe density)",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Second-largest regional robot deployment hub.",
+              "status": "reported",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "#2 global robotics region"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "ABB Västerås robot remanufacturing",
+            "provenance": {
+              "sourceId": "sc-rob-abb",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+              "date": "2026",
+              "scope": "Commercial industrial robot refurbishment.",
+              "status": "not-disclosed",
+              "locator": "ABB Form 20-F"
+            }
+          },
+          "role": "Robot remanufacturing"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 4–5 · Embodied AI & Humanoid Software/Integrators",
+      "summary": "Leads humanoid foundation models, AI compute, and frontier humanoid startups, plus domestic Arkema/Syensqo PEEK plants — but remains heavily dependent on Japanese reducers and Chinese NdFeB magnets.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 11.5,
+            "unit": "%",
+            "display": "11.5% global mined rare earths (Mountain Pass)",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "MP Materials California mine.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 158"
+            }
+          },
+          "role": "Ex-China REE ore"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Arkema Mobile & Syensqo Augusta PAEK/PEEK plants",
+            "provenance": {
+              "sourceId": "sc-rob-arkema",
+              "url": "https://www.arkema.com/global/en/",
+              "date": "2026",
+              "scope": "U.S. specialty polymer plants; early NdFeB magnet ramp.",
+              "status": "not-disclosed",
+              "locator": "Arkema & IEA GCMO 2026"
+            }
+          },
+          "role": "PEEK/PEKK & emerging magnets"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Import-reliant for high-volume strain-wave/RV gears",
+            "provenance": {
+              "sourceId": "sc-rob-hds",
+              "url": "https://www.hds.co.jp/english/",
+              "date": "2026",
+              "scope": "Relies on Japanese precision reducers and linear guides.",
+              "status": "not-disclosed",
+              "locator": "HDSI & Nabtesco"
+            }
+          },
+          "role": "Precision gear importer"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Leading embodied AI edge chips & vision stacks",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Dominates AI robotics compute and software frameworks.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Embodied AI compute & software"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": 6.5,
+            "unit": "%",
+            "display": "~6.5% industrial share (Americas 9%) + humanoid pilots",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Major automotive/logistics automation & humanoid R&D hub.",
+              "status": "estimated",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Humanoid & logistics OEMs"
+        },
+        {
+          "stageId": "recycling",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Emerging NdFeB magnet recycling pilots",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Early domestic magnet recovery initiatives.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Emerging"
+        }
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "furthestStageOrder": 4,
+      "furthestStageLabel": "Stage 2–4 · Sika Adhesives & Micro-Drives",
+      "summary": "Home to Sika (global structural adhesives bonding composite robot limbs) and precision miniature drive/robotic engineering leaders (Maxon, ABB Group HQ).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No mineral extraction",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Importer.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "None"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Sika global leader in structural damping adhesives",
+            "provenance": {
+              "sourceId": "sc-rob-sika",
+              "url": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0418792922CHF4.html",
+              "date": "2026",
+              "scope": "Global leader in industrial composite adhesives.",
+              "status": "not-disclosed",
+              "locator": "SIX Swiss Exchange / Sika AG"
+            }
+          },
+          "role": "Structural robotics adhesives"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Ultra-precision micro-gearing & Swiss machining",
+            "provenance": {
+              "sourceId": "sc-rob-hofmann-2016",
+              "url": "https://doi.org/10.1038/srep37773",
+              "date": "2016-11-29",
+              "scope": "High-precision micro-mechanical engineering.",
+              "status": "not-disclosed",
+              "locator": "Industry disclosures"
+            }
+          },
+          "role": "Micro-precision machining"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "High-density miniature DC motors & surgical actuators",
+            "provenance": {
+              "sourceId": "sc-rob-abb",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+              "date": "2026",
+              "scope": "ABB HQ and Swiss precision drive specialists.",
+              "status": "not-disclosed",
+              "locator": "ABB Form 20-F"
+            }
+          },
+          "role": "Miniature actuators & drives"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "High Western-European robot density hub",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Among world leaders in manufacturing robot density.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "High-density automation"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Precision industrial scrap loops",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "High industrial metal recovery.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Precision scrap"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 2–5 · Evonik PEEK, SGL Graphite & KUKA",
+      "summary": "Anchors European robotics engineering: Evonik VESTAKEEP PEEK, SGL Carbon Meitingen graphite/composites, precision bearings, and Europe's largest single industrial robot market.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports REE & ores",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Feedstock importer.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Evonik VESTAKEEP PEEK & SGL Carbon Meitingen",
+            "provenance": {
+              "sourceId": "sc-rob-evonik",
+              "url": "https://www.evonik.com/en.html",
+              "date": "2026",
+              "scope": "Core European PEEK and specialty graphite base.",
+              "status": "not-disclosed",
+              "locator": "Evonik & SGL Carbon"
+            }
+          },
+          "role": "PEEK polymers & specialty graphite"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Precision bearings & planetary gearboxes",
+            "provenance": {
+              "sourceId": "sc-rob-hofmann-2016",
+              "url": "https://doi.org/10.1038/srep37773",
+              "date": "2016-11-29",
+              "scope": "German drivetrain & bearing engineering cluster.",
+              "status": "not-disclosed",
+              "locator": "Industry disclosures"
+            }
+          },
+          "role": "Precision bearings & gears"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Siemens & Bosch Rexroth industrial drives",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "European factory automation drives.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Motion drives & controllers"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Europe's #1 national robot deployment market",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Leads European robot installations and density.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Europe's #1 robot market"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Industrial steel & e-drive scrap recovery",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "High industrial scrap recovery.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Industrial recycling"
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · World's Highest Robot Density",
+      "summary": "Leads the world in manufacturing robot density and operates major robotics OEMs (Hyundai/Boston Dynamics, Doosan Robotics), importing Japanese reducers and Chinese magnets.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports REE & metals",
+            "provenance": {
+              "sourceId": "sc-rob-mcs-ree",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+              "date": "2025",
+              "scope": "Feedstock importer.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Emerging ex-China NdFeB magnet capacity",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Expanding allied permanent-magnet manufacturing.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Emerging magnets"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic precision actuator development",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Growing domestic reducer suppliers.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Growing component base"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Automotive servo & cobot modules",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Strong semiconductor & automotive electronics base.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Electronics & servos"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Top-4 global installation market & #1 density",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "World's highest industrial robot density per 10,000 workers.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Global #1 robot density"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Factory automation refurbishment",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Active industrial scrap loops.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Industrial refurbishment"
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "furthestStageOrder": 3,
+      "furthestStageLabel": "Stage 2–3 · Arkema PEKK & Mersen Graphite",
+      "summary": "Hosts global headquarters and key R&D/production for Arkema (Kepstan PEKK) and Mersen (Gennevilliers isostatic graphite & actuator thermal systems).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports raw feedstocks",
+            "provenance": {
+              "sourceId": "sc-rob-arkema",
+              "url": "https://www.arkema.com/global/en/",
+              "date": "2026",
+              "scope": "Specialty chemical converter.",
+              "status": "not-disclosed",
+              "locator": "Arkema"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Arkema Kepstan PEKK & Mersen Gennevilliers",
+            "provenance": {
+              "sourceId": "sc-rob-mersen",
+              "url": "https://www.mersen.com/",
+              "date": "2026",
+              "scope": "European leaders in PAEK polymers and isostatic thermal graphite.",
+              "status": "not-disclosed",
+              "locator": "Arkema & Mersen disclosures"
+            }
+          },
+          "role": "PEKK polymers & thermal graphite"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Aerospace & robotic composite structures",
+            "provenance": {
+              "sourceId": "sc-rob-arkema",
+              "url": "https://www.arkema.com/global/en/",
+              "date": "2026",
+              "scope": "Precision composite machining.",
+              "status": "not-disclosed",
+              "locator": "Arkema"
+            }
+          },
+          "role": "Composites"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Schneider Electric & Mersen power electronics",
+            "provenance": {
+              "sourceId": "sc-rob-mersen",
+              "url": "https://www.mersen.com/",
+              "date": "2026",
+              "scope": "Industrial motion & cooling electronics.",
+              "status": "not-disclosed",
+              "locator": "Mersen"
+            }
+          },
+          "role": "Power electronics"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Major European automotive & aerospace user",
+            "provenance": {
+              "sourceId": "sc-rob-ifr-2025",
+              "url": "https://ifr.org/worldrobotics/",
+              "date": "2025-09",
+              "scope": "Top European industrial robotics adopter.",
+              "status": "not-disclosed",
+              "locator": "IFR World Robotics 2025"
+            }
+          },
+          "role": "Regional integrator"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Carester / Lacq REE refining & recycling",
+            "provenance": {
+              "sourceId": "sc-rob-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Emerging European rare-earth magnet recycling.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Emerging REE recycling"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-rob-ifr-2025",
+      "title": "World Robotics 2025 — Industrial Robots",
+      "publisher": "International Federation of Robotics (IFR)",
+      "url": "https://ifr.org/worldrobotics/",
+      "date": "2025-09",
+      "period": "2024 global installations (542,000 units; China 54% / 295,000 units)",
+      "scope": "Global industrial robot installations, regional shares (Asia 74%, Europe 16%, Americas 9%), and China domestic OEM share (57%)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Primary IFR statistical release."
+    },
+    {
+      "id": "sc-rob-iea-gcmo26",
+      "title": "Global Critical Minerals Outlook 2026 (REE & Magnets)",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026-07",
+      "period": "2025 estimates",
+      "scope": "China 85% REE refining, 99% heavy REE separation (Dy/Tb), and 92% sintered NdFeB magnet manufacturing feeding servo & humanoid torque actuators",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Primary IEA GCMO 2026 PDF."
+    },
+    {
+      "id": "sc-rob-hofmann-2016",
+      "title": "Castable Bulk Metallic Glass Strain Wave Gears: Towards Decreasing the Cost of High-Performance Robotics",
+      "publisher": "Hofmann et al., Scientific Reports 6:37773",
+      "url": "https://doi.org/10.1038/srep37773",
+      "date": "2016-11-29",
+      "period": "Peer-reviewed mechanical engineering study",
+      "scope": "Strain-wave (harmonic) gear tooth geometry, steel machining cost bottlenecks, and precision robotic actuator requirements (OpenAlex W2555387050)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Peer-reviewed Open Access (CC BY 4.0)."
+    },
+    {
+      "id": "sc-rob-hds",
+      "title": "Harmonic Drive Systems Corporate & Precision Gears",
+      "publisher": "Harmonic Drive Systems Inc.",
+      "url": "https://www.hds.co.jp/english/",
+      "date": "2026",
+      "period": "FY2025/2026 investor & product disclosures",
+      "scope": "Global pioneer and leading supplier of strain-wave (harmonic) gear reducers from Hotaka/Azumino, Nagano — critical for humanoid & cobot joints",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-nabtesco",
+      "title": "Nabtesco Precision Reduction Gears (RV Series)",
+      "publisher": "Nabtesco Corporation",
+      "url": "https://www.nabtesco.com/en/",
+      "date": "2026",
+      "period": "FY2025/2026 corporate & integrated report disclosures",
+      "scope": "Tsu Plant (Mie, Japan) commanding ~60% global share in precision cycloidal RV reducers for medium-to-large industrial robots",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-thk",
+      "title": "THK Linear Motion (LM) Guides & Actuators",
+      "publisher": "THK Co., Ltd.",
+      "url": "https://www.thk.com/",
+      "date": "2026",
+      "period": "FY2025/2026 corporate integrated report",
+      "scope": "Global market leader in Linear Motion (LM) Guides and ball screws powering robotic linear actuators and factory automation",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-arkema",
+      "title": "Arkema Kepstan PEKK High-Performance Polymers",
+      "publisher": "Arkema S.A.",
+      "url": "https://www.arkema.com/global/en/",
+      "date": "2026",
+      "period": "Corporate specialty materials disclosure",
+      "scope": "PAEK / PEKK lightweight structural composite polymers replacing aluminum/steel in aerospace and humanoid robot limbs",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-solvay",
+      "title": "Solvay / Syensqo KetaSpire PEEK Polymer Heritage",
+      "publisher": "Solvay / Syensqo",
+      "url": "https://www.solvay.com/en/",
+      "date": "2026",
+      "period": "Corporate specialty polymer materials disclosure",
+      "scope": "KetaSpire PEEK high-strength, high-fatigue polyaryletherketone polymers for precision robot gears, bearings, and lightweight joints",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-evonik",
+      "title": "Evonik VESTAKEEP PEEK High-Performance Polymers",
+      "publisher": "Evonik Industries AG",
+      "url": "https://www.evonik.com/en.html",
+      "date": "2026",
+      "period": "Corporate specialty polymers disclosure",
+      "scope": "Marl, Germany VESTAKEEP PEEK resin for quiet, low-inertia precision polymer gears and wear-resistant actuator bushings",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-sika",
+      "title": "Sika AG Industrial Structural Adhesives (SIX Issuer Record)",
+      "publisher": "SIX Swiss Exchange / Sika AG",
+      "url": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0418792922CHF4.html",
+      "date": "2026",
+      "period": "Official SIX Swiss Exchange issuer listing & annual profile",
+      "scope": "Swiss global leader in structural, vibration-damping polyurethane/epoxy adhesives bonding composite robot frames and actuator housings",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Official exchange issuer record."
+    },
+    {
+      "id": "sc-rob-mersen",
+      "title": "Mersen Specialty Graphite & Thermal Management",
+      "publisher": "Mersen S.A.",
+      "url": "https://www.mersen.com/",
+      "date": "2026",
+      "period": "Corporate advanced materials disclosure",
+      "scope": "Isostatic graphite, power-electronics cooling busbars, and high-power thermal interfaces for robotics & EV drives",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-sgl",
+      "title": "SGL Carbon Specialty Graphite & Carbon Composites",
+      "publisher": "SGL Carbon SE",
+      "url": "https://www.sglcarbon.com/en/",
+      "date": "2026",
+      "period": "Corporate materials disclosure",
+      "scope": "Meitingen, Germany specialty graphite and carbon-fiber structural composites for lightweight robotic arms",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-fanuc",
+      "title": "FANUC Industrial Robots & Servo Systems",
+      "publisher": "FANUC Corporation",
+      "url": "https://www.fanuc.co.jp/eindex.html",
+      "date": "2026",
+      "period": "Corporate Oshino headquarters & robotics disclosure",
+      "scope": "One of the Big Four industrial robot OEMs manufacturing robots and CNC servo drives in Oshino, Yamanashi",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-yaskawa",
+      "title": "Yaskawa Electric MOTOMAN Robots & Servo Drives",
+      "publisher": "Yaskawa Electric Corporation",
+      "url": "https://www.yaskawa-global.com/",
+      "date": "2026",
+      "period": "Corporate disclosures",
+      "scope": "Kitakyushu-based global leader in industrial servo motors and MOTOMAN articulated robots",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-rob-abb",
+      "title": "ABB Robotics SEC Filings (Form 20-F)",
+      "publisher": "ABB Ltd (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001091587",
+      "date": "2026",
+      "period": "FY2025 Form 20-F",
+      "scope": "Global robotics OEM operating flagship factories in Västerås (Sweden), Auburn Hills (MI), and Shanghai (China)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-rob-mcs-ree",
+      "title": "Rare Earths — Mineral Commodity Summaries 2026",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=158",
+      "date": "2026-05-27",
+      "period": "2025 estimates",
+      "scope": "Global rare earth mine production (~69% China) underpinning high-torque NdFeB robotic actuators",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain USGS MCS 2026."
+    }
+  ],
+  "methodologyNotes": [
+    "Industrial installation totals (542,000 units in 2024; China 295,000 / 54%; Japan 44,500; Europe 16%) come directly from IFR World Robotics 2025. Rare-earth magnet shares (China 92% NdFeB, 99% HREE) follow IEA GCMO 2026.",
+    "Precision gear reducer shares (Nabtesco ~60% RV) reflect corporate & industry disclosures; proprietary European specialty polymer (PEEK/PEKK) and adhesive sovereign shares are marked 'not-disclosed' rather than guessed."
+  ]
+}

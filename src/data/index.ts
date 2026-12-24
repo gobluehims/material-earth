@@ -1,5 +1,7 @@
 import raw from "./snapshot.json";
 import { batteryModel } from "./battery.mjs";
+import { allSupplyChainSources } from "./supply-chains";
+import { allIntelOverlaySources } from "./intel-overlays";
 import type {
   Snapshot,
   Measure,
@@ -17,7 +19,16 @@ export const variantEntries = data.technologies.flatMap((t) =>
 export const variantById = Object.fromEntries(
   variantEntries.map((v) => [v.variant.id, v]),
 );
-export const allSources = [...data.sources, batteryModel.source];
+export const allSources = Array.from(
+  new Map(
+    [
+      ...data.sources,
+      batteryModel.source,
+      ...allSupplyChainSources,
+      ...allIntelOverlaySources,
+    ].map((source) => [source.id, source]),
+  ).values(),
+);
 export const sourceById = Object.fromEntries(allSources.map((s) => [s.id, s]));
 export const measureNames: Record<Measure, string> = {
   production: "Mine production",
@@ -60,6 +71,8 @@ export const countryAliases: Readonly<Record<string, string>> = {
   "Czech Republic": "Czechia",
   "Republic of Serbia": "Serbia",
   "United Republic of Tanzania": "Tanzania",
+  "Viet Nam": "Vietnam",
+  "Lao PDR": "Laos",
 };
 export function canonicalCountry(name: string) {
   return Object.hasOwn(countryAliases, name) ? countryAliases[name] : name;

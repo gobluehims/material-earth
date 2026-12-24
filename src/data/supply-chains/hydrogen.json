@@ -1,0 +1,3420 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-22.1",
+  "technologyId": "hydrogen",
+  "title": "Green Hydrogen PEM Electrolyser Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas from Bushveld PGMs, titanium ores, and fluorspar to IrO₂/Pt CCMs, PFSA membranes, gigawatt stacks, and closed-loop PGM recovery",
+  "reviewedAt": "2026-12-22",
+  "variants": [
+    {
+      "id": "pem",
+      "label": "PEM",
+      "name": "Proton Exchange Membrane (PEM) Water Electrolyser",
+      "formula": "IrO₂ Anode | PFSA (Nafion) | Pt/C Cathode | Ti PTL & BPP",
+      "marketShare": {
+        "value": 59.0,
+        "unit": "%",
+        "display": "59% of EU installed capacity (JRC) · ~2.5 GW/yr China PEM mfg (40% long-term global share modeled)",
+        "provenance": {
+          "sourceId": "jrc-132889",
+          "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=262",
+          "date": "2023",
+          "scope": "PEM accounts for 59% of EU electrolyser technology mix (vs. 40% alkaline); China hosts ~2.5 GW/yr PEM vs. >32 GW/yr alkaline (IEA GHR 2026 p. 100); Clapp et al. model 40% long-term global PEM share",
+          "status": "estimated",
+          "locator": "EU JRC132889 Annex 3 p. 259 (PDF p. 262); IEA GHR 2026 p. 100; Clapp et al. 2023 p. 1"
+        }
+      },
+      "concentrationLabel": "Southern Africa Ir / Pt",
+      "concentrationMetric": {
+        "value": 90.0,
+        "unit": "%",
+        "display": ">90% primary Ir in Southern Africa · 70.6% Pt in South Africa",
+        "provenance": {
+          "sourceId": "sc-h2-jm-clapp",
+          "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=2",
+          "date": "2023",
+          "scope": "Over 90% of global primary iridium (~7.5 t/yr; 2–4% of Bushveld/Great Dyke PGM ore) originates from platinum mining in Southern Africa; South Africa mines 70.6% of global Pt (120/170 t in 2025)",
+          "status": "estimated",
+          "locator": "Clapp et al. (Johnson Matthey), Catalysis Today 420 (2023) p. 2 & Table 1 p. 4; USGS MCS 2026 PDF p. 149"
+        }
+      },
+      "summary": "Compact, high-current-density electrolysis engineered for dynamic wind and solar loads, but constrained by extreme primary iridium scarcity (~7.5 t/yr global supply, >90% Southern Africa), 70.3% Chinese titanium sponge dominance, 60% U.S. PFSA ionomer concentration, and Western CAPEX premiums ($1,900–2,500/kW vs. $500–1,100/kW in China)."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Raw extraction",
+      "name": "Stage 1 · Raw extraction",
+      "accent": "#bdd0a1",
+      "tagline": "PGM reef mining (Ir, Pt), titanium ilmenite/rutile mineral sands, and acid-grade fluorspar",
+      "summary": "PEM electrolysis begins with the most geologically concentrated precious-metal bottleneck in clean energy: South Africa's Bushveld Complex mines 70.6% of global platinum (120/170 t in 2025) and, together with Zimbabwe's Great Dyke (10.6% Pt), supplies >90% of global primary iridium (~7.5 t/yr) as a 2–4% minor co-product. Supporting stack materials trace to China (60.0% of global fluorspar for fluoropolymer membranes; 34.0% of ilmenite), Mexico and Mongolia (15.0% fluorspar each), Mozambique (20.2% ilmenite), and Australia (44.4% rutile).",
+      "variantFocus": {
+        "pem": "Couples extreme Southern African PGM reef exposure (Ir, Pt) with titanium mineral sands (ilmenite/rutile for Ti PTLs and bipolar plates) and acid-grade fluorspar (CaF₂ for HF → PFSA Nafion membranes)."
+      },
+      "bottleneckMetric": {
+        "value": 90.0,
+        "unit": "%",
+        "display": ">90% primary Ir in Southern Africa · 70.6% Pt in South Africa · 60.0% CaF₂ in China",
+        "provenance": {
+          "sourceId": "sc-h2-jm-clapp",
+          "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=2",
+          "date": "2023",
+          "scope": "Southern Africa supplies >90% of global primary iridium (~7–8 t/yr); USGS MCS 2026 reports South Africa 70.6% Pt (120/170 t) and China 60.0% fluorspar (6/10 Mt)",
+          "status": "estimated",
+          "locator": "Clapp et al. (2023) p. 2; USGS MCS 2026 PDF pp. 85, 149"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 70.6,
+          "unit": "%",
+          "display": "70.6% Pt (South Africa) · ~7.5 t/yr global Ir · 60.0% CaF₂ (China)",
+          "provenance": {
+            "sourceId": "mcs",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+            "date": "2025",
+            "scope": "2025 global mined platinum (South Africa 120,000 / 170,000 kg), global primary iridium (~7.5 t/yr), and fluorspar (China 6,000 / 10,000 kt)",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 PDF pp. 85, 149; Clapp et al. 2023 Table 1 p. 4"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "pt-mining",
+          "label": "Platinum mining (Bushveld, Norilsk & Great Dyke reefs)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "platinum",
+          "unitNote": "Contained Pt in kg; 2025 world total = 170,000 kg (170 t) Pt; global PGM reserves >76,000 t (82.9% South Africa)",
+          "globalTotal": {
+            "value": 170000,
+            "unit": "kg Pt",
+            "display": "170,000 kg (170 t) Pt",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "2025 global mined platinum production",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 149"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "South Africa",
+              "sharePct": 70.6,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "2025 platinum mine output vs. 170,000 kg world total (holds 63,000 / 76,000 t global PGM reserves = 82.9%)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149",
+                "note": "Bushveld Igneous Complex UG2 and Merensky reefs"
+              },
+              "volume": {
+                "value": 120000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 11.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "2025 platinum mine output vs. 170,000 kg world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149",
+                "note": "Norilsk-Talnakh Ni-Cu-PGM sulfide complex"
+              },
+              "volume": {
+                "value": 20000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "Zimbabwe",
+              "sharePct": 10.6,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "2025 platinum mine output vs. 170,000 kg world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149",
+                "note": "Great Dyke operations (Zimplats, Unki, Mimosa)"
+              },
+              "volume": {
+                "value": 18000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 2.9,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "2025 platinum mine output vs. 170,000 kg world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149",
+                "note": "Sudbury and Lac des Iles Ni-Cu-PGM operations"
+              },
+              "volume": {
+                "value": 5000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 1.1,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "2025 platinum mine output vs. 170,000 kg world total (down 40% from 3,010 kg after Stillwater West placed on care and maintenance)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149",
+                "note": "Stillwater / East Boulder, Montana (Sibanye-Stillwater)"
+              },
+              "volume": {
+                "value": 1800,
+                "unit": "kg Pt"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ir-mining",
+          "label": "Iridium primary supply (co-product of PGM mining)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "iridium",
+          "unitNote": "Global primary Ir supply = ~7.5 t/yr (7–8 t/yr; 2–4% of Bushveld PGM ore grade); 2025 avg price $4,400/oz (USGS MCS p. 148)",
+          "globalTotal": {
+            "value": 7.5,
+            "unit": "t Ir/yr",
+            "display": "~7.5 t/yr primary Ir (7–8 t/yr)",
+            "provenance": {
+              "sourceId": "sc-h2-jm-clapp",
+              "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=4",
+              "date": "2023",
+              "scope": "Annual global primary mined iridium supply (Table 1: 7.5 t/yr; text: 7–8 t/yr)",
+              "status": "estimated",
+              "locator": "Clapp et al. (Johnson Matthey), Catalysis Today 420 (2023) p. 2 & Table 1 p. 4"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Southern Africa (South Africa & Zimbabwe)",
+              "sharePct": 90.0,
+              "provenance": {
+                "sourceId": "sc-h2-jm-clapp",
+                "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=2",
+                "date": "2023",
+                "scope": "Over 90% of annual global primary iridium supply is mined as a minor 2–4% co-product of platinum mining in Southern Africa",
+                "status": "estimated",
+                "locator": "Clapp et al. (2023) p. 2"
+              }
+            },
+            {
+              "country": "Rest of World (Russia, Canada, United States)",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-h2-jm-clapp",
+                "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=2",
+                "date": "2023",
+                "scope": "Implied remainder (<10%) recovered as minor byproduct from Russian, Canadian, and U.S. PGM/Ni-Cu ores",
+                "status": "estimated",
+                "locator": "Clapp et al. (2023) p. 2; USGS MCS 2026 PDF p. 149"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ti-ilmenite-mining",
+          "label": "Titanium mineral concentrates (ilmenite & rutile)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "titanium",
+          "unitNote": "Contained TiO₂ in ilmenite (2025 world = 9,400 kt TiO₂; plus 450 kt rutile led by Australia 44.4%)",
+          "globalTotal": {
+            "value": 9400,
+            "unit": "kt TiO₂",
+            "display": "9,400 kt ilmenite (+ 450 kt rutile)",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+              "date": "2025",
+              "scope": "Global ilmenite concentrate production (9,400 kt TiO₂ content; combined ilmenite+rutile = 9,800 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 203"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 34.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 3200,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "Mozambique",
+              "sharePct": 20.2,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 1900,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "South Africa",
+              "sharePct": 13.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total (also 22.2% of rutile)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 1300,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": 8.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total (also #1 in rutile at 200/450 kt = 44.4%)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 780,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "Norway",
+              "sharePct": 4.1,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 390,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 3.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 360,
+                "unit": "kt TiO₂"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 1.1,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=203",
+                "date": "2025",
+                "scope": "2025 ilmenite output vs. 9,400 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 203"
+              },
+              "volume": {
+                "value": 100,
+                "unit": "kt TiO₂"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fluorspar-mining",
+          "label": "Fluorspar mining (CaF₂ for HF → PFSA membranes)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "fluorine",
+          "unitNote": "Metric kilotonnes CaF₂; 2025 world total = 10,000 kt (U.S. 100% net import reliant, 64% from Mexico)",
+          "globalTotal": {
+            "value": 10000,
+            "unit": "kt CaF₂",
+            "display": "10.0 Mt CaF₂",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+              "date": "2025",
+              "scope": "Global fluorspar mine production (all grades)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 85"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 85"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Mexico",
+              "sharePct": 15.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total (supplies 64% of U.S. imports)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF pp. 84–85"
+              },
+              "volume": {
+                "value": 1500,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Mongolia",
+              "sharePct": 15.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 85"
+              },
+              "volume": {
+                "value": 1500,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "South Africa",
+              "sharePct": 4.1,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 85"
+              },
+              "volume": {
+                "value": 410,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Viet Nam",
+              "sharePct": 1.6,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 85"
+              },
+              "volume": {
+                "value": 160,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Spain",
+              "sharePct": 1.4,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+                "date": "2025",
+                "scope": "2025 fluorspar mine output vs. 10,000 kt world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 85"
+              },
+              "volume": {
+                "value": 140,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=84",
+                "date": "2025",
+                "scope": "No domestic commercial fluorspar mine production (100% net import reliant)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 PDF pp. 84–85"
+              },
+              "volume": {
+                "value": 0,
+                "unit": "kt"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "mcs",
+        "sc-h2-jm-clapp",
+        "jrc-132889"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "PGM & membrane refining",
+      "name": "Stage 2 · PGM & membrane refining",
+      "accent": "#83b8aa",
+      "tagline": "PGM matte smelting → IrO₂ & Pt/C electrocatalysts, CaF₂ → HF → PFSA ionomers, and Kroll Ti sponge",
+      "summary": "Midstream chemical conversion reveals three distinct regional choke points. South Africa's Bushveld precious metal refineries (Valterra Rustenburg, Sibanye-Stillwater Brakpan/Marikana) separate primary Pt and Ir into refined sponge before specialty refiners in Europe, the UK, the US, and Japan synthesize high-surface-area IrO₂ and Pt/C catalysts. Meanwhile, China produces 70.3% of global Kroll titanium sponge (260/370 kt; US output dropped to 0 t in 2025), whereas the United States supplies ~60% of global PFSA ionomer (Chemours Nafion, W.L. Gore) from Mexican and global fluorspar.",
+      "variantFocus": {
+        "pem": "Requires three specialized chemical pathways in parallel: chlorine solvent extraction of Bushveld PGMs into IrO₂/H₂IrCl₆ and Pt/C electrocatalysts, HF fluorochemical polymerization into PFSA membranes, and Kroll TiCl₄ reduction into titanium sponge for PTLs and bipolar plates."
+      },
+      "bottleneckMetric": {
+        "value": 70.3,
+        "unit": "%",
+        "display": "70.3% Ti sponge (China) · ~60% PFSA ionomer (U.S.) · >90% Ir base (S. Africa)",
+        "provenance": {
+          "sourceId": "mcs",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+          "date": "2025",
+          "scope": "2025 global titanium sponge production (China 260/370 kt; Japan 53 kt; US 0 t) alongside US ~60% PFSA ionomer share (DOE H2 p. 27)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 PDF p. 201; US DOE Fuel Cells & Electrolyzers Deep Dive p. 27"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 70.3,
+          "unit": "%",
+          "display": "70.3% Ti sponge in China (US 0 t) · 60% PFSA ionomer in U.S.",
+          "provenance": {
+            "sourceId": "mcs",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+            "date": "2025",
+            "scope": "2025 Kroll Ti sponge concentration in China (70.3%) and Japan (14.3%), paired with U.S. 60% PFSA ionomer dominance",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 PDF p. 201; US DOE H2 Deep Dive p. 27"
+          }
+        }
+      },
+      "chemicalPathways": [
+        {
+          "id": "pgm-catalyst-salts",
+          "name": "PGM Matte Smelting & Solvent Extraction → IrO₂ & Pt/C Electrocatalysts",
+          "feedstock": "Bushveld UG2/Merensky & Great Dyke PGM sulfide concentrates",
+          "intermediate": "Matte smelting → Base Metals Refinery (Ni/Cu removal) → Chlorine dissolution & solvent extraction (H₂IrCl₆ / H₂PtCl₆)",
+          "refinedForm": "Anode IrO₂ / IrOx OER catalyst & cathode Pt/C HER catalyst",
+          "formula": "PGM matte → H₂IrCl₆ → IrO₂ · H₂PtCl₆ → Pt/C",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "iridium",
+          "summary": "Primary PGM concentrates are smelted and separated via high-pressure chlorine dissolution and solvent extraction in South Africa (Valterra Rustenburg PMR, Sibanye-Stillwater Brakpan PMR, Implats Springs), then converted into nano-engineered IrO₂ anode catalysts (SoA 0.34–2.0 mg Ir/W) and carbon-supported Pt/C cathode catalysts by Johnson Matthey (UK), Heraeus (Germany), Umicore (Belgium), and U.S./Japanese catalyst houses.",
+          "leaderMetric": {
+            "value": 70.6,
+            "unit": "%",
+            "display": "South Africa 70.6% Pt & >80% Ir primary refining · EU/UK/US/JP catalyst salts",
+            "provenance": {
+              "sourceId": "sc-h2-valterra",
+              "url": "https://www.valterraplatinum.com/mine-to-market/processing-operations/",
+              "date": "2025",
+              "scope": "Bushveld PMRs execute primary matte smelting and chlorine SX separation of Pt and Ir; JRC highlights US/EU/JP/China in catalyst processing",
+              "status": "estimated",
+              "locator": "Valterra Platinum Processing Overview; USGS MCS 2026 p. 149; EU JRC132889 p. 38"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "South Africa",
+              "sharePct": 70.6,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "Primary PGM matte smelting and precious-metal refining share tracking South Africa's 70.6% global Pt and >80% Ir mine-to-PMR base",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149; Sibanye-Stillwater FY2025 20-F"
+              },
+              "volume": {
+                "value": 120000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 11.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+                "date": "2025",
+                "scope": "Integrated Norilsk PGM matte smelting and Krasnoyarsk refining base",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 149"
+              },
+              "volume": {
+                "value": 20000,
+                "unit": "kg Pt"
+              }
+            },
+            {
+              "country": "European Union & United Kingdom",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=46",
+                "date": "2023",
+                "scope": "EU produces 14–29% of electrolyser processed materials; UK (Johnson Matthey) & Germany (Heraeus) lead IrO2/Pt electrocatalyst salt formulation (exact country tonnage not disclosed)",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 pp. 38, 43 (PDF pp. 41, 46)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+                "date": "2023",
+                "scope": "Identified by JRC as leading supplier of processed iridium black and carbon-supported Pt/C catalysts (exact tonnage not disclosed)",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 38 (PDF p. 41)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fluorspar-hf-pfsa",
+          "name": "Fluorspar → Anhydrous HF → PFSA (Nafion) Ionomer & Membranes",
+          "feedstock": "Acid-grade fluorspar (CaF₂, ≥97% purity; 60% China, 15% Mexico)",
+          "intermediate": "Anhydrous hydrofluoric acid (HF) → TFE & sulfonyl fluoride vinyl ether (PSVE) monomers",
+          "refinedForm": "Perfluorosulfonic acid (PFSA / Nafion™) proton-exchange ionomer & reinforced membrane",
+          "formula": "CaF₂ + H₂SO₄ → 2 HF → PFSA (Nafion)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "fluorine",
+          "summary": "Acid-grade fluorspar reacts with sulfuric acid to yield anhydrous HF—the fluorochemical backbone of chemically durable PFSA membranes. While China (60%) and Mexico (15%, supplying 64% of U.S. imports) dominate upstream fluorspar, the United States supplies ~60% of global PFSA ionomer (Chemours Fayetteville NC; W.L. Gore ePTFE reinforcement), alongside Japan (Asahi Kasei/AGC), Europe (Syensqo/Fumatech), and China (Dongyue), amid growing EU PFAS regulatory scrutiny.",
+          "leaderMetric": {
+            "value": 60.0,
+            "unit": "%",
+            "display": "United States ~60% global PFSA ionomer (from 100% imported CaF₂)",
+            "provenance": {
+              "sourceId": "sc-h2-doe-h2",
+              "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+              "date": "2022",
+              "scope": "U.S. supplies ~60% of global PFSA ionomer (Nafion) for PEM electrolyte membranes while relying 100% on imported fluorspar",
+              "status": "estimated",
+              "locator": "US DOE Fuel Cells & Electrolyzers Deep Dive p. 27; USGS MCS 2026 PDF p. 84; Chemours FY2025 10-K"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-h2-doe-h2",
+                "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+                "date": "2022",
+                "scope": "Estimated U.S. share of global PFSA ionomer (Nafion — Chemours Fayetteville NC & W.L. Gore)",
+                "status": "estimated",
+                "locator": "US DOE H2 Deep Dive p. 27 (citing JRC/Blagoeva 2020); Chemours FY2025 10-K"
+              }
+            },
+            {
+              "country": "Rest of World (EU, Japan, China)",
+              "sharePct": 40.0,
+              "provenance": {
+                "sourceId": "sc-h2-doe-h2",
+                "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+                "date": "2022",
+                "scope": "Implied non-U.S. share spanning Europe (Syensqo/Fumatech), Japan (AGC/Asahi Kasei), and China (Dongyue)",
+                "status": "estimated",
+                "locator": "US DOE H2 Deep Dive pp. 27–30; EU JRC132889 p. 38"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ti-kroll-sponge-ptl",
+          "name": "Chlorination & Kroll Reduction → Titanium Sponge & Sintered Ti Fiber PTL",
+          "feedstock": "Ilmenite / rutile titanium mineral concentrates (TiO₂)",
+          "intermediate": "Titanium tetrachloride (TiCl₄) reduced by molten magnesium (Kroll process)",
+          "refinedForm": "Metallic titanium sponge → sintered titanium fiber felt PTL & Ti bipolar plate sheet",
+          "formula": "TiO₂ + 2 Cl₂ + 2 C → TiCl₄ · TiCl₄ + 2 Mg → Ti sponge",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "titanium",
+          "summary": "PEM anodes operate at highly oxidizing, acidic potentials where stainless steel corrodes, requiring titanium porous transport layers (PTLs) and Pt/Ti-coated bipolar plates. China produced 70.3% of global Kroll titanium sponge in 2025 (260/370 kt) and Japan 14.3% (53 kt); U.S. domestic sponge output fell to zero after its last 500 tpa Utah plant closed in 2024, leaving the U.S. 100% import-reliant (73–77% from Japan).",
+          "leaderMetric": {
+            "value": 70.3,
+            "unit": "%",
+            "display": "China 70.3% Ti sponge (260 / 370 kt) · Japan 14.3% · U.S. 0%",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+              "date": "2025",
+              "scope": "2025 global titanium sponge metal production (370,000 t world; 470,000 t capacity)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 200–201"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 70.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201",
+                "note": "Also primary supplier of titanium fiber felt cited in JRC p. 38"
+              },
+              "volume": {
+                "value": 260000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 14.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total (supplies 73–77% of U.S. imports)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF pp. 200–201"
+              },
+              "volume": {
+                "value": 53000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 6.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total (VSMPO-AVISMA)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 25000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Kazakhstan",
+              "sharePct": 4.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total (UKTMP)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 16000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Saudi Arabia",
+              "sharePct": 3.2,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total (AMIC Yanbu)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 12000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 0.1,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge production vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 300,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=200",
+                "date": "2025",
+                "scope": "Zero domestic titanium sponge output in 2025 after last 500 tpa Utah plant closed in 2024 (100% net import reliant)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 PDF pp. 200–201"
+              },
+              "volume": {
+                "value": 0,
+                "unit": "t Ti"
+              }
+            }
+          ]
+        }
+      ],
+      "subsegments": [
+        {
+          "id": "ti-sponge-refining",
+          "label": "Titanium sponge metal refining (Kroll process)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "titanium",
+          "unitNote": "Metric tonnes Ti sponge; 2025 world production = 370,000 t (470,000 t capacity)",
+          "globalTotal": {
+            "value": 370000,
+            "unit": "t Ti",
+            "display": "370,000 t Ti sponge",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+              "date": "2025",
+              "scope": "Global titanium sponge metal production",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 201"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 70.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge output vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 260000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 14.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge output vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 53000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 6.8,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge output vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 25000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Kazakhstan",
+              "sharePct": 4.3,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge output vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 16000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "Saudi Arabia",
+              "sharePct": 3.2,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "2025 titanium sponge output vs. 370,000 t world total",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 201"
+              },
+              "volume": {
+                "value": 12000,
+                "unit": "t Ti"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 0.0,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+                "date": "2025",
+                "scope": "Zero domestic titanium sponge output in 2025 (100% net import reliant)",
+                "status": "reported",
+                "locator": "USGS MCS 2026 PDF pp. 200–201"
+              },
+              "volume": {
+                "value": 0,
+                "unit": "t Ti"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pfsa-ionomer-refining",
+          "label": "PFSA proton-exchange ionomer (Nafion & equivalents)",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "fluorine",
+          "unitNote": "Share of global PFSA ionomer processed material supply (US DOE H2 Deep Dive p. 27)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-h2-doe-h2",
+                "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+                "date": "2022",
+                "scope": "U.S. share of global PFSA ionomer supply (Chemours Nafion, W.L. Gore)",
+                "status": "estimated",
+                "locator": "US DOE Fuel Cells & Electrolyzers Deep Dive p. 27"
+              }
+            },
+            {
+              "country": "Rest of World (EU, Japan, China)",
+              "sharePct": 40.0,
+              "provenance": {
+                "sourceId": "sc-h2-doe-h2",
+                "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+                "date": "2022",
+                "scope": "Non-U.S. PFSA ionomer suppliers (Syensqo, Fumatech, AGC, Asahi Kasei, Dongyue)",
+                "status": "estimated",
+                "locator": "US DOE H2 Deep Dive pp. 27–30"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "mcs",
+        "sc-h2-doe-h2",
+        "jrc-132889",
+        "sc-h2-valterra",
+        "sc-h2-sec-cc",
+        "sc-h2-sec-sbsw"
+      ]
+    },
+    {
+      "id": "ccm-bipolar-plates",
+      "order": 3,
+      "shortName": "CCMs, PTLs & bipolar plates",
+      "name": "Stage 3 · CCMs, PTLs & bipolar plates",
+      "accent": "#e3ba6d",
+      "tagline": "Catalyst-coated membranes (IrO₂ anode / Pt/C cathode), sintered Ti porous transport layers, and Pt/Ti bipolar plates",
+      "summary": "Unlike lithium-ion batteries or solar PV, PEM stack components are anchored in Europe, the United Kingdom, the United States, and Japan rather than China. The EU is the leading supplier of PEM electrolyser components (JRC p. 38), reinforced by Johnson Matthey's 3 GW/yr Royston UK CCM gigafactory, Heraeus Precious Metals in Hanau (low-Ir OER catalysts), Bekaert's Currento® sintered titanium fiber PTLs in Belgium, and Chemours/Gore in the U.S. Cutting anode iridium intensity by an order of magnitude (from ~0.34–2.0 mg Ir/W toward <0.1 mg Ir/W) is the central technical bottleneck to avoid exhausting global primary iridium supply.",
+      "variantFocus": {
+        "pem": "Integrates roll-to-roll coated IrO₂/PFSA/Pt-C catalyst-coated membranes (CCMs, baseline 2 mg/cm² IrO₂ + 1 mg/cm² Pt/C), 0.25 mm sintered Ti fiber PTLs, carbon-paper cathode GDLs, and 1.5 mm Pt/Ti-coated bipolar plates."
+      },
+      "bottleneckMetric": {
+        "value": 0.34,
+        "unit": "mg Ir/W",
+        "display": "0.34–2.0 mg Ir/W current Ir loading (10× thrifting needed by 2050)",
+        "provenance": {
+          "sourceId": "sc-h2-jm-clapp",
+          "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=1",
+          "date": "2023",
+          "scope": "Current state-of-the-art PEM Ir loading (0.34–2.0 mg Ir/W) must improve by an order of magnitude by 2050 alongside closed-loop recycling to reach 1.3 TW PEMWE using 20% of primary Ir supply",
+          "status": "estimated",
+          "locator": "Clapp et al. (Johnson Matthey), Catalysis Today 420 (2023) pp. 1–2"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 3.0,
+          "unit": "GW/yr",
+          "display": "EU/UK/US/JP lead CCMs (JM Royston 3 GW/yr · Heraeus · Bekaert PTL)",
+          "provenance": {
+            "sourceId": "sc-h2-jm-royston",
+            "url": "https://matthey.com/hydrogen-gigafactory",
+            "date": "2022-07-18",
+            "scope": "Johnson Matthey £80M Royston UK gigafactory built for 3 GW/yr PEM CCMs; JRC identifies EU as leading PEM component supplier alongside US, Japan, and China",
+            "status": "reported",
+            "locator": "Johnson Matthey Press Release (2022-07-18); EU JRC132889 p. 38"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "pem-ccm-ptl-components",
+          "label": "PEM catalyst-coated membranes (CCMs), Ti PTLs & bipolar plates",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "iridium",
+          "unitNote": "Regional processed-material & component leadership (EU JRC132889 pp. 38, 43; DOE H2 p. 27 — no global harmonized GW/yr CCM country split is publicly disclosed)",
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+                "date": "2023",
+                "scope": "JRC identifies EU as the #1 global supplier of PEM electrolyser components (and 14–29% of processed materials; Heraeus Hanau catalysts, Bekaert Belgium Ti PTL, Fumatech membranes); exact global % not tabulated",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 pp. 38, 43 (PDF pp. 41, 46)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-h2-doe-h2",
+                "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+                "date": "2022",
+                "scope": "Supplies 60% of PFSA ionomer, 20% of carbon cloth/paper GDLs, 27% of stainless steel, and 30% of carbon fiber; major CCM/MEA hub (Gore, Chemours, Nel, Plug)",
+                "status": "not-disclosed",
+                "locator": "US DOE H2 Deep Dive pp. 27–30; EU JRC132889 p. 38"
+              }
+            },
+            {
+              "country": "United Kingdom",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-h2-jm-royston",
+                "url": "https://matthey.com/hydrogen-gigafactory",
+                "date": "2022-07-18",
+                "scope": "Johnson Matthey 3 GW/yr Royston CCM gigafactory (expandable nearly 3×); global share not separately disclosed",
+                "status": "not-disclosed",
+                "locator": "Johnson Matthey Press Release (2022-07-18)"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+                "date": "2023",
+                "scope": "Key supplier of PEM membranes (AGC/Asahi Kasei), catalysts (Tanaka), and GDL/CCM components; global share not separately disclosed",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 38 (PDF p. 41)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "jrc-132889",
+                "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+                "date": "2023",
+                "scope": "Major supplier of sintered titanium fiber felt and expanding domestic PEM CCM lines from fuel-cell makers; global share not separately disclosed",
+                "status": "not-disclosed",
+                "locator": "EU JRC132889 p. 38; IEA GHR 2026 p. 100"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "jrc-132889",
+        "sc-h2-doe-h2",
+        "sc-h2-jm-clapp",
+        "sc-h2-jm-royston",
+        "sc-h2-bekaert",
+        "sc-h2-heraeus-h2giga"
+      ]
+    },
+    {
+      "id": "stack-manufacturing",
+      "order": 4,
+      "shortName": "PEM electrolyser stacks",
+      "name": "Stage 4 · PEM electrolyser stacks",
+      "accent": "#df8f6c",
+      "tagline": "Automated GW-scale PEM stack factories across Europe, North America, and China amid 2025–2026 consolidation",
+      "summary": "Global electrolyser manufacturing capacity surged to nearly 58 GW/yr in 2025 (China 60%, Europe 20%, United States 10%, RoW 10%), yet actual global output remained <5 GW (<10% utilization), forcing sharp industry consolidation—including Cummins's Q3 2025 full electrolyser goodwill impairment and halt to new sales. Crucially, China's >35 GW/yr capacity is overwhelmingly alkaline (>32 GW/yr) with only ~2.5 GW/yr PEM, leaving Europe (Siemens Energy/Air Liquide Berlin, ITM Power Sheffield) and the U.S. (Plug Power Rochester, Nel Wallingford) as the global leaders in commercial PEM stack manufacturing.",
+      "variantFocus": {
+        "pem": "Europe leads global PEM stack manufacturing and is projected to lead a near-doubling of global PEM capacity by 2030, whereas China's 60% overall electrolyser capacity is >90% alkaline (~2.5 GW/yr PEM)."
+      },
+      "bottleneckMetric": {
+        "value": 58.0,
+        "unit": "GW/yr",
+        "display": "~58 GW/yr total mfg capacity (<5 GW output) · China 60% total (only ~2.5 GW/yr PEM)",
+        "provenance": {
+          "sourceId": "sc-h2-iea-ghr-2026",
+          "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=94",
+          "date": "2025",
+          "scope": "2025 global electrolyser manufacturing capacity reached nearly 58 GW/yr (China 60% / >35 GW/yr incl. ~2.5 GW/yr PEM; Europe 20%; US 10%) vs. <5 GW actual output",
+          "status": "estimated",
+          "locator": "IEA Global Hydrogen Review 2026 pp. 94–95, 97, 100"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 20.0,
+          "unit": "%",
+          "display": "Europe (20% total mfg) leads PEM · China ~2.5 GW/yr PEM · US 10% total",
+          "provenance": {
+            "sourceId": "sc-h2-iea-ghr-2026",
+            "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+            "date": "2025",
+            "scope": "Europe holds 20% of total electrolyser mfg and leads global PEM stack production & 2030 PEM expansion; China holds ~2.5 GW/yr PEM",
+            "status": "estimated",
+            "locator": "IEA Global Hydrogen Review 2026 pp. 95, 97, 100; EU JRC132889 p. 38"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "global-electrolyser-mfg",
+          "label": "Total electrolyser stack manufacturing capacity (all technologies, 2025)",
+          "chemistries": [
+            "pem"
+          ],
+          "unitNote": "GW/yr nameplate manufacturing capacity in 2025; global total ≈ 58 GW/yr (actual 2025 output <5 GW)",
+          "globalTotal": {
+            "value": 58,
+            "unit": "GW/yr",
+            "display": "~58 GW/yr nameplate (<5 GW actual output)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=94",
+              "date": "2025",
+              "scope": "Global electrolyser manufacturing capacity increased from 46 GW/yr (2024) to nearly 58 GW/yr (2025); committed pipeline 64 GW/yr",
+              "status": "estimated",
+              "locator": "IEA Global Hydrogen Review 2026 pp. 94–96"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+                "date": "2025",
+                "scope": "China accounts for 60% (>35 GW/yr) of global electrolyser manufacturing: >32 GW/yr alkaline, ~2.5 GW/yr PEM, 0.1 GW/yr SOEC",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 pp. 95, 99–100"
+              },
+              "volume": {
+                "value": 35.0,
+                "unit": "GW/yr"
+              }
+            },
+            {
+              "country": "Europe",
+              "sharePct": 20.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+                "date": "2025",
+                "scope": "Europe accounts for 20% of global electrolyser manufacturing capacity and leads PEM stack production globally",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 pp. 95, 97; EU JRC132889 p. 38"
+              },
+              "volume": {
+                "value": 11.6,
+                "unit": "GW/yr"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+                "date": "2025",
+                "scope": "United States accounts for 10% of global electrolyser manufacturing capacity (Plug, Nel, EH2; Cummins exiting new sales)",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 pp. 95–96"
+              },
+              "volume": {
+                "value": 5.8,
+                "unit": "GW/yr"
+              }
+            },
+            {
+              "country": "Rest of World (incl. India & Japan)",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+                "date": "2025",
+                "scope": "Implied remainder (~10%), led by fast-expanding Indian assembly (reliant on imported membranes/catalysts/BPPs)",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 p. 95"
+              },
+              "volume": {
+                "value": 5.8,
+                "unit": "GW/yr"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-h2-iea-ghr-2026",
+        "jrc-132889",
+        "sc-h2-eu-obs",
+        "sc-h2-itm-sheffield",
+        "sc-h2-sec-plug",
+        "sc-h2-nel-wallingford",
+        "sc-h2-sec-cmi"
+      ]
+    },
+    {
+      "id": "system-integration",
+      "order": 5,
+      "shortName": "Electrolyser plant systems",
+      "name": "Stage 5 · Electrolyser plant systems",
+      "accent": "#d07a93",
+      "tagline": "Multi-100 MW to GW-scale balance-of-plant modules, rectifiers, purification, and green-H₂ deployments",
+      "summary": "Global installed water-electrolysis capacity doubled in 2025 to exceed 4 GW, with China capturing ~67% of cumulative installed capacity and ~75% of 2025 additions, while Europe (~17% cumulative) has nearly 2 GW under construction for 2026 (including Stegra's >700 MW plant in Sweden and Air Liquide's 200 MW Normand'Hy PEM plant in France). Installed system CAPEX remains sharply bifurcated: $500–1,100/kW for Chinese systems in China versus $1,900–2,500/kW for Western-made plants outside China, holding FIDs to ~28 GW by 2030.",
+      "variantFocus": {
+        "pem": "Favored for grid-interactive and direct-renewable projects in Europe and North America (Air Liquide Normand'Hy 200 MW, Plug Kingsland GA & St. Gabriel LA, Electric Hydrogen Infinium Roadrunner targeting ~$1,000/kW, ITM Alpha 50 targeting ~$1,200/kW)."
+      },
+      "bottleneckMetric": {
+        "value": 67.0,
+        "unit": "%",
+        "display": ">4 GW installed globally (2025) · China ~67% · Western CAPEX $1,900–2,500/kW",
+        "provenance": {
+          "sourceId": "sc-h2-iea-ghr-2026",
+          "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+          "date": "2025",
+          "scope": "Global installed electrolyser capacity exceeded 4 GW in 2025 (China ~two-thirds, Europe ~1/4 of China = ~17%); Western installed CAPEX $1,900–2,500/kW vs. China $500–1,100/kW",
+          "status": "estimated",
+          "locator": "IEA Global Hydrogen Review 2026 pp. 90, 98"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 2200,
+          "unit": "USD/kW",
+          "display": "$1,900–2,500/kW Western installed CAPEX vs. $500–1,100/kW China",
+          "provenance": {
+            "sourceId": "sc-h2-iea-ghr-2026",
+            "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=98",
+            "date": "2025",
+            "scope": "2025 installed CAPEX (stack + BoP + EPC + contingencies): Western-made outside China $1,900–2,500/kW (midpoint $2,200/kW) vs. Chinese-made in China $500–1,100/kW",
+            "status": "estimated",
+            "locator": "IEA Global Hydrogen Review 2026 pp. 97–98"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "installed-electrolyser-2025",
+          "label": "Cumulative installed electrolyser capacity (end-2025)",
+          "chemistries": [
+            "pem"
+          ],
+          "unitNote": "GW electrical input installed globally by end-2025 (>4 GW total; ~2.5 GW more under construction for 2026, 90% in China & Europe)",
+          "globalTotal": {
+            "value": 4.0,
+            "unit": "GW",
+            "display": ">4 GW installed end-2025 (~28 GW at FID for 2030)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "Global cumulative installed electrolyser capacity doubled in 2025 to exceed 4 GW; ~28 GW have reached FID targeting 2030",
+              "status": "estimated",
+              "locator": "IEA Global Hydrogen Review 2026 pp. 90, 93"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 67.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+                "date": "2025",
+                "scope": "China accounted for around two-thirds (~67%) of global installed capacity end-2025 and nearly three-quarters of 2025 additions",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 p. 90"
+              }
+            },
+            {
+              "country": "Europe",
+              "sharePct": 17.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+                "date": "2025",
+                "scope": "Europe is the #2 market at one-quarter of China's installed base (~17% global), with ~2 GW under construction for 2026 (incl. Stegra >700 MW)",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 pp. 90–91"
+              }
+            },
+            {
+              "country": "United States & Rest of World",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-h2-iea-ghr-2026",
+                "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+                "date": "2025",
+                "scope": "Implied remainder (~16%); US contributed >10% of 2025 additions alongside pilots in India (25 MW), Uzbekistan (20 MW), Japan (16 MW), Namibia (12 MW)",
+                "status": "estimated",
+                "locator": "IEA GHR 2026 pp. 90–91"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-h2-iea-ghr-2026",
+        "sc-h2-eu-obs",
+        "sc-h2-sec-plug"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "PGM catalyst recovery",
+      "name": "Stage 6 · PGM catalyst recovery",
+      "accent": "#8ba8d9",
+      "tagline": "Closed-loop hydrometallurgical & pyrometallurgical recovery of iridium and platinum (>95% technical yield)",
+      "summary": "Unlike rare-earth magnets, PEM catalysts benefit from high intrinsic metal value (~$4,400/oz Ir in 2025) and mature precious-metal refining infrastructure in Europe, the UK, and North America (Heraeus Hanau, Johnson Matthey, Umicore Hoboken, Sibanye-Stillwater Columbus). Lab and industrial processes already demonstrate up to 97% iridium recovery from end-of-life MEAs—far above historical 40–50% open-loop industrial Ir recycling—and Johnson Matthey modeling shows closed-loop recycling by 2035 expands 2050 installable PEM capacity ~2.7× (to 1.3 TW). However, actual EoL PEM scrap volumes remain negligible today because MW-scale stacks carry ~10-year MEA lifetimes and will only retire at scale after 2030.",
+      "variantFocus": {
+        "pem": "Closed-loop OEM/refiner take-back of spent CCMs, MEAs, Ti PTLs, and Pt-coated bipolar plates (e.g., Heraeus + Siemens Energy H2Giga) targets >95% Ir & Pt recovery; current global PGM recycling (~140 t Pd+Pt in 2025, +17% YoY) is still driven overwhelmingly by spent automotive catalytic converters."
+      },
+      "bottleneckMetric": {
+        "value": 97.0,
+        "unit": "%",
+        "display": "Up to 97% technical Ir recovery · ~2.7× 2050 PEM scale · tangible EoL post-2030",
+        "provenance": {
+          "sourceId": "sc-h2-jm-clapp",
+          "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=4",
+          "date": "2023",
+          "scope": "Carmo et al. demonstrated 97% Ir recovery from PEM MEAs (vs. 40–50% historical industrial Ir & 50–70% open-loop autocatalyst PGMs); closed-loop recycling by 2035 boosts 2050 PEM capacity ~2.7×",
+          "status": "reported",
+          "locator": "Clapp et al. (Johnson Matthey), Catalysis Today 420 (2023) pp. 1, 4; EU JRC132889 p. 43"
+        }
+      },
+      "variantMetrics": {
+        "pem": {
+          "value": 140000,
+          "unit": "kg PGM",
+          "display": "~140 t/yr global Pd+Pt scrap (+17% YoY in 2025) · EoL PEM <1% today",
+          "provenance": {
+            "sourceId": "mcs",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+            "date": "2025",
+            "scope": "2025 global secondary recovery of Pd+Pt (~140,000 kg incl. 58,600 kg U.S. autocatalysts); IEA reports +17% YoY global PGM recycling in 2025; JRC notes EoL PEM volumes materialize post-2030",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 PDF p. 148; IEA GCMO 2026 p. 193; EU JRC132889 p. 43"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "pgm-secondary-recovery",
+          "label": "PGM secondary refining & PEM closed-loop recovery benchmarks",
+          "chemistries": [
+            "pem"
+          ],
+          "materialId": "iridium",
+          "unitNote": "Global Pd+Pt scrap recovery ≈ 140,000 kg in 2025 (USGS MCS p. 148); U.S. autocatalyst recovery = 58,600 kg (41.9%); EoL PEM scrap scales post-2030",
+          "globalTotal": {
+            "value": 140000,
+            "unit": "kg Pd+Pt",
+            "display": "~140,000 kg/yr global Pd+Pt recycled (+17% YoY)",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+              "date": "2025",
+              "scope": "Estimated global secondary recovery of palladium and platinum from new and old scrap in 2025",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 148; IEA GCMO 2026 p. 193"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 41.9,
+              "provenance": {
+                "sourceId": "mcs",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+                "date": "2025",
+                "scope": "U.S. autocatalyst scrap recovered ~50,000 kg Pd + 8,600 kg Pt = 58,600 kg vs. ~140,000 kg world total (Sibanye-Stillwater Columbus recycled 308,617 3E oz in 2025)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 PDF p. 148; Sibanye-Stillwater FY2025 20-F"
+              },
+              "volume": {
+                "value": 58600,
+                "unit": "kg Pd+Pt"
+              }
+            },
+            {
+              "country": "European Union & United Kingdom",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-h2-heraeus-h2giga",
+                "url": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-developing-next-generation-recycling-technologies-for-h2giga-initiative-to-support-hydrogen-ramp-up/",
+                "date": "2022-02-23",
+                "scope": "Leading global closed-loop PEM PGM recycling refiners (Heraeus Hanau H2Giga, Umicore Hoboken, Johnson Matthey UK); country-level scrap share not separately tabulated in MCS 2026",
+                "status": "not-disclosed",
+                "locator": "Heraeus H2Giga Press Release (2022-02-23); Umicore 2026; EU JRC132889 p. 43"
+              }
+            },
+            {
+              "country": "Japan & Rest of World",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "iea-gcmo-2026",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=193",
+                "date": "2025",
+                "scope": "Includes Japanese (Tanaka/Furuya), South African, and Chinese PGM secondary refiners; global PGM recycling grew +17% YoY in 2025",
+                "status": "not-disclosed",
+                "locator": "IEA GCMO 2026 p. 193"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-h2-jm-clapp",
+        "mcs",
+        "iea-gcmo-2026",
+        "jrc-132889",
+        "sc-h2-heraeus-h2giga",
+        "sc-h2-heraeus-rec",
+        "sc-h2-umicore",
+        "sc-h2-sec-sbsw"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-valterra-rustenburg",
+      "company": "Valterra Platinum Ltd.",
+      "name": "Rustenburg Smelters, Base Metals & Precious Metals Refinery (PMR)",
+      "city": "Rustenburg, North West",
+      "country": "South Africa",
+      "lat": -25.67,
+      "lon": 27.24,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Bushveld & Unki PGM concentrates → refined Pt, Pd, Rh, Ru & Ir metals",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "Moz PGM/yr",
+        "display": "World's largest integrated Bushveld smelter–BMR–PMR network (site Ir tonnage not disclosed)",
+        "provenance": {
+          "sourceId": "sc-h2-valterra",
+          "url": "https://www.valterraplatinum.com/mine-to-market/processing-operations/",
+          "date": "2025",
+          "scope": "Demerged from Anglo American Platinum; operates Rustenburg, Swartklip, Polokwane, and Unki smelters feeding Rustenburg BMR & chlorine-SX Precious Metals Refinery (Pt, Pd, Rh, Ru, Ir)",
+          "status": "not-disclosed",
+          "locator": "Valterra Platinum Processing Operations Overview"
+        }
+      },
+      "notes": "Cornerstone primary refiner of global platinum and iridium supplying European, UK, Japanese, and U.S. PEM catalyst manufacturers."
+    },
+    {
+      "id": "fac-sbsw-marikana",
+      "company": "Sibanye-Stillwater Ltd.",
+      "name": "Marikana & Rustenburg SA PGM Mines / Brakpan PMR",
+      "city": "Marikana / Brakpan, North West & Gauteng",
+      "country": "South Africa",
+      "lat": -25.7,
+      "lon": 27.47,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "UG2/Merensky ore → refined Pt, Pd, Rh, Ir & Ru precious metals",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 1725,
+        "unit": "koz 4E/yr",
+        "display": "1,725 koz 4E PGM produced in 2025 (1,070 koz Pt + Ir/Ru co-products)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-sbsw",
+          "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+          "date": "2026-04-24",
+          "scope": "FY2025 SA PGM operations milled 36.5 Mt ore producing 1,725 koz 4E PGM (1,070 koz Pt, 536 koz Pd) plus iridium and ruthenium refined at Brakpan PMR",
+          "status": "reported",
+          "locator": "Sibanye-Stillwater FY2025 Form 20-F (SA PGM Operations & PMR)"
+        }
+      },
+      "notes": "Major integrated South African PGM miner-refiner delivering refined platinum and iridium directly from the Bushveld Complex."
+    },
+    {
+      "id": "fac-sbsw-stillwater",
+      "company": "Sibanye-Stillwater Ltd.",
+      "name": "Stillwater & East Boulder PGM Mines",
+      "city": "Nye, Stillwater County, Montana",
+      "country": "United States",
+      "lat": 45.39,
+      "lon": -109.88,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "J-M Reef PGM ore → 2E PGM concentrate (smelted at Columbus, MT)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 1800,
+        "unit": "kg Pt/yr",
+        "display": "1,800 kg U.S. Pt (2025; Stillwater West on care & maintenance)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-sbsw",
+          "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+          "date": "2026-04-24",
+          "scope": "Only primary PGM mining operation in the United States; Stillwater West placed on care and maintenance end-2024, reducing U.S. 2025 Pt output 40% to 1,800 kg",
+          "status": "reported",
+          "locator": "Sibanye-Stillwater FY2025 Form 20-F; USGS MCS 2026 PDF p. 149"
+        }
+      },
+      "notes": "Illustrates North America's acute primary PGM scarcity: even operating mines supply ~1.1% of global Pt and minimal primary iridium."
+    },
+    {
+      "id": "fac-chemours-fayetteville",
+      "company": "The Chemours Company",
+      "name": "Fayetteville Works (Nafion™ PFSA Membrane Hub)",
+      "city": "Fayetteville, North Carolina",
+      "country": "United States",
+      "lat": 34.84,
+      "lon": -78.83,
+      "stageId": "chemical-refining",
+      "secondaryStageIds": [
+        "ccm-bipolar-plates"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "HF + fluorinated monomers → Nafion™ PFSA ionomer & proton-exchange membranes",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "m²/yr",
+        "display": "Flagship Nafion™ PFSA site (U.S. ~60% global ionomer; plant m² not disclosed)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-cc",
+          "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
+          "date": "2026-02-24",
+          "scope": "Chemours Advanced Performance Materials manufactures Nafion membranes for hydrogen electrolyzers, fuel cells, and chlor-alkali at Fayetteville Works NC; site capacity not disclosed in 10-K",
+          "status": "not-disclosed",
+          "locator": "Chemours FY2025 Form 10-K, Item 1 (APM Segment); US DOE H2 Deep Dive pp. 27, 69"
+        }
+      },
+      "notes": "Global anchor of PFSA proton-exchange membrane chemistry alongside Chemours's BWT FUMATECH Mobility JV."
+    },
+    {
+      "id": "fac-jm-royston",
+      "company": "Johnson Matthey plc",
+      "name": "Royston Hydrogen Technologies CCM Gigafactory",
+      "city": "Royston, Hertfordshire",
+      "country": "United Kingdom",
+      "lat": 52.05,
+      "lon": -0.02,
+      "stageId": "ccm-bipolar-plates",
+      "secondaryStageIds": [
+        "chemical-refining",
+        "recycling"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "IrO₂ / Pt catalysts → 3 GW/yr PEM catalyst-coated membranes (CCMs)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 3.0,
+        "unit": "GW/yr",
+        "display": "3 GW/yr initial PEM CCM capacity (expandable nearly 3×)",
+        "provenance": {
+          "sourceId": "sc-h2-jm-royston",
+          "url": "https://matthey.com/hydrogen-gigafactory",
+          "date": "2022-07-18",
+          "scope": "£80M UK government-backed gigafactory at Royston initially producing 3 GW/yr of PEM CCMs with site footprint to nearly triple capacity for fuel cells and green hydrogen electrolysers",
+          "status": "reported",
+          "locator": "Johnson Matthey Press Release (2022-07-18)"
+        }
+      },
+      "notes": "World-leading PGM electrocatalyst and CCM manufacturing hub co-located with Johnson Matthey's UK PGM refining and recycling science center."
+    },
+    {
+      "id": "fac-heraeus-hanau",
+      "company": "Heraeus Precious Metals GmbH",
+      "name": "Hanau Precious Metals Catalyst & H2Giga Recycling Campus",
+      "city": "Hanau, Hesse",
+      "country": "Germany",
+      "lat": 50.13,
+      "lon": 8.93,
+      "stageId": "ccm-bipolar-plates",
+      "secondaryStageIds": [
+        "chemical-refining",
+        "recycling"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Low-Ir IrO₂/IrRu anode catalysts, Pt/C catalysts & closed-loop MEA Ir/Pt recycling",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "GW/yr eq.",
+        "display": "Commercial low-Ir PEM catalyst & closed-loop PGM recovery (site GW not disclosed)",
+        "provenance": {
+          "sourceId": "sc-h2-heraeus-h2giga",
+          "url": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-developing-next-generation-recycling-technologies-for-h2giga-initiative-to-support-hydrogen-ramp-up/",
+          "date": "2022-02-23",
+          "scope": "Hanau headquarters manufactures thrifted Ir/Pt PEM electrocatalysts and develops industrial closed-loop Ir/Pt electrolyser recycling with Siemens Energy under Germany's BMBF H2Giga",
+          "status": "not-disclosed",
+          "locator": "Heraeus Precious Metals Press Release (2022-02-23) & Circular Hydrogen Overview"
+        }
+      },
+      "notes": "European powerhouse combining iridium thrifting chemistry with closed-loop recovery of Ir and Pt from spent PEM CCMs, PTLs, and bipolar plates."
+    },
+    {
+      "id": "fac-bekaert-zwevegem",
+      "company": "NV Bekaert SA",
+      "name": "Zwevegem Currento® Sintered Titanium Fiber PTL Plant",
+      "city": "Zwevegem, West Flanders",
+      "country": "Belgium",
+      "lat": 50.81,
+      "lon": 3.34,
+      "stageId": "ccm-bipolar-plates",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Sintered titanium metal fiber Porous Transport Layers (Currento® PTL)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "GW/yr eq.",
+        "display": "Industrial-scale Currento® sintered Ti fiber PTL (site GW capacity not disclosed on datasheet)",
+        "provenance": {
+          "sourceId": "sc-h2-bekaert",
+          "url": "https://www.bekaert.com/en/products/energy-utilities/alternative-energy/currento-porous-transport-layer-for-hydrogen-production",
+          "date": "2025",
+          "scope": "Bekaert produces Currento sintered titanium fiber porous transport layers for PEM water electrolysis in Zwevegem, addressing Europe's titanium fiber felt bottleneck cited by JRC",
+          "status": "not-disclosed",
+          "locator": "Bekaert Currento® Product Overview; EU JRC132889 p. 38"
+        }
+      },
+      "notes": "Key European non-Chinese manufacturer of corrosion-resistant sintered titanium fiber anode PTLs for PEM electrolysers."
+    },
+    {
+      "id": "fac-siemens-berlin",
+      "company": "Siemens Energy AG & Air Liquide JV",
+      "name": "Berlin PEM Electrolyzer Gigafactory",
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.53,
+      "lon": 13.34,
+      "stageId": "stack-manufacturing",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Automated Silyzer 300 PEM electrolyser stack modules",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 1.0,
+        "unit": "GW/yr",
+        "display": "1 GW/yr initial → 3 GW/yr ramp (delivered 9/12 stacks to Normand'Hy Sept 2025)",
+        "provenance": {
+          "sourceId": "sc-h2-eu-obs",
+          "url": "https://observatory.clean-hydrogen.europa.eu/media/news/siemens-energy-delivers-first-electrolysers-air-liquides-200mw-plant",
+          "date": "2025-09-24",
+          "scope": "Berlin automated PEM gigafactory (1 GW/yr initial scaling toward 3 GW/yr) delivered first 9 of 12 PEM arrays to Air Liquide's 200 MW Normand'Hy project in Sept 2025",
+          "status": "reported",
+          "locator": "European Hydrogen Observatory (2025-09-24)"
+        }
+      },
+      "notes": "Continental Europe's flagship robotic PEM stack factory anchoring EU leadership in commercial PEM electrolyser manufacturing."
+    },
+    {
+      "id": "fac-itm-sheffield",
+      "company": "ITM Power plc",
+      "name": "Bessemer Park PEM Electrolyser Gigafactory",
+      "city": "Sheffield, South Yorkshire",
+      "country": "United Kingdom",
+      "lat": 53.4,
+      "lon": -1.42,
+      "stageId": "stack-manufacturing",
+      "secondaryStageIds": [
+        "system-integration"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "PEM electrolyser stacks (Chronos) & 50 MW Alpha 50 modular systems",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 1.0,
+        "unit": "GW/yr",
+        "display": "1 GW/yr (1,000 MW/yr) semi-automated PEM factory (Alpha 50 target ~$1,200/kW)",
+        "provenance": {
+          "sourceId": "sc-h2-itm-sheffield",
+          "url": "https://itm-power.com/news/launch-of-uk-hydrogen-strategy-at-official-opening-of-bessemer-park-gigafactory",
+          "date": "2021-08-17",
+          "scope": "1 GW/yr PEM electrolyser factory opened Aug 2021 with 5 MW factory acceptance testing; IEA GHR 2026 notes ITM's 50 MW Alpha 50 PEM system targeting ~$1,200/kW",
+          "status": "reported",
+          "locator": "ITM Power Bessemer Park Release (2021-08-17); IEA GHR 2026 p. 98"
+        }
+      },
+      "notes": "UK's flagship PEM stack manufacturing site driving next-generation modular CAPEX reductions."
+    },
+    {
+      "id": "fac-plug-rochester",
+      "company": "Plug Power Inc.",
+      "name": "Rochester PEM Electrolyzer & MEA Gigafactory",
+      "city": "Rochester, New York",
+      "country": "United States",
+      "lat": 43.1,
+      "lon": -77.67,
+      "stageId": "stack-manufacturing",
+      "secondaryStageIds": [
+        "ccm-bipolar-plates"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "5 MW & 10 MW PEM electrolyser stacks and membrane electrode assemblies",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 184,
+        "unit": "MW/yr sold",
+        "display": "184 MW-eq electrolyser units sold in FY2025 (155,979 sq ft Rochester plant)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-plug",
+          "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm",
+          "date": "2026-03-02",
+          "scope": "Operates 155,979 sq ft electrolyser stack gigafactory in Rochester NY; sold 184 one-megawatt equivalent electrolyser units in FY2025 (up from 153 in FY2024)",
+          "status": "reported",
+          "locator": "Plug Power FY2025 Form 10-K, Items 1, 2 & 7"
+        }
+      },
+      "notes": "Largest operating U.S. PEM stack manufacturing complex, supplying 5 MW/10 MW building blocks to North American, European, and Australian green hydrogen plants."
+    },
+    {
+      "id": "fac-nel-wallingford",
+      "company": "Nel ASA (Nel Hydrogen US)",
+      "name": "Wallingford Automated PEM Electrolyser Plant",
+      "city": "Wallingford, Connecticut",
+      "country": "United States",
+      "lat": 41.49,
+      "lon": -72.81,
+      "stageId": "stack-manufacturing",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Automated PEM electrolyser stacks (M-Series & container systems)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 500,
+        "unit": "MW/yr",
+        "display": "Expanded to 500 MW/yr automated PEM stack line (from ~50 MW)",
+        "provenance": {
+          "sourceId": "sc-h2-nel-wallingford",
+          "url": "https://nelhydrogen.com/press-release/nel-asa-expanding-production-capacity-in-wallingford/",
+          "date": "2023-02",
+          "scope": "NOK ~260M expansion scaling Wallingford CT automated PEM manufacturing toward 500 MW/yr annual stack capacity",
+          "status": "reported",
+          "locator": "Nel ASA Press Release (Wallingford Expansion)"
+        }
+      },
+      "notes": "Norwegian pioneer Nel ASA's dedicated U.S. PEM manufacturing hub with >30 years of proton-exchange electrolysis heritage."
+    },
+    {
+      "id": "fac-cummins-fridley",
+      "company": "Cummins Inc. (Accelera)",
+      "name": "Fridley (MN) & Oevel (Belgium) Electrolyzer Operations",
+      "city": "Fridley, Minnesota",
+      "country": "United States",
+      "lat": 45.09,
+      "lon": -93.26,
+      "stageId": "stack-manufacturing",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "HyLYZER® PEM electrolyser stacks (halting new commercial sales)",
+      "facilityState": "paused",
+      "capacity": {
+        "value": null,
+        "unit": "MW/yr",
+        "display": "Full goodwill impairment Q3 2025 · halting new commercial electrolyser sales",
+        "provenance": {
+          "sourceId": "sc-h2-sec-cmi",
+          "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+          "date": "2026-02-10",
+          "scope": "Cummins fully impaired all electrolyzer goodwill in Q3 2025 and decided in Q4 2025 to stop new commercial activity in electrolyzers while fulfilling existing customer commitments",
+          "status": "not-disclosed",
+          "locator": "Cummins FY2025 Form 10-K, Item 1 (Accelera Segment, p. 9) & Note 22; IEA GHR 2026 p. 96"
+        }
+      },
+      "notes": "Stark emblem of 2025–2026 electrolyser industry consolidation caused by <10% global factory utilization and lagging project FIDs."
+    },
+    {
+      "id": "fac-airliquide-normandhy",
+      "company": "Air Liquide S.A.",
+      "name": "Normand'Hy 200 MW Renewable PEM Hydrogen Plant",
+      "city": "Port-Jérôme-sur-Seine, Normandy",
+      "country": "France",
+      "lat": 49.48,
+      "lon": 0.54,
+      "stageId": "system-integration",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "200 MW industrial PEM electrolysis system for refining & chemical decarbonization",
+      "facilityState": "under-construction",
+      "capacity": {
+        "value": 200,
+        "unit": "MW",
+        "display": "200 MW PEM plant (first 9 of 12 Siemens Energy stacks delivered Sept 2025)",
+        "provenance": {
+          "sourceId": "sc-h2-eu-obs",
+          "url": "https://observatory.clean-hydrogen.europa.eu/media/news/siemens-energy-delivers-first-electrolysers-air-liquides-200mw-plant",
+          "date": "2025-09-24",
+          "scope": "One of Europe's largest PEM electrolyser plants under construction, receiving 12 PEM arrays from the Siemens Energy/Air Liquide Berlin gigafactory",
+          "status": "reported",
+          "locator": "European Hydrogen Observatory (2025-09-24); IEA GHR 2026 p. 91"
+        }
+      },
+      "notes": "Flagship European IPCEI-backed PEM industrial deployment demonstrating Europe's Berlin-to-Normandy integrated stack-to-plant corridor."
+    },
+    {
+      "id": "fac-plug-stgabriel",
+      "company": "Plug Power Inc. / Hidrogenii JV (with Olin)",
+      "name": "St. Gabriel (LA) & Kingsland (GA) Liquid Hydrogen Plants",
+      "city": "St. Gabriel, Louisiana (with Kingsland, Georgia)",
+      "country": "United States",
+      "lat": 30.25,
+      "lon": -91.1,
+      "stageId": "system-integration",
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Liquid clean hydrogen plants using Plug PEM electrolysers & liquefiers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 15,
+        "unit": "t H₂/day",
+        "display": "15 tons/day liquid H₂ at St. Gabriel (commissioned Apr 2025) + Kingsland GA (882k sq ft)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-plug",
+          "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm",
+          "date": "2026-03-02",
+          "scope": "Hidrogenii JV (50% Plug / 50% Olin) commissioned 15-ton-per-day liquid H2 plant at St. Gabriel LA in April 2025 alongside wholly owned Kingsland GA and Charleston TN plants",
+          "status": "reported",
+          "locator": "Plug Power FY2025 Form 10-K, Item 1 (p. 9) & Item 2 (Properties)"
+        }
+      },
+      "notes": "Commercial U.S. liquid hydrogen production network demonstrating integrated PEM stack, liquefaction, and cryogenic distribution systems."
+    },
+    {
+      "id": "fac-umicore-hoboken",
+      "company": "Umicore S.A.",
+      "name": "Hoboken Precious Metals Refining & PGM Recovery Complex",
+      "city": "Hoboken, Antwerp",
+      "country": "Belgium",
+      "lat": 51.17,
+      "lon": 4.35,
+      "stageId": "recycling",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Spent PGM catalysts, PEM scrap & e-waste → refined Ir, Pt, Pd & Rh",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t PGM/yr",
+        "display": "Flagship European precious-metals & PGM smelter-refiner (site PGM tonnage not disclosed)",
+        "provenance": {
+          "sourceId": "sc-h2-umicore",
+          "url": "https://www.umicore.com/storage/umicore/investor-presentation-august-2026.pdf",
+          "date": "2026-08",
+          "scope": "Umicore's Hoboken precious metals refining plant is one of the world's largest complex precious-metal and PGM recycling hubs; site-level Ir/Pt tonnage not broken out",
+          "status": "not-disclosed",
+          "locator": "Umicore Investor Presentation (Aug 2026)"
+        }
+      },
+      "notes": "Anchors Europe's circular precious-metals infrastructure capable of closed-loop recovery of platinum and iridium from PEM MEAs."
+    },
+    {
+      "id": "fac-sbsw-columbus",
+      "company": "Sibanye-Stillwater Ltd.",
+      "name": "Columbus Metallurgical Complex (U.S. PGM Recycling Hub)",
+      "city": "Columbus, Stillwater County, Montana",
+      "country": "United States",
+      "lat": 45.64,
+      "lon": -109.25,
+      "stageId": "recycling",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "pem"
+      ],
+      "productForm": "Spent catalytic converters & industrial PGM catalysts → recycled 3E PGM filter cake",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 308.6,
+        "unit": "koz 3E/yr",
+        "display": "308,617 3E oz PGMs recycled in 2025 (10.2 t/day catalyst feed)",
+        "provenance": {
+          "sourceId": "sc-h2-sec-sbsw",
+          "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+          "date": "2026-04-24",
+          "scope": "One of the world's largest PGM recyclers; FY2025 US PGM recycling produced 308,617 3E oz (Pt/Pd/Rh) feeding 10.2 tonnes/day of spent autocatalysts and industrial catalysts",
+          "status": "reported",
+          "locator": "Sibanye-Stillwater FY2025 Form 20-F (US PGM Recycling)"
+        }
+      },
+      "notes": "Demonstrates North America's industrial PGM recycling backbone, positioned alongside Reldan (PA) and Metallix (NC) to absorb future PEM catalyst scrap."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-bushveld-eu-uk-pgm",
+      "fromLabel": "Rustenburg / Marikana, South Africa",
+      "fromCountry": "South Africa",
+      "fromLat": -25.67,
+      "fromLon": 27.24,
+      "toLabel": "Hanau / Royston / Hoboken, Europe & UK",
+      "toCountry": "Germany",
+      "toLat": 50.13,
+      "toLon": 8.93,
+      "fromStageId": "chemical-refining",
+      "toStageId": "ccm-bipolar-plates",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "Refined primary Ir & Pt sponge → IrO₂ anode / Pt-C cathode CCMs",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-h2-jm-clapp",
+        "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=2",
+        "date": "2023",
+        "scope": "Southern Africa supplies >90% of primary iridium (~7.5 t/yr) and South Africa 70.6% of platinum, refined in Bushveld PMRs and exported to European/UK catalyst and CCM makers",
+        "status": "estimated",
+        "locator": "Clapp et al. (2023) p. 2; USGS MCS 2026 PDF p. 149; Valterra Platinum 2025"
+      }
+    },
+    {
+      "id": "arc-mexico-us-fluorspar",
+      "fromLabel": "San Luis Potosí, Mexico",
+      "fromCountry": "Mexico",
+      "fromLat": 22.15,
+      "fromLon": -100.98,
+      "toLabel": "U.S. Gulf Coast HF / Fayetteville, NC",
+      "toCountry": "United States",
+      "toLat": 34.84,
+      "toLon": -78.83,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "Acid-grade fluorspar CaF₂ (64% of U.S. imports) → HF → Nafion™ PFSA",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "mcs",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=84",
+        "date": "2025",
+        "scope": "Mexico mines 15.0% of global fluorspar (1.5 Mt) and supplies 64% of U.S. fluorspar imports feeding U.S. HF and Chemours Nafion PFSA fluoropolymer plants",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 PDF pp. 84–85; Chemours FY2025 10-K"
+      }
+    },
+    {
+      "id": "arc-japan-us-ti",
+      "fromLabel": "Japan Titanium Sponge Smelters",
+      "fromCountry": "Japan",
+      "fromLat": 34.7,
+      "fromLon": 135.19,
+      "toLabel": "U.S. & European Ti PTL / BPP Fabricators",
+      "toCountry": "United States",
+      "toLat": 40.71,
+      "toLon": -74.01,
+      "fromStageId": "chemical-refining",
+      "toStageId": "ccm-bipolar-plates",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "Kroll titanium sponge (73–77% of U.S. imports) → Ti PTLs & bipolar plates",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "mcs",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=200",
+        "date": "2025",
+        "scope": "With U.S. domestic titanium sponge output at zero in 2025, Japan (14.3% global output, 53 kt) supplies 73–77% of U.S. imported titanium sponge",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 PDF pp. 200–201"
+      }
+    },
+    {
+      "id": "arc-us-eu-pfsa",
+      "fromLabel": "Fayetteville, North Carolina, USA",
+      "fromCountry": "United States",
+      "fromLat": 34.84,
+      "fromLon": -78.83,
+      "toLabel": "UK & EU CCM Gigafactories (Royston / Hanau)",
+      "toCountry": "United Kingdom",
+      "toLat": 52.05,
+      "toLon": -0.02,
+      "fromStageId": "chemical-refining",
+      "toStageId": "ccm-bipolar-plates",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "Nafion™ PFSA ionomer & reinforced membranes (~60% U.S. global share)",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-h2-doe-h2",
+        "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+        "date": "2022",
+        "scope": "United States supplies ~60% of global PFSA ionomer (Chemours Nafion, W.L. Gore) feeding European, UK, and global PEM CCM coating lines",
+        "status": "estimated",
+        "locator": "US DOE H2 Deep Dive pp. 27–30; Chemours FY2025 10-K"
+      }
+    },
+    {
+      "id": "arc-berlin-normandhy",
+      "fromLabel": "Berlin Gigafactory, Germany",
+      "fromCountry": "Germany",
+      "fromLat": 52.53,
+      "fromLon": 13.34,
+      "toLabel": "Normand'Hy (Port-Jérôme), France",
+      "toCountry": "France",
+      "toLat": 49.48,
+      "toLon": 0.54,
+      "fromStageId": "stack-manufacturing",
+      "toStageId": "system-integration",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "12 Silyzer 300 PEM electrolyser stack arrays → 200 MW plant",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-h2-eu-obs",
+        "url": "https://observatory.clean-hydrogen.europa.eu/media/news/siemens-energy-delivers-first-electrolysers-air-liquides-200mw-plant",
+        "date": "2025-09-24",
+        "scope": "Siemens Energy delivered the first 9 of 12 PEM electrolyser arrays from Berlin to Air Liquide's 200 MW Normand'Hy plant in Normandy in Sept 2025",
+        "status": "reported",
+        "locator": "European Hydrogen Observatory (2025-09-24)"
+      }
+    },
+    {
+      "id": "arc-rochester-eu-us",
+      "fromLabel": "Rochester, New York, USA",
+      "fromCountry": "United States",
+      "fromLat": 43.1,
+      "fromLon": -77.67,
+      "toLabel": "U.S. Gulf Coast (St. Gabriel) & Europe Deployments",
+      "toCountry": "United States",
+      "toLat": 30.25,
+      "toLon": -91.1,
+      "fromStageId": "stack-manufacturing",
+      "toStageId": "system-integration",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "5 MW & 10 MW PEM electrolyser modules (184 MW-eq sold FY2025)",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-h2-sec-plug",
+        "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm",
+        "date": "2026-03-02",
+        "scope": "Plug Power shipped 184 one-megawatt equivalent PEM electrolyser units in FY2025 (driven by European demand) alongside U.S. liquid hydrogen sites in LA, GA, and TN",
+        "status": "reported",
+        "locator": "Plug Power FY2025 Form 10-K, Items 1 & 7"
+      }
+    },
+    {
+      "id": "arc-eu-pgm-closedloop",
+      "fromLabel": "European PEM Electrolyser Fleets",
+      "fromCountry": "France",
+      "fromLat": 49.48,
+      "fromLon": 0.54,
+      "toLabel": "Hanau (Germany) & Hoboken (Belgium)",
+      "toCountry": "Germany",
+      "toLat": 50.13,
+      "toLon": 8.93,
+      "fromStageId": "system-integration",
+      "toStageId": "recycling",
+      "chemistries": [
+        "pem"
+      ],
+      "materialForm": "End-of-life PEM MEAs/CCMs & Ti PTLs → >95% closed-loop Ir & Pt recovery",
+      "kind": "documented",
+      "provenance": {
+        "sourceId": "sc-h2-heraeus-h2giga",
+        "url": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-developing-next-generation-recycling-technologies-for-h2giga-initiative-to-support-hydrogen-ramp-up/",
+        "date": "2022-02-23",
+        "scope": "Heraeus Precious Metals and Siemens Energy (BMBF H2Giga) plus Umicore Hoboken build closed-loop PGM take-back targeting up to 97% Ir recovery as stacks retire post-2030",
+        "status": "reported",
+        "locator": "Heraeus H2Giga Release; Clapp et al. 2023 p. 4; EU JRC132889 p. 43"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "European Union",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 6 · Global PEM stack, PTL & PGM recycling leader",
+      "summary": "Produces only 1%–4% of raw electrolyser minerals (zero domestic PGMs), yet leads the world in PEM components (Bekaert Ti PTLs, Heraeus catalysts), PEM stack manufacturing (20% of total global mfg; Berlin gigafactory), near-term deployment (~2 GW for 2026), and closed-loop PGM recovery (Heraeus Hanau, Umicore Hoboken).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": 2.5,
+            "unit": "%",
+            "display": "1%–4% raw materials · 1.4% CaF₂ (Spain) · 0% Ir",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=46",
+              "date": "2023",
+              "scope": "EU produces 1%–4% of raw materials needed for electrolysers (Spain 140 kt = 1.4% fluorspar; zero primary Ir/Pt reefs)",
+              "status": "estimated",
+              "locator": "EU JRC132889 p. 43 (PDF p. 46); USGS MCS 2026 PDF p. 85"
+            }
+          },
+          "role": "Nearly 100% import-reliant on primary PGMs and titanium ores"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": 21.5,
+            "unit": "%",
+            "display": "14%–29% processed materials (Heraeus, Fumatech, Syensqo)",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=46",
+              "date": "2023",
+              "scope": "EU produces 14%–29% of electrolyser processed materials (catalyst formulations, fluoropolymers), importing primary Ir/Pt and Ti sponge",
+              "status": "estimated",
+              "locator": "EU JRC132889 pp. 38, 43 (PDF pp. 41, 46)"
+            }
+          },
+          "role": "Major catalyst salt and specialty membrane refiner; zero Kroll Ti sponge"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "#1 global PEM component hub (Bekaert PTL, Heraeus)",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "JRC ranks EU as the #1 global supplier of PEM, alkaline, and SO electrolyser components",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38 (PDF p. 41)"
+            }
+          },
+          "role": "Global leader in sintered Ti fiber PTLs, coated bipolar plates, and low-Ir catalysts"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "dominant",
+          "metric": {
+            "value": 20.0,
+            "unit": "%",
+            "display": "20% total mfg · global PEM leader (Berlin 1→3 GW/yr)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "Europe accounts for 20% of global electrolyser mfg and leads global PEM stack production & 2030 PEM doubling",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 95, 97; EU JRC132889 p. 43"
+            }
+          },
+          "role": "Hosts >50% of large-scale electrolyser OEMs and leads commercial PEM stacks"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "major",
+          "metric": {
+            "value": 17.0,
+            "unit": "%",
+            "display": "~17% installed (2025) · ~2 GW under construction for 2026",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "Europe holds ~17% of global installed capacity end-2025 (59% PEM mix in EU) with ~2 GW under construction (Stegra >700 MW, Normand'Hy 200 MW)",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 90–91; EU JRC132889 p. 259"
+            }
+          },
+          "role": "World's #2 deployment hub backed by IPCEI & RED III RFNBO mandates"
+        },
+        {
+          "stageId": "recycling",
+          "level": "dominant",
+          "metric": {
+            "value": 97.0,
+            "unit": "%",
+            "display": "Heraeus Hanau H2Giga & Umicore Hoboken (>95% target)",
+            "provenance": {
+              "sourceId": "sc-h2-heraeus-h2giga",
+              "url": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-developing-next-generation-recycling-technologies-for-h2giga-initiative-to-support-hydrogen-ramp-up/",
+              "date": "2022-02-23",
+              "scope": "Premier global closed-loop PGM refining & PEM recycling base (up to 97% Ir recovery demonstrated; EoL volumes materialize post-2030)",
+              "status": "reported",
+              "locator": "Heraeus H2Giga Release; Clapp et al. 2023 p. 4; Umicore 2026"
+            }
+          },
+          "role": "Global leader in closed-loop iridium and platinum catalyst refining"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Alkaline giant with upstream Ti/CaF₂ dominance & 2.5 GW/yr PEM",
+      "summary": "Dominates global fluorspar (60.0%), ilmenite (34.0%), Kroll titanium sponge (70.3%), total electrolyser manufacturing (60%, >35 GW/yr), and installed electrolysis (~67% of >4 GW) at $500–1,100/kW CAPEX—but >90% of Chinese capacity is alkaline (>32 GW/yr), with PEM still at ~2.5 GW/yr and fully dependent on Southern African iridium.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 60.0,
+            "unit": "%",
+            "display": "60.0% CaF₂ · 34.0% ilmenite · 0% primary Ir",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+              "date": "2025",
+              "scope": "2025 Chinese shares in fluorspar (6/10 Mt) and ilmenite (3.2/9.4 Mt TiO2); lacks primary PGM reefs",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 85, 149, 203"
+            }
+          },
+          "role": "Dominant fluorspar and ilmenite miner; imports nearly all primary Pt and Ir"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 70.3,
+            "unit": "%",
+            "display": "70.3% Ti sponge (260 kt) · domestic HF & PFSA",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+              "date": "2025",
+              "scope": "2025 Chinese Kroll titanium sponge production (260/370 kt) plus integrated fluorochemicals (Dongyue PFSA)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 201"
+            }
+          },
+          "role": "Overwhelming global leader in titanium sponge and HF fluorochemicals"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Key Ti fiber felt supplier · scaling PEM CCMs",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "Identified by JRC as leading supplier of sintered titanium fiber felt; fuel-cell firms expanding domestic PEM CCMs",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38; IEA GHR 2026 p. 100"
+            }
+          },
+          "role": "Major Ti mesh/felt supplier; rapidly growing domestic PEM MEA entrants"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "dominant",
+          "metric": {
+            "value": 60.0,
+            "unit": "%",
+            "display": "60% total mfg (>35 GW/yr) · ~2.5 GW/yr PEM",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=100",
+              "date": "2025",
+              "scope": "China holds >35 GW/yr total electrolyser capacity (>32 GW/yr alkaline; ~2.5 GW/yr PEM) across ~200 firms facing severe overcapacity",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 95, 99–100"
+            }
+          },
+          "role": "Global scale & cost leader in alkaline stacks; fast-follower in PEM"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "dominant",
+          "metric": {
+            "value": 67.0,
+            "unit": "%",
+            "display": "~67% installed globally · $500–1,100/kW CAPEX",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "China accounts for ~two-thirds of global installed electrolysis (>4 GW) and ~75% of 2025 additions at $500–1,100/kW installed CAPEX",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 90, 98"
+            }
+          },
+          "role": "World's largest operating green hydrogen deployment market"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Growing PGM autocatalyst & chemical scrap refining",
+            "provenance": {
+              "sourceId": "iea-gcmo-2026",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=193",
+              "date": "2025",
+              "scope": "Part of global PGM recycling base (+17% YoY in 2025); dedicated EoL PEM volumes remain minimal",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026 p. 193"
+            }
+          },
+          "role": "Industrial PGM scrap refining; PEM closed-loop recovery still early"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 6 · PFSA membrane & PGM recycling hub with 10% stack mfg",
+      "summary": "Controls ~60% of global PFSA ionomer (Chemours Nafion, W.L. Gore), 10% of global electrolyser manufacturing (Plug Rochester, Nel Wallingford; Cummins exiting), and 41.9% of global autocatalyst Pd+Pt scrap recovery (Columbus MT), while relying 100% on imported fluorspar (64% Mexico), 100% on imported Ti sponge (73–77% Japan), and ~99% on foreign primary PGMs.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": 1.1,
+            "unit": "%",
+            "display": "1.1% Pt (1.8 t) · 0% CaF₂ · 1.1% ilmenite",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "U.S. Pt dropped 40% to 1,800 kg after Stillwater West care & maintenance; 100% net import reliant on fluorspar",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 84, 149, 203"
+            }
+          },
+          "role": "Single domestic PGM district (Montana); zero commercial fluorspar"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 60.0,
+            "unit": "%",
+            "display": "~60% global PFSA ionomer · 0% Ti sponge",
+            "provenance": {
+              "sourceId": "sc-h2-doe-h2",
+              "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+              "date": "2022",
+              "scope": "U.S. supplies ~60% of global PFSA ionomer (Chemours Fayetteville NC) and key Ir black/Pt-C catalysts, but 0 t domestic Ti sponge in 2025",
+              "status": "estimated",
+              "locator": "US DOE H2 Deep Dive p. 27; USGS MCS 2026 PDF pp. 200–201"
+            }
+          },
+          "role": "Global leader in PFSA ionomer & electrocatalysts; 100% Ti sponge import reliant"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "major",
+          "metric": {
+            "value": 20.0,
+            "unit": "%",
+            "display": "20% carbon-paper GDL · 30% C-fiber · Gore/Chemours",
+            "provenance": {
+              "sourceId": "sc-h2-doe-h2",
+              "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf#page=27",
+              "date": "2022",
+              "scope": "U.S. supplies 60% PFSA ionomer, 20% carbon cloth/paper GDL, 27% stainless steel, and 30% carbon fiber for PEM components",
+              "status": "estimated",
+              "locator": "US DOE H2 Deep Dive pp. 27–30"
+            }
+          },
+          "role": "Major global hub for Nafion/Gore membranes, GDLs, and MEAs"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "active",
+          "metric": {
+            "value": 10.0,
+            "unit": "%",
+            "display": "10% global mfg (Plug 184 MW sold; Nel 500 MW; Cummins paused)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "U.S. holds 10% of global electrolyser manufacturing capacity amid consolidation (Cummins halted new sales Q4 2025)",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 95–96; Plug & Cummins FY2025 10-Ks"
+            }
+          },
+          "role": "Significant PEM stack manufacturing hub (NY, CT, MA) facing policy headwinds"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "active",
+          "metric": {
+            "value": 10.0,
+            "unit": "%",
+            "display": ">10% of 2025 additions (Plug LA/GA · EH2 Roadrunner)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "U.S. contributed >10% of 2025 global electrolyser additions (Plug 15 TPD St. Gabriel LA commissioned Apr 2025; EH2 Infinium Roadrunner under construction)",
+              "status": "estimated",
+              "locator": "IEA GHR 2026 pp. 90, 98; Plug FY2025 10-K"
+            }
+          },
+          "role": "Commercial liquid green H₂ & synthetic-fuel PEM deployments"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": 41.9,
+            "unit": "%",
+            "display": "58.6 t U.S. Pd+Pt scrap · Columbus 308.6 koz 3E",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+              "date": "2025",
+              "scope": "U.S. autocatalyst recovery = 58,600 kg Pd+Pt vs. ~140,000 kg world; Sibanye-Stillwater Columbus recycled 308,617 3E oz in 2025",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 148; Sibanye-Stillwater FY2025 20-F"
+            }
+          },
+          "role": "Premier North American PGM recycling complex ready for PEM scrap"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 6 · Global CCM, PGM catalyst & 1 GW PEM stack hub",
+      "summary": "Combines Johnson Matthey's 3 GW/yr Royston CCM gigafactory and PGM refining/recycling labs with ITM Power's 1 GW/yr Bessemer Park Sheffield PEM stack factory, making the UK a cornerstone of non-Chinese PEM electrolysis despite zero primary PGM mining.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% PGM, Ti ore & fluorspar mining",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "No primary PGM, titanium concentrate, or major fluorspar mining",
+              "status": "reported",
+              "locator": "USGS MCS 2026 PDF pp. 85, 149, 203"
+            }
+          },
+          "role": "Imports refined PGMs, membranes, and titanium"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Johnson Matthey PGM catalyst chemistry & refining",
+            "provenance": {
+              "sourceId": "sc-h2-jm-clapp",
+              "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=1",
+              "date": "2023",
+              "scope": "Johnson Matthey Royston/Brimsdown is a world leader in IrO2/Pt electrocatalyst synthesis and PGM chemical refining (tonnage not disclosed)",
+              "status": "not-disclosed",
+              "locator": "Clapp et al. (Johnson Matthey) 2023; JM 2022"
+            }
+          },
+          "role": "Global center for IrO₂ anode thrifting R&D and PGM catalyst salts"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "major",
+          "metric": {
+            "value": 3.0,
+            "unit": "GW/yr",
+            "display": "3 GW/yr CCM gigafactory (Johnson Matthey Royston)",
+            "provenance": {
+              "sourceId": "sc-h2-jm-royston",
+              "url": "https://matthey.com/hydrogen-gigafactory",
+              "date": "2022-07-18",
+              "scope": "£80M Royston gigafactory built for 3 GW/yr PEM CCMs with expansion capacity nearly 3×",
+              "status": "reported",
+              "locator": "Johnson Matthey Press Release (2022-07-18)"
+            }
+          },
+          "role": "World's flagship dedicated gigawatt-scale PEM CCM factory"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "major",
+          "metric": {
+            "value": 1.0,
+            "unit": "GW/yr",
+            "display": "1 GW/yr PEM factory (ITM Power Sheffield)",
+            "provenance": {
+              "sourceId": "sc-h2-itm-sheffield",
+              "url": "https://itm-power.com/news/launch-of-uk-hydrogen-strategy-at-official-opening-of-bessemer-park-gigafactory",
+              "date": "2021-08-17",
+              "scope": "Bessemer Park Sheffield 1 GW/yr PEM stack & Alpha 50 system gigafactory",
+              "status": "reported",
+              "locator": "ITM Power Release (2021-08-17); IEA GHR 2026 p. 98"
+            }
+          },
+          "role": "Major European PEM stack & modular 50 MW system exporter"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "UK Hydrogen Strategy & Alpha 50 deployments (part of Europe)",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=98",
+              "date": "2025",
+              "scope": "ITM Power Alpha 50 targeting ~$1,200/kW across UK and EU projects",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 pp. 90, 98"
+            }
+          },
+          "role": "Active industrial green-hydrogen project pipeline"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": 97.0,
+            "unit": "%",
+            "display": "Johnson Matthey PGM refining & closed-loop Ir modeling",
+            "provenance": {
+              "sourceId": "sc-h2-jm-clapp",
+              "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf#page=4",
+              "date": "2023",
+              "scope": "Johnson Matthey operates major UK PGM refining/recycling assets and models closed-loop PEM Ir recovery (up to 97% demonstrated)",
+              "status": "reported",
+              "locator": "Clapp et al. (Johnson Matthey) 2023 pp. 1, 4"
+            }
+          },
+          "role": "Top-tier closed-loop precious metal catalyst refining hub"
+        }
+      ]
+    },
+    {
+      "country": "South Africa",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 2 · Irreplaceable global PGM mining & PMR refining anchor",
+      "summary": "Holds 82.9% of world PGM reserves (63,000 t), mines 70.6% of global platinum (120 t) and ~80%+ of global primary iridium (with Zimbabwe >90%), plus 13.8% of ilmenite and 4.1% of fluorspar—executing primary smelting and chlorine-SX refining domestically at Bushveld PMRs before exporting refined PGM sponge.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 70.6,
+            "unit": "%",
+            "display": "70.6% Pt (120 t) · >80% Ir · 13.8% ilmenite · 4.1% CaF₂",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "2025 South African mining shares in Pt (120/170 t), ilmenite (1.3/9.4 Mt), rutile (22.2%), and fluorspar (4.1%); core of >90% Southern African primary Ir",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 85, 149, 203; Clapp et al. 2023 p. 2"
+            }
+          },
+          "role": "Unmatched geological anchor for global PEM iridium and platinum"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 70.6,
+            "unit": "%",
+            "display": "Bushveld PMRs (Valterra Rustenburg; SBSW Brakpan 1.73 Moz 4E)",
+            "provenance": {
+              "sourceId": "sc-h2-sec-sbsw",
+              "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+              "date": "2026-04-24",
+              "scope": "Domestic Bushveld smelters, BMRs, and Precious Metals Refineries separate primary Pt, Pd, Rh, Ru, and Ir metals",
+              "status": "reported",
+              "locator": "Sibanye-Stillwater FY2025 20-F; Valterra Platinum 2025"
+            }
+          },
+          "role": "World's primary precious-metal refining hub for mined Pt and Ir"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Early domestic fuel-cell/MEA beneficiation R&D",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "No commercial GW-scale CCM or Ti PTL capacity reported",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38"
+            }
+          },
+          "role": "Exports refined PGM sponge rather than finished CCMs"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No GW-scale PEM stack factory reported",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "Not among major global electrolyser stack manufacturing hubs",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 p. 95"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Early green-H₂ export corridor & industrial pilots",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=91",
+              "date": "2025",
+              "scope": "Regional Southern African hydrogen pilots (incl. neighboring Namibia 12 MW iron project)",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 p. 91"
+            }
+          },
+          "role": "Emerging renewable hydrogen & green ammonia hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Tailings retreatment (Platinum Mile/BTT) & PGM refining",
+            "provenance": {
+              "sourceId": "sc-h2-sec-sbsw",
+              "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+              "date": "2026-04-24",
+              "scope": "Operates large surface PGM tailings retreatment and secondary PGM refining capacity at Bushveld PMRs",
+              "status": "not-disclosed",
+              "locator": "Sibanye-Stillwater FY2025 20-F"
+            }
+          },
+          "role": "Large-scale secondary mining (tailings) and PMR refining"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · #2 Ti sponge supplier & advanced PFSA/catalyst/stack maker",
+      "summary": "Zero primary PGM or fluorspar mines, yet indispensable to the ex-China PEM chain: #2 global Kroll titanium sponge producer (14.3%, 53 kt — supplying 73–77% of U.S. imports), major PFSA membrane (AGC/Asahi Kasei) and PGM catalyst (Tanaka) hub, and active PEM stack/system innovator.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "0% PGM, ilmenite & fluorspar mining",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "Imports all primary PGMs, Ti mineral concentrates, and fluorspar",
+              "status": "reported",
+              "locator": "USGS MCS 2026 PDF pp. 85, 149, 203"
+            }
+          },
+          "role": "Fully import-dependent on upstream ores"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 14.3,
+            "unit": "%",
+            "display": "14.3% Ti sponge (53 kt; 73–77% of U.S. imports) · PFSA & PGM salts",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+              "date": "2025",
+              "scope": "World's #2 Kroll titanium sponge producer (53/370 kt) and top ex-China aerospace/electrolyser Ti supplier",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 200–201"
+            }
+          },
+          "role": "Critical non-Chinese Kroll titanium sponge and fluoropolymer refiner"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Key global PEM component & membrane supplier (AGC, Tanaka)",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "Identified by JRC as one of four key global hubs (EU, US, Japan, China) for PEM electrolyser components",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38; US DOE H2 p. 30"
+            }
+          },
+          "role": "High-precision PFSA membranes, ePTFE reinforcement, and PGM catalysts"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Key PEM & SOEC stack supplier (part of RoW 10%)",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "JRC identifies Japan alongside EU and US as a key PEM stack manufacturer (e.g., Asahi Kasei, Hitachi Zosen, Toshiba)",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38; IEA GHR 2026 p. 95"
+            }
+          },
+          "role": "Precision PEM and alkaline stack manufacturing"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "active",
+          "metric": {
+            "value": 16,
+            "unit": "MW",
+            "display": "16 MW industrial project online 2025 + NH₃ co-firing demand",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=91",
+              "date": "2025",
+              "scope": "Commissioned 16 MW electrolytic industrial heat plant in 2025 and leads clean ammonia power co-firing demand",
+              "status": "reported",
+              "locator": "IEA GHR 2026 pp. 89, 91"
+            }
+          },
+          "role": "Industrial pilot deployments and clean-hydrogen import pioneer"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Established precious-metal catalyst refining (Tanaka, Furuya)",
+            "provenance": {
+              "sourceId": "iea-gcmo-2026",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf#page=193",
+              "date": "2025",
+              "scope": "Mature domestic PGM catalyst refining infrastructure; EoL PEM volumes remain nascent",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026 p. 193"
+            }
+          },
+          "role": "Advanced PGM chemical recovery and industrial scrap recycling"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 2 · #2 Pt miner & #3 Kroll titanium sponge producer",
+      "summary": "Mines 11.8% of global platinum (20 t, Norilsk-Talnakh) and produces 6.8% of global Kroll titanium sponge (25 kt, VSMPO-AVISMA), creating acute geopolitical and sanctions risk for non-Chinese titanium and PGM diversification.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 11.8,
+            "unit": "%",
+            "display": "11.8% Pt (20 t) · Ni-Cu-PGM co-product Ir",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "2025 Russian platinum mine production (20,000 / 170,000 kg world) and #1 global palladium",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 149"
+            }
+          },
+          "role": "World's #2 platinum miner and #1 palladium producer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": 6.8,
+            "unit": "%",
+            "display": "6.8% Ti sponge (25 kt) · domestic PGM refining",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=201",
+              "date": "2025",
+              "scope": "2025 Russian Kroll titanium sponge production (25/370 kt) plus Krasnoyarsk PGM refining",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 201"
+            }
+          },
+          "role": "#3 titanium sponge refiner and integrated Norilsk PGM refiner"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "No major global PEM CCM share reported",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "Not listed among major global PEM component suppliers",
+              "status": "not-disclosed",
+              "locator": "EU JRC132889 p. 38"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal commercial PEM stack capacity",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "No major share of global 58 GW/yr electrolyser manufacturing",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 p. 95"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal green-H₂ deployment",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "Negligible share of global >4 GW installed electrolysis",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 p. 90"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic industrial PGM scrap only",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+              "date": "2025",
+              "scope": "No major global PEM recycling share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 PDF p. 148"
+            }
+          },
+          "role": "Minimal"
+        }
+      ]
+    },
+    {
+      "country": "Zimbabwe",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · #3 platinum & Great Dyke iridium upstream miner",
+      "summary": "Mines 10.6% of global platinum (18 t in 2025) from the Great Dyke (Zimplats, Unki, Mimosa), pairing with South Africa to form the >90% Southern African primary iridium supply bloc; matte and concentrates are largely refined across the border in South Africa.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 10.6,
+            "unit": "%",
+            "display": "10.6% Pt (18 t) · part of >90% Southern African Ir",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=149",
+              "date": "2025",
+              "scope": "2025 Zimbabwean platinum mine production (18,000 / 170,000 kg world)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF p. 149; Clapp et al. 2023 p. 2"
+            }
+          },
+          "role": "World's #3 platinum & #2 primary iridium mining jurisdiction"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Matte smelting (Unki/Zimplats); final PMR refining in South Africa",
+            "provenance": {
+              "sourceId": "sc-h2-valterra",
+              "url": "https://www.valterraplatinum.com/mine-to-market/processing-operations/",
+              "date": "2025",
+              "scope": "Unki smelter operates in Zimbabwe; final PGM chemical separation takes place at South African PMRs",
+              "status": "not-disclosed",
+              "locator": "Valterra Platinum Processing Overview"
+            }
+          },
+          "role": "Primary smelting only; exports matte to South African PMRs"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "No CCM or PEM component manufacturing",
+              "status": "reported",
+              "locator": "EU JRC132889 p. 38"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "No electrolyser stack manufacturing",
+              "status": "reported",
+              "locator": "IEA GHR 2026 p. 95"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "No utility-scale electrolysis plants",
+              "status": "reported",
+              "locator": "IEA GHR 2026 p. 90"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+              "date": "2025",
+              "scope": "No PGM catalyst recycling hubs",
+              "status": "reported",
+              "locator": "USGS MCS 2026 PDF p. 148"
+            }
+          },
+          "role": "Absent"
+        }
+      ]
+    },
+    {
+      "country": "Mexico",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · #2 fluorspar miner anchoring North American HF & Nafion",
+      "summary": "Tied with Mongolia as the #2 global fluorspar producer (15.0%, 1.5 Mt in 2025) and supplies 64% of U.S. fluorspar imports—forming the indispensable upstream fluorine feedstock behind North America's 60% global PFSA (Nafion) membrane share.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 15.0,
+            "unit": "%",
+            "display": "15.0% global fluorspar (1.5 Mt; 64% of U.S. imports)",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=85",
+              "date": "2025",
+              "scope": "2025 Mexican fluorspar mine production (1,500 / 10,000 kt world) supplying 64% of U.S. imports",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 PDF pp. 84–85"
+            }
+          },
+          "role": "Primary Western Hemisphere source of acid-grade CaF₂ for HF & PFSA"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Anhydrous HF export base (Orbia/Koura); PFSA made in U.S.",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=84",
+              "date": "2025",
+              "scope": "Produces acid-grade fluorspar and HF intermediates exported to U.S. fluoropolymer plants; exact HF tonnage not broken out in MCS 2026",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 PDF p. 84"
+            }
+          },
+          "role": "Fluorochemical HF intermediate supplier to U.S. membrane makers"
+        },
+        {
+          "stageId": "ccm-bipolar-plates",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "jrc-132889",
+              "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf#page=41",
+              "date": "2023",
+              "scope": "No commercial PEM CCM or Ti PTL production",
+              "status": "reported",
+              "locator": "EU JRC132889 p. 38"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "stack-manufacturing",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=95",
+              "date": "2025",
+              "scope": "No GW-scale PEM stack factories",
+              "status": "reported",
+              "locator": "IEA GHR 2026 p. 95"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "system-integration",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Early industrial green-H₂ feasibility projects",
+            "provenance": {
+              "sourceId": "sc-h2-iea-ghr-2026",
+              "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf#page=90",
+              "date": "2025",
+              "scope": "Minimal operational electrolysis capacity in 2025",
+              "status": "not-disclosed",
+              "locator": "IEA GHR 2026 p. 90"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": 0.0,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf?download=1#page=148",
+              "date": "2025",
+              "scope": "No commercial PGM catalyst refining hubs",
+              "status": "reported",
+              "locator": "USGS MCS 2026 PDF p. 148"
+            }
+          },
+          "role": "Absent"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-h2-iea-ghr-2026",
+      "title": "Global Hydrogen Review 2026",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/af4b6218-0311-4963-91ab-903cb18ca0ca/GlobalHydrogenReview2026.pdf",
+      "date": "2026",
+      "period": "2021–2025 historical; 2026e under construction; 2030 FID pipeline",
+      "scope": "Global electrolyser manufacturing capacity (~58 GW/yr), regional shares (China 60%, Europe 20%, US 10%), installed capacity (>4 GW), CAPEX gap, and Cummins exit",
+      "license": "CC BY 4.0 (IEA); factual statistics transcribed with attribution.",
+      "notes": "Chapter 3 (pp. 90–101) provides 2025 installed capacity (>4 GW, China ~2/3), ~58 GW/yr mfg capacity (<5 GW actual output), China ~2.5 GW/yr PEM vs. >32 GW/yr ALK, and $500–1,100 vs. $1,900–2,500/kW CAPEX."
+    },
+    {
+      "id": "iea-gcmo-2026",
+      "title": "Global Critical Minerals Outlook 2026",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026",
+      "period": "2025 market review and critical mineral recycling trends",
+      "scope": "Global platinum-group metal (PGM) supply, +17% YoY PGM recycling growth in 2025, and strategic minor mineral vulnerabilities",
+      "license": "CC BY 4.0 (IEA); factual statistics transcribed with attribution.",
+      "notes": "Page 193 reports global PGM recycling grew +17% year-on-year in 2025 alongside Southern African primary PGM supply risks."
+    },
+    {
+      "id": "jrc-132889",
+      "title": "Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU — A foresight study (JRC132889)",
+      "publisher": "European Commission Joint Research Centre (JRC)",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+      "date": "2023",
+      "period": "2021–2022 baseline supply chain mapping & 2030/2050 scenarios",
+      "scope": "Water electrolysers four-stage supply chain (Section 2.3): EU 1–4% raw, 14–29% processed, #1 components & stacks, 59% EU PEM mix, post-2030 recycling",
+      "license": "CC BY 4.0 (European Union); DOI 10.2760/386650.",
+      "notes": "Section 2.3 (pp. 34–44, PDF pp. 37–47) and Annex 3 (p. 259, PDF p. 262) map PEM processed-material risks (Ir black, Pt/C, Ti fiber felt) and EU stack leadership."
+    },
+    {
+      "id": "sc-h2-doe-h2",
+      "title": "Fuel Cells and Electrolyzers: Supply Chain Deep Dive Assessment",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/sites/default/files/2022-02/Fuel%20Cells%20%26%20Electrolyzers%20Supply%20Chain%20Report%20-%20Final.pdf",
+      "date": "2022-02-24",
+      "period": "U.S. & global PEM electrolyser component baseline and material loading tables",
+      "scope": "U.S. 60% global PFSA ionomer (Nafion) share, 20% carbon-paper GDL, 27% stainless steel, 30% carbon fiber, and PEM stack BOM/loadings",
+      "license": "Public domain (U.S. Government).",
+      "notes": "Pages 27–30 and 69 document Chemours Fayetteville (Nafion) and W.L. Gore ePTFE; Tables A-1 & A-2 detail IrO2/Pt/Ti PTL/BPP cell specifications."
+    },
+    {
+      "id": "sc-h2-jm-clapp",
+      "title": "Perspectives on current and future iridium demand and iridium oxide catalysts for PEM water electrolysis",
+      "publisher": "Clapp, Zalitis & Ryan (Johnson Matthey) · Catalysis Today 420:114140",
+      "url": "https://matthey.com/documents/161599/3147297/Perspectives+on+current+and+future+iridium+demand+and+iridium+oxide+Clapp+et+al..pdf",
+      "date": "2023-04-05",
+      "period": "2023 peer-reviewed technoeconomic iridium supply & recycling study",
+      "scope": "Global primary Ir supply (~7.5 t/yr; >90% Southern Africa), 0.34–2.0 mg Ir/W loading, 97% MEA Ir recovery, and ~2.7× 2050 capacity lift to 1.3 TW",
+      "license": "CC BY-NC-ND 4.0 (Elsevier / Johnson Matthey open-access paper); factual findings cited with attribution.",
+      "notes": "Pages 1–4 & Table 1 benchmark 40–50% historical industrial Ir recycling and 50–70% open-loop autocatalyst recycling against 97% demonstrated PEM MEA recovery."
+    },
+    {
+      "id": "sc-h2-sec-sbsw",
+      "title": "Form 20-F Annual Report (FY2025)",
+      "publisher": "Sibanye Stillwater Limited · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026026991/sbsw-20251231.htm",
+      "date": "2026-04-24",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "SA PGM operations (1,725 koz 4E; 1,070 koz Pt; Brakpan PMR refining Pt/Pd/Rh/Ir/Ru), Stillwater MT mines, and Columbus MT recycling (308,617 3E oz)",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Confirms Stillwater West placement on care & maintenance at end-2024 and FY2025 Columbus recycling throughput of 10.2 t/day (308,617 3E oz)."
+    },
+    {
+      "id": "sc-h2-sec-cc",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "The Chemours Company · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1627223/000119312526065201/cc-20251231.htm",
+      "date": "2026-02-24",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Advanced Performance Materials segment (Nafion™ PFSA membranes for hydrogen electrolyzers & fuel cells; Fayetteville Works NC; HF/fluorspar feedstocks)",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Documents Nafion PFSA membrane portfolio and THE Mobility F.C. Membranes JV with BWT FUMATECH."
+    },
+    {
+      "id": "sc-h2-sec-plug",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "Plug Power Inc. · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1093691/000110465926022286/plug-20251231x10k.htm",
+      "date": "2026-03-02",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Rochester NY PEM gigafactory (155,979 sq ft), 184 MW-eq electrolysers sold in FY2025, and St. Gabriel LA (15 TPD, Apr 2025) / Kingsland GA H2 plants",
+      "license": "Public SEC EDGAR corporate filing; factual asset disclosures cited.",
+      "notes": "Reports 5 MW and 10 MW PEM electrolyser scaling, European export demand, and Hidrogenii 50/50 JV with Olin."
+    },
+    {
+      "id": "sc-h2-sec-cmi",
+      "title": "Form 10-K Annual Report (FY2025)",
+      "publisher": "Cummins Inc. · SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm",
+      "date": "2026-02-10",
+      "period": "Fiscal year ended December 31, 2025",
+      "scope": "Accelera segment (Fridley MN, Oevel Belgium, Guadalajara Spain), Q3 2025 full electrolyzer goodwill impairment, and Q4 2025 halt to new electrolyzer sales",
+      "license": "Public SEC EDGAR corporate filing; factual disclosures cited.",
+      "notes": "Item 1 (p. 9) & Note 22 confirm Cummins will stop new commercial electrolyzer activity while fulfilling existing commitments."
+    },
+    {
+      "id": "sc-h2-valterra",
+      "title": "Processing Operations — Smelting, Converting, BMR & Precious Metals Refinery",
+      "publisher": "Valterra Platinum Ltd.",
+      "url": "https://www.valterraplatinum.com/mine-to-market/processing-operations/",
+      "date": "2025",
+      "period": "Post-demerger operational profile (formerly Anglo American Platinum)",
+      "scope": "Rustenburg, Swartklip, Polokwane, and Unki smelters feeding Rustenburg BMR & chlorine-SX Precious Metals Refinery (Pt, Pd, Rh, Ru, Ir)",
+      "license": "Corporate operational disclosure; factual process flow cited.",
+      "notes": "Documents integrated Bushveld smelting and high-pressure chlorine dissolution/solvent extraction refining of platinum and iridium."
+    },
+    {
+      "id": "sc-h2-jm-royston",
+      "title": "Johnson Matthey announces new hydrogen gigafactory to accelerate the transition to a decarbonised transport economy",
+      "publisher": "Johnson Matthey plc",
+      "url": "https://matthey.com/hydrogen-gigafactory",
+      "date": "2022-07-18",
+      "period": "Royston UK £80M 3 GW/yr PEM CCM gigafactory announcement",
+      "scope": "3 GW/yr initial PEM catalyst-coated membrane capacity at Royston, expandable nearly 3× for fuel cells and green hydrogen electrolysers",
+      "license": "Corporate press release; factual capacity cited with attribution.",
+      "notes": "Backed by UK Government Automotive Transformation Fund (ATF) and Advanced Propulsion Centre (APC)."
+    },
+    {
+      "id": "sc-h2-heraeus-h2giga",
+      "title": "Heraeus Precious Metals developing next-generation recycling technologies for H2Giga initiative to support hydrogen ramp-up",
+      "publisher": "Heraeus Precious Metals GmbH",
+      "url": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-developing-next-generation-recycling-technologies-for-h2giga-initiative-to-support-hydrogen-ramp-up/",
+      "date": "2022-02-23",
+      "period": "BMBF H2Giga flagship consortium project with Siemens Energy",
+      "scope": "Industrial iridium and platinum recovery from PEM electrolyser components (Hanau, Germany)",
+      "license": "Corporate press release; factual project scope cited.",
+      "notes": "Documents German federal H2Giga collaboration linking Siemens Energy stack manufacturing with Heraeus closed-loop Ir/Pt recycling."
+    },
+    {
+      "id": "sc-h2-heraeus-rec",
+      "title": "Recycling Solutions for a Circular Hydrogen Economy",
+      "publisher": "Heraeus Precious Metals GmbH",
+      "url": "https://www.heraeus-precious-metals.com/en/products-solutions/category/hydrogen-systems/recycling-solutions-for-a-circular-hydrogen-economy/",
+      "date": "2025",
+      "period": "Commercial PGM recovery service overview",
+      "scope": "Closed-loop Ir and Pt recycling from spent CCMs, MEAs, PTLs, bipolar plates, and production scrap",
+      "license": "Corporate service disclosure; factual process scope cited.",
+      "notes": "Confirms commercial closed-loop recovery capabilities for PEM electrolyser precious-metal streams."
+    },
+    {
+      "id": "sc-h2-bekaert",
+      "title": "Currento® Porous Transport Layer for Hydrogen Production",
+      "publisher": "NV Bekaert SA",
+      "url": "https://www.bekaert.com/en/products/energy-utilities/alternative-energy/currento-porous-transport-layer-for-hydrogen-production",
+      "date": "2025",
+      "period": "Commercial sintered titanium fiber PTL product overview",
+      "scope": "Zwevegem, Belgium sintered titanium metal fiber porous transport layers for PEM water electrolysis",
+      "license": "Corporate product disclosure; factual scope cited.",
+      "notes": "Documents European non-Chinese sintered Ti fiber PTL manufacturing addressing JRC-identified processed-material vulnerability."
+    },
+    {
+      "id": "sc-h2-eu-obs",
+      "title": "Siemens Energy delivers first electrolysers to Air Liquide’s 200MW plant",
+      "publisher": "European Hydrogen Observatory (Clean Hydrogen Partnership)",
+      "url": "https://observatory.clean-hydrogen.europa.eu/media/news/siemens-energy-delivers-first-electrolysers-air-liquides-200mw-plant",
+      "date": "2025-09-24",
+      "period": "September 2025 delivery milestone (Berlin gigafactory → Normand'Hy)",
+      "scope": "Delivery of first 9 of 12 PEM electrolysers from Siemens Energy/Air Liquide Berlin gigafactory to 200 MW Normand'Hy plant in France",
+      "license": "Public EU Observatory news article; factual milestone cited.",
+      "notes": "Verifies active commercial delivery from the Berlin PEM gigafactory to Europe's flagship 200 MW Normand'Hy industrial green H2 project."
+    },
+    {
+      "id": "sc-h2-itm-sheffield",
+      "title": "Launch of UK Hydrogen Strategy at Official Opening of Bessemer Park Gigafactory",
+      "publisher": "ITM Power plc",
+      "url": "https://itm-power.com/news/launch-of-uk-hydrogen-strategy-at-official-opening-of-bessemer-park-gigafactory",
+      "date": "2021-08-17",
+      "period": "Official opening of 1 GW/yr Sheffield PEM electrolyser gigafactory",
+      "scope": "Bessemer Park, Sheffield 1 GW/yr (1,000 MW/yr) semi-automated PEM electrolyser factory",
+      "license": "Corporate news release; factual capacity cited with attribution.",
+      "notes": "Paired with IEA GHR 2026 p. 98 noting ITM Power's 50 MW Alpha 50 PEM system targeting ~$1,200/kW."
+    },
+    {
+      "id": "sc-h2-nel-wallingford",
+      "title": "Nel ASA: Expanding production capacity in Wallingford",
+      "publisher": "Nel ASA (Nel Hydrogen)",
+      "url": "https://nelhydrogen.com/press-release/nel-asa-expanding-production-capacity-in-wallingford/",
+      "date": "2023-02",
+      "period": "Wallingford, Connecticut 500 MW/yr automated PEM expansion FID",
+      "scope": "Expansion of Wallingford CT PEM electrolyser stack plant toward 500 MW/yr capacity (~NOK 260M investment)",
+      "license": "Corporate press release; factual capacity cited with attribution.",
+      "notes": "Documents Nel's automated U.S. PEM stack expansion from ~50 MW toward 500 MW/yr."
+    },
+    {
+      "id": "sc-h2-umicore",
+      "title": "Umicore Investor Presentation — August 2026",
+      "publisher": "Umicore S.A.",
+      "url": "https://www.umicore.com/storage/umicore/investor-presentation-august-2026.pdf",
+      "date": "2026-08",
+      "period": "2026 corporate operational footprint",
+      "scope": "Hoboken, Belgium precious-metals & PGM catalyst recycling complex",
+      "license": "Corporate investor presentation; factual asset footprint cited.",
+      "notes": "Confirms Hoboken's role as Europe's anchor complex precious-metals recycling smelter-refiner."
+    }
+  ],
+  "methodologyNotes": [
+    "Every quantitative figure carries its reference date, scope, status (reported / estimated / announced / not-disclosed), source locator, and verified primary HTTPS URL.",
+    "Stage 1 upstream extraction uses 2025 country estimates from USGS Mineral Commodity Summaries 2026 (Platinum-Group Metals, Titanium Mineral Concentrates, Fluorspar) and Johnson Matthey's peer-reviewed iridium review (Clapp et al., Catalysis Today 420, 2023).",
+    "Stage 2 separates raw mining into three PEM-critical chemical pathways: Bushveld PGM matte smelting & chlorine SX to IrO₂/Pt-C catalysts, fluorspar-to-HF-to-PFSA (Nafion) ionomer polymerization, and Kroll TiCl₄-to-titanium sponge refining.",
+    "Stages 4 and 5 use IEA Global Hydrogen Review 2026 (pp. 90–101) for 2025 global electrolyser manufacturing (~58 GW/yr; <5 GW actual output), installed capacity (>4 GW), China's alkaline vs. PEM split (~2.5 GW/yr PEM), CAPEX benchmarks, and 2025–2026 OEM consolidation.",
+    "Stage 6 distinguishes demonstrated technical PEM MEA iridium recovery (up to 97%, Carmo et al. / Clapp et al. 2023) from current global PGM scrap supply (~140 t/yr Pd+Pt, predominantly autocatalysts) because commercial EoL PEM volumes emerge post-2030.",
+    "Named company and plant capacities are transcribed directly from SEC EDGAR 10-K/20-F filings, EU Clean Hydrogen Observatory updates, and official corporate disclosures; where site-level tonnage or GW output is not disclosed, capacity is explicitly marked not-disclosed."
+  ]
+}

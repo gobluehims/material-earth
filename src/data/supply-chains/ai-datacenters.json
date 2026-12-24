@@ -1,0 +1,2949 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-23.1",
+  "technologyId": "ai-datacenters",
+  "title": "AI Data Centers & Grid Power Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas linking Spruce Pine ultra-pure quartz, Ajinomoto ABF, Nittobo T-Glass, GOES transformer steel, heavy-duty gas turbines, HALEU nuclear baseload, HVDC subsea cables, and grid BESS — exposing direct cross-technology resource collisions",
+  "reviewedAt": "2026-12-23",
+  "variants": [
+    {
+      "id": "ai-hyperscale",
+      "label": "AI Hyperscale",
+      "name": "AI Hyperscale Compute, Substrates & Power Delivery",
+      "formula": "SiO₂ (HPQ) + ABF + T-Glass + Cu + 415→945 TWh/yr",
+      "marketShare": {
+        "value": 945,
+        "unit": "TWh/yr",
+        "display": "~415–485 TWh (2024–25) → ~945 TWh/yr by 2030F (~3% global electricity)",
+        "provenance": {
+          "sourceId": "sc-ai-iea-energy-ai",
+          "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+          "date": "2025-04",
+          "scope": "IEA Energy and AI Base Case: global data-center electricity consumption roughly doubles from ~415 TWh (2024) / ~485 TWh (2025) to ~945 TWh by 2030, representing ~3% of world electricity.",
+          "status": "estimated",
+          "locator": "IEA Energy and AI (2025), Executive Summary & Ch. 2"
+        }
+      },
+      "concentrationLabel": "Substrate & quartz singularity",
+      "concentrationMetric": {
+        "value": 95,
+        "unit": "%",
+        "display": ">95% Ajinomoto ABF · ~90%+ Nittobo T-Glass · Spruce Pine HPQ",
+        "provenance": {
+          "sourceId": "sc-ai-ajinomoto",
+          "url": "https://www.aft-website.com/en/",
+          "date": "2026",
+          "scope": "Ajinomoto Fine-Techno (>95% high-end FC-BGA ABF dielectric film) and Nittobo (~90%+ low-CTE T-Glass cloth) form ultra-tight Japanese substrate bottlenecks alongside Spruce Pine, NC high-purity quartz.",
+          "status": "estimated",
+          "locator": "Ajinomoto Fine-Techno & Nittobo disclosures; USGS MCS 2026 p. 154"
+        }
+      },
+      "summary": "Frontier AI data centers collide directly with four existing Material Earth chains: Semiconductors (Spruce Pine quartz crucibles, Ajinomoto ABF >95%, Nittobo T-Glass ~90%+), Turbines (heavy-duty gas turbines & single-crystal blades), Batteries (LFP utility BESS), and Optics (transoceanic fiber & 3-company subsea repeaters)."
+    },
+    {
+      "id": "grid-power",
+      "label": "Grid & Baseload",
+      "name": "Grid Transformers (GOES), Gas Turbines, HALEU Nuclear & BESS",
+      "formula": "Fe–3%Si (GOES) + Cu + 5–20% ²³⁵U (HALEU) + LFP BESS",
+      "marketShare": {
+        "value": 20,
+        "unit": "%",
+        "display": "~20% of planned data centers at risk of grid-queue delay (48–60 mo LPT wait)",
+        "provenance": {
+          "sourceId": "sc-ai-iea-energy-ai",
+          "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+          "date": "2025-04",
+          "scope": "IEA Energy and AI documents that roughly 20% of planned data-center projects face delay risks from grid connection queues, doubled transformer lead times (up to 48–60 mo per DOE), and heavy-duty turbine backlogs.",
+          "status": "estimated",
+          "locator": "IEA Energy and AI (2025), Ch. 2 & DOE TRAC"
+        }
+      },
+      "concentrationLabel": "Grid steel & enrichment bottleneck",
+      "concentrationMetric": {
+        "value": 44,
+        "unit": "%",
+        "display": "Russia ~44% global SWU enrichment · 1 U.S. GOES mill (Butler Works)",
+        "provenance": {
+          "sourceId": "sc-ai-wna-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "World Nuclear Association documents Russia (Rosatom) at ~44% of global uranium enrichment SWU capacity while Cleveland-Cliffs Butler Works (PA) is the sole U.S. producer of GOES electrical steel.",
+          "status": "reported",
+          "locator": "World Nuclear Association Uranium Enrichment (2025) & DOE OSTI 2335403"
+        }
+      },
+      "summary": "Routing hundreds of terawatt-hours to AI campuses has shifted bottlenecks from silicon to heavy electrical iron and nuclear isotopes: grain-oriented electrical steel (GOES) cores, 48–60 month large power transformers, sold-out HL/HA-class gas turbines, €41B+ HVDC subsea cable backlogs, and HALEU centrifuge enrichment."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Raw extraction",
+      "name": "Stage 1 · Raw extraction",
+      "accent": "#bdd0a1",
+      "tagline": "Spruce Pine ultra-pure quartz, copper ore, silicon metal & uranium mining",
+      "summary": "AI compute and grid power draw simultaneously on geographically narrow mineral deposits: Appalachian ultra-high-purity pegmatite quartz in Spruce Pine, North Carolina (crucibles for silicon ingots), mined copper led by Chile (~23%) and Peru (~11%), silicon metal dominated by China (~76%–80%), and uranium mining led by Kazakhstan (~43%).",
+      "variantFocus": {
+        "ai-hyperscale": "Ultra-high-purity quartz (Spruce Pine, NC — Sibelco & The Quartz Corp), metallurgical silicon metal (China ~76%–80%), and copper for busbars, server racks, and cooling plates.",
+        "grid-power": "Copper for transformer windings & HVDC conductors, high-purity iron ore + silicon for GOES electrical steel, and mined uranium concentrates (Kazakhstan, Canada, Namibia, Australia) feeding HALEU."
+      },
+      "bottleneckMetric": {
+        "value": 76,
+        "unit": "%",
+        "display": "China ~76% global silicon metal · Spruce Pine HPQ singularity",
+        "provenance": {
+          "sourceId": "sc-ai-mcs-silicon",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+          "date": "2025",
+          "scope": "USGS MCS 2026 silicon chapter places China at ~76%–80% of world silicon metal production while Spruce Pine, NC anchors semiconductor-grade HPQ supply.",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 pp. 154 & 174"
+        }
+      },
+      "variantMetrics": {
+        "ai-hyperscale": {
+          "value": 76,
+          "unit": "%",
+          "display": "China ~76% silicon metal · Spruce Pine NC sole Western HPQ hub",
+          "provenance": {
+            "sourceId": "sc-ai-mcs-silicon",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+            "date": "2025",
+            "scope": "USGS MCS 2026 silicon and industrial quartz chapters.",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 pp. 154 & 174"
+          }
+        },
+        "grid-power": {
+          "value": 23,
+          "unit": "%",
+          "display": "Chile 23% mined copper · Kazakhstan ~43% mined uranium",
+          "provenance": {
+            "sourceId": "sc-ai-mcs-copper",
+            "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+            "date": "2025",
+            "scope": "USGS MCS 2026 copper mine shares & WNA uranium mining distribution.",
+            "status": "estimated",
+            "locator": "USGS MCS 2026 p. 77 & WNA (2025)"
+          }
+        }
+      },
+      "subsegments": [
+        {
+          "id": "ai-silicon-metal",
+          "label": "Silicon metal & ferrosilicon feedstock (crucibles, chips & GOES steel)",
+          "chemistries": [
+            "ai-hyperscale",
+            "grid-power"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Estimated 2025 share of global silicon metal production (USGS MCS 2026 p. 174); global HPQ world tonnage is withheld by USGS",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 76.0,
+              "provenance": {
+                "sourceId": "sc-ai-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+                "date": "2025",
+                "scope": "China produces roughly 76%–80% of global silicon metal feeding polysilicon, silicones, and electrical steel.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 174"
+              }
+            },
+            {
+              "country": "Brazil",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-ai-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+                "date": "2025",
+                "scope": "Brazil is the largest ex-China silicon metal exporter backed by hydropower.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 174"
+              }
+            },
+            {
+              "country": "Norway",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-ai-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+                "date": "2025",
+                "scope": "Norway operates hydro-powered silicon smelters (Elkem/Wacker) supplying European wafer and alloy chains.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 174"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 4.0,
+              "provenance": {
+                "sourceId": "sc-ai-mcs-silicon",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+                "date": "2025",
+                "scope": "Five domestic silicon/ferrosilicon plants east of the Mississippi plus Spruce Pine HPQ district.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 174"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ai-copper-mining",
+          "label": "Mined copper supply (grid transformers, busbars & subsea cables)",
+          "chemistries": [
+            "ai-hyperscale",
+            "grid-power"
+          ],
+          "materialId": "copper",
+          "unitNote": "2025 estimated global copper mine share (USGS MCS 2026 p. 77)",
+          "countryShares": [
+            {
+              "country": "Chile",
+              "sharePct": 23.0,
+              "volume": {
+                "value": 5300,
+                "unit": "kt Cu"
+              },
+              "provenance": {
+                "sourceId": "sc-ai-mcs-copper",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+                "date": "2025",
+                "scope": "Chile leads global mined copper at 5,300 kt (~23% of world total).",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 77"
+              }
+            },
+            {
+              "country": "Democratic Republic of the Congo",
+              "sharePct": 14.3,
+              "volume": {
+                "value": 3300,
+                "unit": "kt Cu"
+              },
+              "provenance": {
+                "sourceId": "sc-ai-mcs-copper",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+                "date": "2025",
+                "scope": "DRC surged to #2 global copper miner (~3,300 kt in 2025).",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 77"
+              }
+            },
+            {
+              "country": "Peru",
+              "sharePct": 11.3,
+              "volume": {
+                "value": 2600,
+                "unit": "kt Cu"
+              },
+              "provenance": {
+                "sourceId": "sc-ai-mcs-copper",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+                "date": "2025",
+                "scope": "Peru is the third-largest mined copper producer (~2,600 kt).",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 77"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 7.8,
+              "volume": {
+                "value": 1800,
+                "unit": "kt Cu"
+              },
+              "provenance": {
+                "sourceId": "sc-ai-mcs-copper",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+                "date": "2025",
+                "scope": "China mines ~1,800 kt Cu while refining >46% of world copper.",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 p. 77"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-mcs-silicon",
+        "sc-ai-mcs-quartz",
+        "sc-ai-mcs-copper",
+        "sc-ai-sibelco",
+        "sc-ai-tqc"
+      ]
+    },
+    {
+      "id": "chemical-refining",
+      "order": 2,
+      "shortName": "Refining & isotopes",
+      "name": "Stage 2 · Substrate chemicals, GOES steel & HALEU enrichment",
+      "accent": "#8ab9db",
+      "tagline": "Ajinomoto ABF (>95%), Nittobo T-Glass (~90%+), GOES steel & centrifuge HALEU",
+      "summary": "Stage 2 concentrates AI compute and grid power into four non-interchangeable material monopolies: Ajinomoto Build-up Film (ABF, >95% share) and Nittobo T-Glass (~90%+) in Japan for AI chip substrates; grain-oriented electrical steel (GOES) where China holds bulk volume and Japan/South Korea anchor ultra-low-loss grades (with Butler Works as sole U.S. mill); and gas-centrifuge uranium enrichment where Russia (~44% SWU) historically led HALEU.",
+      "variantFocus": {
+        "ai-hyperscale": "Ajinomoto ABF (>95% global share) + Nittobo T-Glass low-CTE glass cloth (~90%+ share) + Spruce Pine purified quartz crucibles.",
+        "grid-power": "GOES Fe–3%Si transformer steel (China bulk; Nippon Steel/JFE/POSCO high-grade; Cliffs Butler Works sole U.S. plant) + HALEU uranium enrichment (Centrus Piketon, Urenco, Rosatom)."
+      },
+      "bottleneckMetric": {
+        "value": 95,
+        "unit": "%",
+        "display": "Japan >95% Ajinomoto ABF · ~90%+ Nittobo T-Glass · Russia ~44% SWU",
+        "provenance": {
+          "sourceId": "sc-ai-ajinomoto",
+          "url": "https://www.aft-website.com/en/",
+          "date": "2026",
+          "scope": "Ajinomoto Fine-Techno commands >95% of global ABF build-up dielectric film for high-density AI processor substrates; Nittobo holds ~90%+ of low-CTE T-Glass cloth.",
+          "status": "estimated",
+          "locator": "Ajinomoto Fine-Techno & Nittobo electronic materials disclosures"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "ai-substrate-monopolies",
+          "label": "AI package dielectric & low-CTE cloth (Ajinomoto ABF & Nittobo T-Glass)",
+          "chemistries": [
+            "ai-hyperscale"
+          ],
+          "materialId": "quartz",
+          "unitNote": "Estimated global market share in advanced FC-BGA ABF film (>95% Japan) and T-Glass low-CTE specialty glass cloth (~90%+ Japan)",
+          "countryShares": [
+            {
+              "country": "Japan",
+              "sharePct": 95.0,
+              "provenance": {
+                "sourceId": "sc-ai-ajinomoto",
+                "url": "https://www.aft-website.com/en/",
+                "date": "2026",
+                "scope": "Ajinomoto Fine-Techno (Kawasaki/Gunma) holds >95% of high-end ABF buildup film; Nittobo (Fukushima) supplies ~90%+ of T-Glass low-CTE cloth.",
+                "status": "estimated",
+                "locator": "Ajinomoto Fine-Techno & Nittobo disclosures"
+              }
+            },
+            {
+              "country": "Taiwan",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-ai-nittobo",
+                "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+                "date": "2026",
+                "scope": "Emerging specialty glass fabricators and substrate laminators expanding capacity in Taiwan.",
+                "status": "estimated",
+                "locator": "Industry substrate materials tracking (2026)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 2.0,
+              "provenance": {
+                "sourceId": "sc-ai-ajinomoto",
+                "url": "https://www.aft-website.com/en/",
+                "date": "2026",
+                "scope": "Domestic Chinese ABF and low-CTE fiberglass qualification efforts remain small in top-tier AI GPUs.",
+                "status": "estimated",
+                "locator": "Industry substrate materials tracking (2026)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "grid-uranium-enrichment",
+          "label": "Uranium gas-centrifuge enrichment capacity (LEU & HALEU SWU)",
+          "chemistries": [
+            "grid-power"
+          ],
+          "materialId": "uranium",
+          "unitNote": "Reported global uranium enrichment Separative Work Unit (SWU) share (World Nuclear Association 2025)",
+          "countryShares": [
+            {
+              "country": "Russia",
+              "sharePct": 44.0,
+              "provenance": {
+                "sourceId": "sc-ai-wna-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Rosatom holds ~44% of global uranium enrichment capacity and was historically the sole commercial HALEU supplier prior to Western sanctions.",
+                "status": "reported",
+                "locator": "World Nuclear Association — Uranium Enrichment (2025)"
+              }
+            },
+            {
+              "country": "European Union & United Kingdom",
+              "sharePct": 31.0,
+              "provenance": {
+                "sourceId": "sc-ai-urenco",
+                "url": "https://www.urenco.com/",
+                "date": "2025",
+                "scope": "Urenco (Netherlands, Germany, UK) plus Orano (France, ~12% separate) anchor Western European centrifuge capacity.",
+                "status": "reported",
+                "locator": "World Nuclear Association & Urenco (2025)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 17.0,
+              "provenance": {
+                "sourceId": "sc-ai-wna-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "CNNC operates rapidly expanding domestic gas centrifuge enrichment capacity.",
+                "status": "reported",
+                "locator": "World Nuclear Association — Uranium Enrichment (2025)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 8.0,
+              "provenance": {
+                "sourceId": "sc-ai-centrus",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0001065059",
+                "date": "2025",
+                "scope": "Urenco USA (Eunice, NM) provides commercial LEU while Centrus Piketon (OH) delivered >900 kg domestic HALEU for DOE.",
+                "status": "reported",
+                "locator": "Centrus SEC filings & DOE HALEU Program (2025–2026)"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "ai-hpq-tglass",
+          "name": "Ultra-Pure Quartz Crucibles & T-Glass Low-CTE Cloth",
+          "feedstock": "Spruce Pine pegmatite quartz (SiO₂) & borosilicate glass batch",
+          "intermediate": "Acid-leached 5N HPQ sand & low-CTE specialty glass fiber yarn",
+          "refinedForm": "Single-crystal Czochralski crucibles & T-Glass AI PCB cloth",
+          "formula": "SiO₂ (99.999%) / T-Glass",
+          "chemistries": [
+            "ai-hyperscale"
+          ],
+          "materialId": "quartz",
+          "summary": "Spruce Pine, NC (Sibelco & The Quartz Corp) underpins semiconductor-grade quartz crucibles, while Japan's Nittobo supplies ~90%+ of low-CTE T-Glass woven cloth preventing giant AI GPU packages from warping.",
+          "leaderMetric": {
+            "value": 90,
+            "unit": "%",
+            "display": "Japan ~90%+ T-Glass (Nittobo) · Spruce Pine HPQ hub",
+            "provenance": {
+              "sourceId": "sc-ai-nittobo",
+              "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+              "date": "2026",
+              "scope": "Nittobo Fukushima leads low-CTE T-Glass cloth; Spruce Pine NC anchors global HPQ crucible sand.",
+              "status": "estimated",
+              "locator": "Nittobo Electronic Materials & USGS MCS 2026 p. 154"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Japan",
+              "sharePct": 90.0,
+              "provenance": {
+                "sourceId": "sc-ai-nittobo",
+                "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+                "date": "2026",
+                "scope": "Nittobo Fukushima specialty glass fiber capacity dominates AI substrate T-Glass.",
+                "status": "estimated",
+                "locator": "Nittobo Electronic Materials (2026)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-mcs-quartz",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=154",
+                "date": "2025",
+                "scope": "Spruce Pine, NC produces ~100,000 t/yr HPQ (world leader; exact global % withheld by USGS).",
+                "status": "not-disclosed",
+                "locator": "USGS MCS 2026 p. 154"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ai-abf-film",
+          "name": "Ajinomoto Build-up Film (ABF) Dielectric",
+          "feedstock": "Amino-acid fermentation chemistry & thermoset epoxy-resin intermediates",
+          "intermediate": "Low-Dk / low-Df nano-silica filled dielectric resin sheet",
+          "refinedForm": "ABF insulating buildup film for FC-BGA AI/CPU packages",
+          "formula": "Epoxy–SiO₂ ABF",
+          "chemistries": [
+            "ai-hyperscale"
+          ],
+          "materialId": "silicon",
+          "summary": "Accidentally born from MSG amino-acid research, Ajinomoto Fine-Techno holds >95% of high-end ABF buildup film insulating microscopic copper traces inside NVIDIA, AMD, Intel, and Google TPU packages.",
+          "leaderMetric": {
+            "value": 95,
+            "unit": "%",
+            "display": "Japan >95% global high-end ABF share (Ajinomoto)",
+            "provenance": {
+              "sourceId": "sc-ai-ajinomoto",
+              "url": "https://www.aft-website.com/en/",
+              "date": "2026",
+              "scope": "Ajinomoto Fine-Techno holds >95% global share in high-density FC-BGA ABF insulation film.",
+              "status": "estimated",
+              "locator": "Ajinomoto Fine-Techno corporate disclosure (2026)"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Japan",
+              "sharePct": 95.0,
+              "provenance": {
+                "sourceId": "sc-ai-ajinomoto",
+                "url": "https://www.aft-website.com/en/",
+                "date": "2026",
+                "scope": "Ajinomoto Fine-Techno Kawasaki & Gunma plants supply virtually all frontier AI GPU substrates.",
+                "status": "estimated",
+                "locator": "Ajinomoto Fine-Techno (2026)"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-ai-ajinomoto",
+                "url": "https://www.aft-website.com/en/",
+                "date": "2026",
+                "scope": "Minor alternative buildup resin suppliers primarily in mid-tier packages.",
+                "status": "estimated",
+                "locator": "Substrate dielectric industry tracking (2026)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "grid-goes-steel",
+          "name": "Grain-Oriented Electrical Steel (GOES)",
+          "feedstock": "Low-carbon iron + ~3 wt% silicon alloy melt",
+          "intermediate": "Cold-rolled secondary-recrystallized Goss-texture strip",
+          "refinedForm": "Laser-scribed low-core-loss GOES transformer laminations",
+          "formula": "Fe–3%Si (GOES)",
+          "chemistries": [
+            "grid-power"
+          ],
+          "materialId": "iron",
+          "summary": "Every large power transformer core relies on magnetic-domain-aligned GOES steel. China dominates volume while Japan (Nippon Steel, JFE) and South Korea (POSCO) lead ultra-high-efficiency grades; Cleveland-Cliffs Butler Works (PA) is the sole U.S. producer.",
+          "leaderMetric": {
+            "value": null,
+            "unit": "%",
+            "display": "Sole U.S. GOES plant (Butler Works PA) · Asia leads global volume & Hi-B grades",
+            "provenance": {
+              "sourceId": "sc-ai-osti-lpt",
+              "url": "https://www.osti.gov/biblio/2335403",
+              "date": "2024",
+              "scope": "U.S. DOE/NREL assessment confirms Cleveland-Cliffs Butler Works is the only U.S. domestic GOES mill; exact 2025 global country shares not uniformly disclosed in public federal statistics.",
+              "status": "not-disclosed",
+              "locator": "DOE OSTI 2335403 & Cleveland-Cliffs SEC filings"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-osti-lpt",
+                "url": "https://www.osti.gov/biblio/2335403",
+                "date": "2024",
+                "scope": "China (Baowu/WISCO) leads global GOES production tonnage; exact 2025 % not disclosed by USGS.",
+                "status": "not-disclosed",
+                "locator": "DOE OSTI 2335403"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-nipponsteel",
+                "url": "https://www.nipponsteel.com/en/",
+                "date": "2026",
+                "scope": "Nippon Steel & JFE Steel are global benchmarks for high-permeability low-loss GOES.",
+                "status": "not-disclosed",
+                "locator": "Nippon Steel corporate disclosure"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-cliffs",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+                "date": "2026",
+                "scope": "Cleveland-Cliffs Butler Works (PA) is the sole U.S. GOES mill (backed by $75M DOE upgrade for +25% capacity).",
+                "status": "not-disclosed",
+                "locator": "Cleveland-Cliffs SEC EDGAR & DOE"
+              }
+            }
+          ]
+        },
+        {
+          "id": "grid-haleu-enrichment",
+          "name": "HALEU Advanced Nuclear Fuel Enrichment",
+          "feedstock": "Natural uranium concentrate (U₃O₈) → UF₆ gas",
+          "intermediate": "Gas centrifuge cascade enrichment (5%–19.75% ²³⁵U)",
+          "refinedForm": "HALEU UF₆ & TRISO/metallic fuel for SMR data-center baseload",
+          "formula": "5–19.75% ²³⁵UF₆",
+          "chemistries": [
+            "grid-power"
+          ],
+          "materialId": "uranium",
+          "summary": "Advanced SMRs targeted for 24/7 AI baseload require HALEU enriched up to 19.75% ²³⁵U. Russia (~44% global SWU) historically monopolized commercial HALEU until Centrus Energy (Piketon, OH) delivered >900 kg under DOE contracts.",
+          "leaderMetric": {
+            "value": 44,
+            "unit": "%",
+            "display": "Russia ~44% global SWU · Centrus Piketon >900 kg U.S. HALEU",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "World Nuclear Association global SWU capacity shares paired with Centrus Energy >900 kg DOE Phase II HALEU delivery.",
+              "status": "reported",
+              "locator": "WNA Uranium Enrichment (2025) & Centrus SEC filings"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Russia",
+              "sharePct": 44.0,
+              "provenance": {
+                "sourceId": "sc-ai-wna-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Rosatom/TENEX global SWU enrichment share.",
+                "status": "reported",
+                "locator": "WNA (2025)"
+              }
+            },
+            {
+              "country": "European Union & United Kingdom",
+              "sharePct": 31.0,
+              "provenance": {
+                "sourceId": "sc-ai-urenco",
+                "url": "https://www.urenco.com/",
+                "date": "2025",
+                "scope": "Urenco European centrifuge enrichment sites.",
+                "status": "reported",
+                "locator": "WNA & Urenco (2025)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 17.0,
+              "provenance": {
+                "sourceId": "sc-ai-wna-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "CNNC domestic centrifuge enrichment share.",
+                "status": "reported",
+                "locator": "WNA (2025)"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 8.0,
+              "provenance": {
+                "sourceId": "sc-ai-centrus",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0001065059",
+                "date": "2025",
+                "scope": "Urenco USA + Centrus Piketon HALEU cascade.",
+                "status": "reported",
+                "locator": "WNA & Centrus SEC EDGAR (2025–2026)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-ajinomoto",
+        "sc-ai-nittobo",
+        "sc-ai-osti-lpt",
+        "sc-ai-cliffs",
+        "sc-ai-nipponsteel",
+        "sc-ai-wna-enrich",
+        "sc-ai-centrus",
+        "sc-ai-urenco"
+      ]
+    },
+    {
+      "id": "precursor-cam-aam",
+      "order": 3,
+      "shortName": "Substrates & HVDC",
+      "name": "Stage 3 · AI IC substrates & HVDC subsea power cables",
+      "accent": "#d9b46c",
+      "tagline": "FC-BGA substrate lamination (Japan/Taiwan) & €41B+ European HVDC cable backlogs",
+      "summary": "Turning ABF, T-Glass, copper, and GOES into server-ready packaging and multi-gigawatt grid arteries runs into acute midstream bottlenecks: advanced FC-BGA AI chip substrates cluster in Japan (Ibiden, Shinko) and Taiwan (Unimicron), while 525 kV HVDC subsea transmission cables are dominated by Europe's Big Three (Prysmian, NKT, Nexans) holding >€41B in combined backlogs sold out to 2028–2030 and constrained by Cable-Laying Vessels (CLVs).",
+      "variantFocus": {
+        "ai-hyperscale": "Multi-layer FC-BGA AI substrates integrating Ajinomoto ABF and Nittobo T-Glass (Japan & Taiwan hubs).",
+        "grid-power": "525 kV HVDC subsea/underground cables (Prysmian €17B+, NKT ~€13B, Nexans ~€7.7B) plus GOES transformer core stacking."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "EUR B",
+        "display": ">€41B combined Prysmian/NKT/Nexans HVDC backlog (sold out to 2028–2030)",
+        "provenance": {
+          "sourceId": "sc-ai-prysmian",
+          "url": "https://www.prysmian.com/",
+          "date": "2026",
+          "scope": "Combined high-voltage order books of Prysmian, NKT, and Nexans exceed €41B with 525 kV VCV extrusion towers and CLVs booked deep into 2028–2030; global exact % share not disclosed.",
+          "status": "not-disclosed",
+          "locator": "Prysmian, NKT & Nexans corporate annual disclosures (2025–2026)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "grid-hvdc-cables",
+          "label": "525 kV HVDC power cables & Cable-Laying Vessel (CLV) execution",
+          "chemistries": [
+            "grid-power",
+            "ai-hyperscale"
+          ],
+          "materialId": "copper",
+          "unitNote": "Qualitative industrial backlog benchmark (>€41B across Prysmian, NKT, Nexans); global sovereign % split not publicly disclosed in unified agency statistics",
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-prysmian",
+                "url": "https://www.prysmian.com/",
+                "date": "2026",
+                "scope": "Prysmian (Italy), NKT (Denmark/Sweden), and Nexans (France/Norway) anchor Western 525 kV HVDC subsea cable production and CLVs.",
+                "status": "not-disclosed",
+                "locator": "Prysmian & NKT corporate disclosures (2026)"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-ajinomoto",
+                "url": "https://www.aft-website.com/en/",
+                "date": "2026",
+                "scope": "Japan leads both high-end FC-BGA AI substrate fabrication (Ibiden, Shinko) and high-voltage subsea power cables (Sumitomo Electric).",
+                "status": "not-disclosed",
+                "locator": "Corporate disclosures (2026)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-iea-elec25",
+                "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+                "date": "2025-02",
+                "scope": "China operates massive domestic UHVDC/HVAC cable and grid equipment manufacturing capacity.",
+                "status": "not-disclosed",
+                "locator": "IEA Electricity 2025"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-prysmian",
+        "sc-ai-nkt",
+        "sc-ai-ajinomoto",
+        "sc-ai-iea-elec25"
+      ]
+    },
+    {
+      "id": "separators-electrolytes",
+      "order": 4,
+      "shortName": "Transformers & turbines",
+      "name": "Stage 4 · Large power transformers, heavy-duty gas turbines & BESS",
+      "accent": "#e59866",
+      "tagline": "48–60 mo transformer waitlists, sold-out gas turbines & utility LFP Megapacks",
+      "summary": "This is where AI data centers directly collide with Turbines and Batteries: Large Power Transformer (LPT) lead times doubled to 48–60 months (DOE/IEA); heavy-duty gas turbine manufacturing slots at GE Vernova, Siemens Energy, and Mitsubishi Power are booked years ahead (competing for single-crystal rhenium superalloy blades); and utility-scale LFP BESS (CATL, Tesla Megapack, Fluence) competes directly with EV battery chains.",
+      "variantFocus": {
+        "ai-hyperscale": "Dedicated substation transformers, liquid/direct-to-chip cooling loops, backup generators, and grid-firming BESS.",
+        "grid-power": "Large Power Transformers (Hitachi Energy, Siemens Energy, Hyundai Electric), HA/HL-class heavy-duty gas turbines (GE Vernova, Siemens Energy), and 40 GWh/yr Megapack factories."
+      },
+      "bottleneckMetric": {
+        "value": 60,
+        "unit": "months",
+        "display": "Up to 48–60 month Large Power Transformer lead times (2× historical)",
+        "provenance": {
+          "sourceId": "sc-ai-doe-lpt",
+          "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+          "date": "2025",
+          "scope": "U.S. DOE and IEA Energy and AI (2025) report power transformer and switchgear wait times have doubled, stretching LPT delivery up to 48–60 months.",
+          "status": "reported",
+          "locator": "IEA Energy and AI (2025) & U.S. DOE TRAC"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "grid-lpt-turbines",
+          "label": "Large Power Transformers (LPTs) & Heavy-Duty Gas Turbines",
+          "chemistries": [
+            "grid-power",
+            "ai-hyperscale"
+          ],
+          "materialId": "copper",
+          "unitNote": "Lead-time and OEM backlog bottleneck across U.S., Europe, Japan, and South Korea; exact 2025 sovereign LPT market % not disclosed by IEA/DOE",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-gevernova",
+                "url": "https://www.sec.gov/edgar/browse/?CIK=0001996810",
+                "date": "2026",
+                "scope": "GE Vernova (Greenville, SC) leads U.S. heavy-duty gas turbine builds; Hitachi Energy & Siemens Energy expanding U.S. transformer plants.",
+                "status": "not-disclosed",
+                "locator": "GE Vernova SEC filings & Hitachi Energy (2026)"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-siemens-en",
+                "url": "https://www.siemens-energy.com/",
+                "date": "2026",
+                "scope": "Siemens Energy (Berlin turbines, Nuremberg transformers) and Hitachi Energy (Sweden/Switzerland) anchor European heavy electrical gear.",
+                "status": "not-disclosed",
+                "locator": "Siemens Energy & Hitachi Energy (2026)"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 85.0,
+              "provenance": {
+                "sourceId": "sc-ai-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "China holds ~85% of global Li-ion cell manufacturing (including >95% LFP BESS cells) feeding utility grid storage.",
+                "status": "estimated",
+                "locator": "IEA GCMO 2026 & IEA GEVO 2025"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-doe-lpt",
+        "sc-ai-hitachi",
+        "sc-ai-siemens-en",
+        "sc-ai-gevernova",
+        "sc-ai-tesla-bess",
+        "sc-ai-fluence"
+      ]
+    },
+    {
+      "id": "cell-gigafactories",
+      "order": 5,
+      "shortName": "AI campuses & grid",
+      "name": "Stage 5 · Hyperscale AI data centers & baseload power deployment",
+      "accent": "#c896d6",
+      "tagline": "Global data-center electricity doubling to ~945 TWh by 2030F (IEA Energy and AI)",
+      "summary": "IEA's flagship Energy and AI (2025) report projects global data-center electricity demand to more than double from ~415 TWh in 2024 (~485 TWh in 2025) to ~945 TWh by 2030—accounting for nearly half of U.S. electricity demand growth through 2030—with ~20% of planned data-center projects exposed to grid connection delays.",
+      "variantFocus": {
+        "ai-hyperscale": "Multi-hundred-MW AI training clusters concentrated in the U.S. (~45% of global DC load), China (~25%), and Europe (~15%).",
+        "grid-power": "Colocated gas turbines, nuclear restarts/SMRs, HVDC grid expansions, and multi-GWh LFP BESS installations."
+      },
+      "bottleneckMetric": {
+        "value": 45,
+        "unit": "%",
+        "display": "United States ~45% · China ~25% · Europe ~15% of global data-center electricity",
+        "provenance": {
+          "sourceId": "sc-ai-iea-energy-ai",
+          "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+          "date": "2025-04",
+          "scope": "IEA Energy and AI (2025) estimates the United States (~45%), China (~25%), and Europe (~15%) represent ~85% of global data-center electricity consumption.",
+          "status": "estimated",
+          "locator": "IEA Energy and AI (2025), Ch. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "ai-dc-load-share",
+          "label": "Global data-center electricity demand by region (2024–2025)",
+          "chemistries": [
+            "ai-hyperscale",
+            "grid-power"
+          ],
+          "unitNote": "Estimated regional share of global data-center electricity consumption (IEA Energy and AI, April 2025)",
+          "globalTotal": {
+            "value": 945,
+            "unit": "TWh/yr",
+            "display": "~415–485 TWh (2024–25) → ~945 TWh/yr (2030F Base Case)",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "IEA Energy and AI Base Case global data-center electricity demand trajectory.",
+              "status": "estimated",
+              "locator": "IEA Energy and AI (2025), Executive Summary"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 45.0,
+              "provenance": {
+                "sourceId": "sc-ai-iea-energy-ai",
+                "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+                "date": "2025-04",
+                "scope": "Largest hyperscale AI data-center cluster globally (~45% of global DC electricity).",
+                "status": "estimated",
+                "locator": "IEA Energy and AI (2025), Ch. 2"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 25.0,
+              "provenance": {
+                "sourceId": "sc-ai-iea-energy-ai",
+                "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+                "date": "2025-04",
+                "scope": "Second-largest global data-center electricity footprint (~25%).",
+                "status": "estimated",
+                "locator": "IEA Energy and AI (2025), Ch. 2"
+              }
+            },
+            {
+              "country": "European Union",
+              "sharePct": 15.0,
+              "provenance": {
+                "sourceId": "sc-ai-iea-energy-ai",
+                "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+                "date": "2025-04",
+                "scope": "Europe accounts for ~15% of global data-center electricity load (FLAP-D & Nordics).",
+                "status": "estimated",
+                "locator": "IEA Energy and AI (2025), Ch. 2"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 15.0,
+              "provenance": {
+                "sourceId": "sc-ai-iea-energy-ai",
+                "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+                "date": "2025-04",
+                "scope": "Japan, Singapore, Malaysia, India, Middle East, and other expanding cloud hubs.",
+                "status": "estimated",
+                "locator": "IEA Energy and AI (2025), Ch. 2"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-iea-energy-ai",
+        "sc-ai-iea-elec25"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "Circularity & grid reuse",
+      "name": "Stage 6 · Hardware refresh, transformer refurbishment & BESS recycling",
+      "accent": "#6ec8b2",
+      "tagline": "3–5 year AI server refresh cycles vs. 40-year grid transformer core life",
+      "summary": "AI hardware faces a radical lifecycle mismatch: GPU servers turn over every 3–5 years (driving e-waste copper/gold/substrate recovery challenges where ABF/T-Glass laminates are non-recoverable), while Large Power Transformers operate 30–40+ years and rely on copper winding and GOES core refurbishment to ease replacement backlogs.",
+      "variantFocus": {
+        "ai-hyperscale": "High copper & precious-metal recovery from retired servers; laminated ABF/T-Glass substrates are effectively linear today.",
+        "grid-power": "Rewinding/refurbishing aged power transformers extends asset life; utility LFP BESS feeds into hydrometallurgical battery recycling."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Linear ABF/T-Glass IC substrates · Transformer copper/core refurbishment eases 4–5 yr LPT queues",
+        "provenance": {
+          "sourceId": "sc-ai-doe-lpt",
+          "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+          "date": "2025",
+          "scope": "DOE grid resilience guidance highlights transformer refurbishment/rebuilding alongside new builds; global AI server material recovery % not uniformly disclosed.",
+          "status": "not-disclosed",
+          "locator": "U.S. DOE TRAC & IEA Energy and AI (2025)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "ai-eol-recovery",
+          "label": "Grid copper/transformer refurbishment & AI server e-waste recovery",
+          "chemistries": [
+            "ai-hyperscale",
+            "grid-power"
+          ],
+          "materialId": "copper",
+          "unitNote": "Qualitative lifecycle assessment (global secondary copper ~18%–32% overall; AI-specific substrate recovery rate not disclosed)",
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "EU leads formal WEEE electronics & industrial copper scrap collection.",
+                "status": "not-disclosed",
+                "locator": "IEA GCMO 2026"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-iea-gcmo26",
+                "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+                "date": "2026-07",
+                "scope": "China operates largest battery black-mass and secondary copper smelting base.",
+                "status": "not-disclosed",
+                "locator": "IEA GCMO 2026"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": null,
+              "provenance": {
+                "sourceId": "sc-ai-doe-lpt",
+                "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+                "date": "2025",
+                "scope": "U.S. utilities refurbish large transformers and deploy modular reserve transformers under DOE TRAC.",
+                "status": "not-disclosed",
+                "locator": "U.S. DOE TRAC"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-ai-doe-lpt",
+        "sc-ai-iea-gcmo26"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-sibelco-spruce-pine",
+      "company": "Sibelco",
+      "name": "Spruce Pine Ultra-High-Purity Quartz Operations",
+      "city": "Spruce Pine, NC",
+      "country": "United States",
+      "lat": 35.9154,
+      "lon": -82.0646,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "productForm": "5N Ultra-High-Purity Quartz (HPQ) sand for Si wafer crucibles",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Global primary anchor for semiconductor quartz crucibles (~100 kt/yr district)",
+        "provenance": {
+          "sourceId": "sc-ai-sibelco",
+          "url": "https://www.sibelco.com/",
+          "date": "2026",
+          "scope": "Sibelco Spruce Pine produces semiconductor-grade HPQ; Hurricane Helene (Sept 2024) briefly halted operations, proving single-valley vulnerability.",
+          "status": "not-disclosed",
+          "locator": "Sibelco & USGS MCS 2026 p. 154"
+        }
+      },
+      "notes": "Cross-tech collision: feeds both AI chip silicon ingots and solar PV crucibles."
+    },
+    {
+      "id": "fac-tqc-spruce-pine",
+      "company": "The Quartz Corp",
+      "name": "Spruce Pine Mine & Drag Purification Link",
+      "city": "Spruce Pine, NC",
+      "country": "United States",
+      "lat": 35.932,
+      "lon": -82.085,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "productForm": "High-purity pegmatite quartz ore → Drag, Norway purification",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Co-anchor of Spruce Pine HPQ district (tonnage withheld)",
+        "provenance": {
+          "sourceId": "sc-ai-tqc",
+          "url": "https://www.thequartzcorp.com/",
+          "date": "2026",
+          "scope": "The Quartz Corp mines Spruce Pine pegmatite and ships concentrate to Drag, Norway for acid purification.",
+          "status": "not-disclosed",
+          "locator": "The Quartz Corp corporate disclosure"
+        }
+      },
+      "notes": "Twin operator in the Appalachian valley alongside Sibelco."
+    },
+    {
+      "id": "fac-ajinomoto-kawasaki",
+      "company": "Ajinomoto Fine-Techno",
+      "name": "Kawasaki & Gunma ABF Manufacturing Hub",
+      "city": "Kawasaki",
+      "country": "Japan",
+      "lat": 35.5308,
+      "lon": 139.703,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "productForm": "Ajinomoto Build-up Film (ABF) IC substrate dielectric",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 95,
+        "unit": "%",
+        "display": ">95% global market share in frontier AI/CPU FC-BGA ABF film",
+        "provenance": {
+          "sourceId": "sc-ai-ajinomoto",
+          "url": "https://www.aft-website.com/en/",
+          "date": "2026",
+          "scope": "Ajinomoto Fine-Techno produces ABF dielectric film insulating virtually every NVIDIA, AMD, and hyperscaler AI accelerator package.",
+          "status": "estimated",
+          "locator": "Ajinomoto Fine-Techno disclosure (2026)"
+        }
+      },
+      "notes": "Accidental monopoly discovered from MSG amino-acid fermentation byproducts."
+    },
+    {
+      "id": "fac-nittobo-fukushima",
+      "company": "Nittobo (Nitto Boseki)",
+      "name": "Fukushima Specialty Glass Fiber Plant",
+      "city": "Fukushima",
+      "country": "Japan",
+      "lat": 37.7608,
+      "lon": 140.4747,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "productForm": "T-Glass & NE-Glass low-CTE woven fiberglass cloth",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 90,
+        "unit": "%",
+        "display": "~90%+ global share in low-CTE T-Glass AI substrate cloth",
+        "provenance": {
+          "sourceId": "sc-ai-nittobo",
+          "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+          "date": "2026",
+          "scope": "Nittobo Fukushima expands specialty glass-fiber lines amid severe AI substrate glass-cloth tightness.",
+          "status": "estimated",
+          "locator": "Nittobo Electronic Materials disclosure (2026)"
+        }
+      },
+      "notes": "100-year-old Japanese textile spinning mill controlling AI server substrate anti-warpage glass."
+    },
+    {
+      "id": "fac-cliffs-butler",
+      "company": "Cleveland-Cliffs",
+      "name": "Butler Works Electrical Steel Mill",
+      "city": "Butler, PA",
+      "country": "United States",
+      "lat": 40.8584,
+      "lon": -79.9182,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "Grain-Oriented Electrical Steel (GOES) for power transformers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "kt/yr",
+        "display": "Sole U.S. domestic GOES mill (+25% upgrade backed by $75M DOE award)",
+        "provenance": {
+          "sourceId": "sc-ai-cliffs",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+          "date": "2026",
+          "scope": "Butler Works is the only U.S. plant producing GOES electrical steel for grid transformers.",
+          "status": "not-disclosed",
+          "locator": "Cleveland-Cliffs SEC EDGAR & DOE OSTI 2335403"
+        }
+      },
+      "notes": "Single-plant national dependency for North American transformer cores."
+    },
+    {
+      "id": "fac-nipponsteel-yawata",
+      "company": "Nippon Steel",
+      "name": "Kyushu Works (Yawata) Electrical Steel Complex",
+      "city": "Kitakyushu",
+      "country": "Japan",
+      "lat": 33.8712,
+      "lon": 130.808,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "Ultra-low-loss laser-scribed GOES & NOES electrical steel",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "kt/yr",
+        "display": "Global benchmark supplier of ultra-high-efficiency GOES sheets",
+        "provenance": {
+          "sourceId": "sc-ai-nipponsteel",
+          "url": "https://www.nipponsteel.com/en/",
+          "date": "2026",
+          "scope": "Nippon Steel Yawata and Hirohata produce top-tier grain-oriented steel for high-voltage transformers.",
+          "status": "not-disclosed",
+          "locator": "Nippon Steel corporate disclosure"
+        }
+      },
+      "notes": "Critical supplier for ultra-high-voltage AI grid transformers."
+    },
+    {
+      "id": "fac-centrus-piketon",
+      "company": "Centrus Energy",
+      "name": "American Centrifuge Plant (HALEU)",
+      "city": "Piketon, OH",
+      "country": "United States",
+      "lat": 39.0102,
+      "lon": -83.0005,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "High-Assay Low-Enriched Uranium (HALEU, up to 19.75% ²³⁵U)",
+      "facilityState": "ramping",
+      "capacity": {
+        "value": 900,
+        "unit": "kg",
+        "display": ">900 kg HALEU delivered to DOE (first U.S.-owned centrifuge cascade)",
+        "provenance": {
+          "sourceId": "sc-ai-centrus",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001065059",
+          "date": "2026",
+          "scope": "Centrus Energy Piketon delivered >900 kg HALEU under DOE contract phases 2024–2026.",
+          "status": "reported",
+          "locator": "Centrus Energy SEC filings & DOE HALEU Program"
+        }
+      },
+      "notes": "Breaks Russian commercial HALEU monopoly for next-generation SMR data-center baseload."
+    },
+    {
+      "id": "fac-urenco-capenhurst",
+      "company": "Urenco",
+      "name": "Capenhurst Gas Centrifuge Enrichment Site",
+      "city": "Capenhurst",
+      "country": "United Kingdom",
+      "lat": 53.2646,
+      "lon": -2.9467,
+      "stageId": "chemical-refining",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "Enriched UF₆ (LEU & planned UK HALEU capacity)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "MSWU/yr",
+        "display": "Part of Urenco's ~31% global enrichment SWU footprint",
+        "provenance": {
+          "sourceId": "sc-ai-urenco",
+          "url": "https://www.urenco.com/",
+          "date": "2026",
+          "scope": "Urenco Capenhurst (UK), Almelo (NL), Gronau (DE), and Eunice (US) anchor Western uranium enrichment.",
+          "status": "not-disclosed",
+          "locator": "Urenco Group & WNA (2025)"
+        }
+      },
+      "notes": "Also building UK sovereign HALEU enrichment facility."
+    },
+    {
+      "id": "fac-prysmian-pozzuoli",
+      "company": "Prysmian",
+      "name": "Arco Felice 525 kV HVDC Subsea Cable Plant",
+      "city": "Pozzuoli",
+      "country": "Italy",
+      "lat": 40.8428,
+      "lon": 14.0933,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "525 kV HVDC subsea & underground power transmission cables",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "EUR B",
+        "display": "Part of Prysmian >€17B HV order book (CLVs Leonardo da Vinci & Monna Lisa)",
+        "provenance": {
+          "sourceId": "sc-ai-prysmian",
+          "url": "https://www.prysmian.com/",
+          "date": "2026",
+          "scope": "Prysmian Arco Felice manufactures deepwater HVDC interconnectors booked into 2028–2030.",
+          "status": "not-disclosed",
+          "locator": "Prysmian annual disclosures (2025–2026)"
+        }
+      },
+      "notes": "Bottlenecked by 200 m vertical vulcanization towers and specialized cable-laying vessels."
+    },
+    {
+      "id": "fac-nkt-karlskrona",
+      "company": "NKT",
+      "name": "Karlskrona HVDC Cable Factory & VCV Tower",
+      "city": "Karlskrona",
+      "country": "Sweden",
+      "lat": 56.1612,
+      "lon": 15.5869,
+      "stageId": "precursor-cam-aam",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "525 kV HVDC extruded subsea cables (200 m extrusion tower)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "EUR B",
+        "display": "Core site for NKT ~€13B HV backlog + NKT Eleonora CLV",
+        "provenance": {
+          "sourceId": "sc-ai-nkt",
+          "url": "https://www.nkt.com/",
+          "date": "2026",
+          "scope": "NKT expanding Karlskrona with a 200 m VCV tower and 23,000 t carousel vessel NKT Eleonora.",
+          "status": "not-disclosed",
+          "locator": "NKT corporate disclosures (2025–2026)"
+        }
+      },
+      "notes": "Part of the >€41B European HVDC triopoly backlog with Prysmian and Nexans."
+    },
+    {
+      "id": "fac-hitachi-south-boston",
+      "company": "Hitachi Energy",
+      "name": "South Boston Large Power Transformer Plant",
+      "city": "South Boston, VA",
+      "country": "United States",
+      "lat": 36.6988,
+      "lon": -78.9014,
+      "stageId": "separators-electrolytes",
+      "chemistries": [
+        "grid-power",
+        "ai-hyperscale"
+      ],
+      "productForm": "Large Power Transformers (LPTs) for hyperscale substations & bulk grid",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "MVA/yr",
+        "display": "Flagship U.S. LPT facility undergoing multi-$100M expansion",
+        "provenance": {
+          "sourceId": "sc-ai-hitachi",
+          "url": "https://www.hitachienergy.com/",
+          "date": "2026",
+          "scope": "Hitachi Energy expanding U.S. transformer manufacturing to address 48–60 month grid waitlists.",
+          "status": "not-disclosed",
+          "locator": "Hitachi Energy North America disclosures (2025–2026)"
+        }
+      },
+      "notes": "Directly exposed to GOES electrical steel supply and skilled winding labor."
+    },
+    {
+      "id": "fac-gevernova-greenville",
+      "company": "GE Vernova",
+      "name": "Greenville Heavy-Duty Gas Turbine Plant",
+      "city": "Greenville, SC",
+      "country": "United States",
+      "lat": 34.8194,
+      "lon": -82.2991,
+      "stageId": "separators-electrolytes",
+      "chemistries": [
+        "grid-power",
+        "ai-hyperscale"
+      ],
+      "productForm": "7HA / 9HA heavy-duty gas turbines for AI baseload power",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "GW/yr",
+        "display": "World's largest gas turbine manufacturing site (booked years ahead)",
+        "provenance": {
+          "sourceId": "sc-ai-gevernova",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001996810",
+          "date": "2026",
+          "scope": "GE Vernova Greenville builds HA-class gas turbines facing record AI data-center power backlog.",
+          "status": "not-disclosed",
+          "locator": "GE Vernova SEC Form 10-K (2026)"
+        }
+      },
+      "notes": "Cross-tech collision: competes directly with Jet & Gas Turbines for Howmet/PCC single-crystal superalloy blades."
+    },
+    {
+      "id": "fac-siemens-nuremberg",
+      "company": "Siemens Energy",
+      "name": "Nuremberg Transformer Works & Berlin Turbine Link",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "lat": 49.4315,
+      "lon": 11.0964,
+      "stageId": "separators-electrolytes",
+      "chemistries": [
+        "grid-power"
+      ],
+      "productForm": "Ultra-high-voltage power transformers & HVDC converter transformers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "MVA/yr",
+        "display": "Flagship European UHV transformer manufacturing hub",
+        "provenance": {
+          "sourceId": "sc-ai-siemens-en",
+          "url": "https://www.siemens-energy.com/",
+          "date": "2026",
+          "scope": "Siemens Energy Grid Technologies expanding global transformer capacity alongside Charlotte, NC.",
+          "status": "not-disclosed",
+          "locator": "Siemens Energy corporate disclosures (2026)"
+        }
+      },
+      "notes": "Anchor for European grid interconnectors and AI campus substations."
+    },
+    {
+      "id": "fac-tesla-lathrop-bess",
+      "company": "Tesla Energy",
+      "name": "Lathrop Megafactory (Utility BESS)",
+      "city": "Lathrop, CA",
+      "country": "United States",
+      "lat": 37.8227,
+      "lon": -121.2766,
+      "stageId": "separators-electrolytes",
+      "secondaryStageIds": [
+        "cell-gigafactories"
+      ],
+      "chemistries": [
+        "grid-power",
+        "ai-hyperscale"
+      ],
+      "productForm": "Megapack utility-scale LFP Battery Energy Storage Systems (BESS)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 40,
+        "unit": "GWh/yr",
+        "display": "40 GWh/yr Megapack assembly capacity (LFP cell-dependent)",
+        "provenance": {
+          "sourceId": "sc-ai-tesla-bess",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605",
+          "date": "2026",
+          "scope": "Tesla SEC Form 10-K reports 40 GWh/yr Megapack capacity at Lathrop, CA (paired with Shanghai Megafactory).",
+          "status": "reported",
+          "locator": "Tesla FY2025 Form 10-K"
+        }
+      },
+      "notes": "Cross-tech collision: utility BESS directly shares China-dominated LFP cathode (98%) & graphite (94%) chains with EV Batteries."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-spruce-pine-to-fukushima-ai",
+      "fromLabel": "Spruce Pine, NC (HPQ)",
+      "fromCountry": "United States",
+      "fromLat": 35.92,
+      "fromLon": -82.06,
+      "toLabel": "Kawasaki / Fukushima (AI substrates)",
+      "toCountry": "Japan",
+      "toLat": 35.53,
+      "toLon": 139.7,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "materialForm": "5N Ultra-pure quartz → semiconductor crucibles & silicon wafers",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-sibelco",
+        "url": "https://www.sibelco.com/",
+        "date": "2026",
+        "scope": "Spruce Pine HPQ feeds East Asian silicon wafer pulling and AI semiconductor supply chains.",
+        "status": "reported",
+        "locator": "Sibelco & USGS MCS 2026 p. 154"
+      }
+    },
+    {
+      "id": "arc-japan-abf-tglass-to-tw-ai",
+      "fromLabel": "Kawasaki & Fukushima (ABF + T-Glass)",
+      "fromCountry": "Japan",
+      "fromLat": 36.6,
+      "fromLon": 140.1,
+      "toLabel": "Taiwan AI Substrate & CoWoS Packaging",
+      "toCountry": "Taiwan",
+      "toLat": 24.78,
+      "toLon": 121.0,
+      "fromStageId": "chemical-refining",
+      "toStageId": "precursor-cam-aam",
+      "chemistries": [
+        "ai-hyperscale"
+      ],
+      "materialForm": "Ajinomoto ABF (>95%) + Nittobo T-Glass (~90%+) → AI GPU packages",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-ajinomoto",
+        "url": "https://www.aft-website.com/en/",
+        "date": "2026",
+        "scope": "Japanese ABF dielectric film and T-Glass cloth ship to Taiwan/Japan substrate fabs and TSMC CoWoS packaging.",
+        "status": "reported",
+        "locator": "Ajinomoto Fine-Techno & Nittobo disclosures"
+      }
+    },
+    {
+      "id": "arc-japan-goes-to-us-lpt",
+      "fromLabel": "Kitakyushu (High-Grade GOES Steel)",
+      "fromCountry": "Japan",
+      "fromLat": 33.87,
+      "fromLon": 130.81,
+      "toLabel": "South Boston, VA (Large Transformers)",
+      "toCountry": "United States",
+      "toLat": 36.7,
+      "toLon": -78.9,
+      "fromStageId": "chemical-refining",
+      "toStageId": "separators-electrolytes",
+      "chemistries": [
+        "grid-power"
+      ],
+      "materialForm": "High-permeability Fe–3%Si GOES coils → U.S. LPT cores",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-osti-lpt",
+        "url": "https://www.osti.gov/biblio/2335403",
+        "date": "2024",
+        "scope": "U.S. transformer factories supplement Butler Works GOES with high-grade imports from Japan and South Korea.",
+        "status": "reported",
+        "locator": "DOE OSTI 2335403 & Nippon Steel"
+      }
+    },
+    {
+      "id": "arc-butler-goes-to-va-lpt",
+      "fromLabel": "Butler Works, PA (Sole U.S. GOES)",
+      "fromCountry": "United States",
+      "fromLat": 40.86,
+      "fromLon": -79.92,
+      "toLabel": "South Boston, VA (Hitachi LPT)",
+      "toCountry": "United States",
+      "toLat": 36.7,
+      "toLon": -78.9,
+      "fromStageId": "chemical-refining",
+      "toStageId": "separators-electrolytes",
+      "chemistries": [
+        "grid-power"
+      ],
+      "materialForm": "Domestic GOES electrical steel laminations",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-cliffs",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+        "date": "2026",
+        "scope": "Cleveland-Cliffs Butler Works supplies U.S. domestic transformer manufacturers.",
+        "status": "reported",
+        "locator": "Cleveland-Cliffs SEC EDGAR"
+      }
+    },
+    {
+      "id": "arc-eu-hvdc-to-us-grid",
+      "fromLabel": "Pozzuoli & Karlskrona (525 kV HVDC)",
+      "fromCountry": "Italy",
+      "fromLat": 40.84,
+      "fromLon": 14.09,
+      "toLabel": "North Atlantic / U.S. East Coast Grid",
+      "toCountry": "United States",
+      "toLat": 40.71,
+      "toLon": -74.0,
+      "fromStageId": "precursor-cam-aam",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "grid-power"
+      ],
+      "materialForm": "525 kV HVDC subsea cables laid by specialized CLVs",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-prysmian",
+        "url": "https://www.prysmian.com/",
+        "date": "2026",
+        "scope": "European HVDC cable makers export and install high-voltage interconnectors globally.",
+        "status": "reported",
+        "locator": "Prysmian & NKT annual disclosures"
+      }
+    },
+    {
+      "id": "arc-chile-cu-to-ai-grid",
+      "fromLabel": "Chile Copper Belt (23% Mine)",
+      "fromCountry": "Chile",
+      "fromLat": -24.27,
+      "fromLon": -69.07,
+      "toLabel": "China & East Asia Copper Refineries",
+      "toCountry": "China",
+      "toLat": 31.23,
+      "toLon": 121.47,
+      "fromStageId": "raw-extraction",
+      "toStageId": "chemical-refining",
+      "chemistries": [
+        "ai-hyperscale",
+        "grid-power"
+      ],
+      "materialForm": "Copper concentrates → refined cathode for busbars, cables & transformers",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-mcs-copper",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+        "date": "2025",
+        "scope": "Chilean copper concentrates feed Asian smelters supplying grid and data-center copper.",
+        "status": "reported",
+        "locator": "USGS MCS 2026 p. 77"
+      }
+    },
+    {
+      "id": "arc-china-lfp-to-us-bess",
+      "fromLabel": "China LFP Cell Hubs (98% LFP CAM)",
+      "fromCountry": "China",
+      "fromLat": 26.66,
+      "fromLon": 119.55,
+      "toLabel": "Lathrop, CA (Megapack BESS)",
+      "toCountry": "United States",
+      "toLat": 37.82,
+      "toLon": -121.28,
+      "fromStageId": "separators-electrolytes",
+      "toStageId": "cell-gigafactories",
+      "chemistries": [
+        "grid-power",
+        "ai-hyperscale"
+      ],
+      "materialForm": "Prismatic LFP battery cells → utility grid-firming BESS",
+      "kind": "corridor",
+      "provenance": {
+        "sourceId": "sc-ai-tesla-bess",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605",
+        "date": "2026",
+        "scope": "Utility BESS integrators rely heavily on LFP cells whose upstream refining is concentrated in China.",
+        "status": "reported",
+        "locator": "Tesla SEC filings & IEA GCMO 2026"
+      }
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "United States",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 5 · Hyperscale AI & Gas Turbines",
+      "summary": "Hosts ~45% of global data-center electricity, Spruce Pine HPQ, GE Vernova gas turbines, and Centrus HALEU — but relies on 1 domestic GOES mill (Butler Works) and Japanese ABF/T-Glass.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "kt",
+            "display": "Spruce Pine HPQ world anchor (~100 kt/yr)",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-quartz",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=154",
+              "date": "2025",
+              "scope": "Spruce Pine NC dominates semiconductor HPQ.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 154"
+            }
+          },
+          "role": "Ultra-pure quartz hub & copper producer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": 8,
+            "unit": "%",
+            "display": "1 GOES mill (Butler PA) · 8% SWU + Centrus HALEU",
+            "provenance": {
+              "sourceId": "sc-ai-cliffs",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+              "date": "2026",
+              "scope": "Sole U.S. GOES mill plus ramping Centrus HALEU.",
+              "status": "reported",
+              "locator": "Cliffs & Centrus SEC filings"
+            }
+          },
+          "role": "Single-mill GOES & ramping HALEU"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Limited domestic FC-BGA & 525 kV HVDC capacity",
+            "provenance": {
+              "sourceId": "sc-ai-doe-lpt",
+              "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+              "date": "2025",
+              "scope": "Relies on Asian IC substrates & European HVDC subsea cables.",
+              "status": "not-disclosed",
+              "locator": "DOE TRAC & IEA"
+            }
+          },
+          "role": "Import-dependent substrates & subsea cables"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": 40,
+            "unit": "GWh/yr",
+            "display": "GE Vernova Greenville turbines · 40 GWh Lathrop BESS",
+            "provenance": {
+              "sourceId": "sc-ai-gevernova",
+              "url": "https://www.sec.gov/edgar/browse/?CIK=0001996810",
+              "date": "2026",
+              "scope": "Major gas turbine & BESS assembly; expanding LPT plants.",
+              "status": "reported",
+              "locator": "GE Vernova & Tesla 10-K"
+            }
+          },
+          "role": "Gas turbines, BESS & LPT expansion"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "dominant",
+          "metric": {
+            "value": 45,
+            "unit": "%",
+            "display": "~45% of global data-center electricity demand",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Largest hyperscale AI campus concentration globally.",
+              "status": "estimated",
+              "locator": "IEA Energy and AI (2025)"
+            }
+          },
+          "role": "Global #1 hyperscale AI compute hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "DOE TRAC transformer refurbishment & e-waste Cu",
+            "provenance": {
+              "sourceId": "sc-ai-doe-lpt",
+              "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+              "date": "2025",
+              "scope": "Grid transformer rebuild programs and server scrap Cu.",
+              "status": "not-disclosed",
+              "locator": "DOE TRAC"
+            }
+          },
+          "role": "Transformer refurbishment & Cu recovery"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 2–4 · ABF, T-Glass & Hi-B GOES Monopoly",
+      "summary": "Holds the tightest upstream AI materials chokepoints on Earth: >95% of Ajinomoto ABF, ~90%+ of Nittobo T-Glass, top-tier Nippon Steel/JFE GOES electrical steel, and Mitsubishi Power turbines.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports HPQ, copper & uranium",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-quartz",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=154",
+              "date": "2025",
+              "scope": "Resource-importing industrial powerhouse.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 95,
+            "unit": "%",
+            "display": ">95% ABF (Ajinomoto) · ~90%+ T-Glass (Nittobo)",
+            "provenance": {
+              "sourceId": "sc-ai-ajinomoto",
+              "url": "https://www.aft-website.com/en/",
+              "date": "2026",
+              "scope": "Global monopoly in frontier AI substrate materials plus Hi-B GOES.",
+              "status": "estimated",
+              "locator": "Ajinomoto & Nittobo disclosures"
+            }
+          },
+          "role": "Global AI substrate materials & Hi-B GOES"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Ibiden & Shinko lead frontier FC-BGA AI substrates",
+            "provenance": {
+              "sourceId": "sc-ai-ajinomoto",
+              "url": "https://www.aft-website.com/en/",
+              "date": "2026",
+              "scope": "Dominant advanced AI IC substrate fabricators.",
+              "status": "not-disclosed",
+              "locator": "Corporate disclosures"
+            }
+          },
+          "role": "Frontier AI IC substrates"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Mitsubishi Power gas turbines & Hitachi grid tech",
+            "provenance": {
+              "sourceId": "sc-ai-hitachi",
+              "url": "https://www.hitachienergy.com/",
+              "date": "2026",
+              "scope": "Major global turbine & electrical equipment OEMs.",
+              "status": "not-disclosed",
+              "locator": "Hitachi Energy disclosure"
+            }
+          },
+          "role": "Gas turbines & grid gear"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Growing Tokyo/Osaka AI cloud regions",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Expanding sovereign AI data centers.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI (2025)"
+            }
+          },
+          "role": "Regional AI cloud hub"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Urban-mining server precious metals & Cu",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Advanced electronics scrap smelting.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "E-waste metal smelting"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stage 1–6 · Silicon, GOES, BESS & 25% DC Load",
+      "summary": "Dominates silicon metal (~76%), refined copper (>46%), bulk GOES steel, LFP BESS cells (~85% Li-ion), and hosts ~25% of global data-center electricity, while racing to localize ABF and T-Glass.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 76,
+            "unit": "%",
+            "display": "~76% global silicon metal · 7.8% mined Cu",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-silicon",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+              "date": "2025",
+              "scope": "Global leader in metallurgical silicon.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 174"
+            }
+          },
+          "role": "Dominant silicon & bulk metals"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 17,
+            "unit": "%",
+            "display": "17% uranium SWU · #1 bulk GOES & >46% refined Cu",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Dominates refined copper, bulk GOES steel, and expanding CNNC enrichment.",
+              "status": "reported",
+              "locator": "WNA (2025) & USGS MCS 2026"
+            }
+          },
+          "role": "Refined Cu, GOES & CNNC enrichment"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Massive domestic UHVDC cable & transformer base",
+            "provenance": {
+              "sourceId": "sc-ai-iea-elec25",
+              "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+              "date": "2025-02",
+              "scope": "World's largest domestic UHV transmission buildout.",
+              "status": "not-disclosed",
+              "locator": "IEA Electricity 2025"
+            }
+          },
+          "role": "UHV grid cables & laminates"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": 85,
+            "unit": "%",
+            "display": "~85% global Li-ion / BESS cell scale (CATL, BYD)",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Global leader in grid BESS cells and domestic transformers.",
+              "status": "estimated",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Grid BESS & transformer scale"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": 25,
+            "unit": "%",
+            "display": "~25% of global data-center electricity",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Second-largest global AI & cloud power footprint.",
+              "status": "estimated",
+              "locator": "IEA Energy and AI (2025)"
+            }
+          },
+          "role": "#2 hyperscale DC footprint"
+        },
+        {
+          "stageId": "recycling",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "~90% battery black-mass & #1 secondary Cu",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Largest BESS recycling and copper recovery infrastructure.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "BESS & copper circularity scale"
+        }
+      ]
+    },
+    {
+      "country": "European Union",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 2–5 · HVDC Cables, Urenco & Transformers",
+      "summary": "Controls Europe's >€41B HVDC subsea cable triopoly (Prysmian, NKT, Nexans), Siemens Energy/Hitachi grid equipment, and ~31% Urenco/Orano enrichment SWU alongside ~15% of global data-center electricity.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Limited domestic Cu/U extraction",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-copper",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+              "date": "2025",
+              "scope": "Net importer of copper and uranium ores.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Net mineral importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": 31,
+            "unit": "%",
+            "display": "~31% global enrichment SWU (Urenco EU/UK + Orano)",
+            "provenance": {
+              "sourceId": "sc-ai-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2025",
+              "scope": "Western centrifuge enrichment anchor.",
+              "status": "reported",
+              "locator": "WNA & Urenco (2025)"
+            }
+          },
+          "role": "Centrifuge uranium enrichment"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "EUR B",
+            "display": ">€41B HVDC cable backlog (Prysmian/NKT/Nexans)",
+            "provenance": {
+              "sourceId": "sc-ai-prysmian",
+              "url": "https://www.prysmian.com/",
+              "date": "2026",
+              "scope": "Global leaders in 525 kV extruded HVDC subsea interconnectors & CLVs.",
+              "status": "not-disclosed",
+              "locator": "Prysmian & NKT disclosures"
+            }
+          },
+          "role": "Global 525 kV HVDC cable triopoly"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Siemens Energy & Hitachi Energy LPT/turbine hubs",
+            "provenance": {
+              "sourceId": "sc-ai-siemens-en",
+              "url": "https://www.siemens-energy.com/",
+              "date": "2026",
+              "scope": "Core European heavy electrical grid & gas turbine manufacturers.",
+              "status": "not-disclosed",
+              "locator": "Siemens Energy & Hitachi Energy"
+            }
+          },
+          "role": "Transformers & HL-class gas turbines"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "major",
+          "metric": {
+            "value": 15,
+            "unit": "%",
+            "display": "~15% of global data-center electricity demand",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "FLAP-D and Nordic data-center clusters.",
+              "status": "estimated",
+              "locator": "IEA Energy and AI (2025)"
+            }
+          },
+          "role": "Major regional DC cluster"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "WEEE electronics & Cu scrap refining",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "High industrial copper and server scrap recovery standards.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Circular grid & e-waste metals"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stage 2 · 44% Global Uranium Enrichment SWU",
+      "summary": "Holds ~44% of global uranium gas-centrifuge enrichment (Rosatom) and was historically the sole commercial HALEU supplier, driving urgent U.S./UK Western enrichment replacement.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic uranium & copper mines",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Domestic uranium and nonferrous base.",
+              "status": "not-disclosed",
+              "locator": "WNA (2025)"
+            }
+          },
+          "role": "Upstream U & base metals"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 44,
+            "unit": "%",
+            "display": "~44% of global uranium enrichment SWU capacity",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Largest gas centrifuge enrichment fleet globally (sanctioned/restricted in Western nuclear fuel markets).",
+              "status": "reported",
+              "locator": "WNA Uranium Enrichment (2025)"
+            }
+          },
+          "role": "Global #1 centrifuge enrichment capacity"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic grid cable supply",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "No Western AI substrate role.",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Domestic only"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Domestic power equipment only",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Isolated from Western grid OEM chains.",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Domestic only"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Sanction-constrained AI compute",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Excluded from frontier Western AI GPU supply.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI"
+            }
+          },
+          "role": "Sanction-constrained"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Nuclear fuel reprocessing infrastructure",
+            "provenance": {
+              "sourceId": "sc-ai-wna-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Closed nuclear fuel-cycle facilities.",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Nuclear reprocessing"
+        }
+      ]
+    },
+    {
+      "country": "Taiwan",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 3–5 · AI GPU Packaging & Substrates",
+      "summary": "Links Japanese ABF/T-Glass directly to 69% of global <10 nm AI GPU silicon and CoWoS advanced packaging (TSMC, Unimicron), making Taiwan Strait disruption an immediate AI hardware halt.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports silicon, quartz & copper",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-silicon",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+              "date": "2025",
+              "scope": "No upstream mineral extraction.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "emerging",
+          "metric": {
+            "value": 3,
+            "unit": "%",
+            "display": "~3% emerging low-CTE glass cloth",
+            "provenance": {
+              "sourceId": "sc-ai-nittobo",
+              "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+              "date": "2026",
+              "scope": "Expanding specialty glass fabricators.",
+              "status": "estimated",
+              "locator": "Industry tracking (2026)"
+            }
+          },
+          "role": "Specialty glass & fab chemicals"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Major global FC-BGA AI substrate hub (Unimicron, Kinsus)",
+            "provenance": {
+              "sourceId": "sc-ai-ajinomoto",
+              "url": "https://www.aft-website.com/en/",
+              "date": "2026",
+              "scope": "Co-leads AI GPU IC substrates alongside Japan.",
+              "status": "not-disclosed",
+              "locator": "Substrate disclosures"
+            }
+          },
+          "role": "Global AI substrate fabrication"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Frontier AI GPU CoWoS & server ODM base",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Core AI server assembly and advanced packaging hub.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI"
+            }
+          },
+          "role": "AI GPU packaging & server ODMs"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Grid-constrained fab & cloud load",
+            "provenance": {
+              "sourceId": "sc-ai-iea-elec25",
+              "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+              "date": "2025-02",
+              "scope": "High industrial/semiconductor electricity load.",
+              "status": "not-disclosed",
+              "locator": "IEA Electricity 2025"
+            }
+          },
+          "role": "Fab & regional compute load"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Fab copper & wafer reclaim",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Industrial fab scrap recycling.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Fab scrap recovery"
+        }
+      ]
+    },
+    {
+      "country": "South Korea",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 2–4 · HBM Memory, GOES & Transformers",
+      "summary": "Anchors AI High-Bandwidth Memory (SK Hynix, Samsung), high-grade POSCO GOES steel, and surging U.S.-bound Large Power Transformer exports (HD Hyundai Electric, Hyosung).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports quartz, copper & silicon",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-copper",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+              "date": "2025",
+              "scope": "Feedstock importer.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "POSCO high-grade GOES electrical steel",
+            "provenance": {
+              "sourceId": "sc-ai-osti-lpt",
+              "url": "https://www.osti.gov/biblio/2335403",
+              "date": "2024",
+              "scope": "Key allied exporter of low-loss GOES steel.",
+              "status": "not-disclosed",
+              "locator": "DOE OSTI 2335403"
+            }
+          },
+          "role": "High-grade GOES steel"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Samsung Electro-Mechanics FC-BGA substrates & HBM",
+            "provenance": {
+              "sourceId": "sc-ai-ajinomoto",
+              "url": "https://www.aft-website.com/en/",
+              "date": "2026",
+              "scope": "Major AI memory and package substrate producer.",
+              "status": "not-disclosed",
+              "locator": "Corporate disclosures"
+            }
+          },
+          "role": "AI HBM & package substrates"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "HD Hyundai Electric & Hyosung LPT exports",
+            "provenance": {
+              "sourceId": "sc-ai-doe-lpt",
+              "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+              "date": "2025",
+              "scope": "Major exporter of Large Power Transformers to U.S. utilities.",
+              "status": "not-disclosed",
+              "locator": "DOE TRAC"
+            }
+          },
+          "role": "Large power transformer exporter"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Expanding Seoul/Busan AI data centers",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Growing sovereign AI compute.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI"
+            }
+          },
+          "role": "Regional AI cloud"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Electronics & BESS recovery",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Advanced hydrometallurgical recovery.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "BESS & server recovery"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "furthestStageOrder": 3,
+      "furthestStageLabel": "Stage 2–3 · Urenco Enrichment & Grid Links",
+      "summary": "Hosts Urenco's Capenhurst uranium enrichment plant (building UK HALEU), Europe's sole petroleum needle-coke refinery (Phillips 66 Humber feeding synthetic graphite BESS anodes), and major North Sea HVDC interconnectors.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports uranium & copper",
+            "provenance": {
+              "sourceId": "sc-ai-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Feedstock importer.",
+              "status": "not-disclosed",
+              "locator": "Urenco"
+            }
+          },
+          "role": "Feedstock importer"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Urenco Capenhurst enrichment + Humber needle coke",
+            "provenance": {
+              "sourceId": "sc-ai-urenco",
+              "url": "https://www.urenco.com/",
+              "date": "2026",
+              "scope": "Capenhurst centrifuge hub and UK sovereign HALEU buildout.",
+              "status": "not-disclosed",
+              "locator": "Urenco Group (2026)"
+            }
+          },
+          "role": "Centrifuge enrichment & needle coke"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Eastern Green Links HVDC interconnectors",
+            "provenance": {
+              "sourceId": "sc-ai-prysmian",
+              "url": "https://www.prysmian.com/",
+              "date": "2026",
+              "scope": "Major HVDC subsea grid customer & marine base.",
+              "status": "not-disclosed",
+              "locator": "Prysmian & NKT"
+            }
+          },
+          "role": "HVDC subsea demand hub"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Grid switchgear & SMR engineering (Rolls-Royce)",
+            "provenance": {
+              "sourceId": "sc-ai-iea-elec25",
+              "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+              "date": "2025-02",
+              "scope": "Grid engineering and SMR development.",
+              "status": "not-disclosed",
+              "locator": "IEA Electricity 2025"
+            }
+          },
+          "role": "SMR & grid engineering"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "London / Slough European AI hub",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "One of Europe's densest data-center clusters.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI"
+            }
+          },
+          "role": "FLAP-D AI cluster"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Server copper & industrial steel scrap",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Active secondary metals recovery.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Secondary metals"
+        }
+      ]
+    },
+    {
+      "country": "Chile",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · 23% Global Copper Mine Supply",
+      "summary": "Supplies 23% of world mined copper (5,300 kt in 2025) and major lithium brine output — the foundational conductive metal for every AI data-center busbar, transformer winding, and HVDC cable.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 23,
+            "unit": "%",
+            "display": "23.0% of global mined copper (5,300 kt)",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-copper",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+              "date": "2025",
+              "scope": "World #1 mined copper producer.",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 p. 77"
+            }
+          },
+          "role": "Global #1 mined copper supplier"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "kt",
+            "display": "Copper cathode refining & Li₂CO₃",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-copper",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+              "date": "2025",
+              "scope": "SX-EW copper cathode and lithium carbonate refining.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 p. 77"
+            }
+          },
+          "role": "SX-EW copper & lithium chemicals"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Exports concentrates & cathodes",
+            "provenance": {
+              "sourceId": "sc-ai-mcs-copper",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+              "date": "2025",
+              "scope": "No domestic HVDC or IC substrate plants.",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Upstream exporter"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports LPTs & turbines",
+            "provenance": {
+              "sourceId": "sc-ai-iea-elec25",
+              "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+              "date": "2025-02",
+              "scope": "Imports heavy grid equipment.",
+              "status": "not-disclosed",
+              "locator": "IEA Electricity 2025"
+            }
+          },
+          "role": "Equipment importer"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Growing Santiago cloud region",
+            "provenance": {
+              "sourceId": "sc-ai-iea-energy-ai",
+              "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+              "date": "2025-04",
+              "scope": "Latin American cloud hub.",
+              "status": "not-disclosed",
+              "locator": "IEA Energy and AI"
+            }
+          },
+          "role": "Regional cloud"
+        },
+        {
+          "stageId": "recycling",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Limited domestic e-waste refining",
+            "provenance": {
+              "sourceId": "sc-ai-iea-gcmo26",
+              "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+              "date": "2026-07",
+              "scope": "Small secondary volume.",
+              "status": "not-disclosed",
+              "locator": "IEA GCMO 2026"
+            }
+          },
+          "role": "Minimal"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-ai-iea-energy-ai",
+      "title": "Energy and AI (Special Report)",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/dd7c2387-2f60-4b60-8c5f-6563b6aa1e4c/EnergyandAI.pdf",
+      "date": "2025-04",
+      "period": "2024 baseline & 2030 Base Case projections",
+      "scope": "Global data centre electricity demand (~415–485 TWh → ~945 TWh by 2030), grid interconnection queues, transformers & generation mix",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Primary IEA special report PDF."
+    },
+    {
+      "id": "sc-ai-iea-elec25",
+      "title": "Electricity 2025",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/0f028d5f-26b1-47ca-ad2a-5ca3103d070a/Electricity2025.pdf",
+      "date": "2025-02",
+      "period": "2024–2027 global electricity demand and grid buildout",
+      "scope": "Global electricity load growth, data center demand, and nuclear/gas/storage generation shares",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Primary IEA Electricity 2025 PDF."
+    },
+    {
+      "id": "sc-ai-iea-gcmo26",
+      "title": "Global Critical Minerals Outlook 2026",
+      "publisher": "International Energy Agency (IEA)",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026-07",
+      "period": "2025 estimates & 2035 projections",
+      "scope": "Copper, lithium, silicon, and refining shares feeding grid transformers, cables, and BESS",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Primary IEA GCMO 2026 PDF."
+    },
+    {
+      "id": "sc-ai-mcs-silicon",
+      "title": "Silicon — Mineral Commodity Summaries 2026",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=174",
+      "date": "2026-05-27",
+      "period": "2025 estimates",
+      "scope": "Global silicon metal & ferrosilicon production (~76%–80% silicon metal in China)",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain USGS MCS 2026."
+    },
+    {
+      "id": "sc-ai-mcs-quartz",
+      "title": "Quartz Crystal (Industrial) & Silica — MCS 2026",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=154",
+      "date": "2026-05-27",
+      "period": "2025 estimates",
+      "scope": "Spruce Pine, NC ultra-high-purity quartz supply concentration and industrial silica",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain USGS MCS 2026."
+    },
+    {
+      "id": "sc-ai-mcs-copper",
+      "title": "Copper — Mineral Commodity Summaries 2026",
+      "publisher": "USGS",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf#page=77",
+      "date": "2026-05-27",
+      "period": "2025 estimates",
+      "scope": "Global copper mine (Chile ~23%) and refined copper output (China ~46%+)",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain USGS MCS 2026."
+    },
+    {
+      "id": "sc-ai-doe-lpt",
+      "title": "Transformer Resilience and Advanced Components (TRAC) & LPT Supply Chain",
+      "publisher": "U.S. Department of Energy (DOE)",
+      "url": "https://www.energy.gov/oe/transformer-resilience-and-advanced-components-trac-program",
+      "date": "2025",
+      "period": "2024–2025 U.S. grid equipment supply-chain assessment",
+      "scope": "Large Power Transformer lead times (extended up to 48–60 months) and GOES core steel bottlenecks",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "sc-ai-osti-lpt",
+      "title": "Large Power Transformer & GOES Supply Chain Assessment (NREL/DOE)",
+      "publisher": "U.S. DOE OSTI / NREL",
+      "url": "https://www.osti.gov/biblio/2335403",
+      "date": "2024",
+      "period": "2024 assessment of U.S. transformer & GOES supply",
+      "scope": "Domestic grain-oriented electrical steel (GOES) single-supplier exposure (Butler Works, PA) and transformer backlogs",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain DOE/OSTI."
+    },
+    {
+      "id": "sc-ai-doe-haleu",
+      "title": "HALEU Availability Program",
+      "publisher": "U.S. Department of Energy (Office of Nuclear Energy)",
+      "url": "https://www.energy.gov/ne/haleu-availability-program",
+      "date": "2025",
+      "period": "2025–2026 domestic HALEU enrichment program",
+      "scope": "5%–20% U-235 High-Assay Low-Enriched Uranium fuel supply for advanced SMRs and baseload data-center nuclear",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "sc-ai-wna-enrich",
+      "title": "Uranium Enrichment Supply Overview",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+      "date": "2025",
+      "period": "Global SWU enrichment capacity by supplier/country",
+      "scope": "Gas centrifuge enrichment capacity across Russia (Rosatom ~44%), EU/Urenco (~31%), China (CNNC ~17%), France (Orano ~12%)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Industry association technical reference."
+    },
+    {
+      "id": "sc-ai-sibelco",
+      "title": "High-Purity Quartz Operations — Spruce Pine",
+      "publisher": "Sibelco",
+      "url": "https://www.sibelco.com/",
+      "date": "2026",
+      "period": "Corporate operations disclosure",
+      "scope": "Spruce Pine, NC ultra-pure quartz mining & purification for semiconductor and solar crucibles",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-tqc",
+      "title": "Ultra-High-Purity Quartz — Spruce Pine & Drag",
+      "publisher": "The Quartz Corp",
+      "url": "https://www.thequartzcorp.com/",
+      "date": "2026",
+      "period": "Corporate operations disclosure",
+      "scope": "Spruce Pine, NC pegmatite mining and Drag, Norway purification for semiconductor/photovoltaic quartz",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-ajinomoto",
+      "title": "Ajinomoto Build-up Film (ABF) Electronic Materials",
+      "publisher": "Ajinomoto Fine-Techno Co., Inc.",
+      "url": "https://www.aft-website.com/en/",
+      "date": "2026",
+      "period": "Corporate electronic materials disclosure",
+      "scope": "ABF insulating dielectric film (>95% global share in high-end FC-BGA AI/CPU IC substrates) derived from amino-acid chemistry",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-nittobo",
+      "title": "Nittobo Electronic Materials — T-Glass & NE-Glass",
+      "publisher": "Nitto Boseki Co., Ltd. (Nittobo)",
+      "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.html",
+      "date": "2026",
+      "period": "Corporate electronic materials disclosure",
+      "scope": "Low-CTE specialty woven fiberglass cloth (T-Glass, ~90%+ high-end share) preventing warpage in multi-reticle AI chip substrates",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-cliffs",
+      "title": "Cleveland-Cliffs SEC Filings & Butler Works GOES",
+      "publisher": "Cleveland-Cliffs Inc. (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0000764065",
+      "date": "2026",
+      "period": "FY2025/2026 Form 10-K & DOE award disclosures",
+      "scope": "Butler Works, Pennsylvania — sole U.S. domestic producer of grain-oriented electrical steel (GOES) for grid transformers",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-ai-nipponsteel",
+      "title": "Nippon Steel Electrical Steel Sheets",
+      "publisher": "Nippon Steel Corporation",
+      "url": "https://www.nipponsteel.com/en/",
+      "date": "2026",
+      "period": "Corporate technology & mills disclosure",
+      "scope": "High-grade low-core-loss GOES electrical steel manufactured in Japan (Yawata / Hirohata)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-hitachi",
+      "title": "Hitachi Energy Power Transformers & HVDC",
+      "publisher": "Hitachi Energy",
+      "url": "https://www.hitachienergy.com/",
+      "date": "2026",
+      "period": "Corporate manufacturing & capacity expansion disclosures",
+      "scope": "Large power transformers, HVDC converter stations, and North American/European factory expansions",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-siemens-en",
+      "title": "Siemens Energy Grid Technologies & Gas Services",
+      "publisher": "Siemens Energy",
+      "url": "https://www.siemens-energy.com/",
+      "date": "2026",
+      "period": "Corporate annual & division disclosures",
+      "scope": "Heavy-duty HL-class gas turbines (Berlin) and power transformers (Nuremberg / Charlotte) serving AI grid demand",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-gevernova",
+      "title": "GE Vernova SEC Filings — Gas Power & Electrification",
+      "publisher": "GE Vernova Inc. (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001996810",
+      "date": "2026",
+      "period": "FY2025 Form 10-K & backlog disclosures",
+      "scope": "HA-class heavy-duty gas turbines (Greenville, SC) and grid transformers/switchgear",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-ai-centrus",
+      "title": "Centrus Energy SEC Filings — Piketon HALEU",
+      "publisher": "Centrus Energy Corp. (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001065059",
+      "date": "2026",
+      "period": "FY2025/2026 Form 10-K & DOE contract milestones",
+      "scope": "American Centrifuge Operating (Piketon, Ohio) — >900 kg domestic HALEU produced under DOE Phase II contract",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-ai-urenco",
+      "title": "Urenco Enrichment Facilities (Capenhurst, Almelo, Gronau, Eunice)",
+      "publisher": "Urenco Group",
+      "url": "https://www.urenco.com/",
+      "date": "2026",
+      "period": "Corporate operations & capacity disclosures",
+      "scope": "Gas centrifuge uranium enrichment (~31% global SWU) plus stable isotope cascades",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-prysmian",
+      "title": "Prysmian Power Grids & HVDC Subsea Cables",
+      "publisher": "Prysmian S.p.A.",
+      "url": "https://www.prysmian.com/",
+      "date": "2026",
+      "period": "FY2025/2026 annual disclosures",
+      "scope": "525 kV HVDC extruded subsea cables (Pozzuoli/Arco Felice, Italy), >€17B high-voltage order book & CLV fleet (Leonardo da Vinci, Monna Lisa)",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-nkt",
+      "title": "NKT High-Voltage Cables & CLV Fleet",
+      "publisher": "NKT A/S",
+      "url": "https://www.nkt.com/",
+      "date": "2026",
+      "period": "FY2025/2026 annual disclosures",
+      "scope": "Karlskrona, Sweden 525 kV HVDC cable factory, ~€13B backlog, NKT Victoria & newbuild NKT Eleonora cable-laying vessels",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "Corporate primary disclosure."
+    },
+    {
+      "id": "sc-ai-tesla-bess",
+      "title": "Tesla SEC Filings — Megapack Grid Storage",
+      "publisher": "Tesla, Inc. (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605",
+      "date": "2026",
+      "period": "FY2025 Form 10-K Energy Generation & Storage",
+      "scope": "Lathrop, CA (40 GWh/yr) and Shanghai Megafactories deploying utility-scale LFP BESS for data-center grid firming",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    },
+    {
+      "id": "sc-ai-fluence",
+      "title": "Fluence Energy Utility-Scale Grid Storage",
+      "publisher": "Fluence Energy, Inc. (SEC EDGAR)",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0001868941",
+      "date": "2026",
+      "period": "FY2025 Form 10-K",
+      "scope": "Grid-scale BESS integrator bridging data-center power interconnects and LFP cell supply",
+      "license": "Linked primary publication; factual summary only",
+      "notes": "SEC EDGAR filing record."
+    }
+  ],
+  "methodologyNotes": [
+    "Cross-Technology Resource Collisions: AI Data Centers & Grid Power directly competes for physical chokepoints mapped in Batteries (LFP BESS & synthetic graphite needle coke), Semiconductors (Spruce Pine HPQ, Ajinomoto ABF, Nittobo T-Glass, EUV fabs), Turbines (heavy-duty gas turbines & single-crystal superalloy blades), and Optics (transoceanic subsea fiber & 3-company optical repeaters).",
+    "All electricity projections (~415–485 TWh → ~945 TWh by 2030F) follow IEA Energy and AI (April 2025) Base Case; mineral shares follow USGS MCS 2026 and WNA (2025); unquantified equipment shares are strictly marked 'not-disclosed' with null values."
+  ]
+}
