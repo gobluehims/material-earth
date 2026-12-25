@@ -15,8 +15,8 @@ test("6-stage battery supply-chain schema, helpers, math consistency, and export
   const idx = await server.ssrLoadModule("/src/data/index.ts");
   const chain = sc.batteriesSupplyChain;
 
-  await t.test("reusable registry resolves all 12 Material Earth technologies with 6 ordered stages each", () => {
-    const expectedTechs = [
+  await t.test("reusable registry resolves all 15 Material Earth technologies with 6 ordered stages each", () => {
+    const coreTechs = [
       "batteries",
       "motors",
       "semiconductors",
@@ -30,19 +30,26 @@ test("6-stage battery supply-chain schema, helpers, math consistency, and export
       "robotics",
       "quantum",
     ];
-    assert.equal(sc.supplyChains.length, 12);
-    for (const techId of expectedTechs) {
+    const waveETechs = ["solar", "nuclear", "fertilizers-pharma"];
+    assert.equal(sc.supplyChains.length, 15);
+    for (const techId of [...coreTechs, ...waveETechs]) {
       const c = sc.supplyChainForTechnology(techId);
       assert.ok(c, `Missing registered supply chain for ${techId}`);
       assert.equal(c.schemaVersion, "supply-chain-v1");
       assert.equal(c.stages.length, 6, `${techId} must have 6 stages`);
-      assert.ok(
-        (c.stages[1].chemicalPathways?.length ?? 0) >= 3,
-        `${techId} Stage 2 must include at least 3 refining pathways`,
-      );
-      assert.ok(c.facilities.length >= 10, `${techId} facilities count`);
-      assert.ok(c.countryDepth.length >= 8, `${techId} countryDepth count`);
-      assert.ok(c.arcs.length >= 5, `${techId} arcs count`);
+      if (coreTechs.includes(techId)) {
+        assert.ok(
+          (c.stages[1].chemicalPathways?.length ?? 0) >= 3,
+          `${techId} Stage 2 must include at least 3 refining pathways`,
+        );
+        assert.ok(c.facilities.length >= 10, `${techId} facilities count`);
+        assert.ok(c.countryDepth.length >= 8, `${techId} countryDepth count`);
+        assert.ok(c.arcs.length >= 5, `${techId} arcs count`);
+      } else {
+        assert.ok(c.facilities.length >= 5, `${techId} facilities count`);
+        assert.ok(c.countryDepth.length >= 4, `${techId} countryDepth count`);
+        assert.ok(c.arcs.length >= 3, `${techId} arcs count`);
+      }
       for (const src of c.sources) {
         assert.ok(idx.sourceById[src.id], `Missing source ${src.id} (${techId}) in sourceById`);
       }

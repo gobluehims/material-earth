@@ -6,8 +6,10 @@ import {
 import { facilityByAtlasKey, runStressTest } from "./atlas";
 import {
   BYPRODUCT_CASCADES,
+  GEOLOGY_PARADOXES,
   hiddenChampionById,
   INVISIBLE_BADGES,
+  OWNERSHIP_MATRIX,
 } from "../intel-overlays";
 import type { State } from "../../state";
 
@@ -111,6 +113,13 @@ export function guidedIntelBriefings(): readonly IntelBriefing[] {
   const bioBadge = badgeProv("biological-vulnerability");
   const pfasBadge = badgeProv("pfas-exposed");
   const ipBadge = badgeProv("process-ip-restricted");
+
+  const niParadox = GEOLOGY_PARADOXES.find((p) => p.id === "nickel-class1-vs-class2")!;
+  const liParadox = GEOLOGY_PARADOXES.find((p) => p.id === "lithium-triangle-vs-spodumene")!;
+  const reParadox = GEOLOGY_PARADOXES.find((p) => p.id === "ree-light-vs-heavy")!;
+  const ownDrc = OWNERSHIP_MATRIX.find((o) => o.id === "own-drc-cmoc")!;
+  const nucS3 = stageProv("nuclear", "centrifuge-enrichment");
+  const lifeS1 = stageProv("fertilizers-pharma", "raw-extraction");
 
   const oilCascade = BYPRODUCT_CASCADES.find((c) => c.id === "host-oil-gas")!;
   const qS1 = stageProv("quantum", "raw-extraction");
@@ -900,6 +909,157 @@ export function guidedIntelBriefings(): readonly IntelBriefing[] {
             intelDeck: "stress",
             intelShock: "china-export-controls",
             dualShockB: "drc-cobalt-shock",
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+      ],
+    },
+    {
+      id: "why-tonnage-lies-grades-geology",
+      title: "Why Tonnage Lies: Class 1 Nickel, Bolivia’s 23 Mt & Heavy Rare Earths",
+      shortTitle: "11. Why Tonnage Lies",
+      subtitle:
+        "Two tonnes of the same element are rarely interchangeable: Class 1 sulfide vs. Class 2 laterite nickel, Salar de Uyuni’s Mg:Li trap, and light vs. heavy rare earths.",
+      tag: "Geology Truth · 3 steps",
+      steps: [
+        {
+          id: "tl-1",
+          title: "1. Nickel Grade Split: Russia Class 1 Sulfide vs. Indonesia Class 2 Laterite",
+          takeaway:
+            "Indonesia mines 66.7% of world nickel (2.6 Mt), yet predominantly as Class 2 stainless laterite/MHP—whereas Russia (Norilsk, 200 kt = 5.1%), Canada, and Norway anchor ultra-high-purity Class 1 sulfide nickel needed for jet-engine blades & EVs. Ukraine is NOT a top USGS nickel miner (historically a Class 2 ferronickel smelter).",
+          metricDisplay: "Indonesia 66.7% laterite · Russia 5.1% Class 1 sulfide · Australia -54%",
+          provenance: niParadox.provenance,
+          focus: { lat: 69.35, lon: 88.19, zoom: 1.45 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "truth",
+            intelCountry: "Russia",
+            country: "Russia",
+            intelShock: null,
+            championShockId: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+        {
+          id: "tl-2",
+          title: "2. Andean Lithium Triangle (64 Mt) & Bolivia’s 23 Mt Uyuni Bottleneck",
+          takeaway:
+            "Argentina (28 Mt), Bolivia (23 Mt), and Chile (13 Mt) hold ~43% of Earth’s 150 Mt identified lithium resources—yet Australia leads annual output (92 kt spodumene → China LiOH) while Bolivia’s Salar de Uyuni produces near zero commercially because ~20:1 Mg:Li ratios disrupt cheap solar evaporation.",
+          metricDisplay: "Lithium Triangle 64 Mt resources · Bolivia 23 Mt vs. ~0% output",
+          provenance: liParadox.provenance,
+          focus: { lat: -20.13, lon: -67.49, zoom: 1.6 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "tech",
+            intelDeck: "truth",
+            variant: "lfp",
+            supplyStage: "raw-extraction",
+            intelCountry: "Bolivia",
+            country: "Bolivia",
+            intelShock: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+        {
+          id: "tl-3",
+          title: "3. Light Bastnäsite (U.S./Australia) vs. Heavy Ionic Clays (China/Myanmar)",
+          takeaway:
+            "Mining 51 kt of rare earths at Mountain Pass (USA) supplies mostly light Nd/Pr—NOT heavy dysprosium & terbium from weathered ionic-adsorption clays in southern China and Burma/Myanmar (22 kt shipped into China) that China placed under strict April 2025 export licensing.",
+          metricDisplay: "China/Myanmar >90% heavy Dy/Tb · Apr 2025 MOFCOM magnet controls",
+          provenance: reParadox.provenance,
+          focus: { lat: 25.85, lon: 114.93, zoom: 1.5 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "truth",
+            intelCountry: "China",
+            country: "China",
+            intelShock: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+      ],
+    },
+    {
+      id: "flag-vs-owner-life-support",
+      title: "Flag vs. Owner: Corporate Control, Rosatom SWU & Life-Support Chemistry",
+      shortTitle: "12. Flag vs. Owner",
+      subtitle:
+        "Beyond geographic flags: Chinese corporate equity in DRC & Indonesia, Russia’s 43% nuclear enrichment share, and civilization’s non-substitutable food & medicine bottlenecks.",
+      tag: "Civilization · 3 steps",
+      steps: [
+        {
+          id: "fo-1",
+          title: "1. Geographic Flags Hide Corporate Control (DRC, Indonesia, Namibia)",
+          takeaway:
+            "Mines under DRC, Indonesian, Australian, and Namibian flags are frequently equity-controlled and offtake-bound by foreign industrial champions—including CMOC in DRC cobalt, Tsingshan/Huayou in Indonesian nickel, and CGN/CNNC in Namibian uranium.",
+          metricDisplay: "10 flagship mines · Extraction Flag ≠ Corporate Owner or Offtake",
+          provenance: ownDrc.provenance,
+          focus: { lat: -10.61, lon: 26.15, zoom: 1.5 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "truth",
+            intelCountry: "Democratic Republic of the Congo",
+            country: "Democratic Republic of the Congo",
+            intelShock: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+        {
+          id: "fo-2",
+          title: "2. Nuclear Fuel Chokepoint: Rosatom Holds ~43% of World SWU Enrichment",
+          takeaway:
+            "Kazakhstan mines ~40% of world uranium, yet only four entities hold 99.5% of commercial centrifuge enrichment—led by Russia’s Rosatom (~42.8%). As U.S. Public Law 118-62 waivers expire in 2028, Western utilities face an acute non-Russian SWU & HALEU deficit.",
+          metricDisplay: nucS3.display,
+          provenance: nucS3.provenance,
+          focus: { lat: 57.24, lon: 60.08, zoom: 1.35 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "tech",
+            intelDeck: "chain",
+            variant: "lwr-leu",
+            supplyStage: "centrifuge-enrichment",
+            intelShock: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+          },
+        },
+        {
+          id: "fo-3",
+          title: "3. Civilization Day-1 Baseline: Morocco 68.5% Phosphate & China 41% Pharma KSMs",
+          takeaway:
+            "USGS reports zero biological substitutes and zero commercial recycling for agricultural N, P, or K—Morocco holds 68.5% (50 Gt) of world phosphate reserves and Canada/Russia/Belarus mine 63% of potash, while USP maps 41% of U.S. pharmaceutical Key Starting Materials as sole-sourced from China.",
+          metricDisplay: lifeS1.display,
+          provenance: lifeS1.provenance,
+          focus: { lat: 32.88, lon: -6.91, zoom: 1.45 },
+          statePatch: {
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "tech",
+            intelDeck: "chain",
+            variant: "npk-fertilizers",
+            supplyStage: "raw-extraction",
+            intelCountry: "Morocco",
+            country: "Morocco",
+            intelShock: null,
             showShading: true,
             showPlants: true,
             showArcs: true,

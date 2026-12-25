@@ -20,6 +20,8 @@ export type IntelDeck =
   | "stress"
   | "duel"
   | "champions"
+  | "truth"
+  | "scale"
   | "plants"
   | "leaderboard"
   | "country";
@@ -205,6 +207,8 @@ export function initialState(): State {
       "stress",
       "duel",
       "champions",
+      "truth",
+      "scale",
       "plants",
       "leaderboard",
       "country",

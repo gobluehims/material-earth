@@ -30,15 +30,15 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
     technologyCircularitySummary,
   } = await server.ssrLoadModule("/src/data/supply-chains/atlas.ts");
 
-  await t.test("flattens all 188 facilities, 82 arcs and exact operational reality counts", () => {
+  await t.test("flattens all 208 facilities, 93 arcs and exact operational reality counts", () => {
     const facs = allAtlasFacilities();
     const arcs = allAtlasArcs();
-    assert.equal(facs.length, 188);
-    assert.equal(arcs.length, 82);
+    assert.equal(facs.length, 208);
+    assert.equal(arcs.length, 93);
     const counts = facilityStateCounts(facs);
-    assert.equal(counts.total, 188);
-    assert.equal(counts.operating, 160);
-    assert.equal(counts.pipeline, 24);
+    assert.equal(counts.total, 208);
+    assert.equal(counts.operating, 177);
+    assert.equal(counts.pipeline, 27);
     assert.equal(counts.stalled, 4);
     const stalledNames = facs
       .filter((f) => isStalledFacility(f.facilityState))
@@ -49,9 +49,9 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
     assert.ok(stalledNames.some((n) => /Nyrstar/i.test(n)));
   });
 
-  await t.test("72-stage concentration leaderboard ranks verified global shares cleanly without scrap false positives", () => {
+  await t.test("90-stage concentration leaderboard ranks verified global shares cleanly without scrap false positives", () => {
     const lb = concentrationLeaderboard();
-    assert.equal(lb.length, 72);
+    assert.equal(lb.length, 90);
     const globalEntries = lb.filter((e) => e.basis === "global-share");
     assert.ok(globalEntries.length >= 40, `expected >=40 global shares, got ${globalEntries.length}`);
     for (let i = 1; i < globalEntries.length; i++) {
@@ -95,10 +95,10 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
     assert.equal(STRESS_TEST_PRESETS.length, 8);
     const china = runStressTest("china-export-controls");
     assert.equal(china.country, "China");
-    assert.equal(china.affectedTechIds.length, 12);
+    assert.equal(china.affectedTechIds.length, 15);
     assert.ok(china.affectedStages.length >= 42);
     assert.equal(china.peakStage.sharePct, 99);
-    assert.equal(china.inCountryFacilities.length, 6);
+    assert.equal(china.inCountryFacilities.length, 9);
     assert.ok(china.exCountryAlternatives.operating.length >= 50);
     assert.equal(china.exCountryAlternatives.stalled.length, 4);
 
@@ -137,16 +137,16 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
     assert.ok(qatar.affectedStages.some((s) => s.sharePct === 35));
   });
 
-  await t.test("country power silhouettes cover all 12 technologies and profiled economies", () => {
+  await t.test("country power silhouettes cover all 15 technologies and profiled economies", () => {
     const economies = profiledAtlasCountries();
     assert.ok(economies.length >= 31);
     assert.ok(economies.some((e) => e.country === "Qatar"));
     const us = countryPowerSilhouette("United States");
-    assert.equal(us.rows.length, 12);
-    assert.equal(us.technologiesActive, 12);
+    assert.equal(us.rows.length, 15);
+    assert.ok(us.technologiesActive >= 14);
     assert.ok(us.totalFacilities >= 30);
     const cn = countryPowerSilhouette("China");
-    assert.equal(cn.rows.length, 12);
+    assert.equal(cn.rows.length, 15);
     assert.ok(cn.dominantStageCount >= 20);
   });
 
@@ -157,7 +157,7 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
       assert.match(circ.provenance.url, /^https:\/\//);
 
       const md = generateTechnologyBriefingMd(chain, chain.stages[0].id);
-      assert.match(md, /supply-chain-2026-12-2[23]\.1/);
+      assert.match(md, /supply-chain-2026-12-2[234]\.1/);
       assert.match(md, /https:\/\//);
       assert.match(md, /## 6\. Primary Sources/);
     }
@@ -171,6 +171,6 @@ test("World Atlas analytics, Stress-Test Simulator, Circularity & Executive Brie
       countryPowerSilhouette("United States"),
     );
     assert.match(countryMd, /United States/);
-    assert.match(countryMd, /## 1\. 12-Technology × Six-Stage Footprint/);
+    assert.match(countryMd, /## 1\. 15-Technology × Six-Stage Footprint/);
   });
 });

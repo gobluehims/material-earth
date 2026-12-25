@@ -303,7 +303,7 @@ test("Ask retrieves dated evidence and distinguishes measures, blanks and scope"
 
       const chinaShock = answerQuestion("What happens if China stops exporting?");
       assert.match(chinaShock.text, /Stress-test exposure for China/i);
-      assert.match(chinaShock.text, /12 technologies/i);
+      assert.match(chinaShock.text, /15 technologies/i);
       assert.ok(chinaShock.sources.length >= 3);
 
       const qatarShock = answerQuestion("Qatar helium disruption");

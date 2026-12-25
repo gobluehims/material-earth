@@ -215,6 +215,13 @@ for (const file of files) {
     allSupplyArcIds.add(arc.id);
     assert.ok(stageIds.has(arc.fromStageId), `${file}: arc ${arc.id} unknown fromStageId`);
     assert.ok(stageIds.has(arc.toStageId), `${file}: arc ${arc.id} unknown toStageId`);
+    assert.ok(
+      Number.isFinite(arc.fromLat) &&
+        Number.isFinite(arc.fromLon) &&
+        Number.isFinite(arc.toLat) &&
+        Number.isFinite(arc.toLon),
+      `${file}: arc ${arc.id} missing numeric coordinates`,
+    );
     assert.ok(["documented", "corridor"].includes(arc.kind), `${file}: arc ${arc.id} invalid kind`);
     checkProv(arc.provenance, `${file}.arcs.${arc.id}`);
   }
@@ -252,6 +259,8 @@ const overlayFiles = [
   "substitutions.json",
   "hidden-champions.json",
   "domino-engine.json",
+  "geology-grades.json",
+  "ownership-controls.json",
 ];
 const parsedOverlays = {};
 for (const fname of overlayFiles) {
@@ -336,7 +345,7 @@ for (const s of subs.substitutions) {
   assert.ok(s.baseline && s.alternative && s.materialTradeOff && s.performanceTradeOff, `substitutions.json: incomplete ${s.id}`);
   checkOverlayProv(s.provenance, `substitutions.${s.id}`);
 }
-assert.equal(subTechs.size, 12, "substitutions.json: must cover all 12 technologies");
+assert.equal(subTechs.size, 15, "substitutions.json: must cover all 15 technologies");
 
 const VALID_CHAMPION_CATS = new Set([
   "accidental-monopolist",
@@ -430,6 +439,34 @@ for (const ph of dominoEngine.ttsFramework.phases) {
   checkOverlayProv(ph.provenance, `domino-engine.ttsFramework.phases.${ph.id}`);
 }
 
+const geoGrades = parsedOverlays["geology-grades.json"];
+assert.ok(Array.isArray(geoGrades.paradoxes) && geoGrades.paradoxes.length >= 4, "geology-grades.json: expected >=4 paradoxes");
+for (const px of geoGrades.paradoxes) {
+  assert.ok(px.id && px.title && px.headline && px.whyTonnageLies && px.misconceptionClarification, `geology-grades.json: incomplete ${px.id}`);
+  assert.ok(Array.isArray(px.grades) && px.grades.length >= 2, `geology-grades.json: ${px.id} needs >=2 grades`);
+  for (const tid of px.affectedTechIds) {
+    assert.ok(techIds.has(tid), `geology-grades.json: ${px.id} unknown tech ${tid}`);
+  }
+  checkOverlayProv(px.provenance, `geology-grades.paradoxes.${px.id}`);
+}
+
+const ownCtrl = parsedOverlays["ownership-controls.json"];
+assert.ok(Array.isArray(ownCtrl.ownershipMatrix) && ownCtrl.ownershipMatrix.length >= 10, "ownership-controls.json: expected >=10 ownershipMatrix entries");
+for (const ow of ownCtrl.ownershipMatrix) {
+  assert.ok(ow.id && ow.asset && ow.hostCountry && ow.controllingEntity && ow.flagVsOwnerGap, `ownership-controls.json: incomplete ${ow.id}`);
+  checkOverlayProv(ow.provenance, `ownership-controls.ownershipMatrix.${ow.id}`);
+}
+assert.ok(Array.isArray(ownCtrl.controlTimeline) && ownCtrl.controlTimeline.length >= 10, "ownership-controls.json: expected >=10 controlTimeline entries");
+for (const ev of ownCtrl.controlTimeline) {
+  assert.ok(ev.id && ev.date && ev.actor && ev.title && ev.impact, `ownership-controls.json: incomplete ${ev.id}`);
+  checkOverlayProv(ev.provenance, `ownership-controls.controlTimeline.${ev.id}`);
+}
+assert.ok(Array.isArray(ownCtrl.physicalConstraints) && ownCtrl.physicalConstraints.length >= 6, "ownership-controls.json: expected >=6 physicalConstraints");
+for (const pc of ownCtrl.physicalConstraints) {
+  assert.ok(pc.id && pc.title && pc.metricDisplay && pc.summary, `ownership-controls.json: incomplete ${pc.id}`);
+  checkOverlayProv(pc.provenance, `ownership-controls.physicalConstraints.${pc.id}`);
+}
+
 console.log(
-  `Validated 5 intel-overlay-v1 dataset(s) (${maritime.datasetRevision}): ${maritime.chokepoints.length} maritime chokepoints, ${maritime.handlingProfiles.length} physical/hazmat profiles, ${policyHorizon.policyBenchmarks.length} policy benchmarks, ${policyHorizon.pipelineHorizon.length} 2025-vs-2030F horizon records, ${subs.substitutions.length} engineering escape hatches across all 12 technologies, ${hiddenChampions.champions.length} Hidden Champions, ${dominoEngine.invisibleBadges.length} invisible badges, ${dominoEngine.byproductCascades.length} byproduct cascades, ${dominoEngine.crossTechCollisions.length} cross-tech collisions, and ${overlayProvenances} provenance-verified overlay entries.`,
+  `Validated 7 intel-overlay-v1 dataset(s) (${geoGrades.datasetRevision}): ${maritime.chokepoints.length} maritime chokepoints, ${maritime.handlingProfiles.length} physical/hazmat profiles, ${policyHorizon.policyBenchmarks.length} policy benchmarks, ${policyHorizon.pipelineHorizon.length} 2025-vs-2030F horizon records, ${subs.substitutions.length} engineering escape hatches across all 15 technologies, ${hiddenChampions.champions.length} Hidden Champions, ${dominoEngine.invisibleBadges.length} invisible badges, ${dominoEngine.byproductCascades.length} byproduct cascades, ${dominoEngine.crossTechCollisions.length} cross-tech collisions, ${geoGrades.paradoxes.length} geology/grade paradoxes, ${ownCtrl.ownershipMatrix.length} flag-vs-owner assets, ${ownCtrl.controlTimeline.length} export-control events, ${ownCtrl.physicalConstraints.length} physical constraints, and ${overlayProvenances} provenance-verified overlay entries.`,
 );

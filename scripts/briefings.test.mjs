@@ -18,7 +18,7 @@ test("Guided Intel Briefings carry verified primary provenance and valid Earth t
     await server.ssrLoadModule("/src/data/supply-chains/atlas.ts");
 
   const briefings = guidedIntelBriefings();
-  assert.equal(briefings.length, 10);
+  assert.equal(briefings.length, 12);
 
   let stepCount = 0;
   for (const briefing of briefings) {
@@ -54,5 +54,5 @@ test("Guided Intel Briefings carry verified primary provenance and valid Earth t
       }
     }
   }
-  assert.equal(stepCount, 30);
+  assert.equal(stepCount, 36);
 });

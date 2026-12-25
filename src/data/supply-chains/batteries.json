@@ -3949,6 +3949,39 @@
         }
       },
       "notes": "Highlights the commercial financing gap between Stage 6 black-mass pre-treatment (Spokes) and hydrometallurgical recovery hubs in North America and Europe."
+    },
+    {
+      "id": "fac-ylb-uyuni",
+      "company": "Yacimientos de Litio Bolivianos (YLB)",
+      "name": "Salar de Uyuni Lithium Brine Complex",
+      "city": "Llajta / Potosí Department",
+      "country": "Bolivia",
+      "lat": -20.13,
+      "lon": -67.49,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "lfp",
+        "nmc"
+      ],
+      "productForm": "High-magnesium salar brine → pilot Li₂CO₃ (DLE development)",
+      "facilityState": "ramping",
+      "capacity": {
+        "value": 23000000,
+        "unit": "t Li resources",
+        "display": "23 Mt identified Li resources (#3 globally) · minimal 2025 commercial output",
+        "provenance": {
+          "sourceId": "mcs-lithium",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+          "date": "2026-02",
+          "scope": "Bolivia holds 23,000,000 t measured & indicated lithium resources (USGS MCS 2026) yet remains absent from top commercial production due to high Mg:Li ratios, altitude evaporation & DLE scaling.",
+          "status": "reported",
+          "locator": "USGS MCS 2026 Lithium p. 2"
+        }
+      },
+      "notes": "Textbook Geology Paradox: Salar de Uyuni anchors Bolivia's 23 Mt identified lithium resources (#3 in the world, completing South America's 64 Mt Andean Lithium Triangle with Argentina 28 Mt and Chile 13 Mt), yet high magnesium-to-lithium (~20:1) ratios and rainy-season dilution have prevented Chile/Argentina-scale commercial evaporation output."
     }
   ],
   "arcs": [
@@ -5554,6 +5587,122 @@
             }
           },
           "role": "Commercial automated EV pack recycling anchored by Norway's EV fleet"
+        }
+      ]
+    },
+    {
+      "country": "Bolivia",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · 23 Mt Li resources (#3 world), minimal output (Mg:Li trap)",
+      "summary": "Holds 23 Mt of measured & indicated lithium resources at Salar de Uyuni (#3 globally; one-third of South America's 64 Mt Lithium Triangle), yet remains absent from major 2025 commercial output because high Mg:Li brine chemistry (~20:1) and high-altitude rain disrupt conventional evaporation ponds.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "t Li",
+            "display": "23 Mt identified resources · minimal 2025 output",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Salar de Uyuni Mg:Li chemistry bottleneck"
+        },
+        {
+          "stageId": "chemical-refining",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Pilot Li₂CO₃ & DLE JVs",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Industrial Li₂CO₃ plant & DLE pilots"
+        },
+        {
+          "stageId": "precursor-cam-aam",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "separators-electrolytes",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "cell-gigafactories",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "mcs-lithium",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+              "date": "2026-02",
+              "scope": "No commercial downstream battery refining/cell share reported",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026 Lithium p. 2"
+            }
+          },
+          "role": "Absent"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "snapshotDate": "2026-09-06",
-    "revision": "2026-12-23.1",
+    "snapshotDate": "2026-12-24",
+    "revision": "2026-12-24.1",
     "edition": "MCS 2026 v1.3 · MRDS historical snapshot",
     "eligibleMrds": {
       "tin": 2863,
@@ -455,6 +455,149 @@
       "scope": "Helium-3 (tritium decay) and enriched Silicon-28 for quantum computing",
       "license": "Public domain (U.S. Government)",
       "notes": "Public domain U.S. DOE."
+    },
+    {
+      "id": "mcs-antimony",
+      "title": "USGS Mineral Commodity Summaries 2026 — Antimony",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+      "date": "2026-02",
+      "period": "2025e production; 2026 reserves",
+      "scope": "World mine production (110,000 t Sb) and reserves (>2,000,000 t), U.S. net import reliance (91%), and China Aug/Dec 2024 export-control price shock ($25/lb).",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Antimony chapter."
+    },
+    {
+      "id": "mcs-silver",
+      "title": "USGS Mineral Commodity Summaries 2026 — Silver",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+      "date": "2026-02",
+      "period": "2025e production; 2026 reserves",
+      "scope": "World mine production (26,000 t Ag) vs. 35,700 t global consumption, reserves (610,000 t), PV metallization demand, and U.S. Nov 2025 Critical Minerals List addition.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Silver chapter."
+    },
+    {
+      "id": "mcs-indium",
+      "title": "USGS Mineral Commodity Summaries 2026 — Indium",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-indium.pdf",
+      "date": "2026-02",
+      "period": "2025e refinery production",
+      "scope": "World refinery production (1,100 t; China 760 t = 69.1%), sphalerite zinc-smelter byproduct origin, ITO & InP AI-optics uses, and Feb 2025 China export control (-72% YoY exports).",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Indium chapter."
+    },
+    {
+      "id": "mcs-bismuth",
+      "title": "USGS Mineral Commodity Summaries 2026 — Bismuth",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf",
+      "date": "2026-02",
+      "period": "2025e refinery production",
+      "scope": "World refinery production (16,000 t; China 14,000 t = 87.5%), Pb/W/Zn byproduct origin, pharmaceutical/metallurgical uses, and Feb 2025 export-control price spike ($34.22/lb peak).",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Bismuth chapter."
+    },
+    {
+      "id": "mcs-tellurium",
+      "title": "USGS Mineral Commodity Summaries 2026 — Tellurium",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+      "date": "2026-02",
+      "period": "2025e refinery production",
+      "scope": "World refinery production excl. U.S. W (1,000 t; China 800 t = 80%), >90% copper electrolytic anode-slime byproduct origin, 70% CdTe solar end-use, and Feb 2025 China licensing (+84% EU price).",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Tellurium chapter."
+    },
+    {
+      "id": "mcs-potash",
+      "title": "USGS Mineral Commodity Summaries 2026 — Potash",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "date": "2026-02",
+      "period": "2025e production; 2026 reserves",
+      "scope": "World mine production (49,000 kt K2O; Canada 15,000 kt, Russia 10,000 kt, China 6,300 kt, Belarus 6,000 kt), reserves (>5,900,000 kt K2O), and zero agricultural substitutes.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Potash chapter."
+    },
+    {
+      "id": "mcs-phosphate",
+      "title": "USGS Mineral Commodity Summaries 2026 — Phosphate Rock",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "date": "2026-02",
+      "period": "2025e production; 2026 reserves",
+      "scope": "World mine production (250,000 kt; China 110,000 kt, Morocco 36,000 kt) and reserves (73,000,000 kt; Morocco 50,000,000 kt = 68.5%); zero substitutes in agriculture.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Phosphate Rock chapter."
+    },
+    {
+      "id": "mcs-nitrogen",
+      "title": "USGS Mineral Commodity Summaries 2026 — Nitrogen (Fixed) Ammonia",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "date": "2026-02",
+      "period": "2025e plant production",
+      "scope": "World fixed-nitrogen ammonia production (160,000 kt N; China 49,000 kt, India 15,000 kt, Russia 15,000 kt, U.S. 14,000 kt); essential agricultural nutrient with no substitute.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Nitrogen chapter."
+    },
+    {
+      "id": "mcs-silicon",
+      "title": "USGS Mineral Commodity Summaries 2026 — Silicon",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      "date": "2026-02",
+      "period": "2025e production",
+      "scope": "World silicon metal production excl. U.S. W (4,600 kt; China 4,000 kt = 87.0%) and ferrosilicon (5,000 kt); feedstock for solar & semiconductor polysilicon.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Verbatim extraction from USGS MCS 2026 Silicon chapter."
+    },
+    {
+      "id": "iea-solar-pv",
+      "title": "IEA Special Report on Solar PV Global Supply Chains",
+      "publisher": "International Energy Agency",
+      "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+      "date": "2022-07",
+      "period": "Global PV manufacturing chain",
+      "scope": "Polysilicon, ingot/wafer (>95% China), cell, module concentration, Xinjiang power intensity, and silver/glass material intensity.",
+      "license": "IEA CC BY 4.0",
+      "notes": "Primary IEA reference for global PV midstream concentration."
+    },
+    {
+      "id": "wna-enrichment",
+      "title": "World Nuclear Association — Uranium Enrichment & World Mining Production",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+      "date": "2026",
+      "period": "Global centrifuge SWU capacity",
+      "scope": "Commercial uranium enrichment capacity (Rosatom ~43%, Urenco ~25%, CNNC ~20%, Orano ~11%) and nuclear fuel-cycle stages.",
+      "license": "Public reference",
+      "notes": "Verified World Nuclear Association Information Library."
+    },
+    {
+      "id": "usp-medicine-map",
+      "title": "USP Medicine Supply Map — API & Key Starting Material Geographic Concentration",
+      "publisher": "U.S. Pharmacopeia (USP)",
+      "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+      "date": "2025",
+      "period": "U.S.-approved APIs & KSMs (2024–2025)",
+      "scope": "Geographic concentration of active pharmaceutical ingredient Drug Master Files (India ~49%, China ~21%, U.S. ~6%) and sole-sourced Key Starting Materials (58% single-country; China 41%, India 16%).",
+      "license": "Public reference",
+      "notes": "Primary USP Medicine Supply Map reference."
+    },
+    {
+      "id": "fedreg-2025-critical",
+      "title": "2025 Final List of Critical Minerals (90 FR 50494)",
+      "publisher": "U.S. Geological Survey / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19813/2025-final-list-of-critical-minerals",
+      "date": "2025-11-07",
+      "period": "2025 statutory list",
+      "scope": "Official U.S. critical minerals list adding copper, lead, potash, rhenium, silicon, silver, boron, metallurgical coal, phosphate rock, and uranium.",
+      "license": "Public domain (U.S. Government)",
+      "notes": "Federal Register 90 FR 50494."
     }
   ],
   "materials": [
@@ -574,7 +717,8 @@
       "geology": "Phosphate rock is a feedstock, not elemental phosphorus or battery-grade phosphoric acid.",
       "sources": [
         "doe",
-        "electrolyte"
+        "electrolyte",
+        "mcs-phosphate"
       ]
     },
     {
@@ -649,7 +793,8 @@
       "sources": [
         "intel",
         "power",
-        "doe"
+        "doe",
+        "mcs-silicon"
       ]
     },
     {
@@ -878,7 +1023,8 @@
       "summary": "A constituent of gallium nitride.",
       "geology": "Industrial nitrogen is separated from air and supplied as process chemistry, not mined as GaN.",
       "sources": [
-        "gan"
+        "gan",
+        "mcs-nitrogen"
       ]
     },
     {
@@ -966,6 +1112,81 @@
         "carbon",
         "fluorine",
         "oxygen"
+      ]
+    },
+    {
+      "id": "antimony",
+      "name": "Antimony",
+      "symbol": "Sb",
+      "color": "#d48b6a",
+      "kind": "element",
+      "summary": "Critical flame retardant, solar-glass clarifier (sodium antimonate), lead-acid battery hardener, and ammunition-primer metalloid heavily exposed to Chinese export bans.",
+      "geology": "Mined primarily from stibnite (Sb₂S₃) hydrothermal veins and polymetallic gold-antimony ores; China, Russia, and Tajikistan account for 85.5% of 2025 world mine output.",
+      "sources": [
+        "mcs-antimony",
+        "fedreg-2025-critical"
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "symbol": "Ag",
+      "color": "#d8dee9",
+      "kind": "element",
+      "summary": "Highest-conductivity metal on Earth, essential for photovoltaic solar-cell metallization paste, high-speed electronics, and power switchgear.",
+      "geology": "Over two-thirds of global silver supply is recovered as a byproduct of lead-zinc, copper, and gold mines rather than primary silver veins; 2025 global demand (35.7 kt) exceeded mine supply (26 kt).",
+      "sources": [
+        "mcs-silver",
+        "fedreg-2025-critical"
+      ]
+    },
+    {
+      "id": "indium",
+      "name": "Indium",
+      "symbol": "In",
+      "color": "#8cb6e8",
+      "kind": "element",
+      "summary": "Drives transparent conductive ITO flat-panel displays and indium phosphide (InP) high-speed optical transceivers/lasers inside AI data centers and 5G fiber networks.",
+      "geology": "Almost exclusively recovered as a trace byproduct (1–100 ppm) of zinc-sulfide (sphalerite) smelting; China controls ~69% of world refinery production and imposed Feb 2025 export controls.",
+      "sources": [
+        "mcs-indium"
+      ]
+    },
+    {
+      "id": "bismuth",
+      "name": "Bismuth",
+      "symbol": "Bi",
+      "color": "#c99ee6",
+      "kind": "element",
+      "summary": "Low-melting-point heavy metal used in pharmaceuticals (bismuth subsalicylate), lead-free plumbing brass, BiTe thermoelectrics, optical lens-grinding alloys, and semiconductor pastes.",
+      "geology": "Rarely mined as a primary ore; overwhelmingly recovered as a smelter byproduct of lead, tungsten, and zinc processing, with China producing 87.5% of world refined supply (USGS MCS 2026).",
+      "sources": [
+        "mcs-bismuth"
+      ]
+    },
+    {
+      "id": "tellurium",
+      "name": "Tellurium",
+      "symbol": "Te",
+      "color": "#7ecfc2",
+      "kind": "element",
+      "summary": "Anchors 70% of global consumption in cadmium telluride (CdTe) thin-film solar modules (the leading non-Chinese PV chemistry) plus bismuth telluride thermoelectric coolers.",
+      "geology": "Over 90% is recovered from electrolytic copper refinery anode slimes; China controls 80% of ex-U.S. refined output and imposed Feb 2025 export licensing.",
+      "sources": [
+        "mcs-tellurium"
+      ]
+    },
+    {
+      "id": "potash",
+      "name": "Potash",
+      "symbol": "K₂O",
+      "color": "#e3a67d",
+      "kind": "mineral feedstock",
+      "summary": "Water-soluble potassium salts (MOP/SOP) essential to global crop yields with zero biological or chemical substitutes in agriculture; added to the U.S. Critical Minerals List in Nov 2025.",
+      "geology": "Extracted from ancient underground evaporite basins (Saskatchewan Canada, Perm Russia, Belarus) and Dead Sea brines; Canada, Russia, China, and Belarus supply 76% of global output.",
+      "sources": [
+        "mcs-potash",
+        "fedreg-2025-critical"
       ]
     }
   ],
@@ -2802,6 +3023,323 @@
           ]
         }
       ]
+    },
+    {
+      "id": "solar",
+      "name": "Solar PV & grid silicon",
+      "icon": "Sun",
+      "purpose": "Convert sunlight into grid electricity via crystalline silicon (TOPCon/HJT) or cadmium telluride (CdTe) thin-film modules.",
+      "variants": [
+        {
+          "id": "silicon-pv",
+          "name": "Crystalline Silicon PV (TOPCon / HJT)",
+          "label": "Silicon PV",
+          "description": "Utility-scale monocrystalline n-type TOPCon/HJT solar module relying on China-concentrated polysilicon/wafers, Spruce Pine quartz crucibles, silver metallization paste, and antimony-clarified glass.",
+          "alternative": "CdTe thin-film modules bypass China's polysilicon/wafer monopoly entirely, shifting exposure to copper-byproduct tellurium.",
+          "sources": [
+            "iea-solar-pv",
+            "mcs-silicon",
+            "mcs-silver",
+            "mcs-antimony"
+          ],
+          "components": [
+            {
+              "id": "pv-wafer",
+              "name": "Polysilicon Wafer",
+              "description": "High-purity polysilicon melted in ultra-pure quartz crucibles and sliced with diamond wire.",
+              "materials": [
+                {
+                  "material": "silicon",
+                  "role": "Active photovoltaic semiconductor wafer (~87% China silicon metal; >95% China wafers)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-silicon",
+                    "iea-solar-pv"
+                  ]
+                },
+                {
+                  "material": "quartz",
+                  "role": "Ultra-pure quartz inner crucible liner for Czochralski ingot pulling (collides with semiconductor & AI silicon)",
+                  "status": "manufacturing input",
+                  "sources": [
+                    "iea-solar-pv"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pv-cell-glass",
+              "name": "Ag Paste & Sb Glass",
+              "description": "Screen-printed silver grid lines, ultra-clear antimony-clarified front glass, copper ribbons, and aluminum frame.",
+              "materials": [
+                {
+                  "material": "silver",
+                  "role": "Front/rear conductive metallization paste (~15% of U.S. Ag demand; undergoing thrifting)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-silver"
+                  ]
+                },
+                {
+                  "material": "antimony",
+                  "role": "Sodium antimonate solar-glass fining/clarifying agent to remove iron tint and boost transmittance",
+                  "status": "required",
+                  "sources": [
+                    "mcs-antimony"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "Cell-interconnect ribbons, string busbars, and inverter cabling",
+                  "status": "required",
+                  "sources": [
+                    "mcs-copper"
+                  ]
+                },
+                {
+                  "material": "aluminum",
+                  "role": "Structural module frame and utility racking",
+                  "status": "required",
+                  "sources": [
+                    "iea-solar-pv"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cdte-thinfilm",
+          "name": "Cadmium Telluride (CdTe) Thin-Film PV",
+          "label": "CdTe Thin-Film",
+          "description": "Non-silicon utility-scale thin-film solar technology pioneered in the United States (First Solar), bypassing polysilicon/wafer bottlenecks while relying on copper-refinery byproduct tellurium.",
+          "alternative": "Crystalline silicon TOPCon/HJT dominates >95% of global GW volume with higher efficiency but >90% China midstream concentration.",
+          "sources": [
+            "mcs-tellurium",
+            "iea-solar-pv"
+          ],
+          "components": [
+            {
+              "id": "cdte-absorber",
+              "name": "CdTe Thin-Film",
+              "description": "Micron-thick vapor-deposited cadmium telluride absorber on tempered glass.",
+              "materials": [
+                {
+                  "material": "tellurium",
+                  "role": "Primary p-type absorber element (70% of world Te goes to CdTe PV; >90% from copper anode slimes)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-tellurium"
+                  ]
+                },
+                {
+                  "material": "copper",
+                  "role": "Host electrolytic refinery supply chain generating tellurium anode slimes plus module wiring",
+                  "status": "required",
+                  "sources": [
+                    "mcs-tellurium",
+                    "mcs-copper"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuclear",
+      "name": "Nuclear fuel cycle",
+      "icon": "Orbit",
+      "purpose": "Convert mined uranium into enriched LEU or HALEU reactor fuel for 24/7 carbon-free baseload and AI grid power.",
+      "variants": [
+        {
+          "id": "lwr-leu",
+          "name": "Light-Water Reactor LEU Fuel (3–5% U-235)",
+          "label": "LWR LEU",
+          "description": "Standard commercial pressurized/boiling water reactor fuel cycle from Kazakhstan/Canada uranium mines through UF₆ conversion and Rosatom/Urenco/Orano centrifuge enrichment.",
+          "alternative": "CANDU heavy-water reactors burn natural unenriched uranium (bypassing enrichment) using deuterium heavy water.",
+          "sources": [
+            "wna-enrichment",
+            "doe-haleu"
+          ],
+          "components": [
+            {
+              "id": "nuclear-core-fuel",
+              "name": "UO₂ Fuel & Cladding",
+              "description": "Centrifuge-enriched UF₆ converted to ceramic UO₂ pellets sealed inside hafnium-free zirconium alloy cladding.",
+              "materials": [
+                {
+                  "material": "uranium",
+                  "role": "Fissile U-235 fuel enriched from 0.71% natural U to 3–5% LEU (~43% world SWU capacity in Russia/Rosatom)",
+                  "status": "required",
+                  "sources": [
+                    "wna-enrichment"
+                  ]
+                },
+                {
+                  "material": "fluorine",
+                  "role": "Hydrofluoric acid & F₂ gas required to convert yellowcake U₃O₈ into volatile UF₆ centrifuge feedstock",
+                  "status": "manufacturing input",
+                  "sources": [
+                    "wna-enrichment"
+                  ]
+                },
+                {
+                  "material": "hafnium",
+                  "role": "Neutron-absorbing control rods separated strictly from nuclear-grade zirconium cladding",
+                  "status": "required",
+                  "sources": [
+                    "wna-enrichment"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "smr-haleu",
+          "name": "Advanced SMR HALEU Fuel (5–19.75% U-235)",
+          "label": "SMR HALEU",
+          "description": "High-Assay Low-Enriched Uranium fuel required by most next-generation small modular reactors (SMRs), historically available commercially only from Russia's TENEX until Western cascades scale.",
+          "alternative": "Conventional LWR SMRs run on standard <5% LEU fuel with existing Western Urenco/Orano enrichment infrastructure.",
+          "sources": [
+            "doe-haleu",
+            "wna-enrichment"
+          ],
+          "components": [
+            {
+              "id": "haleu-triso",
+              "name": "HALEU TRISO Core",
+              "description": "Higher-enrichment 19.75% U-235 kernels coated in pyrolytic carbon and silicon carbide.",
+              "materials": [
+                {
+                  "material": "uranium",
+                  "role": "Enriched to 5–19.75% U-235; Western commercial capacity still ramping after U.S. Russian Uranium Import Ban",
+                  "status": "required",
+                  "sources": [
+                    "doe-haleu",
+                    "wna-enrichment"
+                  ]
+                },
+                {
+                  "material": "graphite",
+                  "role": "Ultra-pure nuclear-grade isotropic graphite moderator blocks & TRISO matrix",
+                  "status": "required",
+                  "sources": [
+                    "mcs-graphite"
+                  ]
+                },
+                {
+                  "material": "sic",
+                  "role": "Silicon carbide pressure-vessel micro-coating retaining fission products inside TRISO particles",
+                  "status": "required",
+                  "sources": [
+                    "doe-haleu"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fertilizers-pharma",
+      "name": "Food & pharma",
+      "icon": "Sprout",
+      "purpose": "Sustain global crop calories via NPK fertilizers and essential medicines via pharmaceutical Key Starting Materials (KSMs) and APIs.",
+      "variants": [
+        {
+          "id": "npk-fertilizers",
+          "name": "Global NPK Crop Nutrients",
+          "label": "NPK Fertilizers",
+          "description": "Irreplaceable nitrogen (Haber-Bosch ammonia), phosphorus (Morocco 68.5% reserves / China 44% mining), and potassium (Canada/Russia/Belarus potash) feeding half of humanity.",
+          "alternative": "Zero biological or chemical substitutes exist for elemental nitrogen, phosphorus, or potassium in human agriculture (USGS MCS 2026).",
+          "sources": [
+            "mcs-phosphate",
+            "mcs-potash",
+            "mcs-nitrogen"
+          ],
+          "components": [
+            {
+              "id": "npk-nutrients",
+              "name": "NPK Crop Nutrients",
+              "description": "Three non-substitutable macronutrients underpinning global food security.",
+              "materials": [
+                {
+                  "material": "phosphorus",
+                  "role": "Phosphate rock → wet-process phosphoric acid & DAP/MAP (Morocco holds 68.5% of world reserves)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-phosphate"
+                  ]
+                },
+                {
+                  "material": "potash",
+                  "role": "Water-soluble KCl/SOP crop nutrient (Canada 30.6%, Russia 20.4%, Belarus 12.2%; zero substitutes)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-potash"
+                  ]
+                },
+                {
+                  "material": "nitrogen",
+                  "role": "Natural-gas Haber-Bosch ammonia & urea (160 Mt N/yr; China 30.6%, India 9.4%, Russia 9.4%)",
+                  "status": "required",
+                  "sources": [
+                    "mcs-nitrogen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pharma-api-ksm",
+          "name": "Essential Medicines (KSMs & APIs)",
+          "label": "Pharma APIs",
+          "description": "Active Pharmaceutical Ingredients (India 49% / China 21% of U.S. DMFs) and upstream Key Starting Materials (58% sole-sourced from one country; China 41%, India 16%, USP Medicine Supply Map).",
+          "alternative": "Reshoring continuous-flow API synthesis in the U.S./EU still hits upstream Chinese fine-chemical KSM, fluorine, and bismuth bottlenecks.",
+          "sources": [
+            "usp-medicine-map",
+            "mcs-bismuth"
+          ],
+          "components": [
+            {
+              "id": "api-synthesis",
+              "name": "KSMs & API Synthesis",
+              "description": "Multi-step organic/inorganic fine chemical building blocks behind generic antibiotics, anesthetics, and essential drugs.",
+              "materials": [
+                {
+                  "material": "bismuth",
+                  "role": "Pharmaceutical subsalicylate & fine-chemical reagent (China 87.5% global refining; Feb 2025 export controls)",
+                  "status": "optional",
+                  "sources": [
+                    "mcs-bismuth"
+                  ]
+                },
+                {
+                  "material": "fluorine",
+                  "role": "Fluorspar-derived fluorination reagents embedded in >20% of modern small-molecule APIs",
+                  "status": "required",
+                  "sources": [
+                    "usp-medicine-map"
+                  ]
+                },
+                {
+                  "material": "phosphorus",
+                  "role": "Organophosphorus reagents and phosphate buffers for pharmaceutical synthesis",
+                  "status": "manufacturing input",
+                  "sources": [
+                    "mcs-phosphate"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "sites": [
@@ -2827,7 +3365,8 @@
       "lon": -154.88348,
       "country": "United States",
       "materials": [
-        "graphite"
+        "graphite",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -2842,9 +3381,10 @@
       "lon": -150.87945,
       "country": "United States",
       "materials": [
+        "chromium",
         "copper",
         "rhenium",
-        "chromium",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -2860,7 +3400,8 @@
       "lon": -162.83,
       "country": "United States",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -2999,10 +3540,12 @@
       "lon": 113.51053,
       "country": "China",
       "materials": [
-        "manganese",
         "copper",
+        "gallium",
+        "indium",
         "iron",
-        "gallium"
+        "manganese",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -3078,6 +3621,7 @@
       "lon": -66.59945,
       "country": "Argentina",
       "materials": [
+        "silver",
         "tin"
       ],
       "type": "occurrence",
@@ -3172,8 +3716,9 @@
       "lon": -66.11606,
       "country": "Argentina",
       "materials": [
-        "tungsten",
-        "molybdenum"
+        "bismuth",
+        "molybdenum",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -3189,6 +3734,7 @@
       "country": "Argentina",
       "materials": [
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -3204,6 +3750,7 @@
       "lon": -67.59945,
       "country": "Argentina",
       "materials": [
+        "bismuth",
         "copper",
         "tungsten"
       ],
@@ -3236,10 +3783,11 @@
       "lon": -67.25251,
       "country": "Argentina",
       "materials": [
+        "bismuth",
         "copper",
         "iron",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -3304,9 +3852,10 @@
       "lon": -67.80696,
       "country": "Argentina",
       "materials": [
-        "nickel",
         "cobalt",
-        "iron"
+        "iron",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -3480,8 +4029,9 @@
       "lon": -68.62785,
       "country": "Bolivia",
       "materials": [
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -3514,7 +4064,9 @@
       "lon": -66.31751,
       "country": "Bolivia",
       "materials": [
+        "bismuth",
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -3545,8 +4097,10 @@
       "lon": -69.14481,
       "country": "Bolivia",
       "materials": [
+        "antimony",
+        "copper",
         "nickel",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -3580,7 +4134,8 @@
       "lon": -59.67875,
       "country": "Bolivia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -3782,7 +4337,8 @@
       "lon": -83.71102,
       "country": "Costa Rica",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -3813,8 +4369,9 @@
       "lon": -114.4739,
       "country": "United States",
       "materials": [
-        "manganese",
         "copper",
+        "manganese",
+        "silver",
         "vanadium"
       ],
       "type": "mine",
@@ -3845,6 +4402,7 @@
       "lon": -65.5993,
       "country": "Argentina",
       "materials": [
+        "silver",
         "vanadium"
       ],
       "type": "mine",
@@ -4238,11 +4796,12 @@
       "lon": -106.20808,
       "country": "United States",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
         "germanium",
-        "molybdenum"
+        "molybdenum",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4258,8 +4817,9 @@
       "country": "United States",
       "materials": [
         "copper",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -4275,8 +4835,9 @@
       "country": "United States",
       "materials": [
         "copper",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4323,8 +4884,10 @@
       "lon": -109.98344,
       "country": "United States",
       "materials": [
+        "bismuth",
+        "gallium",
         "lithium",
-        "gallium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4339,7 +4902,8 @@
       "lon": 132.58933,
       "country": "Australia",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -4354,9 +4918,10 @@
       "lon": 130.9991,
       "country": "Australia",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -4372,6 +4937,7 @@
       "country": "United States",
       "materials": [
         "copper",
+        "silver",
         "tungsten"
       ],
       "type": "mine",
@@ -4468,6 +5034,7 @@
       "materials": [
         "copper",
         "molybdenum",
+        "silver",
         "vanadium"
       ],
       "type": "mine",
@@ -4483,8 +5050,10 @@
       "lon": -106.92951,
       "country": "United States",
       "materials": [
+        "antimony",
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4533,10 +5102,11 @@
       "lon": -105.3025,
       "country": "United States",
       "materials": [
-        "lithium",
+        "bismuth",
         "copper",
-        "tantalum",
-        "niobium"
+        "lithium",
+        "niobium",
+        "tantalum"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4568,9 +5138,11 @@
       "lon": -106.82201,
       "country": "United States",
       "materials": [
-        "manganese",
+        "antimony",
         "copper",
-        "platinum"
+        "manganese",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -4687,11 +5259,12 @@
       "lon": 129.18226,
       "country": "Korea, South",
       "materials": [
-        "nickel",
+        "bismuth",
         "copper",
-        "tungsten",
         "molybdenum",
-        "tin"
+        "nickel",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -4737,6 +5310,7 @@
       "lon": -128.25201,
       "country": "Canada",
       "materials": [
+        "bismuth",
         "copper",
         "tungsten"
       ],
@@ -4894,8 +5468,9 @@
       "lon": 151.68192,
       "country": "Australia",
       "materials": [
-        "tungsten",
-        "tin"
+        "bismuth",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -4959,10 +5534,11 @@
       "lon": 114.38275,
       "country": "China",
       "materials": [
-        "tungsten",
-        "tantalum",
+        "bismuth",
         "molybdenum",
-        "niobium"
+        "niobium",
+        "tantalum",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -4977,9 +5553,10 @@
       "lon": 113.16612,
       "country": "China",
       "materials": [
-        "tungsten",
+        "bismuth",
         "molybdenum",
-        "tin"
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -5042,8 +5619,9 @@
       "country": "Japan",
       "materials": [
         "copper",
-        "tungsten",
-        "tin"
+        "silver",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -5075,6 +5653,7 @@
       "lon": -91.81012,
       "country": "Guatemala",
       "materials": [
+        "antimony",
         "tungsten"
       ],
       "type": "mine",
@@ -5218,7 +5797,8 @@
       "lon": -103.28542,
       "country": "Mexico",
       "materials": [
-        "manganese"
+        "manganese",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -5830,9 +6410,11 @@
       "lon": -81.33896,
       "country": "Canada",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver",
+        "tellurium"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -6531,9 +7113,10 @@
       "lon": -118.16071,
       "country": "United States",
       "materials": [
-        "manganese",
         "copper",
-        "molybdenum"
+        "manganese",
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6548,14 +7131,15 @@
       "lon": -117.25036,
       "country": "United States",
       "materials": [
-        "nickel",
-        "manganese",
+        "bismuth",
         "cobalt",
         "copper",
         "iron",
-        "tungsten",
+        "manganese",
         "molybdenum",
-        "titanium"
+        "nickel",
+        "titanium",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6570,10 +7154,13 @@
       "lon": -117.97066,
       "country": "United States",
       "materials": [
+        "antimony",
+        "bismuth",
         "iron",
         "molybdenum",
-        "titanium",
-        "tin"
+        "silver",
+        "tin",
+        "titanium"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6667,7 +7254,8 @@
       "lon": 96.13325,
       "country": "Indonesia",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -6698,10 +7286,11 @@
       "lon": 146.39936,
       "country": "Australia",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6731,11 +7320,12 @@
       "lon": -44.10635,
       "country": "Denmark",
       "materials": [
-        "nickel",
-        "copper",
         "chromium",
+        "copper",
+        "iridium",
+        "nickel",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -6767,8 +7357,9 @@
       "lon": 175.53154,
       "country": "New Zealand",
       "materials": [
+        "iridium",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -6798,8 +7389,9 @@
       "lon": 172.6648,
       "country": "New Zealand",
       "materials": [
+        "iridium",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6832,10 +7424,11 @@
       "lon": 5.4957,
       "country": "Norway",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6850,10 +7443,11 @@
       "lon": 10.05952,
       "country": "Norway",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6868,10 +7462,11 @@
       "lon": 7.88858,
       "country": "Norway",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -6902,10 +7497,12 @@
       "lon": 32.96136,
       "country": "Russia",
       "materials": [
-        "nickel",
+        "bismuth",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "tellurium"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -7019,9 +7616,10 @@
       "lon": -81.18311,
       "country": "Canada",
       "materials": [
-        "nickel",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -7036,11 +7634,12 @@
       "lon": 88.44476,
       "country": "Russia",
       "materials": [
-        "nickel",
+        "bismuth",
         "cobalt",
         "copper",
-        "platinum",
         "iridium",
+        "nickel",
+        "platinum",
         "tin"
       ],
       "type": "mine",
@@ -7336,10 +7935,11 @@
       "lon": -79.83306,
       "country": "Canada",
       "materials": [
-        "nickel",
-        "copper",
         "chromium",
-        "platinum"
+        "copper",
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -7390,7 +7990,8 @@
       "lon": 143.39889,
       "country": "Papua New Guinea",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -7440,10 +8041,11 @@
       "lon": -91.681,
       "country": "United States",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -7460,7 +8062,8 @@
       "materials": [
         "copper",
         "molybdenum",
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -7575,8 +8178,9 @@
       "lon": -72.16628,
       "country": "Haiti",
       "materials": [
+        "iridium",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -7723,9 +8327,12 @@
       "lon": 103.83393,
       "country": "China",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "tellurium"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -7740,9 +8347,12 @@
       "lon": 103.83393,
       "country": "China",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "tellurium"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -7757,10 +8367,11 @@
       "lon": 25.00304,
       "country": "Finland",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -7811,7 +8422,8 @@
       "country": "Russia",
       "materials": [
         "copper",
-        "germanium"
+        "germanium",
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -7877,7 +8489,8 @@
       "lon": 173.96493,
       "country": "New Zealand",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -7983,7 +8596,8 @@
       "country": "Finland",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8013,8 +8627,10 @@
       "lon": 137.63209,
       "country": "Japan",
       "materials": [
+        "antimony",
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -8029,8 +8645,10 @@
       "lon": -120.65972,
       "country": "United States",
       "materials": [
-        "copper",
+        "antimony",
         "chromium",
+        "copper",
+        "silver",
         "tungsten"
       ],
       "type": "mine",
@@ -8046,11 +8664,12 @@
       "lon": -112.19108,
       "country": "United States",
       "materials": [
-        "manganese",
         "copper",
         "iron",
+        "manganese",
         "molybdenum",
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -8081,9 +8700,10 @@
       "lon": -109.89635,
       "country": "United States",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -8099,7 +8719,8 @@
       "country": "United States",
       "materials": [
         "gallium",
-        "germanium"
+        "germanium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -8116,6 +8737,7 @@
       "materials": [
         "copper",
         "molybdenum",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -8183,7 +8805,8 @@
       "country": "Mexico",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8214,6 +8837,7 @@
       "country": "Mexico",
       "materials": [
         "copper",
+        "silver",
         "tungsten"
       ],
       "type": "mine",
@@ -8259,6 +8883,7 @@
       "lon": -109.83398,
       "country": "Mexico",
       "materials": [
+        "silver",
         "tin"
       ],
       "type": "deposit",
@@ -8307,8 +8932,9 @@
       "lon": -109.7548,
       "country": "Mexico",
       "materials": [
+        "graphite",
         "molybdenum",
-        "graphite"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8338,9 +8964,10 @@
       "lon": -112.30069,
       "country": "Mexico",
       "materials": [
-        "manganese",
         "cobalt",
-        "copper"
+        "copper",
+        "manganese",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -8371,10 +8998,12 @@
       "lon": -111.5368,
       "country": "Mexico",
       "materials": [
-        "nickel",
+        "bismuth",
         "copper",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "nickel",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -8390,7 +9019,8 @@
       "country": "Mexico",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8408,6 +9038,7 @@
         "copper",
         "iron",
         "molybdenum",
+        "silver",
         "vanadium"
       ],
       "type": "mine",
@@ -8424,10 +9055,11 @@
       "country": "Mexico",
       "materials": [
         "copper",
-        "tungsten",
-        "vanadium",
         "niobium",
-        "tin"
+        "silver",
+        "tin",
+        "tungsten",
+        "vanadium"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8442,7 +9074,8 @@
       "lon": -105.87136,
       "country": "Mexico",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8520,8 +9153,9 @@
       "country": "Portugal",
       "materials": [
         "copper",
-        "tungsten",
-        "tin"
+        "silver",
+        "tin",
+        "tungsten"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -8582,9 +9216,10 @@
       "lon": -66.81596,
       "country": "Canada",
       "materials": [
-        "tungsten",
+        "bismuth",
         "molybdenum",
-        "tin"
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8614,10 +9249,11 @@
       "lon": -69.54948,
       "country": "Argentina",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "iron"
+        "iron",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8693,7 +9329,8 @@
       "lon": -69.27787,
       "country": "Chile",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -8966,8 +9603,9 @@
       "lon": -63.12857,
       "country": "Venezuela",
       "materials": [
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -9107,7 +9745,8 @@
       "lon": -76.18306,
       "country": "Colombia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9204,7 +9843,8 @@
       "lon": -78.94701,
       "country": "Ecuador",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9235,8 +9875,11 @@
       "lon": -79.2123,
       "country": "Ecuador",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "cobalt",
+        "nickel",
+        "silver",
         "tin"
       ],
       "type": "occurrence",
@@ -9335,7 +9978,8 @@
       "country": "Peru",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -9495,7 +10139,8 @@
       "lon": -50.5497,
       "country": "Brazil",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -9697,10 +10342,11 @@
       "lon": -47.08232,
       "country": "Brazil",
       "materials": [
+        "bismuth",
         "copper",
-        "tungsten",
         "molybdenum",
-        "tin"
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9733,7 +10379,8 @@
       "lon": -74.79969,
       "country": "Colombia",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9748,7 +10395,8 @@
       "lon": -76.64974,
       "country": "Colombia",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9764,7 +10412,8 @@
       "country": "Colombia",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -9809,7 +10458,8 @@
       "lon": -74.68302,
       "country": "Colombia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9844,7 +10494,8 @@
       "country": "Chile",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9859,7 +10510,8 @@
       "lon": -70.06121,
       "country": "Chile",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9874,9 +10526,10 @@
       "lon": -70.18288,
       "country": "Chile",
       "materials": [
-        "nickel",
+        "antimony",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -9998,8 +10651,9 @@
       "lon": -78.80812,
       "country": "Peru",
       "materials": [
+        "aluminum",
         "copper",
-        "aluminum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -10014,7 +10668,9 @@
       "lon": -74.49968,
       "country": "Peru",
       "materials": [
-        "copper"
+        "antimony",
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10029,7 +10685,8 @@
       "lon": -76.24972,
       "country": "Peru",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10044,8 +10701,9 @@
       "lon": -75.66638,
       "country": "Peru",
       "materials": [
+        "iron",
         "manganese",
-        "iron"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10060,9 +10718,11 @@
       "lon": -76.98307,
       "country": "Peru",
       "materials": [
+        "bismuth",
         "copper",
-        "tungsten",
-        "tin"
+        "silver",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10077,7 +10737,8 @@
       "lon": -68.45063,
       "country": "Bolivia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10092,7 +10753,9 @@
       "lon": -67.13281,
       "country": "Bolivia",
       "materials": [
+        "antimony",
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -10108,8 +10771,9 @@
       "lon": -66.60364,
       "country": "Bolivia",
       "materials": [
-        "tungsten",
-        "tin"
+        "bismuth",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10141,7 +10805,8 @@
       "country": "Argentina",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10204,6 +10869,7 @@
       "lon": -69.69956,
       "country": "Peru",
       "materials": [
+        "antimony",
         "copper",
         "tungsten"
       ],
@@ -10220,9 +10886,10 @@
       "lon": -73.68299,
       "country": "Peru",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -10237,8 +10904,10 @@
       "lon": -72.33295,
       "country": "Peru",
       "materials": [
+        "antimony",
         "copper",
-        "gallium"
+        "gallium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10314,10 +10983,11 @@
       "lon": -97.86715,
       "country": "Canada",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10429,7 +11099,8 @@
       "materials": [
         "copper",
         "iron",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10478,8 +11149,9 @@
       "lon": 26.75149,
       "country": "South Africa",
       "materials": [
+        "iridium",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10494,10 +11166,12 @@
       "lon": -118.38624,
       "country": "United States",
       "materials": [
-        "copper",
         "aluminum",
-        "tungsten",
-        "molybdenum"
+        "antimony",
+        "copper",
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10513,7 +11187,8 @@
       "country": "Algeria",
       "materials": [
         "cobalt",
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10528,7 +11203,8 @@
       "lon": -70.1715,
       "country": "Dominican Republic",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10544,7 +11220,8 @@
       "country": "Australia",
       "materials": [
         "cobalt",
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10559,9 +11236,12 @@
       "lon": 97.29988,
       "country": "Burma",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10576,7 +11256,9 @@
       "lon": -116.00106,
       "country": "Canada",
       "materials": [
+        "antimony",
         "platinum",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -10592,7 +11274,8 @@
       "lon": -100.11556,
       "country": "Canada",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10607,7 +11290,8 @@
       "lon": 10.26897,
       "country": "Germany",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10622,7 +11306,8 @@
       "lon": -88.07585,
       "country": "Honduras",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10637,9 +11322,10 @@
       "lon": 79.66701,
       "country": "India",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10656,7 +11342,8 @@
       "materials": [
         "copper",
         "gallium",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10672,6 +11359,7 @@
       "country": "Japan",
       "materials": [
         "copper",
+        "indium",
         "tin"
       ],
       "type": "mine",
@@ -10688,6 +11376,7 @@
       "country": "Mexico",
       "materials": [
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -10703,8 +11392,9 @@
       "lon": 13.87012,
       "country": "Norway",
       "materials": [
-        "nickel",
         "copper",
+        "nickel",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -10720,7 +11410,8 @@
       "lon": 18.86883,
       "country": "Poland",
       "materials": [
-        "germanium"
+        "germanium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -10736,6 +11427,7 @@
       "country": "Canada",
       "materials": [
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -10751,6 +11443,7 @@
       "lon": 28.43467,
       "country": "Zambia",
       "materials": [
+        "silver",
         "vanadium"
       ],
       "type": "mine",
@@ -10832,9 +11525,10 @@
       "materials": [
         "copper",
         "gallium",
+        "molybdenum",
         "rhenium",
-        "tungsten",
-        "molybdenum"
+        "silver",
+        "tungsten"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -11269,6 +11963,7 @@
         "copper",
         "molybdenum",
         "platinum",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -11285,7 +11980,8 @@
       "country": "Peru",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11300,7 +11996,9 @@
       "lon": -76.24666,
       "country": "Peru",
       "materials": [
+        "antimony",
         "copper",
+        "silver",
         "tungsten"
       ],
       "type": "mine",
@@ -11347,7 +12045,8 @@
       "country": "Philippines",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -11400,6 +12099,7 @@
       "materials": [
         "copper",
         "molybdenum",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -11415,8 +12115,10 @@
       "lon": 140.01525,
       "country": "Japan",
       "materials": [
+        "antimony",
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11447,6 +12149,7 @@
       "country": "Peru",
       "materials": [
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -11576,11 +12279,13 @@
       "lon": 67.40092,
       "country": "Kazakhstan",
       "materials": [
-        "nickel",
+        "bismuth",
         "cobalt",
         "copper",
+        "molybdenum",
+        "nickel",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -11595,8 +12300,10 @@
       "lon": 141.71443,
       "country": "Russia",
       "materials": [
+        "antimony",
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -11611,10 +12318,13 @@
       "lon": 49.71817,
       "country": "Kazakhstan",
       "materials": [
+        "antimony",
+        "bismuth",
         "cobalt",
         "copper",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11629,12 +12339,14 @@
       "lon": 138.99825,
       "country": "Russia",
       "materials": [
-        "manganese",
+        "bismuth",
         "copper",
         "iron",
-        "tungsten",
+        "manganese",
         "molybdenum",
-        "tin"
+        "silver",
+        "tin",
+        "tungsten"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -11649,9 +12361,13 @@
       "lon": 89.26685,
       "country": "Russia",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "copper",
-        "iron"
+        "iron",
+        "nickel",
+        "silver",
+        "tellurium"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -11666,10 +12382,14 @@
       "lon": 45.86805,
       "country": "Armenia",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "cobalt",
         "copper",
         "iron",
+        "nickel",
+        "silver",
+        "tellurium",
         "tin"
       ],
       "type": "occurrence",
@@ -11715,7 +12435,8 @@
       "lon": -90.14008,
       "country": "Guatemala",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -11776,7 +12497,8 @@
       "country": "Nicaragua",
       "materials": [
         "cobalt",
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -11791,8 +12513,9 @@
       "lon": -84.78327,
       "country": "Nicaragua",
       "materials": [
+        "copper",
         "nickel",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -11807,9 +12530,11 @@
       "lon": -86.7361,
       "country": "Nicaragua",
       "materials": [
+        "antimony",
         "cobalt",
         "copper",
-        "rubidium"
+        "rubidium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11824,8 +12549,9 @@
       "lon": -86.56666,
       "country": "Nicaragua",
       "materials": [
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -11856,8 +12582,9 @@
       "lon": 17.91827,
       "country": "South Africa",
       "materials": [
+        "copper",
         "nickel",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11872,9 +12599,10 @@
       "lon": 14.2035,
       "country": "Norway",
       "materials": [
-        "nickel",
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11905,7 +12633,8 @@
       "country": "Namibia",
       "materials": [
         "copper",
-        "germanium"
+        "germanium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -11921,8 +12650,9 @@
       "country": "South Africa",
       "materials": [
         "cobalt",
+        "iridium",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12014,8 +12744,11 @@
       "lon": 113.99918,
       "country": "Russia",
       "materials": [
+        "antimony",
+        "bismuth",
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -12030,9 +12763,13 @@
       "lon": 70.50072,
       "country": "Tajikistan",
       "materials": [
-        "manganese",
+        "antimony",
+        "bismuth",
         "copper",
-        "iron"
+        "iron",
+        "manganese",
+        "silver",
+        "tellurium"
       ],
       "type": "occurrence",
       "historicalStatus": "Occurrence",
@@ -12047,6 +12784,7 @@
       "lon": 43.46778,
       "country": "Somalia",
       "materials": [
+        "bismuth",
         "copper",
         "molybdenum"
       ],
@@ -12260,9 +12998,12 @@
       "lon": -69.2376,
       "country": "Bolivia",
       "materials": [
-        "nickel",
+        "antimony",
+        "bismuth",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12279,7 +13020,8 @@
       "materials": [
         "copper",
         "molybdenum",
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12328,7 +13070,9 @@
       "lon": -110.03533,
       "country": "Mexico",
       "materials": [
-        "cobalt"
+        "antimony",
+        "cobalt",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12393,10 +13137,11 @@
       "lon": 171.71478,
       "country": "New Zealand",
       "materials": [
-        "iron",
         "chromium",
-        "titanium",
-        "platinum"
+        "iron",
+        "platinum",
+        "silver",
+        "titanium"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12428,7 +13173,8 @@
       "lon": -52.46224,
       "country": "France",
       "materials": [
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12443,8 +13189,9 @@
       "lon": -70.07954,
       "country": "Chile",
       "materials": [
+        "copper",
         "manganese",
-        "copper"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -12490,8 +13237,9 @@
       "lon": 12.48542,
       "country": "Austria",
       "materials": [
-        "tungsten",
-        "molybdenum"
+        "bismuth",
+        "molybdenum",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12506,8 +13254,9 @@
       "lon": 144.91548,
       "country": "Australia",
       "materials": [
-        "tungsten",
-        "molybdenum"
+        "bismuth",
+        "molybdenum",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12670,8 +13419,9 @@
       "country": "Mexico",
       "materials": [
         "copper",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12787,11 +13537,12 @@
       "lon": -66.86614,
       "country": "Bolivia",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
+        "iridium",
+        "nickel",
         "platinum",
-        "iridium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12821,10 +13572,11 @@
       "lon": -6.91502,
       "country": "Morocco",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12856,12 +13608,13 @@
       "lon": 120.06599,
       "country": "Philippines",
       "materials": [
-        "nickel",
+        "chromium",
         "cobalt",
         "copper",
         "iron",
-        "chromium",
-        "platinum"
+        "nickel",
+        "platinum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -12893,8 +13646,9 @@
       "country": "United States",
       "materials": [
         "copper",
-        "rhenium",
         "molybdenum",
+        "rhenium",
+        "silver",
         "titanium",
         "vanadium"
       ],
@@ -12990,9 +13744,10 @@
       "lon": -114.08082,
       "country": "United States",
       "materials": [
-        "manganese",
+        "hafnium",
         "iron",
-        "hafnium"
+        "manganese",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -13056,7 +13811,8 @@
       "country": "Canada",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -13088,7 +13844,8 @@
       "country": "Chile",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -13165,8 +13922,10 @@
       "country": "Japan",
       "materials": [
         "copper",
+        "gallium",
+        "indium",
         "iron",
-        "gallium"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -13276,7 +14035,8 @@
       "lon": 21.00352,
       "country": "Sweden",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -13306,8 +14066,10 @@
       "lon": 83.05038,
       "country": "Kazakhstan",
       "materials": [
-        "tantalum",
+        "indium",
         "niobium",
+        "tantalum",
+        "tellurium",
         "tin"
       ],
       "type": "historical record",
@@ -13338,7 +14100,8 @@
       "lon": -2.83115,
       "country": "France",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -13492,7 +14255,8 @@
       "country": "Papua New Guinea",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -13559,8 +14323,9 @@
         "copper",
         "gallium",
         "germanium",
+        "molybdenum",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -13701,7 +14466,8 @@
       "country": "Fiji",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -13811,8 +14577,9 @@
       "country": "Chile",
       "materials": [
         "copper",
-        "vanadium",
-        "platinum"
+        "platinum",
+        "silver",
+        "vanadium"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -13845,8 +14612,9 @@
       "country": "Bulgaria",
       "materials": [
         "copper",
+        "molybdenum",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -13878,9 +14646,10 @@
       "lon": 16.05225,
       "country": "Poland",
       "materials": [
-        "nickel",
         "copper",
-        "rhenium"
+        "nickel",
+        "rhenium",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -14051,8 +14820,13 @@
       "lon": 4.33979,
       "country": "Belgium",
       "materials": [
+        "antimony",
+        "bismuth",
         "copper",
+        "indium",
         "platinum",
+        "silver",
+        "tellurium",
         "tin"
       ],
       "type": "processing facility",
@@ -14069,6 +14843,7 @@
       "country": "India",
       "materials": [
         "copper",
+        "silver",
         "tungsten"
       ],
       "type": "deposit",
@@ -14084,7 +14859,8 @@
       "lon": 145.58175,
       "country": "Australia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -14337,7 +15113,8 @@
       "country": "Papua New Guinea",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -14460,7 +15237,8 @@
       "country": "Canada",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -14638,7 +15416,8 @@
       "country": "Hungary",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -15034,11 +15813,12 @@
       "lon": 117.54931,
       "country": "China",
       "materials": [
-        "nickel",
         "cobalt",
         "copper",
+        "molybdenum",
+        "nickel",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -15239,7 +16019,8 @@
       "country": "Canada",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -15255,8 +16036,9 @@
       "country": "Canada",
       "materials": [
         "copper",
+        "molybdenum",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -15397,7 +16179,8 @@
       "country": "Argentina",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -15680,13 +16463,14 @@
       "lon": 30.12641,
       "country": "South Africa",
       "materials": [
-        "nickel",
+        "chromium",
         "cobalt",
         "copper",
-        "rhenium",
-        "chromium",
+        "iridium",
+        "nickel",
         "platinum",
-        "iridium"
+        "rhenium",
+        "silver"
       ],
       "type": "deposit",
       "historicalStatus": "Prospect",
@@ -15701,7 +16485,8 @@
       "lon": 137.13229,
       "country": "Indonesia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -15779,7 +16564,8 @@
       "country": "Bahamas, the",
       "materials": [
         "copper",
-        "manganese"
+        "manganese",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -15812,9 +16598,10 @@
       "lon": 5.11899,
       "country": "Belgium",
       "materials": [
-        "nickel",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -15829,7 +16616,8 @@
       "lon": -8.15821,
       "country": "Portugal",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -15905,7 +16693,8 @@
       "country": "India",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16098,6 +16887,7 @@
       "country": "Portugal",
       "materials": [
         "copper",
+        "silver",
         "tin"
       ],
       "type": "mine",
@@ -16113,7 +16903,8 @@
       "lon": -6.65651,
       "country": "Spain",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -16159,7 +16950,8 @@
       "country": "Sweden",
       "materials": [
         "copper",
-        "platinum"
+        "platinum",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -16331,7 +17123,8 @@
       "country": "Iran",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16455,9 +17248,11 @@
       "lon": 76.38656,
       "country": "India",
       "materials": [
-        "nickel",
+        "antimony",
         "cobalt",
-        "copper"
+        "copper",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16473,8 +17268,9 @@
       "country": "Canada",
       "materials": [
         "copper",
+        "molybdenum",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -16504,11 +17300,14 @@
       "lon": 74.03399,
       "country": "Kazakhstan",
       "materials": [
+        "bismuth",
         "copper",
-        "tungsten",
+        "indium",
         "molybdenum",
         "niobium",
-        "tin"
+        "tellurium",
+        "tin",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16587,7 +17386,8 @@
       "country": "Pakistan",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16633,8 +17433,9 @@
       "country": "Chile",
       "materials": [
         "copper",
+        "molybdenum",
         "rhenium",
-        "molybdenum"
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16852,9 +17653,10 @@
         "copper",
         "iron",
         "molybdenum",
-        "titanium",
         "niobium",
-        "rubidium"
+        "rubidium",
+        "silver",
+        "titanium"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -16930,7 +17732,8 @@
       "lon": 25.05159,
       "country": "Finland",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -16977,8 +17780,9 @@
       "materials": [
         "copper",
         "iron",
-        "tungsten",
-        "molybdenum"
+        "molybdenum",
+        "silver",
+        "tungsten"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -17024,7 +17828,8 @@
       "lon": 2.38529,
       "country": "France",
       "materials": [
-        "germanium"
+        "germanium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -17055,7 +17860,8 @@
       "country": "Philippines",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -17086,10 +17892,11 @@
       "lon": 86.47207,
       "country": "India",
       "materials": [
-        "nickel",
         "copper",
         "iron",
-        "molybdenum"
+        "molybdenum",
+        "nickel",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -17120,7 +17927,8 @@
       "lon": 145.84865,
       "country": "Australia",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "processing facility",
       "historicalStatus": "Plant",
@@ -17165,7 +17973,8 @@
       "lon": 155.49871,
       "country": "Papua New Guinea",
       "materials": [
-        "copper"
+        "copper",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -17196,7 +18005,8 @@
       "country": "Papua New Guinea",
       "materials": [
         "copper",
-        "molybdenum"
+        "molybdenum",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Producer",
@@ -17228,9 +18038,10 @@
       "lon": 18.80158,
       "country": "Namibia",
       "materials": [
+        "bismuth",
         "lithium",
-        "tantalum",
-        "niobium"
+        "niobium",
+        "tantalum"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -17630,8 +18441,11 @@
       "lon": -67.72445,
       "country": "Argentina",
       "materials": [
+        "antimony",
         "gallium",
-        "germanium"
+        "germanium",
+        "indium",
+        "silver"
       ],
       "type": "mine",
       "historicalStatus": "Past Producer",
@@ -20854,6 +21668,2330 @@
       "unit": "t",
       "basis": "Contained niobium",
       "source": "mcs-niobium",
+      "note": ""
+    },
+    {
+      "id": "antimony-United States-production-2025",
+      "material": "antimony",
+      "country": "United States",
+      "measure": "production",
+      "value": null,
+      "qualifier": "withheld",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-China-production-2025",
+      "material": "antimony",
+      "country": "China",
+      "measure": "production",
+      "value": 40000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Russia-production-2025",
+      "material": "antimony",
+      "country": "Russia",
+      "measure": "production",
+      "value": 32000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Tajikistan-production-2025",
+      "material": "antimony",
+      "country": "Tajikistan",
+      "measure": "production",
+      "value": 22000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Bolivia-production-2025",
+      "material": "antimony",
+      "country": "Bolivia",
+      "measure": "production",
+      "value": 5000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Burma-production-2025",
+      "material": "antimony",
+      "country": "Burma",
+      "measure": "production",
+      "value": 4500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Turkey-production-2025",
+      "material": "antimony",
+      "country": "Turkey",
+      "measure": "production",
+      "value": 3000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Australia-production-2025",
+      "material": "antimony",
+      "country": "Australia",
+      "measure": "production",
+      "value": 1300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Kazakhstan-production-2025",
+      "material": "antimony",
+      "country": "Kazakhstan",
+      "measure": "production",
+      "value": 800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Kyrgyzstan-production-2025",
+      "material": "antimony",
+      "country": "Kyrgyzstan",
+      "measure": "production",
+      "value": 700,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Mexico-production-2025",
+      "material": "antimony",
+      "country": "Mexico",
+      "measure": "production",
+      "value": 600,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-World total-production-2025",
+      "material": "antimony",
+      "country": "World total",
+      "measure": "production",
+      "value": 110000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-China-reserves-2026",
+      "material": "antimony",
+      "country": "China",
+      "measure": "reserves",
+      "value": 830000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Russia-reserves-2026",
+      "material": "antimony",
+      "country": "Russia",
+      "measure": "reserves",
+      "value": 350000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Bolivia-reserves-2026",
+      "material": "antimony",
+      "country": "Bolivia",
+      "measure": "reserves",
+      "value": 310000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Kyrgyzstan-reserves-2026",
+      "material": "antimony",
+      "country": "Kyrgyzstan",
+      "measure": "reserves",
+      "value": 260000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Burma-reserves-2026",
+      "material": "antimony",
+      "country": "Burma",
+      "measure": "reserves",
+      "value": 140000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Australia-reserves-2026",
+      "material": "antimony",
+      "country": "Australia",
+      "measure": "reserves",
+      "value": 110000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Turkey-reserves-2026",
+      "material": "antimony",
+      "country": "Turkey",
+      "measure": "reserves",
+      "value": 99000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Canada-reserves-2026",
+      "material": "antimony",
+      "country": "Canada",
+      "measure": "reserves",
+      "value": 78000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-Tajikistan-reserves-2026",
+      "material": "antimony",
+      "country": "Tajikistan",
+      "measure": "reserves",
+      "value": 60000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-United States-reserves-2026",
+      "material": "antimony",
+      "country": "United States",
+      "measure": "reserves",
+      "value": 60000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "antimony-World total-reserves-2026",
+      "material": "antimony",
+      "country": "World total",
+      "measure": "reserves",
+      "value": 2000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Antimony content (USGS MCS 2026)",
+      "source": "mcs-antimony",
+      "note": ""
+    },
+    {
+      "id": "silver-Mexico-production-2025",
+      "material": "silver",
+      "country": "Mexico",
+      "measure": "production",
+      "value": 6300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Peru-production-2025",
+      "material": "silver",
+      "country": "Peru",
+      "measure": "production",
+      "value": 3600,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-China-production-2025",
+      "material": "silver",
+      "country": "China",
+      "measure": "production",
+      "value": 3400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Bolivia-production-2025",
+      "material": "silver",
+      "country": "Bolivia",
+      "measure": "production",
+      "value": 1500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Chile-production-2025",
+      "material": "silver",
+      "country": "Chile",
+      "measure": "production",
+      "value": 1400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Poland-production-2025",
+      "material": "silver",
+      "country": "Poland",
+      "measure": "production",
+      "value": 1300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Russia-production-2025",
+      "material": "silver",
+      "country": "Russia",
+      "measure": "production",
+      "value": 1200,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-United States-production-2025",
+      "material": "silver",
+      "country": "United States",
+      "measure": "production",
+      "value": 1100,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Australia-production-2025",
+      "material": "silver",
+      "country": "Australia",
+      "measure": "production",
+      "value": 1000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Argentina-production-2025",
+      "material": "silver",
+      "country": "Argentina",
+      "measure": "production",
+      "value": 800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-India-production-2025",
+      "material": "silver",
+      "country": "India",
+      "measure": "production",
+      "value": 800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Kazakhstan-production-2025",
+      "material": "silver",
+      "country": "Kazakhstan",
+      "measure": "production",
+      "value": 630,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Canada-production-2025",
+      "material": "silver",
+      "country": "Canada",
+      "measure": "production",
+      "value": 400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Sweden-production-2025",
+      "material": "silver",
+      "country": "Sweden",
+      "measure": "production",
+      "value": 400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Other countries-production-2025",
+      "material": "silver",
+      "country": "Other countries",
+      "measure": "production",
+      "value": 2100,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-World total-production-2025",
+      "material": "silver",
+      "country": "World total",
+      "measure": "production",
+      "value": 26000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Peru-reserves-2026",
+      "material": "silver",
+      "country": "Peru",
+      "measure": "reserves",
+      "value": 110000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Russia-reserves-2026",
+      "material": "silver",
+      "country": "Russia",
+      "measure": "reserves",
+      "value": 92000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Australia-reserves-2026",
+      "material": "silver",
+      "country": "Australia",
+      "measure": "reserves",
+      "value": 91000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-China-reserves-2026",
+      "material": "silver",
+      "country": "China",
+      "measure": "reserves",
+      "value": 67000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Poland-reserves-2026",
+      "material": "silver",
+      "country": "Poland",
+      "measure": "reserves",
+      "value": 59000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Mexico-reserves-2026",
+      "material": "silver",
+      "country": "Mexico",
+      "measure": "reserves",
+      "value": 37000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Chile-reserves-2026",
+      "material": "silver",
+      "country": "Chile",
+      "measure": "reserves",
+      "value": 33000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-United States-reserves-2026",
+      "material": "silver",
+      "country": "United States",
+      "measure": "reserves",
+      "value": 23000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Bolivia-reserves-2026",
+      "material": "silver",
+      "country": "Bolivia",
+      "measure": "reserves",
+      "value": 22000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-India-reserves-2026",
+      "material": "silver",
+      "country": "India",
+      "measure": "reserves",
+      "value": 8000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Argentina-reserves-2026",
+      "material": "silver",
+      "country": "Argentina",
+      "measure": "reserves",
+      "value": 6500,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Canada-reserves-2026",
+      "material": "silver",
+      "country": "Canada",
+      "measure": "reserves",
+      "value": 4900,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-Other countries-reserves-2026",
+      "material": "silver",
+      "country": "Other countries",
+      "measure": "reserves",
+      "value": 57000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "silver-World total-reserves-2026",
+      "material": "silver",
+      "country": "World total",
+      "measure": "reserves",
+      "value": 610000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "t",
+      "basis": "Silver content (USGS MCS 2026)",
+      "source": "mcs-silver",
+      "note": ""
+    },
+    {
+      "id": "indium-China-refining-2025",
+      "material": "indium",
+      "country": "China",
+      "measure": "refining",
+      "value": 760,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-South Korea-refining-2025",
+      "material": "indium",
+      "country": "South Korea",
+      "measure": "refining",
+      "value": 180,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-Japan-refining-2025",
+      "material": "indium",
+      "country": "Japan",
+      "measure": "refining",
+      "value": 65,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-Canada-refining-2025",
+      "material": "indium",
+      "country": "Canada",
+      "measure": "refining",
+      "value": 40,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-France-refining-2025",
+      "material": "indium",
+      "country": "France",
+      "measure": "refining",
+      "value": 21,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-Belgium-refining-2025",
+      "material": "indium",
+      "country": "Belgium",
+      "measure": "refining",
+      "value": 19,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-Russia-refining-2025",
+      "material": "indium",
+      "country": "Russia",
+      "measure": "refining",
+      "value": 5,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-Uzbekistan-refining-2025",
+      "material": "indium",
+      "country": "Uzbekistan",
+      "measure": "refining",
+      "value": 1,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "indium-World total-refining-2025",
+      "material": "indium",
+      "country": "World total",
+      "measure": "refining",
+      "value": 1100,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined indium metal (USGS MCS 2026)",
+      "source": "mcs-indium",
+      "note": ""
+    },
+    {
+      "id": "bismuth-China-refining-2025",
+      "material": "bismuth",
+      "country": "China",
+      "measure": "refining",
+      "value": 14000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-South Korea-refining-2025",
+      "material": "bismuth",
+      "country": "South Korea",
+      "measure": "refining",
+      "value": 1000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-Japan-refining-2025",
+      "material": "bismuth",
+      "country": "Japan",
+      "measure": "refining",
+      "value": 500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-Laos-refining-2025",
+      "material": "bismuth",
+      "country": "Laos",
+      "measure": "refining",
+      "value": 500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-Kazakhstan-refining-2025",
+      "material": "bismuth",
+      "country": "Kazakhstan",
+      "measure": "refining",
+      "value": 180,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-Bolivia-refining-2025",
+      "material": "bismuth",
+      "country": "Bolivia",
+      "measure": "refining",
+      "value": 50,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-Bulgaria-refining-2025",
+      "material": "bismuth",
+      "country": "Bulgaria",
+      "measure": "refining",
+      "value": 50,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "bismuth-World total-refining-2025",
+      "material": "bismuth",
+      "country": "World total",
+      "measure": "refining",
+      "value": 16000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined bismuth metal (USGS MCS 2026)",
+      "source": "mcs-bismuth",
+      "note": ""
+    },
+    {
+      "id": "tellurium-United States-refining-2025",
+      "material": "tellurium",
+      "country": "United States",
+      "measure": "refining",
+      "value": null,
+      "qualifier": "withheld",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-China-refining-2025",
+      "material": "tellurium",
+      "country": "China",
+      "measure": "refining",
+      "value": 800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-Russia-refining-2025",
+      "material": "tellurium",
+      "country": "Russia",
+      "measure": "refining",
+      "value": 67,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-Japan-refining-2025",
+      "material": "tellurium",
+      "country": "Japan",
+      "measure": "refining",
+      "value": 61,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-Sweden-refining-2025",
+      "material": "tellurium",
+      "country": "Sweden",
+      "measure": "refining",
+      "value": 48,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-Canada-refining-2025",
+      "material": "tellurium",
+      "country": "Canada",
+      "measure": "refining",
+      "value": 28,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-Uzbekistan-refining-2025",
+      "material": "tellurium",
+      "country": "Uzbekistan",
+      "measure": "refining",
+      "value": 18,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-South Africa-refining-2025",
+      "material": "tellurium",
+      "country": "South Africa",
+      "measure": "refining",
+      "value": 5,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "tellurium-World total-refining-2025",
+      "material": "tellurium",
+      "country": "World total",
+      "measure": "refining",
+      "value": 1000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "t",
+      "basis": "Refined tellurium content, excl. U.S. withheld copper telluride (USGS MCS 2026)",
+      "source": "mcs-tellurium",
+      "note": ""
+    },
+    {
+      "id": "potash-Canada-production-2025",
+      "material": "potash",
+      "country": "Canada",
+      "measure": "production",
+      "value": 15000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Russia-production-2025",
+      "material": "potash",
+      "country": "Russia",
+      "measure": "production",
+      "value": 10000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-China-production-2025",
+      "material": "potash",
+      "country": "China",
+      "measure": "production",
+      "value": 6300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Belarus-production-2025",
+      "material": "potash",
+      "country": "Belarus",
+      "measure": "production",
+      "value": 6000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Germany-production-2025",
+      "material": "potash",
+      "country": "Germany",
+      "measure": "production",
+      "value": 3000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Laos-production-2025",
+      "material": "potash",
+      "country": "Laos",
+      "measure": "production",
+      "value": 2400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Israel-production-2025",
+      "material": "potash",
+      "country": "Israel",
+      "measure": "production",
+      "value": 2000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Jordan-production-2025",
+      "material": "potash",
+      "country": "Jordan",
+      "measure": "production",
+      "value": 1800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Chile-production-2025",
+      "material": "potash",
+      "country": "Chile",
+      "measure": "production",
+      "value": 600,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-United States-production-2025",
+      "material": "potash",
+      "country": "United States",
+      "measure": "production",
+      "value": 500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Spain-production-2025",
+      "material": "potash",
+      "country": "Spain",
+      "measure": "production",
+      "value": 450,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Brazil-production-2025",
+      "material": "potash",
+      "country": "Brazil",
+      "measure": "production",
+      "value": 300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Other countries-production-2025",
+      "material": "potash",
+      "country": "Other countries",
+      "measure": "production",
+      "value": 350,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-World total-production-2025",
+      "material": "potash",
+      "country": "World total",
+      "measure": "production",
+      "value": 49000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Russia-reserves-2026",
+      "material": "potash",
+      "country": "Russia",
+      "measure": "reserves",
+      "value": 2000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Canada-reserves-2026",
+      "material": "potash",
+      "country": "Canada",
+      "measure": "reserves",
+      "value": 1100000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Laos-reserves-2026",
+      "material": "potash",
+      "country": "Laos",
+      "measure": "reserves",
+      "value": 1000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Belarus-reserves-2026",
+      "material": "potash",
+      "country": "Belarus",
+      "measure": "reserves",
+      "value": 750000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-United States-reserves-2026",
+      "material": "potash",
+      "country": "United States",
+      "measure": "reserves",
+      "value": 220000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-China-reserves-2026",
+      "material": "potash",
+      "country": "China",
+      "measure": "reserves",
+      "value": 200000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Germany-reserves-2026",
+      "material": "potash",
+      "country": "Germany",
+      "measure": "reserves",
+      "value": 150000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Chile-reserves-2026",
+      "material": "potash",
+      "country": "Chile",
+      "measure": "reserves",
+      "value": 100000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Spain-reserves-2026",
+      "material": "potash",
+      "country": "Spain",
+      "measure": "reserves",
+      "value": 100000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-Other countries-reserves-2026",
+      "material": "potash",
+      "country": "Other countries",
+      "measure": "reserves",
+      "value": 300000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "potash-World total-reserves-2026",
+      "material": "potash",
+      "country": "World total",
+      "measure": "reserves",
+      "value": 5900000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Potassium oxide (K₂O) equivalent (USGS MCS 2026)",
+      "source": "mcs-potash",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-China-production-2025",
+      "material": "phosphorus",
+      "country": "China",
+      "measure": "production",
+      "value": 110000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Morocco-production-2025",
+      "material": "phosphorus",
+      "country": "Morocco",
+      "measure": "production",
+      "value": 36000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-United States-production-2025",
+      "material": "phosphorus",
+      "country": "United States",
+      "measure": "production",
+      "value": 20000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Russia-production-2025",
+      "material": "phosphorus",
+      "country": "Russia",
+      "measure": "production",
+      "value": 14000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Jordan-production-2025",
+      "material": "phosphorus",
+      "country": "Jordan",
+      "measure": "production",
+      "value": 12000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Saudi Arabia-production-2025",
+      "material": "phosphorus",
+      "country": "Saudi Arabia",
+      "measure": "production",
+      "value": 10000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Egypt-production-2025",
+      "material": "phosphorus",
+      "country": "Egypt",
+      "measure": "production",
+      "value": 5500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Brazil-production-2025",
+      "material": "phosphorus",
+      "country": "Brazil",
+      "measure": "production",
+      "value": 5000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Peru-production-2025",
+      "material": "phosphorus",
+      "country": "Peru",
+      "measure": "production",
+      "value": 4800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Tunisia-production-2025",
+      "material": "phosphorus",
+      "country": "Tunisia",
+      "measure": "production",
+      "value": 3300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Vietnam-production-2025",
+      "material": "phosphorus",
+      "country": "Vietnam",
+      "measure": "production",
+      "value": 3000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Senegal-production-2025",
+      "material": "phosphorus",
+      "country": "Senegal",
+      "measure": "production",
+      "value": 2800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Australia-production-2025",
+      "material": "phosphorus",
+      "country": "Australia",
+      "measure": "production",
+      "value": 2500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Israel-production-2025",
+      "material": "phosphorus",
+      "country": "Israel",
+      "measure": "production",
+      "value": 2400,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-South Africa-production-2025",
+      "material": "phosphorus",
+      "country": "South Africa",
+      "measure": "production",
+      "value": 2200,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Algeria-production-2025",
+      "material": "phosphorus",
+      "country": "Algeria",
+      "measure": "production",
+      "value": 2000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Kazakhstan-production-2025",
+      "material": "phosphorus",
+      "country": "Kazakhstan",
+      "measure": "production",
+      "value": 1900,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-India-production-2025",
+      "material": "phosphorus",
+      "country": "India",
+      "measure": "production",
+      "value": 1500,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-World total-production-2025",
+      "material": "phosphorus",
+      "country": "World total",
+      "measure": "production",
+      "value": 250000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Morocco-reserves-2026",
+      "material": "phosphorus",
+      "country": "Morocco",
+      "measure": "reserves",
+      "value": 50000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-China-reserves-2026",
+      "material": "phosphorus",
+      "country": "China",
+      "measure": "reserves",
+      "value": 3400000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Egypt-reserves-2026",
+      "material": "phosphorus",
+      "country": "Egypt",
+      "measure": "reserves",
+      "value": 2800000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Tunisia-reserves-2026",
+      "material": "phosphorus",
+      "country": "Tunisia",
+      "measure": "reserves",
+      "value": 2500000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Russia-reserves-2026",
+      "material": "phosphorus",
+      "country": "Russia",
+      "measure": "reserves",
+      "value": 2400000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Algeria-reserves-2026",
+      "material": "phosphorus",
+      "country": "Algeria",
+      "measure": "reserves",
+      "value": 2200000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Brazil-reserves-2026",
+      "material": "phosphorus",
+      "country": "Brazil",
+      "measure": "reserves",
+      "value": 1600000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-South Africa-reserves-2026",
+      "material": "phosphorus",
+      "country": "South Africa",
+      "measure": "reserves",
+      "value": 1500000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-United States-reserves-2026",
+      "material": "phosphorus",
+      "country": "United States",
+      "measure": "reserves",
+      "value": 1000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Saudi Arabia-reserves-2026",
+      "material": "phosphorus",
+      "country": "Saudi Arabia",
+      "measure": "reserves",
+      "value": 1000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Finland-reserves-2026",
+      "material": "phosphorus",
+      "country": "Finland",
+      "measure": "reserves",
+      "value": 1000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Jordan-reserves-2026",
+      "material": "phosphorus",
+      "country": "Jordan",
+      "measure": "reserves",
+      "value": 820000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-Australia-reserves-2026",
+      "material": "phosphorus",
+      "country": "Australia",
+      "measure": "reserves",
+      "value": 800000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "phosphorus-World total-reserves-2026",
+      "material": "phosphorus",
+      "country": "World total",
+      "measure": "reserves",
+      "value": 73000000,
+      "qualifier": "reported",
+      "year": 2026,
+      "yearBasis": "publication edition",
+      "unit": "kt",
+      "basis": "Marketable phosphate rock (USGS MCS 2026)",
+      "source": "mcs-phosphate",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-China-production-2025",
+      "material": "nitrogen",
+      "country": "China",
+      "measure": "production",
+      "value": 49000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-India-production-2025",
+      "material": "nitrogen",
+      "country": "India",
+      "measure": "production",
+      "value": 15000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Russia-production-2025",
+      "material": "nitrogen",
+      "country": "Russia",
+      "measure": "production",
+      "value": 15000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-United States-production-2025",
+      "material": "nitrogen",
+      "country": "United States",
+      "measure": "production",
+      "value": 14000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Indonesia-production-2025",
+      "material": "nitrogen",
+      "country": "Indonesia",
+      "measure": "production",
+      "value": 6000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Saudi Arabia-production-2025",
+      "material": "nitrogen",
+      "country": "Saudi Arabia",
+      "measure": "production",
+      "value": 5200,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Iran-production-2025",
+      "material": "nitrogen",
+      "country": "Iran",
+      "measure": "production",
+      "value": 4800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Egypt-production-2025",
+      "material": "nitrogen",
+      "country": "Egypt",
+      "measure": "production",
+      "value": 4000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Canada-production-2025",
+      "material": "nitrogen",
+      "country": "Canada",
+      "measure": "production",
+      "value": 3800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Pakistan-production-2025",
+      "material": "nitrogen",
+      "country": "Pakistan",
+      "measure": "production",
+      "value": 3800,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Trinidad and Tobago-production-2025",
+      "material": "nitrogen",
+      "country": "Trinidad and Tobago",
+      "measure": "production",
+      "value": 3300,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Qatar-production-2025",
+      "material": "nitrogen",
+      "country": "Qatar",
+      "measure": "production",
+      "value": 3000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Germany-production-2025",
+      "material": "nitrogen",
+      "country": "Germany",
+      "measure": "production",
+      "value": 2000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Netherlands-production-2025",
+      "material": "nitrogen",
+      "country": "Netherlands",
+      "measure": "production",
+      "value": 2000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Algeria-production-2025",
+      "material": "nitrogen",
+      "country": "Algeria",
+      "measure": "production",
+      "value": 2000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-Other countries-production-2025",
+      "material": "nitrogen",
+      "country": "Other countries",
+      "measure": "production",
+      "value": 12000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "nitrogen-World total-production-2025",
+      "material": "nitrogen",
+      "country": "World total",
+      "measure": "production",
+      "value": 160000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Fixed nitrogen in ammonia plant production (USGS MCS 2026)",
+      "source": "mcs-nitrogen",
+      "note": ""
+    },
+    {
+      "id": "silicon-United States-refining-2025",
+      "material": "silicon",
+      "country": "United States",
+      "measure": "refining",
+      "value": null,
+      "qualifier": "withheld",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-China-refining-2025",
+      "material": "silicon",
+      "country": "China",
+      "measure": "refining",
+      "value": 4000,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Brazil-refining-2025",
+      "material": "silicon",
+      "country": "Brazil",
+      "measure": "refining",
+      "value": 180,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Norway-refining-2025",
+      "material": "silicon",
+      "country": "Norway",
+      "measure": "refining",
+      "value": 130,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-France-refining-2025",
+      "material": "silicon",
+      "country": "France",
+      "measure": "refining",
+      "value": 68,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Australia-refining-2025",
+      "material": "silicon",
+      "country": "Australia",
+      "measure": "refining",
+      "value": 47,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Russia-refining-2025",
+      "material": "silicon",
+      "country": "Russia",
+      "measure": "refining",
+      "value": 35,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Canada-refining-2025",
+      "material": "silicon",
+      "country": "Canada",
+      "measure": "refining",
+      "value": 34,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Iceland-refining-2025",
+      "material": "silicon",
+      "country": "Iceland",
+      "measure": "refining",
+      "value": 16,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Germany-refining-2025",
+      "material": "silicon",
+      "country": "Germany",
+      "measure": "refining",
+      "value": 13,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-Other countries-refining-2025",
+      "material": "silicon",
+      "country": "Other countries",
+      "measure": "refining",
+      "value": 46,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
+      "note": ""
+    },
+    {
+      "id": "silicon-World total-refining-2025",
+      "material": "silicon",
+      "country": "World total",
+      "measure": "refining",
+      "value": 4600,
+      "qualifier": "estimated",
+      "year": 2025,
+      "yearBasis": "reporting year",
+      "unit": "kt",
+      "basis": "Metallurgical-grade silicon metal, excl. U.S. withheld (USGS MCS 2026)",
+      "source": "mcs-silicon",
       "note": ""
     }
   ],

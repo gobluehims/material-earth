@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-24.1",
+  "technologyId": "solar",
+  "title": "Solar PV & Grid Silicon Global Supply Chain",
+  "subtitle": "Six-stage primary-source atlas of the world's most concentrated clean-energy chain: 87% China silicon metal, >95% China wafers, Spruce Pine quartz crucible collisions, silver paste, antimony glass, and tellurium CdTe",
+  "reviewedAt": "2026-12-24",
+  "variants": [
+    {
+      "id": "silicon-pv",
+      "label": "Silicon PV",
+      "name": "Crystalline Silicon PV (TOPCon / HJT)",
+      "formula": "9N Polysilicon + UPQ Crucible + Ag Paste + Sb Solar Glass",
+      "marketShare": {
+        "value": 95,
+        "unit": "%",
+        "display": "~95% of global solar module installations (c-Si TOPCon/PERC/HJT)",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global solar cell & module manufacturing shares",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "concentrationLabel": "Extreme wafer chokepoint",
+      "concentrationMetric": {
+        "value": 96,
+        "unit": "%",
+        "display": "~96% global ingot & wafer slicing in China",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "summary": "Crystalline silicon dominates ~95% of global solar capacity yet passes through the single tightest manufacturing chokepoint in clean energy: China holds 87% of ex-U.S. silicon metal, ~90% of polysilicon, and ~96% of ingot/wafer slicing, while competing directly with AI semiconductors for Spruce Pine ultra-pure quartz crucibles and consuming massive shares of global silver and antimony."
+    },
+    {
+      "id": "cdte-thinfilm",
+      "label": "CdTe Thin-Film",
+      "name": "Cadmium Telluride (CdTe) Thin-Film PV",
+      "formula": "CdTe Vapor-Deposited Film on Float Glass (Cu-Byproduct Te)",
+      "marketShare": {
+        "value": 4,
+        "unit": "%",
+        "display": "~3–5% global PV (~14 GW/yr U.S. capacity ramping by 2027)",
+        "provenance": {
+          "sourceId": "sc-sol-te",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+          "date": "2025",
+          "scope": "Leading U.S. CdTe producer expanding to 14 GW/yr across 5 domestic plants",
+          "status": "reported",
+          "locator": "USGS MCS 2026 Tellurium p. 1"
+        }
+      },
+      "concentrationLabel": "Byproduct tellurium bound",
+      "concentrationMetric": {
+        "value": 80,
+        "unit": "%",
+        "display": "80% ex-U.S. refined Te in China (>90% from Cu anode slimes)",
+        "provenance": {
+          "sourceId": "sc-sol-te",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+          "date": "2025",
+          "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Tellurium p. 2"
+        }
+      },
+      "summary": "CdTe thin-film solar completely bypasses China's polysilicon, quartz-crucible, and diamond-wire wafer monopoly, enabling vertically integrated U.S. utility manufacturing—but ties directly to copper-refining anode-slime byproduct tellurium (80% China refined, Feb 2025 export controls) and closed-loop end-of-life module recycling."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Quartz, Ag, Sb & Te",
+      "name": "Stage 1 · Quartzite, silver, antimony & copper-byproduct tellurium",
+      "accent": "#e0b36a",
+      "tagline": "Abundant silica meets scarce Spruce Pine quartz crucibles, deficit silver, banned antimony & byproduct tellurium",
+      "summary": "While common quartzite is abundant globally, solar PV pulls on four pinched upstream inputs simultaneously: ultra-pure quartz sand (Spruce Pine, NC) for single-crystal crucibles, deficit silver (26 kt mined vs. 35.7 kt global demand, Mexico 24.2% / Peru 13.8% / China 13.1%), export-controlled antimony (China/Russia/Tajikistan 85.5% of 110 kt) for solar-glass clarity, and copper-byproduct tellurium for CdTe.",
+      "variantFocus": {
+        "silicon-pv": "Quartzite + Spruce Pine ultra-pure quartz crucibles + byproduct silver (Mexico/Peru/China) + stibnite antimony (China 36.4%, Russia 29.1%, Tajikistan 20.0%).",
+        "cdte-thinfilm": "Copper-refinery anode-slime tellurium (China 80% refined ex-U.S.; U.S. Texas/Utah copper telluride) + cadmium from zinc refining."
+      },
+      "bottleneckMetric": {
+        "value": 85.5,
+        "unit": "%",
+        "display": "85.5% world Sb in China/Russia/Tajikistan · Ag in structural deficit",
+        "provenance": {
+          "sourceId": "sc-sol-sb",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+          "date": "2025",
+          "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Antimony p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-antimony-mine",
+          "label": "Antimony mining (solar-glass clarifier, flame retardants & defense)",
+          "chemistries": [
+            "silicon-pv"
+          ],
+          "materialId": "antimony",
+          "unitNote": "2025e contained Sb tonnes; world total = 110,000 t (excl. U.S. W); China banned U.S. exports Dec 2024",
+          "globalTotal": {
+            "value": 110000,
+            "unit": "t",
+            "display": "110,000 t Sb (2025e)",
+            "provenance": {
+              "sourceId": "sc-sol-sb",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+              "date": "2025",
+              "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Antimony p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 36.4,
+              "provenance": {
+                "sourceId": "sc-sol-sb",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+                "date": "2025",
+                "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Antimony p. 2"
+              },
+              "volume": {
+                "value": 40000,
+                "unit": "t Sb"
+              },
+              "note": "Dominant miner & primary oxide refiner; Dec 2024 U.S. export ban spiked price to $25/lb"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 29.1,
+              "provenance": {
+                "sourceId": "sc-sol-sb",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+                "date": "2025",
+                "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Antimony p. 2"
+              },
+              "volume": {
+                "value": 32000,
+                "unit": "t Sb"
+              },
+              "note": "Gold-antimony concentrates largely shipped to China"
+            },
+            {
+              "country": "Tajikistan",
+              "sharePct": 20.0,
+              "provenance": {
+                "sourceId": "sc-sol-sb",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+                "date": "2025",
+                "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Antimony p. 2"
+              },
+              "volume": {
+                "value": 22000,
+                "unit": "t Sb"
+              },
+              "note": "Major Central Asian stibnite/gold-antimony hub"
+            },
+            {
+              "country": "Bolivia",
+              "sharePct": 4.5,
+              "provenance": {
+                "sourceId": "sc-sol-sb",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+                "date": "2025",
+                "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Antimony p. 2"
+              },
+              "volume": {
+                "value": 5000,
+                "unit": "t Sb"
+              }
+            },
+            {
+              "country": "Burma",
+              "sharePct": 4.1,
+              "provenance": {
+                "sourceId": "sc-sol-sb",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+                "date": "2025",
+                "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Antimony p. 2"
+              },
+              "volume": {
+                "value": 4500,
+                "unit": "t Sb"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sol-silver-mine",
+          "label": "Silver mining (PV conductive paste; >2/3 base-metal byproduct)",
+          "chemistries": [
+            "silicon-pv"
+          ],
+          "materialId": "silver",
+          "unitNote": "2025e contained Ag tonnes; world mine output = 26,000 t vs. 35,700 t global demand",
+          "globalTotal": {
+            "value": 26000,
+            "unit": "t",
+            "display": "26,000 t Ag mined vs. 35,700 t demand",
+            "provenance": {
+              "sourceId": "sc-sol-ag",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+              "date": "2025",
+              "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Silver p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Mexico",
+              "sharePct": 24.2,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 6300,
+                "unit": "t Ag"
+              },
+              "note": "World #1 silver miner (47% of U.S. imports)"
+            },
+            {
+              "country": "Peru",
+              "sharePct": 13.8,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 3600,
+                "unit": "t Ag"
+              },
+              "note": "World #1 silver reserves (110 kt Ag)"
+            },
+            {
+              "country": "China",
+              "sharePct": 13.1,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 3400,
+                "unit": "t Ag"
+              }
+            },
+            {
+              "country": "Bolivia",
+              "sharePct": 5.8,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 1500,
+                "unit": "t Ag"
+              }
+            },
+            {
+              "country": "Chile",
+              "sharePct": 5.4,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 1400,
+                "unit": "t Ag"
+              }
+            },
+            {
+              "country": "Poland",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-sol-ag",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+                "date": "2025",
+                "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silver p. 2"
+              },
+              "volume": {
+                "value": 1300,
+                "unit": "t Ag"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-sb",
+        "sc-sol-ag",
+        "sc-sol-te"
+      ]
+    },
+    {
+      "id": "polysilicon-refining",
+      "order": 2,
+      "shortName": "Silicon & polysilicon",
+      "name": "Stage 2 · Metallurgical silicon metal, polysilicon & refined tellurium",
+      "accent": "#d79e54",
+      "tagline": "Coal/hydro power arbitrage concentrates 87% of silicon metal & ~90% of polysilicon in China",
+      "summary": "Carbothermic quartz reduction into metallurgical-grade silicon (MG-Si) and Siemens/FBR purification into 9N solar-grade polysilicon are intensely power-hungry. Low electricity costs in Xinjiang, Inner Mongolia, and Sichuan concentrated 87.0% of ex-U.S. silicon metal (4,000 / 4,600 kt) and ~90% of global polysilicon inside China, while China also refines 80% of ex-U.S. tellurium.",
+      "variantFocus": {
+        "silicon-pv": "MG-Si (China 87.0%, Brazil 3.9%, Norway 2.8%) → 9N solar polysilicon (China ~90%; Germany Wacker & U.S. Hemlock/REC ex-China anchors).",
+        "cdte-thinfilm": "Electrolytic copper anode slimes → 5N refined tellurium (China 80%, Russia 6.7%, Japan 6.1%, Sweden 4.8%, Canada 2.8%; U.S. W)."
+      },
+      "bottleneckMetric": {
+        "value": 90,
+        "unit": "%",
+        "display": "~90% solar polysilicon & 87% MG-Si in China; 80% Te refined in China",
+        "provenance": {
+          "sourceId": "sc-sol-si",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+          "date": "2025",
+          "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Silicon p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-silicon-metal",
+          "label": "Metallurgical-grade silicon metal (excl. U.S. W)",
+          "chemistries": [
+            "silicon-pv"
+          ],
+          "materialId": "silicon",
+          "unitNote": "2025e silicon metal kt (USGS MCS 2026; world ex-U.S. = 4,600 kt)",
+          "globalTotal": {
+            "value": 4600,
+            "unit": "kt",
+            "display": "4,600 kt Si metal (ex-U.S.)",
+            "provenance": {
+              "sourceId": "sc-sol-si",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+              "date": "2025",
+              "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Silicon p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 87.0,
+              "provenance": {
+                "sourceId": "sc-sol-si",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+                "date": "2025",
+                "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silicon p. 2"
+              },
+              "volume": {
+                "value": 4000,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "Brazil",
+              "sharePct": 3.9,
+              "provenance": {
+                "sourceId": "sc-sol-si",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+                "date": "2025",
+                "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silicon p. 2"
+              },
+              "volume": {
+                "value": 180,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "Norway",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-sol-si",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+                "date": "2025",
+                "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silicon p. 2"
+              },
+              "volume": {
+                "value": 130,
+                "unit": "kt Si"
+              },
+              "note": "Hydro-powered low-carbon European silicon metal"
+            },
+            {
+              "country": "France",
+              "sharePct": 1.5,
+              "provenance": {
+                "sourceId": "sc-sol-si",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+                "date": "2025",
+                "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silicon p. 2"
+              },
+              "volume": {
+                "value": 68,
+                "unit": "kt Si"
+              }
+            },
+            {
+              "country": "Australia",
+              "sharePct": 1.0,
+              "provenance": {
+                "sourceId": "sc-sol-si",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+                "date": "2025",
+                "scope": "2025e global metallurgical silicon metal excl. U.S. W (4,600 kt total)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Silicon p. 2"
+              },
+              "volume": {
+                "value": 47,
+                "unit": "kt Si"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sol-tellurium-refining",
+          "label": "Refined tellurium (CdTe solar feedstock, excl. U.S. W)",
+          "chemistries": [
+            "cdte-thinfilm"
+          ],
+          "materialId": "tellurium",
+          "unitNote": "2025e refined Te tonnes (USGS MCS 2026; world ex-U.S. = 1,000 t)",
+          "globalTotal": {
+            "value": 1000,
+            "unit": "t",
+            "display": "1,000 t Te refined (ex-U.S.)",
+            "provenance": {
+              "sourceId": "sc-sol-te",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+              "date": "2025",
+              "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Tellurium p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 80.0,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              },
+              "volume": {
+                "value": 800,
+                "unit": "t Te"
+              },
+              "note": "Feb 2025 45-day licensing spiked EU price +84% to $150/kg"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 6.7,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              },
+              "volume": {
+                "value": 67,
+                "unit": "t Te"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 6.1,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              },
+              "volume": {
+                "value": 61,
+                "unit": "t Te"
+              }
+            },
+            {
+              "country": "Sweden",
+              "sharePct": 4.8,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              },
+              "volume": {
+                "value": 48,
+                "unit": "t Te"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              },
+              "volume": {
+                "value": 28,
+                "unit": "t Te"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "sol-si-to-poly",
+          "name": "Quartzite → MG-Si → 9N Solar Polysilicon (Siemens / FBR)",
+          "chemistries": [
+            "silicon-pv"
+          ],
+          "feedstock": "Quartzite (SiO₂) + low-ash carbon + HCl / SiHCl₃",
+          "refinedForm": "99.9999999% (9N) electronic/solar-grade polysilicon",
+          "formula": "SiO₂ + 2C → Si → SiHCl₃ → 9N Poly-Si",
+          "leaderMetric": {
+            "value": 90,
+            "unit": "%",
+            "display": "China ~90% solar polysilicon (87% MG-Si feedstock)",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 90.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Germany",
+              "sharePct": 4.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Malaysia",
+              "sharePct": 2.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            }
+          ],
+          "summary": "Polysilicon purification demands ~45–60 kWh/kg electricity and closed-loop trichlorosilane distillation; cheap industrial power in Xinjiang & Sichuan anchored China's ~90% share."
+        },
+        {
+          "id": "sol-cu-to-te",
+          "name": "Copper Anode Slimes → 5N Refined Tellurium → CdTe",
+          "chemistries": [
+            "cdte-thinfilm"
+          ],
+          "feedstock": "Electrolytic copper refinery anode slimes (Cu₂Te)",
+          "refinedForm": "99.999% (5N) tellurium & CdTe vapor-deposition feedstock",
+          "formula": "Cu₂Te anode slime → TeO₂ → 5N Te → CdTe",
+          "leaderMetric": {
+            "value": 80,
+            "unit": "%",
+            "display": "China 80% ex-U.S. refined tellurium",
+            "provenance": {
+              "sourceId": "sc-sol-te",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+              "date": "2025",
+              "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Tellurium p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 80.0,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 6.7,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 6.1,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 2.8,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 2"
+              }
+            }
+          ],
+          "summary": "Over 90% of tellurium is recovered strictly as a byproduct of primary electrolytic copper refining; U.S. copper telluride from Texas & Utah is currently exported for final refining."
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-si",
+        "sc-sol-iea",
+        "sc-sol-te"
+      ]
+    },
+    {
+      "id": "ingots-wafers",
+      "order": 3,
+      "shortName": "Ingots & wafers",
+      "name": "Stage 3 · Monocrystalline ingots & diamond-wire wafers",
+      "accent": "#cf8659",
+      "tagline": "The tightest chokepoint in clean energy: ~96% of global solar wafers are sliced in China",
+      "summary": "Czochralski crystal pulling inside ultra-pure quartz crucibles (colliding with semiconductor-grade quartz from Spruce Pine, NC) and ultra-thin diamond-wire slicing are concentrated ~96% inside China (Yunnan, Inner Mongolia, Shaanxi). Even solar cells and modules assembled in Southeast Asia, India, or the United States overwhelmingly import Chinese wafers.",
+      "variantFocus": {
+        "silicon-pv": "China controls ~96% of global ingot & wafer capacity; Vietnam/Thailand/U.S./Norway hold small emerging slices.",
+        "cdte-thinfilm": "Bypasses ingot pulling, quartz crucibles, and wafer slicing completely—depositing CdTe directly onto glass substrates."
+      },
+      "bottleneckMetric": {
+        "value": 96,
+        "unit": "%",
+        "display": "~96% global solar wafer slicing concentrated in China",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-wafer-share",
+          "label": "Crystalline silicon solar wafer slicing capacity",
+          "chemistries": [
+            "silicon-pv"
+          ],
+          "materialId": "silicon",
+          "unitNote": "Global GW wafer capacity shares (IEA Solar PV Supply Chains)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 96.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              },
+              "note": "Yunnan, Inner Mongolia & Shaanxi monocrystalline wafer clusters"
+            },
+            {
+              "country": "Vietnam",
+              "sharePct": 2.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 0.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              },
+              "note": "Qcells Cartersville GA rebuilding integrated U.S. ingot/wafer line"
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 1.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-iea"
+      ]
+    },
+    {
+      "id": "cells-metallization",
+      "order": 4,
+      "shortName": "Cells & paste",
+      "name": "Stage 4 · Solar cell fabs, silver metallization & antimony glass",
+      "accent": "#c97074",
+      "tagline": "TOPCon/HJT cell fabs consume ~15%+ of silver demand & antimony-clarified front glass",
+      "summary": "Cell manufacturing converts silicon wafers into working photovoltaic diodes via diffusion, passivation, and screen-printed silver fingers—or deposits micron-scale CdTe onto tempered glass. Record silver prices ($38/oz average, $53.60/oz peak in 2025) forced aggressive silver thrifting across China's ~85% cell fleet, while China's 2024 antimony controls squeezed solar-glass clarifier supply.",
+      "variantFocus": {
+        "silicon-pv": "China ~85% of cell manufacturing; Southeast Asia & India growing; silver paste & sodium antimonate glass remain critical consumables.",
+        "cdte-thinfilm": "Continuous vapor-transport deposition integrates cell & module inside one continuous U.S./India/Malaysia factory line."
+      },
+      "bottleneckMetric": {
+        "value": 85,
+        "unit": "%",
+        "display": "~85% global solar cell production in China; Ag at $38/oz avg",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global solar cell & module manufacturing shares",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-cell-share",
+          "label": "Solar photovoltaic cell production share",
+          "chemistries": [
+            "silicon-pv",
+            "cdte-thinfilm"
+          ],
+          "materialId": "silver",
+          "unitNote": "Global solar cell manufacturing shares (IEA)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 85.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Vietnam",
+              "sharePct": 4.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Malaysia",
+              "sharePct": 3.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 2.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              },
+              "note": "Led by First Solar CdTe plus domestic c-Si cell restarts"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-iea",
+        "sc-sol-ag",
+        "sc-sol-aginst",
+        "sc-sol-sb"
+      ]
+    },
+    {
+      "id": "module-assembly",
+      "order": 5,
+      "shortName": "Modules & frames",
+      "name": "Stage 5 · Module lamination, inverters & grid integration",
+      "accent": "#8fa5df",
+      "tagline": "Module assembly diversifies faster (~80% China), yet depends on Chinese wafers, glass & SiC/IGBT inverters",
+      "summary": "Final module assembly is the easiest solar stage to localize in the United States, India, and Europe—yet standalone module plants remain import-dependent on upstream Chinese wafers, EVA/POE encapsulants, antimony-clarified glass, and power-semiconductor inverters unless paired with domestic wafer/cell or CdTe lines.",
+      "variantFocus": {
+        "silicon-pv": "China ~80% module share; U.S., India, Vietnam, and EU expanding assembly capacity.",
+        "cdte-thinfilm": "First Solar scaling toward 14 GW/yr U.S. vertically integrated CdTe module capacity across Ohio, Alabama & Louisiana."
+      },
+      "bottleneckMetric": {
+        "value": 80,
+        "unit": "%",
+        "display": "~80% global solar module assembly in China",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global solar cell & module manufacturing shares",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-module-share",
+          "label": "Solar module manufacturing share",
+          "chemistries": [
+            "silicon-pv",
+            "cdte-thinfilm"
+          ],
+          "materialId": "aluminum",
+          "unitNote": "Global PV module assembly share (IEA)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 80.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 5.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 4.5,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Vietnam",
+              "sharePct": 4.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Global solar cell & module manufacturing shares",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-iea",
+        "sc-sol-fslr"
+      ]
+    },
+    {
+      "id": "recycling",
+      "order": 6,
+      "shortName": "PV recycling",
+      "name": "Stage 6 · End-of-life glass, silver, silicon & CdTe recovery",
+      "accent": "#76c9a5",
+      "tagline": "25–30 year module lifespans delay scrap volumes—except closed-loop CdTe tellurium recovery",
+      "summary": "Because most utility solar capacity was installed within the past decade and operates for 25–30 years, end-of-life silicon PV recycling supplies <1% of today's polysilicon and silver demand. By contrast, First Solar runs commercial closed-loop CdTe recycling recovering >90% of semiconductor tellurium and glass from manufacturing scrap and retired panels.",
+      "variantFocus": {
+        "silicon-pv": "Mechanical aluminum/glass stripping dominates today; high-purity silver & silicon chemical delamination still scaling in EU (WEEE) & China.",
+        "cdte-thinfilm": "Commercial closed-loop recovery of Te & Cd from retired modules and factory scrap."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Commercial closed-loop CdTe recycling active; c-Si scrap volume ramps post-2030",
+        "provenance": {
+          "sourceId": "sc-sol-te",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+          "date": "2025",
+          "scope": "CdTe recycling active in U.S. though limited by young installed fleet",
+          "status": "not-disclosed",
+          "locator": "USGS MCS 2026 Tellurium p. 1"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "sol-recycling-readiness",
+          "label": "PV end-of-life material recovery programs",
+          "chemistries": [
+            "silicon-pv",
+            "cdte-thinfilm"
+          ],
+          "materialId": "tellurium",
+          "unitNote": "Qualitative program coverage; global secondary PV tonnage remains <1% of 2025 new-module input",
+          "countryShares": [
+            {
+              "country": "European Union",
+              "sharePct": 35.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Mandatory EU WEEE PV collection & recycling directive",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 35.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "Largest future retired PV fleet & emerging delamination lines",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 20.0,
+              "provenance": {
+                "sourceId": "sc-sol-te",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+                "date": "2025",
+                "scope": "First Solar closed-loop CdTe Te/glass recycling & state recycling pilots",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Tellurium p. 1"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-sol-iea",
+                "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+                "date": "2024",
+                "scope": "FIT-era PV decommissioning reserve & automated delamination",
+                "status": "estimated",
+                "locator": "IEA Solar PV Supply Chains"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-sol-iea",
+        "sc-sol-te",
+        "sc-sol-fslr"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-sol-xinjiang-poly",
+      "company": "Tongwei / Daqo / GCL",
+      "name": "Xinjiang & Sichuan Polysilicon Cluster",
+      "city": "Shihezi & Leshan",
+      "country": "China",
+      "lat": 44.3,
+      "lon": 86.04,
+      "stageId": "polysilicon-refining",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "productForm": "9N solar-grade polysilicon",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "ktpa",
+        "display": "Core of China's ~90% global polysilicon capacity",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "notes": "Coal- and hydro-powered polysilicon complexes anchoring global c-Si PV feedstock."
+    },
+    {
+      "id": "fac-sol-yunnan-wafer",
+      "company": "LONGi / TCL Zhonghuan",
+      "name": "Yunnan & Inner Mongolia Monocrystalline Wafer Belt",
+      "city": "Baoshan / Hohhot",
+      "country": "China",
+      "lat": 25.11,
+      "lon": 99.16,
+      "stageId": "ingots-wafers",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "productForm": "Monocrystalline silicon ingots & diamond-wire wafers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "GW/yr",
+        "display": "Anchors China's ~96% global wafer share",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "notes": "Hydro-rich Yunnan and coal/wind Inner Mongolia host the world's largest Czochralski ingot pulling and wafer slicing parks."
+    },
+    {
+      "id": "fac-sol-wacker-burghausen",
+      "company": "Wacker Chemie AG",
+      "name": "Burghausen Polysilicon Complex",
+      "city": "Burghausen, Bavaria",
+      "country": "Germany",
+      "lat": 48.17,
+      "lon": 12.83,
+      "stageId": "polysilicon-refining",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "productForm": "Hyper-pure electronic & ex-China solar polysilicon",
+      "facilityState": "operating",
+      "capacity": {
+        "value": null,
+        "unit": "ktpa",
+        "display": "Leading European hyper-pure polysilicon anchor",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2024",
+          "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+          "status": "estimated",
+          "locator": "IEA Solar PV Supply Chains"
+        }
+      },
+      "notes": "Primary ex-China hyper-pure polysilicon producer supplying both semiconductor wafers and traceable Western solar chains."
+    },
+    {
+      "id": "fac-sol-firstsolar-ohio",
+      "company": "First Solar Inc.",
+      "name": "Perrysburg & Lake Township CdTe Complex",
+      "city": "Perrysburg, Ohio",
+      "country": "United States",
+      "lat": 41.56,
+      "lon": -83.63,
+      "stageId": "module-assembly",
+      "secondaryStageIds": [
+        "cells-metallization",
+        "recycling"
+      ],
+      "chemistries": [
+        "cdte-thinfilm"
+      ],
+      "productForm": "Vertically integrated CdTe thin-film solar modules + closed-loop Te recycling",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 14,
+        "unit": "GW/yr",
+        "display": "Part of 14 GW/yr U.S. CdTe capacity target across 5 domestic plants",
+        "provenance": {
+          "sourceId": "sc-sol-te",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+          "date": "2025",
+          "scope": "USGS MCS 2026 Tellurium notes leading U.S. CdTe producer opened 5th U.S. plant targeting up to 14 GW/yr",
+          "status": "reported",
+          "locator": "USGS MCS 2026 Tellurium p. 1"
+        }
+      },
+      "notes": "Largest non-Chinese vertically integrated PV manufacturer; completely bypasses Chinese polysilicon and wafers while depending on byproduct tellurium."
+    },
+    {
+      "id": "fac-sol-qcells-cartersville",
+      "company": "Hanwha Qcells",
+      "name": "Cartersville Integrated Ingot-to-Module Plant",
+      "city": "Cartersville, Georgia",
+      "country": "United States",
+      "lat": 34.17,
+      "lon": -84.8,
+      "stageId": "ingots-wafers",
+      "secondaryStageIds": [
+        "cells-metallization",
+        "module-assembly"
+      ],
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "productForm": "U.S.-made silicon ingots, wafers, cells & modules",
+      "facilityState": "ramping",
+      "capacity": {
+        "value": 3.3,
+        "unit": "GW/yr",
+        "display": "3.3 GW/yr integrated ingot-wafer-cell-module complex",
+        "provenance": {
+          "sourceId": "sc-sol-iea",
+          "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+          "date": "2025",
+          "scope": "First major U.S. integrated c-Si ingot-to-module hub",
+          "status": "announced",
+          "locator": "Industry & IEA tracking"
+        }
+      },
+      "notes": "Key U.S. effort to re-establish domestic c-Si ingot pulling and wafer slicing outside China."
+    },
+    {
+      "id": "fac-sol-fresnillo-mx",
+      "company": "Fresnillo / Peñoles",
+      "name": "Zacatecas Silver Belt",
+      "city": "Fresnillo, Zacatecas",
+      "country": "Mexico",
+      "lat": 23.17,
+      "lon": -102.87,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "productForm": "Silver concentrates & doré feeding global Ag metallization paste",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 6300,
+        "unit": "t/yr",
+        "display": "Mexico leads world silver mining at 6,300 t/yr (24.2%)",
+        "provenance": {
+          "sourceId": "sc-sol-ag",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+          "date": "2025",
+          "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Silver p. 2"
+        }
+      },
+      "notes": "World's premier silver district supplying bullion that feeds global PV conductive paste manufacturing."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-sol-spruce-yunnan",
+      "fromCountry": "United States",
+      "toCountry": "China",
+      "fromStageId": "raw-extraction",
+      "toStageId": "ingots-wafers",
+      "material": "Ultra-pure quartz crucible sand",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "kind": "corridor",
+      "summary": "Spruce Pine NC high-purity quartz supplies inner-layer Czochralski crucibles for China's monocrystalline solar ingot pullers.",
+      "provenance": {
+        "sourceId": "sc-sol-iea",
+        "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+        "date": "2024",
+        "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+        "status": "estimated",
+        "locator": "IEA Solar PV Supply Chains"
+      },
+      "fromLabel": "Spruce Pine, NC (UPQ)",
+      "fromLat": 35.91,
+      "fromLon": -82.06,
+      "toLabel": "Yunnan / Inner Mongolia Wafers",
+      "toLat": 25.11,
+      "toLon": 99.16,
+      "materialForm": "Ultra-pure quartz crucible sand"
+    },
+    {
+      "id": "arc-sol-china-us-wafer",
+      "fromCountry": "China",
+      "toCountry": "Vietnam",
+      "fromStageId": "ingots-wafers",
+      "toStageId": "cells-metallization",
+      "material": "Monocrystalline silicon wafers",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "kind": "corridor",
+      "summary": "Chinese monocrystalline wafers feed Southeast Asian solar cell and module lines serving U.S. & European markets.",
+      "provenance": {
+        "sourceId": "sc-sol-iea",
+        "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+        "date": "2024",
+        "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+        "status": "estimated",
+        "locator": "IEA Solar PV Supply Chains"
+      },
+      "fromLabel": "Yunnan Wafer Belt (China)",
+      "fromLat": 25.11,
+      "fromLon": 99.16,
+      "toLabel": "Northern Vietnam Cell Hubs",
+      "toLat": 21.03,
+      "toLon": 105.85,
+      "materialForm": "Monocrystalline silicon wafers"
+    },
+    {
+      "id": "arc-sol-mx-china-ag",
+      "fromCountry": "Mexico",
+      "toCountry": "China",
+      "fromStageId": "raw-extraction",
+      "toStageId": "cells-metallization",
+      "material": "Refined silver for PV paste",
+      "chemistries": [
+        "silicon-pv"
+      ],
+      "kind": "corridor",
+      "summary": "Latin American silver bullion feeds silver-powder and screen-printing metallization paste for global solar cell fabs.",
+      "provenance": {
+        "sourceId": "sc-sol-ag",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+        "date": "2025",
+        "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 Silver p. 2"
+      },
+      "fromLabel": "Zacatecas Silver Belt (Mexico)",
+      "fromLat": 23.17,
+      "fromLon": -102.87,
+      "toLabel": "China PV Paste & Cell Fabs",
+      "toLat": 31.23,
+      "toLon": 121.47,
+      "materialForm": "Refined silver for PV paste"
+    },
+    {
+      "id": "arc-sol-ca-us-te",
+      "fromCountry": "Canada",
+      "toCountry": "United States",
+      "fromStageId": "polysilicon-refining",
+      "toStageId": "module-assembly",
+      "material": "Refined tellurium (CdTe feedstock)",
+      "chemistries": [
+        "cdte-thinfilm"
+      ],
+      "kind": "documented",
+      "summary": "Canada provides 64% of U.S. tellurium imports (2021–24, USGS MCS 2026) feeding U.S. CdTe thin-film solar lines.",
+      "provenance": {
+        "sourceId": "sc-sol-te",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+        "date": "2025",
+        "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 Tellurium p. 2"
+      },
+      "fromLabel": "Canadian Cu Refineries",
+      "fromLat": 45.5,
+      "fromLon": -73.57,
+      "toLabel": "Perrysburg, OH (First Solar)",
+      "toLat": 41.56,
+      "toLon": -83.63,
+      "materialForm": "Refined tellurium (CdTe feedstock)"
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "China",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · Total silicon PV dominance (80–96%)",
+      "summary": "Controls every stage of crystalline silicon PV—87% ex-U.S. silicon metal, ~90% polysilicon, ~96% wafers, ~85% cells, ~80% modules—plus 36.4% mined antimony and 80% refined tellurium.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 36.4,
+            "unit": "%",
+            "display": "36.4% Sb · 13.1% Ag",
+            "provenance": {
+              "sourceId": "sc-sol-sb",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+              "date": "2025",
+              "scope": "2025e global antimony mine production (110,000 t; solar-glass clarifier)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Antimony p. 2"
+            }
+          },
+          "role": "Antimony & silver leader"
+        },
+        {
+          "stageId": "polysilicon-refining",
+          "level": "dominant",
+          "metric": {
+            "value": 90,
+            "unit": "%",
+            "display": "~90% polysilicon · 87% MG-Si",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Global polysilicon hub"
+        },
+        {
+          "stageId": "ingots-wafers",
+          "level": "dominant",
+          "metric": {
+            "value": 96,
+            "unit": "%",
+            "display": "~96% global wafers",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Near-monopoly ingot/wafer slicing"
+        },
+        {
+          "stageId": "cells-metallization",
+          "level": "dominant",
+          "metric": {
+            "value": 85,
+            "unit": "%",
+            "display": "~85% global PV cells",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "TOPCon/HJT scale leader"
+        },
+        {
+          "stageId": "module-assembly",
+          "level": "dominant",
+          "metric": {
+            "value": 80,
+            "unit": "%",
+            "display": "~80% global modules",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "World module export engine"
+        },
+        {
+          "stageId": "recycling",
+          "level": "active",
+          "metric": {
+            "value": 35,
+            "unit": "%",
+            "display": "Emerging delamination lines",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Largest future scrap fleet"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · CdTe leader & rebuilding c-Si wafers",
+      "summary": "Leads global CdTe thin-film solar (up to 14 GW/yr domestic capacity) and Spruce Pine ultra-pure quartz, while rebuilding domestic c-Si ingots/wafers (Qcells) and facing 91% antimony & 77% silver import reliance.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 4.2,
+            "unit": "%",
+            "display": "4.2% Ag · Spruce Pine UPQ",
+            "provenance": {
+              "sourceId": "sc-sol-ag",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+              "date": "2025",
+              "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Silver p. 2"
+            }
+          },
+          "role": "UPQ crucible anchor; 91% Sb import reliant"
+        },
+        {
+          "stageId": "polysilicon-refining",
+          "level": "active",
+          "metric": {
+            "value": 3,
+            "unit": "%",
+            "display": "~3% polysilicon (Hemlock)",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Electronic & ex-China polysilicon"
+        },
+        {
+          "stageId": "ingots-wafers",
+          "level": "emerging",
+          "metric": {
+            "value": 0.5,
+            "unit": "%",
+            "display": "~0.5% wafers (ramping)",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global monocrystalline solar ingot & wafer slicing capacity (>95% China)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Cartersville GA restart"
+        },
+        {
+          "stageId": "cells-metallization",
+          "level": "active",
+          "metric": {
+            "value": 2.5,
+            "unit": "%",
+            "display": "~2.5% cells (CdTe anchor)",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "First Solar & c-Si restarts"
+        },
+        {
+          "stageId": "module-assembly",
+          "level": "active",
+          "metric": {
+            "value": 5.5,
+            "unit": "%",
+            "display": "~5.5% modules",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "IRA-driven domestic module surge"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": 20,
+            "unit": "%",
+            "display": "Closed-loop CdTe recycling",
+            "provenance": {
+              "sourceId": "sc-sol-te",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+              "date": "2025",
+              "scope": "2025e global refined tellurium excl. U.S. W (1,000 t; 70% CdTe solar)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Tellurium p. 2"
+            }
+          },
+          "role": "Commercial Te/glass recovery"
+        }
+      ]
+    },
+    {
+      "country": "Mexico",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · World #1 silver miner (24.2%)",
+      "summary": "World's largest silver producer (6,300 t, 24.2% of global mine output), anchoring physical silver supply for global photovoltaic metallization paste.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 24.2,
+            "unit": "%",
+            "display": "24.2% world mined Ag (6.3 kt)",
+            "provenance": {
+              "sourceId": "sc-sol-ag",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+              "date": "2025",
+              "scope": "2025e global silver mine production (26,000 t; PV metallization paste)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Silver p. 2"
+            }
+          },
+          "role": "Premier global silver hub"
+        },
+        {
+          "stageId": "polysilicon-refining",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "No commercial polysilicon",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "ingots-wafers",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "No commercial wafers",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "cells-metallization",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "No major cell fabs",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "module-assembly",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minor assembly",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Small assembly",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Small regional assembly"
+        },
+        {
+          "stageId": "recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Not disclosed",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Absent"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 2 & 6 · Ex-China polysilicon & EU recycling",
+      "summary": "Home to Wacker Chemie's hyper-pure polysilicon anchor (Burghausen) and EU WEEE recycling leadership, despite losing wafer and cell manufacturing to Asian scale.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal",
+            "provenance": {
+              "sourceId": "sc-sol-si",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+              "date": "2025",
+              "scope": "Minor silicon metal (13 kt)",
+              "status": "not-disclosed",
+              "locator": "USGS MCS 2026"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "polysilicon-refining",
+          "level": "major",
+          "metric": {
+            "value": 4,
+            "unit": "%",
+            "display": "~4% global poly-Si (Wacker)",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar-grade polysilicon manufacturing concentration (IEA PV Supply Chains)",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Key ex-China hyper-pure anchor"
+        },
+        {
+          "stageId": "ingots-wafers",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Largely exited",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Largely exited"
+        },
+        {
+          "stageId": "cells-metallization",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Niche lines",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Niche lines"
+        },
+        {
+          "stageId": "module-assembly",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minor",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Small EU assembly",
+              "status": "not-disclosed",
+              "locator": "IEA"
+            }
+          },
+          "role": "Small assembly"
+        },
+        {
+          "stageId": "recycling",
+          "level": "major",
+          "metric": {
+            "value": 35,
+            "unit": "%",
+            "display": "EU WEEE PV recycling leader",
+            "provenance": {
+              "sourceId": "sc-sol-iea",
+              "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+              "date": "2024",
+              "scope": "Global solar cell & module manufacturing shares",
+              "status": "estimated",
+              "locator": "IEA Solar PV Supply Chains"
+            }
+          },
+          "role": "Regulated PV recovery"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-sol-iea",
+      "title": "IEA Special Report on Solar PV Global Supply Chains",
+      "publisher": "International Energy Agency",
+      "url": "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+      "date": "2022-07",
+      "period": "Global PV chain",
+      "scope": "Polysilicon, ingot/wafer (>95% China), cell, module concentration & Xinjiang energy footprint.",
+      "license": "IEA CC BY 4.0",
+      "notes": "Primary IEA PV supply-chain baseline."
+    },
+    {
+      "id": "sc-sol-si",
+      "title": "USGS MCS 2026 — Silicon",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Global silicon metal (4,600 kt excl. U.S.; China 4,000 kt = 87.0%).",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Silicon."
+    },
+    {
+      "id": "sc-sol-ag",
+      "title": "USGS MCS 2026 — Silver",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silver.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "World silver mine output (26,000 t) vs. 35,700 t demand; PV silver metallization & U.S. Critical Mineral addition.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Silver."
+    },
+    {
+      "id": "sc-sol-sb",
+      "title": "USGS MCS 2026 — Antimony",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "World antimony mine output (110,000 t; China/Russia/Tajikistan 85.5%), solar glass clarifier & 2024 export ban.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Antimony."
+    },
+    {
+      "id": "sc-sol-te",
+      "title": "USGS MCS 2026 — Tellurium",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Refined tellurium (1,000 t excl. U.S. W; China 80%), >90% Cu anode-slime byproduct, 70% CdTe solar.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Tellurium."
+    },
+    {
+      "id": "sc-sol-aginst",
+      "title": "World Silver Survey (Metals Focus / The Silver Institute)",
+      "publisher": "The Silver Institute",
+      "url": "https://www.silverinstitute.org/world-silver-survey/",
+      "date": "2025-04",
+      "period": "2024–2025",
+      "scope": "Global industrial & photovoltaic silver paste demand and thrifting dynamics.",
+      "license": "Public reference",
+      "notes": "Silver Institute annual report."
+    },
+    {
+      "id": "sc-sol-fslr",
+      "title": "First Solar — U.S. CdTe Manufacturing & Recycling",
+      "publisher": "First Solar Inc.",
+      "url": "https://www.firstsolar.com/",
+      "date": "2026",
+      "period": "2025–2026",
+      "scope": "U.S. CdTe thin-film PV plants (Ohio, Alabama, Louisiana; up to 14 GW/yr U.S. capacity per USGS MCS 2026 Te chapter).",
+      "license": "Corporate disclosure",
+      "notes": "Primary ex-China thin-film benchmark."
+    }
+  ],
+  "methodologyNotes": [
+    "Upstream silicon metal, silver, antimony, and tellurium shares are extracted verbatim from USGS Mineral Commodity Summaries 2026 (February 2026).",
+    "Polysilicon, ingot/wafer, cell, and module concentration shares reflect IEA Special Report on Solar PV Global Supply Chains."
+  ]
+}

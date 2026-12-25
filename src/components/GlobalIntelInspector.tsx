@@ -51,6 +51,7 @@ import {
   runSingleCompanyShock,
   traceByproductCascade,
 } from "../data/intel-overlays/domino";
+import { buildCountryDossier } from "../data/countryDossier";
 import type { State } from "../state";
 
 function downloadMd(contents: string, filename: string) {
@@ -115,6 +116,7 @@ export function GlobalIntelInspector({
     : undefined;
   const focusCountry = state.country ?? state.intelCountry;
   const silhouette = countryPowerSilhouette(focusCountry);
+  const countryDossier = buildCountryDossier(focusCountry);
   const allFacs = allAtlasFacilities();
   const counts = facilityStateCounts(allFacs);
   const allSourceIds = Array.from(
@@ -734,6 +736,9 @@ export function GlobalIntelInspector({
             )}
           </div>
           <h3>{silhouette.country}</h3>
+          {countryDossier.specialNuanceNote && (
+            <p className="dossier-nuance-note">{countryDossier.specialNuanceNote}</p>
+          )}
           <div className="dossier-mini-kpis">
             <div>
               <span>Active techs</span>
@@ -742,16 +747,18 @@ export function GlobalIntelInspector({
               </strong>
             </div>
             <div>
-              <span>Dominant</span>
-              <strong>{silhouette.dominantStageCount} stages</strong>
+              <span>CRMA &gt;65%</span>
+              <strong className={countryDossier.crmaBreachCount > 0 ? "stalled-num" : ""}>
+                {countryDossier.crmaBreachCount}
+              </strong>
             </div>
             <div>
-              <span>Major</span>
-              <strong>{silhouette.majorStageCount} stages</strong>
+              <span>USGS Rows</span>
+              <strong>{countryDossier.mineralHoldings.length}</strong>
             </div>
             <div>
-              <span>Plants</span>
-              <strong>{silhouette.totalFacilities}</strong>
+              <span>Champions</span>
+              <strong>{countryDossier.hiddenChampions.length}</strong>
             </div>
           </div>
           {silhouette.strongestHolds.length > 0 && (

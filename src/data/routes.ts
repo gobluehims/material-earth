@@ -1,6 +1,6 @@
 import { geoDistance, geoInterpolate } from "d3-geo";
 
-export const routesRevision = "routes-2026-12-23.1";
+export const routesRevision = "routes-2026-12-24.1";
 
 export type RouteStop = {
   city: string;
@@ -477,6 +477,120 @@ export const productRoutes: Readonly<Record<string, ProductRoute>> = {
       },
     ],
     note: "Representative stable-isotope gas centrifuge to spin-free silicon qubit sequence.",
+  },
+  "silicon-pv": {
+    title: "Ultra-pure quartz & polysilicon to solar wafers",
+    kind: "illustrative",
+    stops: [
+      stop("Spruce Pine, United States", 35.91, -82.06, "Ultra-pure quartz crucible sand"),
+      stop("Baoshan, China", 25.11, 99.16, "Monocrystalline ingot & wafer slicing"),
+      stop("Cartersville, United States", 34.17, -84.8, "Solar module integration"),
+    ],
+    sources: [
+      {
+        label: "IEA Solar PV Global Supply Chains",
+        url: "https://iea.blob.core.windows.net/assets/d2ee601d-6b1a-4cd2-a0e8-db02dc64332c/SpecialReportonSolarPVGlobalSupplyChains.pdf",
+      },
+      {
+        label: "USGS MCS 2026 — Silicon",
+        url: "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-silicon.pdf",
+      },
+    ],
+    note: "Illustrates Spruce Pine quartz crucible collision with China's ~96% solar wafer hub.",
+  },
+  "cdte-thinfilm": {
+    title: "Copper-byproduct tellurium to U.S. CdTe solar",
+    kind: "documented",
+    stops: [
+      stop("Montreal / Sudbury, Canada", 45.5, -73.57, "Copper anode-slime tellurium"),
+      stop("Perrysburg, United States", 41.56, -83.63, "CdTe thin-film PV & closed-loop recycling"),
+    ],
+    sources: [
+      {
+        label: "USGS MCS 2026 — Tellurium",
+        url: "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+      },
+      {
+        label: "First Solar Manufacturing",
+        url: "https://www.firstsolar.com/",
+      },
+    ],
+    note: "Canada provides 64% of U.S. tellurium imports feeding non-silicon CdTe utility solar.",
+  },
+  "lwr-leu": {
+    title: "Athabasca uranium & Port Hope UF₆ to Urenco SWU",
+    kind: "documented",
+    stops: [
+      stop("Cigar Lake, Canada", 58.07, -104.54, "High-grade U₃O₈ mining"),
+      stop("Port Hope, Canada", 43.95, -78.29, "UF₆ chemical conversion"),
+      stop("Almelo, Netherlands", 52.36, 6.66, "Centrifuge LEU enrichment"),
+    ],
+    sources: [
+      {
+        label: "World Nuclear Association — Enrichment",
+        url: "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+      },
+      {
+        label: "Cameco Corporation",
+        url: "https://www.cameco.com/",
+      },
+    ],
+    note: "Representative Western non-Russian nuclear fuel cycle sequence.",
+  },
+  "smr-haleu": {
+    title: "Western HALEU UF₆ conversion to 19.75% cascade",
+    kind: "illustrative",
+    stops: [
+      stop("Metropolis, United States", 37.16, -88.75, "Sole U.S. UF₆ conversion"),
+      stop("Piketon, United States", 39.01, -83.0, "NRC-licensed HALEU centrifuge cascade"),
+    ],
+    sources: [
+      {
+        label: "Public Law 118-62 (Russian Uranium Ban)",
+        url: "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+      },
+    ],
+    note: "Illustrates U.S. domestic HALEU scale-up replacing historical Russian TENEX supply.",
+  },
+  "npk-fertilizers": {
+    title: "Morocco phosphate & Saskatchewan potash global corridors",
+    kind: "documented",
+    stops: [
+      stop("Khouribga, Morocco", 32.88, -6.91, "68.5% world phosphate rock reserves"),
+      stop("Jorf Lasfar, Morocco", 33.11, -8.63, "Wet-process phosphoric acid & DAP"),
+      stop("Paranaguá, Brazil", -25.52, -48.51, "South American crop application"),
+    ],
+    sources: [
+      {
+        label: "USGS MCS 2026 — Phosphate Rock",
+        url: "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      },
+      {
+        label: "USGS MCS 2026 — Potash",
+        url: "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      },
+    ],
+    note: "Illustrates global non-substitutable phosphorus fertilizer trade from Morocco's 50 Gt reserve base.",
+  },
+  "pharma-api-ksm": {
+    title: "China KSMs to India generic APIs & U.S. medicines",
+    kind: "illustrative",
+    stops: [
+      stop("Taizhou, China", 28.66, 121.42, "Sole-sourced Key Starting Materials (41%)"),
+      stop("Hyderabad, India", 17.39, 78.49, "Generic API synthesis (49% U.S. DMFs)"),
+      stop("Newark, United States", 40.73, -74.17, "Hospital & retail generic supply"),
+    ],
+    sources: [
+      {
+        label: "USP Medicine Supply Map",
+        url: "https://www.usp.org/supply-chain/medicine-supply-map",
+      },
+      {
+        label: "U.S. FDA Drug Shortages",
+        url: "https://www.fda.gov/drugs/drug-safety-and-availability/drug-shortages",
+      },
+    ],
+    note: "Illustrates how Indian generic APIs and Western medicines depend on upstream Chinese Key Starting Materials.",
   },
 };
 

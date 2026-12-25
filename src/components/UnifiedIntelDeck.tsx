@@ -8,11 +8,13 @@ import {
   BarChart3,
   BookOpen,
   Building2,
+  Calculator,
   CalendarClock,
   Check,
   Copy,
   Crown,
   FileText,
+  Flag,
   GitBranch,
   Globe2,
   Layers,
@@ -82,6 +84,12 @@ import {
 } from "../data/intel-overlays/domino";
 import type { IntelDeck, State } from "../state";
 import { SupplyChainExplorer } from "./SupplyChainExplorer";
+import {
+  GeologyTruthDeck,
+  ScaleCalculatorDeck,
+  UnifiedCountryDossierDeck,
+} from "./WaveEModules";
+import { DominoMentalMap } from "./DominoMentalMap";
 
 function downloadMd(contents: string, filename: string) {
   const url = URL.createObjectURL(
@@ -588,6 +596,26 @@ export function UnifiedIntelDeck({
           <button
             type="button"
             role="tab"
+            aria-selected={activeDeck === "truth"}
+            className={activeDeck === "truth" ? "active" : ""}
+            onClick={() => selectDeck("truth")}
+          >
+            <Flag size={14} aria-hidden="true" />
+            <span>Geology, Owners &amp; Controls</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeDeck === "scale"}
+            className={activeDeck === "scale" ? "active" : ""}
+            onClick={() => selectDeck("scale")}
+          >
+            <Calculator size={14} aria-hidden="true" />
+            <span>BOM Scale Math</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
             aria-selected={activeDeck === "duel"}
             className={activeDeck === "duel" ? "active" : ""}
             onClick={() => selectDeck("duel")}
@@ -623,7 +651,7 @@ export function UnifiedIntelDeck({
             onClick={() => selectDeck("country")}
           >
             <Table2 size={14} aria-hidden="true" />
-            <span>Country {totalTechs}×6</span>
+            <span>Country Dossier</span>
           </button>
         </nav>
 
@@ -757,6 +785,13 @@ export function UnifiedIntelDeck({
       {/* ============ DECK 2: DOMINO CONTAGION & STRESS-TEST ENGINE ============ */}
       {activeDeck === "stress" && (
         <div className="atlas-panel uid-panel">
+          <DominoMentalMap
+            state={state}
+            onPatch={onPatch}
+            onJumpToStage={onJumpToStage}
+            onScrollToGlobe={() => scrollToGlobeTop(state.reducedMotion)}
+          />
+
           <div
             className="domino-mode-bar"
             role="tablist"
@@ -3119,10 +3154,93 @@ export function UnifiedIntelDeck({
         </div>
       )}
 
-      {/* ============ DECK 5: COUNTRY POWER SILHOUETTE (9×6 MATRIX) ============ */}
+      {/* ============ WAVE E: GEOLOGY PARADOXES, FLAG-VS-OWNER & EXPORT CONTROLS ============ */}
+      {activeDeck === "truth" && (
+        <div className="atlas-panel uid-panel">
+          <GeologyTruthDeck
+            onPatch={onPatch}
+            onSelectCountry={(name) => {
+              onPatch({
+                intelScope: "global",
+                intelDeck: "country",
+                intelCountry: name,
+                country: name !== "European Union" ? name : null,
+                autoRotate: false,
+              });
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+            onJumpToTech={(tid) => {
+              const meta = TECHNOLOGY_META_BY_ID[tid];
+              onJumpToStage(tid, meta?.defaultVariantId ?? "nmc", "raw-extraction");
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+          />
+        </div>
+      )}
+
+      {/* ============ WAVE E: DEMAND & BOM SCALE CALCULATOR ============ */}
+      {activeDeck === "scale" && (
+        <div className="atlas-panel uid-panel">
+          <ScaleCalculatorDeck
+            onSelectCountry={(name) => {
+              onPatch({
+                intelScope: "global",
+                intelDeck: "country",
+                intelCountry: name,
+                country: name !== "European Union" ? name : null,
+                autoRotate: false,
+              });
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+          />
+        </div>
+      )}
+
+      {/* ============ DECK 5: UNIFIED COUNTRY DOSSIER + POWER SILHOUETTE (15×6 MATRIX) ============ */}
       {activeDeck === "country" && (
         <div className="atlas-panel uid-panel">
-          <div className="silhouette-picker">
+          <UnifiedCountryDossierDeck
+            country={state.country ?? state.intelCountry}
+            onSelectCountry={(name) => {
+              onPatch({
+                intelScope: "global",
+                intelDeck: "country",
+                intelCountry: name,
+                country: name !== "European Union" ? name : null,
+                autoRotate: false,
+              });
+            }}
+            onSimulateShock={(name) => {
+              onPatch({
+                intelScope: "global",
+                intelDeck: "stress",
+                intelShock: `country:${name}`,
+                intelCountry: name,
+                country: name !== "European Union" ? name : null,
+                showShading: true,
+                showPlants: true,
+                showArcs: true,
+                autoRotate: false,
+              });
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+            onJumpToStage={(tid, vid, sid) => {
+              onJumpToStage(tid, vid, sid);
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+            onFocusChampion={(cid) => {
+              onPatch({
+                intelScope: "global",
+                intelDeck: "champions",
+                showHiddenChampions: true,
+                selectedChampion: cid,
+                autoRotate: false,
+              });
+              scrollToGlobeTop(state.reducedMotion);
+            }}
+          />
+
+          <div className="silhouette-picker" style={{ marginTop: "1.25rem" }}>
             <div
               className="atlas-tech-chips"
               role="group"

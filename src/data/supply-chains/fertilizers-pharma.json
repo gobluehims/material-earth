@@ -1,0 +1,1973 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-24.1",
+  "technologyId": "fertilizers-pharma",
+  "title": "Global Food & Life-Support Chemistry Supply Chain",
+  "subtitle": "Six-stage primary-source atlas of civilization's non-substitutable baseline: Morocco's 68.5% phosphate reserves, Canada/Russia/Belarus potash, Haber-Bosch ammonia, and China/India pharmaceutical KSM & API concentration",
+  "reviewedAt": "2026-12-24",
+  "variants": [
+    {
+      "id": "npk-fertilizers",
+      "label": "NPK Fertilizers",
+      "name": "Global NPK Crop Nutrients (N · P · K)",
+      "formula": "NH₃ (Haber-Bosch) + H₃PO₄/DAP (Phosphate) + KCl/MOP (Potash)",
+      "marketShare": {
+        "value": 100,
+        "unit": "%",
+        "display": "Zero biological substitutes exist for N, P, or K in agriculture (USGS MCS 2026)",
+        "provenance": {
+          "sourceId": "sc-life-p",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+          "date": "2025",
+          "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+        }
+      },
+      "concentrationLabel": "Phosphate & potash chokepoints",
+      "concentrationMetric": {
+        "value": 68.5,
+        "unit": "%",
+        "display": "Morocco holds 68.5% of world phosphate reserves · CA/RU/BY = 63% potash",
+        "provenance": {
+          "sourceId": "sc-life-p",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+          "date": "2025",
+          "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+        }
+      },
+      "summary": "You can delay buying a smartphone or EV for a year—you cannot skip a planting season. Synthetic ammonia feeds nearly half of humanity, Morocco sits on 68.5% of Earth's phosphate rock reserves (while China mines 44%), and Canada (30.6%), Russia (20.4%), and Belarus (12.2%) control 63% of global potash."
+    },
+    {
+      "id": "pharma-api-ksm",
+      "label": "Pharma APIs",
+      "name": "Essential Medicines (KSMs & Active Pharmaceutical Ingredients)",
+      "formula": "Petrochemical/Fine-Chem KSMs → APIs (India 49% / China 21%) → Finished Dosage",
+      "marketShare": {
+        "value": 90,
+        "unit": "%",
+        "display": "~90% of U.S. prescriptions are generics heavily linked to Indian/Chinese APIs & KSMs",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "concentrationLabel": "Single-country KSM vulnerability",
+      "concentrationMetric": {
+        "value": 58,
+        "unit": "%",
+        "display": "58% of Key Starting Materials sole-sourced (China 41%, India 16%; USP)",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "summary": "Even when generic medicines are finished in India or packaged in the U.S./EU, USP's Medicine Supply Map reveals a hidden upstream choke: 58% of Key Starting Materials (KSMs) for U.S.-approved drugs are sole-sourced from a single country—41% from China alone—while China also refines 87.5% of global bismuth and dominates fluorochemical reagents."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Phosphate & potash",
+      "name": "Stage 1 · Phosphate rock, potash evaporites & petrochemical feedstocks",
+      "accent": "#c8b39a",
+      "tagline": "China mines 44% of phosphate, Morocco holds 68.5% of reserves, and Canada/Russia/Belarus mine 63% of potash",
+      "summary": "Global food calories sit on two acutely concentrated evaporite/sedimentary belts plus natural gas: China (44.0%) and Morocco (14.4% output, 68.5% of world reserves at 50 Gt) anchor phosphate rock (also colliding with LFP battery cathodes!), while Canada (30.6%), Russia (20.4%), China (12.9%), and Belarus (12.2%) dominate potash. Both phosphate rock and potash were officially added to the U.S. Final 2025 Critical Minerals List (Nov 7, 2025).",
+      "variantFocus": {
+        "npk-fertilizers": "Phosphate rock (250 Mt/yr; Morocco 50 Gt reserves) + Potash (49 Mt K₂O/yr; Canada 15 Mt, Russia 10 Mt, Belarus 6 Mt).",
+        "pharma-api-ksm": "Petrochemical aromatics, fluorspar, bromine, iodine, and lead/tungsten byproduct bismuth (China 87.5% refined)."
+      },
+      "bottleneckMetric": {
+        "value": 68.5,
+        "unit": "%",
+        "display": "Morocco 68.5% world phosphate reserves · CA/RU/BY 63.2% mined potash",
+        "provenance": {
+          "sourceId": "sc-life-p",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+          "date": "2025",
+          "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-phosphate-mine",
+          "label": "Phosphate rock mining (2025e) — also competes with LFP batteries",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "materialId": "phosphorus",
+          "unitNote": "2025e marketable phosphate rock kt (world total = 250,000 kt; Morocco holds 50,000,000 kt / 68.5% of 73 Gt reserves)",
+          "globalTotal": {
+            "value": 250000,
+            "unit": "kt",
+            "display": "250,000 kt phosphate rock (73 Gt reserves)",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 44.0,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 110000,
+                "unit": "kt"
+              },
+              "note": "World #1 producer; export restrictions directly move global DAP/LFP prices"
+            },
+            {
+              "country": "Morocco",
+              "sharePct": 14.4,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 36000,
+                "unit": "kt"
+              },
+              "note": "Holds 50 Gt (68.5%) of Earth's phosphate rock reserves via OCP Group"
+            },
+            {
+              "country": "United States",
+              "sharePct": 8.0,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 20000,
+                "unit": "kt"
+              },
+              "note": "Florida/Idaho/NC mines facing declining P₂O₅ grades"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 5.6,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 14000,
+                "unit": "kt"
+              },
+              "note": "High-purity igneous Kola phosphate (low cadmium)"
+            },
+            {
+              "country": "Jordan",
+              "sharePct": 4.8,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 12000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Saudi Arabia",
+              "sharePct": 4.0,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 10000,
+                "unit": "kt"
+              }
+            }
+          ]
+        },
+        {
+          "id": "life-potash-mine",
+          "label": "Potash mining (K₂O equivalent, 2025e)",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "materialId": "potash",
+          "unitNote": "2025e kt K₂O equivalent (world total = 49,000 kt; U.S. 92% import reliant, 79% from Canada)",
+          "globalTotal": {
+            "value": 49000,
+            "unit": "kt",
+            "display": "49,000 kt K₂O (2025e)",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Canada",
+              "sharePct": 30.6,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 15000,
+                "unit": "kt K₂O"
+              },
+              "note": "Saskatchewan potash belt supplies 79% of U.S. imports"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 20.4,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 10000,
+                "unit": "kt K₂O"
+              },
+              "note": "World #1 potash reserves (2.0 Gt K₂O)"
+            },
+            {
+              "country": "China",
+              "sharePct": 12.9,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 6300,
+                "unit": "kt K₂O"
+              }
+            },
+            {
+              "country": "Belarus",
+              "sharePct": 12.2,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kt K₂O"
+              },
+              "note": "Sanctioned/rerouted export corridors"
+            },
+            {
+              "country": "Germany",
+              "sharePct": 6.1,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 3000,
+                "unit": "kt K₂O"
+              }
+            },
+            {
+              "country": "Laos",
+              "sharePct": 4.9,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "volume": {
+                "value": 2400,
+                "unit": "kt K₂O"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-life-p",
+        "sc-life-k"
+      ]
+    },
+    {
+      "id": "ammonia-acids",
+      "order": 2,
+      "shortName": "Ammonia & H₃PO₄",
+      "name": "Stage 2 · Haber-Bosch ammonia, phosphoric acid & sulfur collision",
+      "accent": "#6ec4e8",
+      "tagline": "Natural-gas ammonia & oil-waste sulfuric acid convert rock into bioavailable food",
+      "summary": "Raw phosphate rock is insoluble to plants until digested with sulfuric acid (derived largely as a byproduct of oil/gas desulfurization!) into wet-process phosphoric acid, while atmospheric N₂ must be fixed with natural-gas hydrogen via Haber-Bosch into 160 Mt N/yr of ammonia (China 30.6%, India 9.4%, Russia 9.4%, U.S. 8.8%).",
+      "variantFocus": {
+        "npk-fertilizers": "160 Mt N/yr ammonia + 47.8 Mt P₂O₅ fertilizer consumption; tightly coupled to natural gas & oil-refining sulfur.",
+        "pharma-api-ksm": "Basic inorganic & halogenated reagents including bismuth (China 87.5% refined; Feb 2025 export controls)."
+      },
+      "bottleneckMetric": {
+        "value": 30.6,
+        "unit": "%",
+        "display": "China 30.6% · India 9.4% · Russia 9.4% · U.S. 8.8% world NH₃ (160 Mt N)",
+        "provenance": {
+          "sourceId": "sc-life-n",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+          "date": "2025",
+          "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Nitrogen p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-ammonia-prod",
+          "label": "Fixed nitrogen — synthetic ammonia production (2025e)",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "materialId": "nitrogen",
+          "unitNote": "2025e kt nitrogen content (world total = 160,000 kt N; USGS MCS 2026)",
+          "globalTotal": {
+            "value": 160000,
+            "unit": "kt",
+            "display": "160,000 kt N in ammonia",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 30.6,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 49000,
+                "unit": "kt N"
+              },
+              "note": "Largely coal-gasification ammonia"
+            },
+            {
+              "country": "India",
+              "sharePct": 9.4,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 15000,
+                "unit": "kt N"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 9.4,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 15000,
+                "unit": "kt N"
+              },
+              "note": "Low-cost natural-gas ammonia & urea exporter"
+            },
+            {
+              "country": "United States",
+              "sharePct": 8.8,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 14000,
+                "unit": "kt N"
+              },
+              "note": "57% capacity in LA/OK/TX shale-gas belt"
+            },
+            {
+              "country": "Indonesia",
+              "sharePct": 3.8,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 6000,
+                "unit": "kt N"
+              }
+            },
+            {
+              "country": "Saudi Arabia",
+              "sharePct": 3.3,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              },
+              "volume": {
+                "value": 5200,
+                "unit": "kt N"
+              }
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "life-haber-bosch",
+          "name": "Natural Gas / Coal + Air N₂ → Haber-Bosch Ammonia (NH₃) → Urea",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "feedstock": "Atmospheric N₂ + CH₄ (or coal) steam reforming → H₂",
+          "refinedForm": "Anhydrous NH₃, urea, ammonium nitrate & DAP/MAP",
+          "formula": "N₂ + 3H₂ → 2NH₃ (400–500 °C, 150–250 bar)",
+          "leaderMetric": {
+            "value": 30.6,
+            "unit": "%",
+            "display": "China 30.6% · India 9.4% · Russia 9.4% · U.S. 8.8%",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 30.6,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              }
+            },
+            {
+              "country": "India",
+              "sharePct": 9.4,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 9.4,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 8.8,
+              "provenance": {
+                "sourceId": "sc-life-n",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+                "date": "2025",
+                "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Nitrogen p. 2"
+              }
+            }
+          ],
+          "summary": "Any natural-gas price shock or Trinidad/European plant shutdown (such as Point Lisas Oct 2025) immediately hits nitrogen fertilizer affordability."
+        }
+      ],
+      "sourceIds": [
+        "sc-life-n",
+        "sc-life-p",
+        "sc-life-bi"
+      ]
+    },
+    {
+      "id": "ksm-intermediates",
+      "order": 3,
+      "shortName": "Pharma KSMs",
+      "name": "Stage 3 · Pharmaceutical Key Starting Materials (KSMs) & fine intermediates",
+      "accent": "#f472b6",
+      "tagline": "The invisible choke behind Indian & Western medicines: 58% of KSMs are sole-sourced from one country",
+      "summary": "Before an Active Pharmaceutical Ingredient (API) can be synthesized, multi-step chemical plants produce Key Starting Materials (KSMs) and regulated intermediates. USP's Medicine Supply Map documents that 58% of KSMs for U.S.-approved APIs are sole-sourced from a single country—China sole-sources 41% and India 16%—so even Indian-made APIs frequently depend on Chinese upstream KSMs and fermentation intermediates.",
+      "variantFocus": {
+        "npk-fertilizers": "Granular DAP/MAP, merchant-grade phosphoric acid, and urea/MOP blending intermediates.",
+        "pharma-api-ksm": "China sole-sources 41% of U.S. API Key Starting Materials; 37% of all U.S. APIs depend on China for at least one sole-sourced KSM (USP)."
+      },
+      "bottleneckMetric": {
+        "value": 41,
+        "unit": "%",
+        "display": "China sole-sources 41% of U.S.-approved drug KSMs (58% single-country)",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-ksm-solesource",
+          "label": "Sole-sourced pharmaceutical Key Starting Materials (U.S.-approved APIs, USP)",
+          "chemistries": [
+            "pharma-api-ksm"
+          ],
+          "materialId": "bismuth",
+          "unitNote": "Share of sole-sourced KSMs (58% of all U.S. KSMs are single-country dependent; USP Medicine Supply Map)",
+          "countryShares": [
+            {
+              "country": "China",
+              "sharePct": 41.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Sole source of 41% of KSMs; 37% of all U.S. APIs have ≥1 China-sole-sourced KSM"
+            },
+            {
+              "country": "India",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Sole source of 16% of KSMs"
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 43.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Multi-country or other single-country KSM sources"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-life-usp",
+        "sc-life-bi"
+      ]
+    },
+    {
+      "id": "api-granulation",
+      "order": 4,
+      "shortName": "APIs & granulation",
+      "name": "Stage 4 · Active Pharmaceutical Ingredients (APIs) & granular fertilizers",
+      "accent": "#e884b6",
+      "tagline": "India (49%) and China (21%) hold 70% of active U.S. API Drug Master Files—and ~90% of new filings",
+      "summary": "Active Pharmaceutical Ingredient (API) synthesis is overwhelmingly concentrated in India (~49% of active U.S. DMFs, the world's generic pharmacy) and China (~21% and fastest-growing, up from 13%), while the United States has fallen to ~6%. On the agricultural track, Morocco (OCP), China, Russia, and North America granulate DAP/MAP, urea, and MOP for maritime export.",
+      "variantFocus": {
+        "npk-fertilizers": "Export-grade DAP/MAP/TSP/MOP granulation tied to Moroccan, Canadian, Russian, and Chinese ports.",
+        "pharma-api-ksm": "India 49% & China 21% of active API DMFs (~90% of new filings); U.S. at ~6% (USP Medicine Supply Map)."
+      },
+      "bottleneckMetric": {
+        "value": 49,
+        "unit": "%",
+        "display": "India 49% + China 21% of active API DMFs (~90% of new filings)",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-api-dmf",
+          "label": "Active Pharmaceutical Ingredient (API) Drug Master File share (U.S. market, USP)",
+          "chemistries": [
+            "pharma-api-ksm"
+          ],
+          "materialId": "fluorine",
+          "unitNote": "Share of active U.S. FDA API Drug Master Files by country (USP Medicine Supply Map 2024–2025)",
+          "countryShares": [
+            {
+              "country": "India",
+              "sharePct": 49.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "World's largest generic API & finished-dosage exporter"
+            },
+            {
+              "country": "China",
+              "sharePct": 21.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Fastest-growing API DMF share (up from 13%) + dominant KSM supplier"
+            },
+            {
+              "country": "European Union",
+              "sharePct": 18.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Italy, Spain, Germany & Switzerland specialty/branded APIs"
+            },
+            {
+              "country": "United States",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              },
+              "note": "Domestic API manufacturing share"
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-life-usp",
+                "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+                "date": "2025",
+                "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+                "status": "reported",
+                "locator": "USP Medicine Supply Map (2024–2025)"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-life-usp",
+        "sc-life-fda"
+      ]
+    },
+    {
+      "id": "formulation-crops",
+      "order": 5,
+      "shortName": "Dosage & farms",
+      "name": "Stage 5 · Finished dosage formulation & global seasonal crop application",
+      "accent": "#72d6a3",
+      "tagline": "Strict planting windows and sterile-injectable fragility leave zero room for supply delays",
+      "summary": "Unlike electronics that sit in warehouses, agricultural fertilizers face hard biological planting windows—missing spring application cuts yields immediately—while low-margin generic sterile injectables (oncology, anesthesia, IV fluids) suffer recurring FDA shortages whenever a single API/KSM plant fails inspection or hits export restrictions.",
+      "variantFocus": {
+        "npk-fertilizers": "Global fertilizer consumption: 47.8 Mt P₂O₅ + 41.6 Mt K₂O + ~140 Mt N/yr; Asia & South America fastest-growing importers.",
+        "pharma-api-ksm": "Generic sterile injectables and essential antibiotics show the highest shortage sensitivity in FDA tracking."
+      },
+      "bottleneckMetric": {
+        "value": 92,
+        "unit": "%",
+        "display": "U.S. 92% import reliant on potash; generics face single-site sterile shortages",
+        "provenance": {
+          "sourceId": "sc-life-k",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+          "date": "2025",
+          "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Potash p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-us-potash-reliance",
+          "label": "U.S. potash import origin concentration (2021–24, USGS MCS 2026)",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "materialId": "potash",
+          "unitNote": "U.S. net import reliance = 92% of apparent consumption (USGS MCS 2026 Potash p. 1)",
+          "countryShares": [
+            {
+              "country": "Canada",
+              "sharePct": 79.0,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "note": "Rail-linked Saskatchewan potash"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 12.0,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              }
+            },
+            {
+              "country": "Israel",
+              "sharePct": 3.0,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              },
+              "note": "Dead Sea solar evaporation"
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-life-k",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+                "date": "2025",
+                "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Potash p. 2"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-life-k",
+        "sc-life-fda"
+      ]
+    },
+    {
+      "id": "nutrient-recovery",
+      "order": 6,
+      "shortName": "Runoff & buffers",
+      "name": "Stage 6 · Nutrient recovery, strategic stockpiles & continuous-flow reshoring",
+      "accent": "#5dd4c7",
+      "tagline": "USGS reports zero commercial recycling for N, P, or K—making strategic reserves & KSM buffers decisive",
+      "summary": "USGS MCS 2026 lists commercial recycling as 'None' for nitrogen, phosphate rock, and potash—crop nutrients dissipate into food chains and runoff, making geopolitical reserve concentration permanent unless struvite wastewater phosphorus recovery scales. In pharmaceuticals, continuous-flow synthesis and strategic API/KSM stockpiles are the primary resilience levers.",
+      "variantFocus": {
+        "npk-fertilizers": "Zero commercial N/P/K recycling reported by USGS; precision application & wastewater struvite recovery remain early-stage.",
+        "pharma-api-ksm": "Strategic National Stockpile, FDA shortage monitoring, and automated continuous-flow API plants."
+      },
+      "bottleneckMetric": {
+        "value": 0,
+        "unit": "%",
+        "display": "0% commercial recycling reported by USGS for N, P₂O₅ & K₂O",
+        "provenance": {
+          "sourceId": "sc-life-p",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+          "date": "2025",
+          "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "life-phosphate-reserves",
+          "label": "Long-term global phosphate rock reserve concentration (2026, USGS)",
+          "chemistries": [
+            "npk-fertilizers"
+          ],
+          "materialId": "phosphorus",
+          "unitNote": "2026 reserves kt phosphate rock (world total = 73,000,000 kt; zero agricultural substitute)",
+          "globalTotal": {
+            "value": 73000000,
+            "unit": "kt",
+            "display": "73,000,000 kt global reserves",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Morocco",
+              "sharePct": 68.5,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 50000000,
+                "unit": "kt"
+              },
+              "note": "Dominates multi-century global phosphorus security"
+            },
+            {
+              "country": "China",
+              "sharePct": 4.7,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 3400000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Egypt",
+              "sharePct": 3.8,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 2800000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Tunisia",
+              "sharePct": 3.4,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 2500000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 3.3,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 2400000,
+                "unit": "kt"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 1.4,
+              "provenance": {
+                "sourceId": "sc-life-p",
+                "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+                "date": "2025",
+                "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+                "status": "estimated",
+                "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+              },
+              "volume": {
+                "value": 1000000,
+                "unit": "kt"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-life-p",
+        "sc-life-fda"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-life-khouribga",
+      "company": "OCP Group",
+      "name": "Khouribga & Jorf Lasfar Phosphate Complex",
+      "city": "Khouribga / El Jadida",
+      "country": "Morocco",
+      "lat": 32.88,
+      "lon": -6.91,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "ammonia-acids",
+        "api-granulation"
+      ],
+      "chemistries": [
+        "npk-fertilizers"
+      ],
+      "productForm": "Phosphate rock, phosphoric acid & DAP/MAP fertilizers",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 50000000,
+        "unit": "kt reserves",
+        "display": "Anchors Morocco's 50 Gt (68.5%) world phosphate rock reserves",
+        "provenance": {
+          "sourceId": "sc-life-p",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+          "date": "2025",
+          "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+        }
+      },
+      "notes": "World's single most strategic long-term phosphorus complex, connected via slurry pipeline to Jorf Lasfar phosphoric acid plants."
+    },
+    {
+      "id": "fac-life-saskatchewan",
+      "company": "Nutrien Ltd. / Mosaic",
+      "name": "Saskatchewan Potash Belt (Rocanville / Esterhazy)",
+      "city": "Saskatoon / Esterhazy, SK",
+      "country": "Canada",
+      "lat": 50.65,
+      "lon": -102.07,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "npk-fertilizers"
+      ],
+      "productForm": "Muriate of potash (MOP / KCl)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 15000,
+        "unit": "kt K₂O/yr",
+        "display": "Canada leads world potash mining at 15,000 kt K₂O (30.6%)",
+        "provenance": {
+          "sourceId": "sc-life-k",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+          "date": "2025",
+          "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Potash p. 2"
+        }
+      },
+      "notes": "Deep evaporite basin supplying 79% of U.S. potash imports and global Pacific food corridors."
+    },
+    {
+      "id": "fac-life-uralkali-perm",
+      "company": "Uralkali / EuroChem",
+      "name": "Verkhnekamskoye Potash Basin",
+      "city": "Berezniki / Solikamsk, Perm Krai",
+      "country": "Russia",
+      "lat": 59.41,
+      "lon": 56.82,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "npk-fertilizers"
+      ],
+      "productForm": "Potash (MOP) & world #1 K₂O reserves",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 10000,
+        "unit": "kt K₂O/yr",
+        "display": "Russia #2 producer (20.4%) & #1 reserves (2.0 Gt K₂O)",
+        "provenance": {
+          "sourceId": "sc-life-k",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+          "date": "2025",
+          "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Potash p. 2"
+        }
+      },
+      "notes": "Massive Eurasian potash reserve base feeding Brazil, China, and India alongside Belarusian supply."
+    },
+    {
+      "id": "fac-life-hyderabad-api",
+      "company": "Indian Generic API Cluster (Dr. Reddy's / Aurobindo / Divi's)",
+      "name": "Hyderabad & Visakhapatnam API Pharma Hub",
+      "city": "Hyderabad, Telangana",
+      "country": "India",
+      "lat": 17.39,
+      "lon": 78.49,
+      "stageId": "api-granulation",
+      "secondaryStageIds": [
+        "formulation-crops"
+      ],
+      "chemistries": [
+        "pharma-api-ksm"
+      ],
+      "productForm": "Active Pharmaceutical Ingredients & finished generics",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 49,
+        "unit": "%",
+        "display": "Anchors India's 49% share of active U.S. API Drug Master Files (USP)",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "notes": "Core of global generic medicine manufacturing—heavily reliant on upstream Chinese Key Starting Materials (KSMs)."
+    },
+    {
+      "id": "fac-life-zhejiang-ksm",
+      "company": "Chinese KSM & Fine-Chemical Cluster",
+      "name": "Taizhou / Shijiazhuang KSM & Fermentation Belt",
+      "city": "Taizhou, Zhejiang",
+      "country": "China",
+      "lat": 28.66,
+      "lon": 121.42,
+      "stageId": "ksm-intermediates",
+      "secondaryStageIds": [
+        "api-granulation"
+      ],
+      "chemistries": [
+        "pharma-api-ksm"
+      ],
+      "productForm": "Pharmaceutical Key Starting Materials (KSMs), antibiotic intermediates & APIs",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 41,
+        "unit": "%",
+        "display": "Anchors China's 41% sole-source share of U.S. API KSMs (USP)",
+        "provenance": {
+          "sourceId": "sc-life-usp",
+          "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+          "date": "2025",
+          "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+          "status": "reported",
+          "locator": "USP Medicine Supply Map (2024–2025)"
+        }
+      },
+      "notes": "Supplies core chemical intermediates for antibiotics, cardiovascular drugs, and generic APIs manufactured worldwide."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-life-cn-in-ksm",
+      "fromCountry": "China",
+      "toCountry": "India",
+      "fromStageId": "ksm-intermediates",
+      "toStageId": "api-granulation",
+      "material": "Pharmaceutical Key Starting Materials (KSMs)",
+      "chemistries": [
+        "pharma-api-ksm"
+      ],
+      "kind": "corridor",
+      "summary": "Chinese fine-chemical KSMs and fermentation intermediates feed India's generic API and finished-dosage pharmaceutical hubs.",
+      "provenance": {
+        "sourceId": "sc-life-usp",
+        "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+        "date": "2025",
+        "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+        "status": "reported",
+        "locator": "USP Medicine Supply Map (2024–2025)"
+      },
+      "fromLabel": "Taizhou KSM Belt (China)",
+      "fromLat": 28.66,
+      "fromLon": 121.42,
+      "toLabel": "Hyderabad API Hub (India)",
+      "toLat": 17.39,
+      "toLon": 78.49,
+      "materialForm": "Pharmaceutical Key Starting Materials (KSMs)"
+    },
+    {
+      "id": "arc-life-in-us-api",
+      "fromCountry": "India",
+      "toCountry": "United States",
+      "fromStageId": "api-granulation",
+      "toStageId": "formulation-crops",
+      "material": "Generic APIs & finished essential medicines",
+      "chemistries": [
+        "pharma-api-ksm"
+      ],
+      "kind": "corridor",
+      "summary": "India supplies 49% of active U.S. API Drug Master Files and a major share of U.S. generic prescriptions.",
+      "provenance": {
+        "sourceId": "sc-life-usp",
+        "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+        "date": "2025",
+        "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+        "status": "reported",
+        "locator": "USP Medicine Supply Map (2024–2025)"
+      },
+      "fromLabel": "Hyderabad API Hub (India)",
+      "fromLat": 17.39,
+      "fromLon": 78.49,
+      "toLabel": "U.S. Pharma Distribution",
+      "toLat": 40.73,
+      "toLon": -74.17,
+      "materialForm": "Generic APIs & finished essential medicines"
+    },
+    {
+      "id": "arc-life-ca-us-potash",
+      "fromCountry": "Canada",
+      "toCountry": "United States",
+      "fromStageId": "raw-extraction",
+      "toStageId": "formulation-crops",
+      "material": "Saskatchewan potash (79% of U.S. imports)",
+      "chemistries": [
+        "npk-fertilizers"
+      ],
+      "kind": "documented",
+      "summary": "Canada supplies 79% of U.S. potash imports (USGS MCS 2026) directly by rail into Midwest corn and soybean belts.",
+      "provenance": {
+        "sourceId": "sc-life-k",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+        "date": "2025",
+        "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 Potash p. 2"
+      },
+      "fromLabel": "Saskatchewan Potash (Canada)",
+      "fromLat": 50.65,
+      "fromLon": -102.07,
+      "toLabel": "U.S. Midwest Corn Belt",
+      "toLat": 41.88,
+      "toLon": -93.1,
+      "materialForm": "Saskatchewan potash (79% of U.S. imports)"
+    },
+    {
+      "id": "arc-life-ma-br-phos",
+      "fromCountry": "Morocco",
+      "toCountry": "Brazil",
+      "fromStageId": "api-granulation",
+      "toStageId": "formulation-crops",
+      "material": "Phosphate fertilizers & phosphoric acid",
+      "chemistries": [
+        "npk-fertilizers"
+      ],
+      "kind": "corridor",
+      "summary": "Moroccan OCP phosphate derivatives supply South American, Asian, and European agriculture.",
+      "provenance": {
+        "sourceId": "sc-life-p",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+        "date": "2025",
+        "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+        "status": "estimated",
+        "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+      },
+      "fromLabel": "Jorf Lasfar Phosphate (Morocco)",
+      "fromLat": 33.11,
+      "fromLon": -8.63,
+      "toLabel": "Paranaguá Port (Brazil)",
+      "toLat": -25.52,
+      "toLon": -48.51,
+      "materialForm": "Phosphate fertilizers & phosphoric acid"
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "China",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stages 1–5 · #1 Phosphate/NH₃ & 41% sole-source KSMs",
+      "summary": "Leads global phosphate rock mining (44.0%), ammonia synthesis (30.6%), refined bismuth (87.5%), and sole-sources 41% of Key Starting Materials for U.S.-approved medicines.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 44,
+            "unit": "%",
+            "display": "44.0% P rock · 12.9% potash",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "role": "#1 mined phosphate rock"
+        },
+        {
+          "stageId": "ammonia-acids",
+          "level": "dominant",
+          "metric": {
+            "value": 30.6,
+            "unit": "%",
+            "display": "30.6% NH₃ (49 Mt N)",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "role": "#1 global ammonia"
+        },
+        {
+          "stageId": "ksm-intermediates",
+          "level": "dominant",
+          "metric": {
+            "value": 41,
+            "unit": "%",
+            "display": "41% sole-sourced KSMs (USP)",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+              "status": "reported",
+              "locator": "USP Medicine Supply Map (2024–2025)"
+            }
+          },
+          "role": "Core pharma KSM chokepoint"
+        },
+        {
+          "stageId": "api-granulation",
+          "level": "major",
+          "metric": {
+            "value": 21,
+            "unit": "%",
+            "display": "21% active U.S. API DMFs",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+              "status": "reported",
+              "locator": "USP Medicine Supply Map (2024–2025)"
+            }
+          },
+          "role": "Fastest-growing API hub"
+        },
+        {
+          "stageId": "formulation-crops",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Massive domestic food & drug base",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "Largest domestic consumer",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "Domestic scale"
+        },
+        {
+          "stageId": "nutrient-recovery",
+          "level": "minimal",
+          "metric": {
+            "value": 4.7,
+            "unit": "%",
+            "display": "4.7% global P reserves",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "role": "Reserves far smaller than output share"
+        }
+      ]
+    },
+    {
+      "country": "Morocco",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · 68.5% of Earth's phosphate reserves",
+      "summary": "Holds 50 billion tonnes (68.5%) of global phosphate rock reserves through state-owned OCP Group—the ultimate multi-century anchor of global phosphorus and LFP battery feedstock.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 14.4,
+            "unit": "%",
+            "display": "14.4% output · 68.5% reserves",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "role": "OCP Khouribga mega-basin"
+        },
+        {
+          "stageId": "ammonia-acids",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Jorf Lasfar H₃PO₄ hub",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "Leading phosphoric acid exporter",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "World's largest H₃PO₄ exporter"
+        },
+        {
+          "stageId": "ksm-intermediates",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "Not a major KSM hub",
+              "status": "not-disclosed",
+              "locator": "USP"
+            }
+          },
+          "role": "Absent"
+        },
+        {
+          "stageId": "api-granulation",
+          "level": "major",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Major DAP/MAP exporter",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "Major fertilizer exporter",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "Granular phosphate hub"
+        },
+        {
+          "stageId": "formulation-crops",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "African & global exports",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "Global export network",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "Global exporter"
+        },
+        {
+          "stageId": "nutrient-recovery",
+          "level": "dominant",
+          "metric": {
+            "value": 68.5,
+            "unit": "%",
+            "display": "68.5% world P reserves (50 Gt)",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "role": "Long-term global P reserve anchor"
+        }
+      ]
+    },
+    {
+      "country": "India",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stages 2–5 · #1 Generic API hub (49% U.S. DMFs)",
+      "summary": "Supplies 49% of active U.S. API Drug Master Files and 9.4% of global ammonia, yet remains deeply dependent on Chinese KSMs and imported potash/phosphate.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": 0.6,
+            "unit": "%",
+            "display": "0.6% P rock · imports potash",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "2025e world phosphate rock production (250,000 kt) & 2026 reserves (73,000,000 kt)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+            }
+          },
+          "role": "Import-dependent for P & K"
+        },
+        {
+          "stageId": "ammonia-acids",
+          "level": "major",
+          "metric": {
+            "value": 9.4,
+            "unit": "%",
+            "display": "9.4% NH₃ (15 Mt N)",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "role": "#2 tied ammonia producer"
+        },
+        {
+          "stageId": "ksm-intermediates",
+          "level": "major",
+          "metric": {
+            "value": 16,
+            "unit": "%",
+            "display": "16% sole-sourced KSMs (USP)",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+              "status": "reported",
+              "locator": "USP Medicine Supply Map (2024–2025)"
+            }
+          },
+          "role": "Growing domestic KSM PLI push"
+        },
+        {
+          "stageId": "api-granulation",
+          "level": "dominant",
+          "metric": {
+            "value": 49,
+            "unit": "%",
+            "display": "49% active U.S. API DMFs",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "USP Medicine Supply Map geographic shares of U.S.-approved APIs & Key Starting Materials",
+              "status": "reported",
+              "locator": "USP Medicine Supply Map (2024–2025)"
+            }
+          },
+          "role": "Pharmacy of the world"
+        },
+        {
+          "stageId": "formulation-crops",
+          "level": "dominant",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Global generic tablet/injectable leader",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "Leading generic supplier",
+              "status": "not-disclosed",
+              "locator": "USP"
+            }
+          },
+          "role": "Finished dosage scale"
+        },
+        {
+          "stageId": "nutrient-recovery",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minimal P/K reserves",
+            "provenance": {
+              "sourceId": "sc-life-p",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+              "date": "2025",
+              "scope": "31 Mt P reserves",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "Resource-constrained"
+        }
+      ]
+    },
+    {
+      "country": "Canada",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stage 1 · World #1 potash miner (30.6%)",
+      "summary": "Dominates global potash production (15 Mt K₂O, 30.6%) and supplies 79% of U.S. potash imports plus 49% of U.S. ammonia imports.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 30.6,
+            "unit": "%",
+            "display": "30.6% world potash (15 Mt)",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "#1 global potash hub"
+        },
+        {
+          "stageId": "ammonia-acids",
+          "level": "active",
+          "metric": {
+            "value": 2.4,
+            "unit": "%",
+            "display": "2.4% NH₃ (49% U.S. imports)",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "role": "Key North American NH₃"
+        },
+        {
+          "stageId": "ksm-intermediates",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Small specialty share",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "Minor KSM share",
+              "status": "not-disclosed",
+              "locator": "USP"
+            }
+          },
+          "role": "Minor"
+        },
+        {
+          "stageId": "api-granulation",
+          "level": "minimal",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Minor API share",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "Minor API share",
+              "status": "not-disclosed",
+              "locator": "USP"
+            }
+          },
+          "role": "Minor"
+        },
+        {
+          "stageId": "formulation-crops",
+          "level": "major",
+          "metric": {
+            "value": 79,
+            "unit": "%",
+            "display": "79% of U.S. potash imports",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "North American food backbone"
+        },
+        {
+          "stageId": "nutrient-recovery",
+          "level": "major",
+          "metric": {
+            "value": 18.6,
+            "unit": "%",
+            "display": "1.1 Gt K₂O reserves (#2)",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "Multi-century potash reserves"
+        }
+      ]
+    },
+    {
+      "country": "Russia",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–2 & 6 · Fertilizer superpower (K, N, P)",
+      "summary": "Rare triple-threat fertilizer powerhouse: #2 potash producer (20.4%) & #1 potash reserves (2.0 Gt K₂O), #2 tied ammonia (9.4%), and #4 phosphate rock (5.6%).",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 20.4,
+            "unit": "%",
+            "display": "20.4% potash · 5.6% P rock",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "Triple NPK raw base"
+        },
+        {
+          "stageId": "ammonia-acids",
+          "level": "major",
+          "metric": {
+            "value": 9.4,
+            "unit": "%",
+            "display": "9.4% NH₃ (15 Mt N)",
+            "provenance": {
+              "sourceId": "sc-life-n",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+              "date": "2025",
+              "scope": "2025e world fixed-nitrogen ammonia plant production (160,000 kt N)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Nitrogen p. 2"
+            }
+          },
+          "role": "Low-cost gas ammonia exporter"
+        },
+        {
+          "stageId": "ksm-intermediates",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent in U.S. DMFs",
+            "provenance": {
+              "sourceId": "sc-life-usp",
+              "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+              "date": "2025",
+              "scope": "Minimal Western pharma role",
+              "status": "not-disclosed",
+              "locator": "USP"
+            }
+          },
+          "role": "Minimal"
+        },
+        {
+          "stageId": "api-granulation",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Major NPK exporter",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "Global fertilizer exporter",
+              "status": "not-disclosed",
+              "locator": "USGS"
+            }
+          },
+          "role": "Fertilizer exporter"
+        },
+        {
+          "stageId": "formulation-crops",
+          "level": "active",
+          "metric": {
+            "value": 12,
+            "unit": "%",
+            "display": "12% of U.S. potash imports",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "Major global grain/fertilizer supplier"
+        },
+        {
+          "stageId": "nutrient-recovery",
+          "level": "dominant",
+          "metric": {
+            "value": 33.9,
+            "unit": "%",
+            "display": "2.0 Gt K₂O reserves (#1)",
+            "provenance": {
+              "sourceId": "sc-life-k",
+              "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+              "date": "2025",
+              "scope": "2025e world potash production (49,000 kt K₂O equivalent)",
+              "status": "estimated",
+              "locator": "USGS MCS 2026 Potash p. 2"
+            }
+          },
+          "role": "#1 global potash reserves"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-life-p",
+      "title": "USGS MCS 2026 — Phosphate Rock",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "World production (250 Mt; China 110 Mt, Morocco 36 Mt) and reserves (73 Gt; Morocco 50 Gt = 68.5%); zero substitutes in agriculture.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Phosphate Rock."
+    },
+    {
+      "id": "sc-life-k",
+      "title": "USGS MCS 2026 — Potash",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-potash.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "World production (49 Mt K₂O; Canada 15 Mt, Russia 10 Mt, China 6.3 Mt, Belarus 6 Mt); zero agricultural substitutes.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Potash."
+    },
+    {
+      "id": "sc-life-n",
+      "title": "USGS MCS 2026 — Nitrogen (Fixed) Ammonia",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "World ammonia production (160 Mt N; China 49 Mt, India 15 Mt, Russia 15 Mt, U.S. 14 Mt); natural-gas feedstock & Trinidad Oct 2025 shutdown.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Nitrogen."
+    },
+    {
+      "id": "sc-life-bi",
+      "title": "USGS MCS 2026 — Bismuth",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "China 87.5% global refined bismuth (14 / 16 kt); pharmaceuticals & Feb 2025 export controls ($34.22/lb peak).",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Bismuth."
+    },
+    {
+      "id": "sc-life-usp",
+      "title": "USP Medicine Supply Map — API & KSM Geographic Concentration",
+      "publisher": "U.S. Pharmacopeia (USP)",
+      "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+      "date": "2025",
+      "period": "2024–2025",
+      "scope": "India (~49%) & China (~21%) active API DMFs vs. U.S. (~6%); 58% of Key Starting Materials sole-sourced from one country (China 41%, India 16%).",
+      "license": "Public reference",
+      "notes": "USP Medicine Supply Map."
+    },
+    {
+      "id": "sc-life-fda",
+      "title": "U.S. FDA Drug Shortages & Supply Resilience",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-shortages",
+      "date": "2026",
+      "period": "2025–2026",
+      "scope": "Generic sterile injectables, antibiotic shortages, and upstream API/KSM vulnerabilities.",
+      "license": "Public domain",
+      "notes": "FDA Drug Shortages portal."
+    },
+    {
+      "id": "sc-life-nutrien",
+      "title": "Nutrien — Saskatchewan Potash & Nitrogen Operations",
+      "publisher": "Nutrien Ltd.",
+      "url": "https://www.nutrien.com/",
+      "date": "2026",
+      "period": "2025",
+      "scope": "World's largest potash producer anchoring Canada's 30.6% global K₂O share and 79% of U.S. potash imports.",
+      "license": "Corporate disclosure",
+      "notes": "Primary Nutrien portal."
+    },
+    {
+      "id": "sc-life-mosaic",
+      "title": "The Mosaic Company — Phosphate & Potash Operations",
+      "publisher": "The Mosaic Company",
+      "url": "https://www.mosaicco.com/",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Florida/North America phosphate rock & wet-process phosphoric acid operations.",
+      "license": "Corporate disclosure",
+      "notes": "Primary Mosaic portal."
+    }
+  ],
+  "methodologyNotes": [
+    "Phosphate rock, potash, fixed-nitrogen ammonia, and bismuth figures are extracted verbatim from USGS Mineral Commodity Summaries 2026 (February 2026).",
+    "Pharmaceutical API Drug Master File (DMF) and Key Starting Material (KSM) sole-source concentration shares cite the USP Medicine Supply Map (2024–2025)."
+  ]
+}

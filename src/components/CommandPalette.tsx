@@ -28,7 +28,7 @@ import {
   materialById,
   variantEntries,
 } from "../data";
-import { answerQuestion, type Answer } from "../data/ask";
+import { askRagAnalyst, type RagAnswer } from "../data/ragEngine";
 import { FACILITY_STATE_LABELS, supplyChains } from "../data/supply-chains";
 import {
   allAtlasFacilities,
@@ -133,7 +133,7 @@ export function CommandPalette({
   const [kind, setKind] = useState<Kind>(initialKind);
   const [inlineAnswer, setInlineAnswer] = useState<{
     question: string;
-    answer: Answer;
+    answer: RagAnswer;
   } | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -148,6 +148,91 @@ export function CommandPalette({
 
   const items = useMemo<PaletteItem[]>(() => {
     const quickActions: PaletteItem[] = [
+      {
+        key: "act-domino-mental-map",
+        kind: "action",
+        name: "Interactive Causal Domino Mental Map (Country, Company, Dual-Shock & Byproduct Chains)",
+        detail:
+          "Watch any country cutoff, Hidden Champion halt, dual-shock collision, or host-industry drop cascade tier by tier with green escape hatches",
+        badge: "DOMINO MAP",
+        run: () => {
+          onPatch({
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "stress",
+            intelShock: "china-export-controls",
+            dualShockB: null,
+            championShockId: null,
+            showShading: true,
+            showPlants: true,
+            showArcs: true,
+            autoRotate: false,
+          });
+          onClose();
+        },
+      },
+      {
+        key: "act-geology-truth",
+        kind: "action",
+        name: "Geology & Grade Paradoxes (Class 1 Nickel, Lithium Triangle, Heavy REEs)",
+        detail:
+          "Why headline tonnage lies: Russia/Indonesia/Ukraine nickel grades, Bolivia’s 23 Mt Salar de Uyuni trap & heavy Dy/Tb ionic clays",
+        badge: "GEOLOGY",
+        run: () => {
+          onPatch({
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "truth",
+            intelShock: null,
+            dualShockB: null,
+            championShockId: null,
+            autoRotate: false,
+          });
+          onClose();
+        },
+      },
+      {
+        key: "act-scale-calculator",
+        kind: "action",
+        name: "Demand & BOM Scale Calculator (AI GW, 10M EVs, 100 GW Solar, Nuclear, Jets)",
+        detail:
+          "Compute exact tonnes & % of 2025 global annual supply required for real-world buildouts",
+        badge: "BOM MATH",
+        run: () => {
+          onPatch({
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "scale",
+            intelShock: null,
+            dualShockB: null,
+            championShockId: null,
+            autoRotate: false,
+          });
+          onClose();
+        },
+      },
+      {
+        key: "act-country-dossier",
+        kind: "action",
+        name: "Unified Click-Any-Country Dossier (15 Chains · 45 Materials · Flag vs. Owner)",
+        detail:
+          "Inspect Russia, Ukraine, Bolivia, Indonesia, Morocco, Kazakhstan, China, DRC & 30+ nations in one dependency brief",
+        badge: "DOSSIER",
+        run: () => {
+          onPatch({
+            view: "surface",
+            geoLayer: "chain",
+            intelScope: "global",
+            intelDeck: "country",
+            intelShock: null,
+            autoRotate: false,
+          });
+          onClose();
+        },
+      },
       {
         key: "act-hidden-champions",
         kind: "action",
@@ -574,7 +659,7 @@ export function CommandPalette({
   const looksLikeQuestion =
     trimmed.length >= 6 &&
     (/\?$/.test(trimmed) ||
-      /\b(who|what|where|how|which|compare|happens|stops|dominates|share|status|paused|stalled|chokepoint|disruption|refining|recycling|crma|2030|2030f|pipeline|maritime|strait|hormuz|malacca|hazmat|imdg|substitution|alternative|escape hatch|duel|versus|vs|toto|ajinomoto|coorstek|nittobo|lasertec|bluefors|pfas|sulfuric|mofcom|fungus|rubber|helium 3|silicon 28|haleu|harmonic|nabtesco|peek|tohoku|dual shock|byproduct)\b/i.test(
+      /\b(who|what|where|how|which|why|compare|happens|stops|dominates|share|status|paused|stalled|chokepoint|disruption|refining|recycling|crma|2030|2030f|pipeline|maritime|strait|hormuz|malacca|hazmat|imdg|substitution|alternative|escape hatch|duel|versus|vs|toto|ajinomoto|coorstek|nittobo|lasertec|bluefors|pfas|sulfuric|mofcom|fungus|rubber|helium 3|silicon 28|haleu|harmonic|nabtesco|peek|tohoku|dual shock|byproduct|class 1|class 2|laterite|sulfide|golden triangle|lithium triangle|bolivia|uyuni|ukraine|russia|rosatom|antimony|silver|indium|bismuth|tellurium|potash|phosphate|morocco|pharma|ksm|owner|ownership|gw|million ev)\b/i.test(
         trimmed,
       ));
 
@@ -582,7 +667,7 @@ export function CommandPalette({
     if (!trimmed) return;
     setInlineAnswer({
       question: trimmed,
-      answer: answerQuestion(trimmed, capacity),
+      answer: askRagAnalyst(trimmed, capacity),
     });
   };
 
@@ -646,10 +731,10 @@ export function CommandPalette({
         <div className="cmd-quick-prompts" aria-label="Quick primary-source questions">
           <span>Try asking:</span>
           {[
-            "How do TOTO, Ajinomoto & CoorsTek choke AI chips?",
-            "What happens under China + DRC Nov 2026 cobalt dual shock?",
-            "Why does oil-waste sulfuric acid collide with EV batteries?",
-            "Why do quantum computers depend on nuclear weapons decay?",
+            "How do Russia & Ukraine nickel grades differ, and what about South America's golden triangle for lithium?",
+            "Who really owns DRC cobalt & Indonesian nickel mines vs. their host flags?",
+            "How much copper, silver & lithium does a 5 GW AI data center need?",
+            "How does Russia's Rosatom control nuclear enrichment & what did China restrict in 2023–2025?",
           ].map((prompt) => (
             <button
               key={prompt}
@@ -658,7 +743,7 @@ export function CommandPalette({
                 setQuery(prompt);
                 setInlineAnswer({
                   question: prompt,
-                  answer: answerQuestion(prompt, capacity),
+                  answer: askRagAnalyst(prompt, capacity),
                 });
               }}
             >
@@ -687,7 +772,10 @@ export function CommandPalette({
               Continue in Ask thread <ChevronRight size={13} />
             </button>
           </div>
-          <p>{inlineAnswer.answer.text}</p>
+          <p>
+            <strong>[{inlineAnswer.answer.digest.mode}]</strong>{" "}
+            {inlineAnswer.answer.clarification}
+          </p>
           {inlineAnswer.answer.sources.length > 0 && (
             <div className="cmd-answer-sources">
               {inlineAnswer.answer.sources.slice(0, 4).map((src) => (

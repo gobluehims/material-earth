@@ -3640,6 +3640,39 @@
         }
       },
       "notes": "Specialized European hydrometallurgical plant recovering pure rhenium, tantalum, and hafnium from superalloy grindings, revert, and refractory scrap—supporting Germany's role as a top-2 global secondary Re producer."
+    },
+    {
+      "id": "fac-nornickel-norilsk",
+      "company": "MMC Norilsk Nickel (Nornickel)",
+      "name": "Polar Division (Norilsk) & Kola Class 1 Sulfide Hub",
+      "city": "Norilsk, Krasnoyarsk Krai",
+      "country": "Russia",
+      "lat": 69.35,
+      "lon": 88.19,
+      "stageId": "raw-extraction",
+      "secondaryStageIds": [
+        "chemical-refining"
+      ],
+      "chemistries": [
+        "cmsx4",
+        "rene-n4"
+      ],
+      "productForm": "Magmatic Ni-Cu-PGM sulfide → high-purity Class 1 electrolytic/carbonyl Ni & Co",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 200000,
+        "unit": "t Ni/yr",
+        "display": "Russia 200 kt mined Ni (5.1% world) — disproportionately Class 1 sulfide",
+        "provenance": {
+          "sourceId": "sc-turb-nornickel",
+          "url": "https://www.nornickel.com/business/assets/",
+          "date": "2025",
+          "scope": "Russia mines 200 kt Ni (5.1% world total, USGS MCS 2026) predominantly from magmatic sulfides supplying Class 1 electrolytic Ni, contrasting sharply with Indonesia's Class 2 laterites.",
+          "status": "estimated",
+          "locator": "USGS MCS 2026 Nickel p. 2 & Nornickel Assets"
+        }
+      },
+      "notes": "Grade Paradox anchor: Although Russia accounts for only 5.1% of total global mined nickel tonnage (vs. Indonesia's 66.7%), Norilsk's magmatic sulfide deposits make Russia a heavyweight specifically in ultra-high-purity Class 1 nickel needed for superalloys and batteries."
     }
   ],
   "arcs": [
@@ -5299,6 +5332,17 @@
       "scope": "Global superalloy revert sorting, processing, and revert melt-stock preparation for aerospace and turbine melters",
       "license": "Corporate disclosure; factual capabilities cited with attribution.",
       "notes": "Documents Cronimet's role in high-temperature nickel/cobalt/rhenium superalloy revert management."
+    },
+    {
+      "id": "sc-turb-nornickel",
+      "title": "Nornickel — Polar Division & Kola MMC Class 1 Sulfide Assets",
+      "publisher": "MMC Norilsk Nickel",
+      "url": "https://www.nornickel.com/business/assets/",
+      "date": "2026",
+      "period": "2025 operations",
+      "scope": "Magmatic Ni-Cu-PGM sulfide mining at Norilsk and Class 1 electrolytic nickel refining at Kola MMC.",
+      "license": "Corporate disclosure",
+      "notes": "Primary Class 1 sulfide nickel reference."
     }
   ],
   "methodologyNotes": [

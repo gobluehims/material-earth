@@ -102,7 +102,7 @@ test("Wave D: 12 Technologies, 32 Hidden Champions, Invisible Badges & Domino En
       "qatar-helium-shock",
     );
     assert.ok(cnQatar.overlappingStages.length >= 2);
-    assert.equal(cnQatar.combinedAffectedTechIds.length, 12);
+    assert.equal(cnQatar.combinedAffectedTechIds.length, 15);
 
     const cnDrc = domino.runCompoundDualShock(
       "china-export-controls",

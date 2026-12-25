@@ -1,7 +1,7 @@
 {
   "schemaVersion": "intel-overlay-v1",
-  "datasetRevision": "intel-overlays-2026-12-23.2",
-  "reviewedAt": "2026-12-23",
+  "datasetRevision": "intel-overlays-2026-12-24.1",
+  "reviewedAt": "2026-12-24",
   "substitutions": [
     {
       "id": "sub-bat-lfp",
@@ -344,6 +344,63 @@
         "status": "reported",
         "locator": "NIST Quantum Information Science (2026)"
       }
+    },
+    {
+      "id": "sub-solar-cdte-cu",
+      "technologyId": "solar",
+      "chokepointBypassed": "China ~96% c-Si wafer monopoly & silver paste thrifting",
+      "baseline": "Crystalline silicon TOPCon/HJT (96% China wafers + Ag paste + Sb glass)",
+      "alternative": "CdTe thin-film PV (First Solar) & copper-plated silver-free c-Si cells",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "CdTe eliminates polysilicon, quartz crucibles, and silver paste entirely—shifting exposure to copper-byproduct tellurium (80% China refined ex-U.S.).",
+      "performanceTradeOff": "Slightly lower module efficiency (~19–20% vs. 22–24% TOPCon) and smaller global capacity (~14 GW/yr U.S. scale vs. >500 GW/yr global c-Si).",
+      "keyMetricDisplay": "Bypasses 96% China wafer choke · 14 GW/yr U.S. CdTe scale",
+      "provenance": {
+        "sourceId": "ov-sub-sol-te",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+        "date": "2025",
+        "scope": "First Solar expanding U.S. CdTe to 14 GW/yr; Ag thrifting cutting PV Ag loading per cell",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Tellurium p. 1 & Silver p. 1"
+      }
+    },
+    {
+      "id": "sub-nuclear-candu",
+      "technologyId": "nuclear",
+      "chokepointBypassed": "Rosatom ~42.8% commercial SWU centrifuge enrichment",
+      "baseline": "LWR LEU (3–5% U-235) / SMR HALEU (19.75% U-235) requiring centrifuge SWU",
+      "alternative": "Heavy-water CANDU / PHWR reactors burning natural unenriched uranium (0.71% U-235)",
+      "maturity": "commercial-scale",
+      "materialTradeOff": "Eliminates UF₆ conversion and centrifuge enrichment completely—trading SWU exposure for heavy-water (D₂O) isotope separation and higher natural uranium tonnage per MWh.",
+      "performanceTradeOff": "Proven online-refueling reliability (Canada, India, Romania, Argentina), though higher capital footprint and dedicated D₂O inventory.",
+      "keyMetricDisplay": "0 SWU required · burns natural 0.71% U-235 uranium directly",
+      "provenance": {
+        "sourceId": "ov-sub-nuc-wna",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+        "date": "2026",
+        "scope": "Heavy-water reactors bypass commercial enrichment bottlenecks",
+        "status": "reported",
+        "locator": "World Nuclear Association"
+      }
+    },
+    {
+      "id": "sub-life-flow-chem",
+      "technologyId": "fertilizers-pharma",
+      "chokepointBypassed": "China 41% sole-source pharma KSMs (note: ZERO substitutes exist for crop N/P/K)",
+      "baseline": "Batch overseas API/KSM synthesis & mined NPK fertilizers",
+      "alternative": "Automated continuous-flow API synthesis + wastewater struvite P recovery",
+      "maturity": "early-commercial",
+      "materialTradeOff": "Continuous-flow microreactors shrink Western pharma plant CapEx and footprints for critical sterile generics; in agriculture, USGS explicitly confirms NO biological substitutes exist for N, P, or K.",
+      "performanceTradeOff": "Flow chemistry still needs basic petrochemical/fluorinated building blocks; struvite recovery currently offsets only a tiny fraction of 47.8 Mt/yr P₂O₅ fertilizer demand.",
+      "keyMetricDisplay": "Zero crop substitutes for N/P/K · flow-chem reduces pharma batch footprint",
+      "provenance": {
+        "sourceId": "ov-sub-life-usp",
+        "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+        "date": "2025",
+        "scope": "USP Medicine Supply Map & USGS MCS 2026 Phosphate/Potash no-substitute statements",
+        "status": "reported",
+        "locator": "USP & USGS MCS 2026"
+      }
     }
   ],
   "sources": [
@@ -478,6 +535,39 @@
       "scope": "Chalcogenide infrared optical glass families and mid-/long-wave IR transmission characteristics.",
       "license": "Open Access (CC BY-NC-ND); original paraphrases only.",
       "notes": "Retrieved via OpenAlex (343 citations)."
+    },
+    {
+      "id": "ov-sub-sol-te",
+      "title": "USGS MCS 2026 — Tellurium & Silver",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-tellurium.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "CdTe thin-film PV bypassing silicon wafers; copper-electroplating silver substitution.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Tellurium."
+    },
+    {
+      "id": "ov-sub-nuc-wna",
+      "title": "World Nuclear Association — Reactor Fuel Cycles",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Natural-uranium CANDU heavy-water reactors bypassing commercial centrifuge enrichment.",
+      "license": "Public reference",
+      "notes": "WNA Fuel Cycle."
+    },
+    {
+      "id": "ov-sub-life-usp",
+      "title": "USP Medicine Supply Map & USGS Phosphate/Potash",
+      "publisher": "USP & USGS",
+      "url": "https://www.usp.org/supply-chain/medicine-supply-map",
+      "date": "2025",
+      "period": "2025",
+      "scope": "Continuous-flow API reshoring and zero biological substitutes for agricultural N/P/K.",
+      "license": "Public reference",
+      "notes": "USP & USGS."
     }
   ]
 }

@@ -1,0 +1,1830 @@
+{
+  "schemaVersion": "supply-chain-v1",
+  "datasetRevision": "supply-chain-2026-12-24.1",
+  "technologyId": "nuclear",
+  "title": "Nuclear Fuel Cycle Global Supply Chain (LEU & HALEU)",
+  "subtitle": "Six-stage primary-source atlas exposing the Western energy-security bottleneck: Kazakhstan mines ~40% of world uranium, five sites convert UF₆, and Russia's Rosatom controls ~43% of global enrichment capacity",
+  "reviewedAt": "2026-12-24",
+  "variants": [
+    {
+      "id": "lwr-leu",
+      "label": "LWR LEU",
+      "name": "Light-Water Reactor LEU Fuel (3–5% U-235)",
+      "formula": "U₃O₈ → UF₆ → 3–5% ²³⁵U Centrifuge SWU → UO₂ Pellets",
+      "marketShare": {
+        "value": 85,
+        "unit": "%",
+        "display": "~85%+ of global commercial nuclear power fleet (PWR/BWR)",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "concentrationLabel": "Rosatom SWU chokepoint",
+      "concentrationMetric": {
+        "value": 42.8,
+        "unit": "%",
+        "display": "Russia (Rosatom) holds ~42.8% of world enrichment capacity",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "summary": "Conventional nuclear reactors powering 24/7 grids and hyperscale AI power-purchase agreements depend on a four-player enrichment oligopoly where Russia's Rosatom still holds ~43% of global SWU capacity—leaving Western utilities in a structural non-Russian SWU deficit as U.S. import waivers expire in 2028."
+    },
+    {
+      "id": "smr-haleu",
+      "label": "SMR HALEU",
+      "name": "Advanced SMR HALEU Fuel (5–19.75% U-235)",
+      "formula": "19.75% ²³⁵U HALEU + PyC/SiC TRISO + Nuclear Graphite",
+      "marketShare": {
+        "value": null,
+        "unit": "%",
+        "display": "Required by most Gen-IV / SMR designs; commercial Western cascades ramping",
+        "provenance": {
+          "sourceId": "sc-nuc-plaw",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+          "date": "2024-05-13",
+          "scope": "U.S. statutory phase-out of Russian LEU imports (waivers expire Jan 1, 2028)",
+          "status": "reported",
+          "locator": "Public Law 118-62"
+        }
+      },
+      "concentrationLabel": "Historical TENEX monopoly",
+      "concentrationMetric": {
+        "value": null,
+        "unit": "t/yr",
+        "display": "Historically supplied commercially only by Russia's TENEX; U.S. Centrus & Urenco ramping",
+        "provenance": {
+          "sourceId": "sc-nuc-plaw",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+          "date": "2024-05-13",
+          "scope": "U.S. statutory phase-out of Russian LEU imports (waivers expire Jan 1, 2028)",
+          "status": "reported",
+          "locator": "Public Law 118-62"
+        }
+      },
+      "summary": "Next-generation small modular reactors target AI campus baseload with higher-assay 19.75% U-235 HALEU fuel—yet Russia's TENEX was historically the sole commercial exporter, forcing emergency U.S. DOE and European centrifuge investments."
+    }
+  ],
+  "stages": [
+    {
+      "id": "raw-extraction",
+      "order": 1,
+      "shortName": "Uranium mining",
+      "name": "Stage 1 · Primary uranium mining (ISR & hard-rock U₃O₈)",
+      "accent": "#8bd49b",
+      "tagline": "Kazakhstan mines ~40% of global uranium via in-situ recovery; Canada anchors Western high-grade supply",
+      "summary": "Roughly three-quarters of global primary uranium comes from just four countries: Kazakhstan (~40%, state-backed Kazatomprom ISR mines), Canada (~17%, high-grade Athabasca Basin underground mines), Namibia (~11%), and Australia (~9%). Landlocked Kazakhstan historically transited significant exports through Russian ports, creating dual geopolitical and logistics exposure.",
+      "variantFocus": {
+        "lwr-leu": "Kazakhstan ~40%, Canada ~17%, Namibia ~11%, Australia ~9%, Uzbekistan ~7%, Russia ~5%.",
+        "smr-haleu": "Identical natural U₃O₈ feedstock—requires ~4× more SWU enrichment work per kg of fuel than standard LEU."
+      },
+      "bottleneckMetric": {
+        "value": 40,
+        "unit": "%",
+        "display": "Kazakhstan mines ~40% of world U₃O₈; top 4 nations = ~77%",
+        "provenance": {
+          "sourceId": "sc-nuc-mine",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+          "date": "2025",
+          "scope": "Global primary uranium mine production shares (WNA)",
+          "status": "estimated",
+          "locator": "WNA World Uranium Mining Production"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-u-mining",
+          "label": "Primary uranium mine production (U₃O₈)",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "uranium",
+          "unitNote": "Global primary uranium mine shares (World Nuclear Association)",
+          "countryShares": [
+            {
+              "country": "Kazakhstan",
+              "sharePct": 40.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              },
+              "note": "Kazatomprom ISR operations; world #1 by a wide margin"
+            },
+            {
+              "country": "Canada",
+              "sharePct": 17.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              },
+              "note": "Cameco Cigar Lake & McArthur River ultra-high-grade Athabasca ores"
+            },
+            {
+              "country": "Namibia",
+              "sharePct": 11.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              },
+              "note": "Husab & Rössing open-pit mines (substantial Chinese equity ownership)"
+            },
+            {
+              "country": "Australia",
+              "sharePct": 9.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              },
+              "note": "Olympic Dam Cu-U-Au byproduct & Four Mile ISR"
+            },
+            {
+              "country": "Uzbekistan",
+              "sharePct": 7.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-nuc-mine",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+                "date": "2025",
+                "scope": "Global primary uranium mine production shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA World Uranium Mining Production"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-mine",
+        "sc-nuc-kaz",
+        "sc-nuc-cameco"
+      ]
+    },
+    {
+      "id": "uf6-conversion",
+      "order": 2,
+      "shortName": "UF₆ conversion",
+      "name": "Stage 2 · Yellowcake purification & UF₆ gas conversion",
+      "accent": "#74c2c9",
+      "tagline": "Only five commercial conversion operators exist on Earth—every centrifuge needs fluorine-rich UF₆ gas",
+      "summary": "Before uranium can enter enrichment centrifuges, solid yellowcake (U₃O₈) must be chemically purified and fluorinated with anhydrous HF/F₂ into volatile uranium hexafluoride (UF₆). Only five commercial conversion hubs operate worldwide: Rosatom (Russia), CNNC (China), Cameco (Port Hope, Canada), Orano (Malvési/Tricastin, France), and ConverDyn (Metropolis, IL—restarted in 2023 after a 6-year hiatus).",
+      "variantFocus": {
+        "lwr-leu": "Five global conversion hubs (Russia, China, Canada, France, United States); Western supply ran tight until ConverDyn restarted.",
+        "smr-haleu": "Requires identical high-purity UF₆ feedstock plus dedicated non-Russian HF/F₂ fluorination capacity."
+      },
+      "bottleneckMetric": {
+        "value": 38,
+        "unit": "%",
+        "display": "Russia (~38%) + China (~22%) hold ~60% of commercial UF₆ conversion",
+        "provenance": {
+          "sourceId": "sc-nuc-conv",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+          "date": "2025",
+          "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+          "status": "estimated",
+          "locator": "WNA Conversion and Deconversion"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-conversion-share",
+          "label": "Commercial UF₆ conversion capacity",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "fluorine",
+          "unitNote": "Commercial UF₆ conversion capacity shares (World Nuclear Association)",
+          "countryShares": [
+            {
+              "country": "Russia",
+              "sharePct": 38.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              },
+              "note": "Rosatom Seversk/Angarsk"
+            },
+            {
+              "country": "China",
+              "sharePct": 22.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              },
+              "note": "CNNC domestic conversion"
+            },
+            {
+              "country": "Canada",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              },
+              "note": "Cameco Port Hope, Ontario"
+            },
+            {
+              "country": "France",
+              "sharePct": 14.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              },
+              "note": "Orano Malvési / Tricastin Philippe Coste plant"
+            },
+            {
+              "country": "United States",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              },
+              "note": "ConverDyn Metropolis, IL (sole U.S. plant, restarted 2023)"
+            }
+          ]
+        }
+      ],
+      "chemicalPathways": [
+        {
+          "id": "nuc-u3o8-uf6",
+          "name": "Yellowcake (U₃O₈) → UO₂ → UF₄ → Volatile UF₆ Gas",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "feedstock": "Milled U₃O₈ yellowcake + anhydrous HF + elemental F₂ gas",
+          "refinedForm": "Nuclear-grade crystalline/gaseous UF₆ (sublimes at 56.5 °C)",
+          "formula": "U₃O₈ → UO₂ + 4HF → UF₄ + F₂ → UF₆",
+          "leaderMetric": {
+            "value": 38,
+            "unit": "%",
+            "display": "Rosatom ~38% & CNNC ~22% commercial conversion capacity",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA Conversion and Deconversion"
+            }
+          },
+          "countryShares": [
+            {
+              "country": "Russia",
+              "sharePct": 38.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 22.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              }
+            },
+            {
+              "country": "Canada",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              }
+            },
+            {
+              "country": "France",
+              "sharePct": 14.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              }
+            },
+            {
+              "country": "United States",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-nuc-conv",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+                "date": "2025",
+                "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+                "status": "estimated",
+                "locator": "WNA Conversion and Deconversion"
+              }
+            }
+          ],
+          "summary": "Requires industrial fluorine electrolysis and strict criticality controls; losing any single Western plant triggers immediate global UF₆ bottlenecks."
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-conv",
+        "sc-nuc-cameco",
+        "sc-nuc-orano"
+      ]
+    },
+    {
+      "id": "centrifuge-enrichment",
+      "order": 3,
+      "shortName": "SWU enrichment",
+      "name": "Stage 3 · Gas centrifuge uranium enrichment (SWU)",
+      "accent": "#c084fc",
+      "tagline": "Four entities control 99.5% of world enrichment—and Russia's Rosatom holds ~43% alone",
+      "summary": "Separating fissile ²³⁵U (0.71% natural) from ²³⁸U using supersonic gas centrifuges is the nuclear fuel cycle's sharpest chokepoint. Four operators control 99.5% of commercial SWU capacity: Rosatom (~42.8%, Russia), Urenco (~25.0%, UK/NL/DE/US), CNNC (~20.0%, China), and Orano (~11.0%, France). Western utilities face a structural ex-Russia SWU deficit as the U.S. Russian Uranium Import Ban phases out waivers by 2028.",
+      "variantFocus": {
+        "lwr-leu": "Rosatom ~42.8%, Urenco ~25.0%, CNNC ~20.0%, Orano ~11.0% (~36.5% combined Western SWU capacity).",
+        "smr-haleu": "Requires newly licensed 19.75% U-235 cascades (Centrus Piketon OH, Urenco, Orano) to replace historical Russian TENEX supply."
+      },
+      "bottleneckMetric": {
+        "value": 42.8,
+        "unit": "%",
+        "display": "Rosatom ~42.8% of world SWU · Western enrichers only ~36.5%",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-swu-share",
+          "label": "Commercial uranium enrichment capacity (SWU/yr)",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "uranium",
+          "unitNote": "Commercial gas centrifuge capacity shares (~68–78 M SWU/yr global total; WNA)",
+          "countryShares": [
+            {
+              "country": "Russia",
+              "sharePct": 42.8,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Rosatom (Novouralsk, Zelenogorsk, Angarsk, Seversk)"
+            },
+            {
+              "country": "European Union & United Kingdom",
+              "sharePct": 25.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Urenco (Capenhurst UK, Almelo NL, Gronau DE) + U.S. Eunice NM"
+            },
+            {
+              "country": "China",
+              "sharePct": 20.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "CNNC domestic centrifuge fleets"
+            },
+            {
+              "country": "France",
+              "sharePct": 11.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Orano Georges Besse II at Tricastin"
+            },
+            {
+              "country": "Japan",
+              "sharePct": 1.2,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "JNFL Rokkasho centrifuge plant"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-enrich",
+        "sc-nuc-plaw",
+        "sc-nuc-urenco",
+        "sc-nuc-orano"
+      ]
+    },
+    {
+      "id": "fuel-fabrication",
+      "order": 4,
+      "shortName": "Fuel & Zr cladding",
+      "name": "Stage 4 · UO₂ fuel pellets, TRISO kernels & Hf-free zirconium cladding",
+      "accent": "#6ec4e8",
+      "tagline": "Enriched UF₆ meets nuclear-grade Hf-free zirconium alloy cladding & specialized fuel assemblies",
+      "summary": "Enriched UF₆ is reconverted to sintered UO₂ ceramic pellets (or TRISO SiC-coated kernels for SMRs) and loaded into precision zirconium-alloy fuel rods. Zirconium must be chemically scrubbed of companion hafnium (<100 ppm Hf) because hafnium absorbs neutrons—tying nuclear fuel directly to jet-turbine hafnium supply (Framatome France & ATI Oregon).",
+      "variantFocus": {
+        "lwr-leu": "Westinghouse, Framatome, GNF, TVEL (Russia), and CNNC fabricate reactor-specific fuel assemblies.",
+        "smr-haleu": "TRISO fuel fabrication (BWXT, X-energy, Framatome) requires specialized HALEU licensing and SiC-coated particle furnaces."
+      },
+      "bottleneckMetric": {
+        "value": null,
+        "unit": "%",
+        "display": "Reactor-specific fuel licensing & Hf-free Zr cladding bottlenecks",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-fab-hubs",
+          "label": "Commercial LWR fuel fabrication hubs",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "hafnium",
+          "unitNote": "Major regional commercial fuel fabrication shares (WNA)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 24.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Westinghouse Columbia SC, GNF Wilmington NC, Framatome Richland WA"
+            },
+            {
+              "country": "Russia",
+              "sharePct": 22.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Rosatom TVEL (VVER fuel assemblies across Eastern Europe & Asia)"
+            },
+            {
+              "country": "European Union",
+              "sharePct": 22.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Framatome (France/Germany) & Westinghouse Västerås (Sweden — replacing VVER fuel)"
+            },
+            {
+              "country": "China",
+              "sharePct": 18.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "CNNC Yibin & Baotou"
+            },
+            {
+              "country": "Japan",
+              "sharePct": 8.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "South Korea",
+              "sharePct": 6.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "KEPCO Nuclear Fuel"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-enrich",
+        "sc-nuc-orano"
+      ]
+    },
+    {
+      "id": "reactor-baseload",
+      "order": 5,
+      "shortName": "Reactor fleet",
+      "name": "Stage 5 · Commercial nuclear fleet & AI hyperscale baseload",
+      "accent": "#60a5fa",
+      "tagline": "24/7 carbon-free baseload powers ~10% of global electricity and anchors long-term AI campus PPAs",
+      "summary": "Roughly 440 commercial nuclear reactors operate globally—led by the United States, France, China, Russia, and South Korea—with China driving the majority of active new builds and U.S. hyperscalers signing 20-year nuclear power-purchase agreements (and plant restarts) to supply AI data centers.",
+      "variantFocus": {
+        "lwr-leu": "Active global baseload fleet (U.S. ~97 GWe, France ~61 GWe, China ~58+ GWe ramping rapidly).",
+        "smr-haleu": "First commercial Western SMRs targeting late 2020s–early 2030s deployment."
+      },
+      "bottleneckMetric": {
+        "value": 25,
+        "unit": "%",
+        "display": "U.S. (~25%) & France (~16%) lead active GWe; China leads new builds",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-fleet-share",
+          "label": "Installed commercial nuclear generating capacity share",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "uranium",
+          "unitNote": "Approximate share of global ~395 GWe operable nuclear fleet (WNA)",
+          "countryShares": [
+            {
+              "country": "United States",
+              "sharePct": 25.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "France",
+              "sharePct": 16.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "China",
+              "sharePct": 15.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 7.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "South Korea",
+              "sharePct": 6.5,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "Rest of world",
+              "sharePct": 30.5,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-enrich",
+        "sc-nuc-eia"
+      ]
+    },
+    {
+      "id": "reprocessing-recycling",
+      "order": 6,
+      "shortName": "MOX & tails",
+      "name": "Stage 6 · Spent-fuel reprocessing, MOX & depleted-tails re-enrichment",
+      "accent": "#76c9a5",
+      "tagline": "France's Orano La Hague anchors commercial closed-cycle reprocessing while U.S. runs once-through storage",
+      "summary": "Commercial nuclear recycling splits sharply by national policy: France's Orano La Hague reprocesses spent fuel into recycled uranium and MOX fuel (cutting natural uranium needs ~20–25%), Russia operates Mayak reprocessing, and Japan's Rokkasho plant awaits full operation—while the U.S., Canada, and Sweden follow once-through dry-cask storage.",
+      "variantFocus": {
+        "lwr-leu": "Commercial PUREX reprocessing at Orano La Hague (France) and Mayak (Russia).",
+        "smr-haleu": "Advanced fast-reactor concepts aim to burn recycled actinides/depleted tails longer term."
+      },
+      "bottleneckMetric": {
+        "value": 60,
+        "unit": "%",
+        "display": "France (Orano La Hague) leads Western commercial reprocessing",
+        "provenance": {
+          "sourceId": "sc-nuc-orano",
+          "url": "https://www.orano.group/en",
+          "date": "2026",
+          "scope": "Orano La Hague operates the world's largest commercial LWR reprocessing complex",
+          "status": "estimated",
+          "locator": "Orano Corporate Overview"
+        }
+      },
+      "subsegments": [
+        {
+          "id": "nuc-reproc-share",
+          "label": "Commercial civil spent-fuel reprocessing capacity",
+          "chemistries": [
+            "lwr-leu",
+            "smr-haleu"
+          ],
+          "materialId": "uranium",
+          "unitNote": "Major commercial civil reprocessing hubs (WNA / Orano)",
+          "countryShares": [
+            {
+              "country": "France",
+              "sharePct": 60.0,
+              "provenance": {
+                "sourceId": "sc-nuc-orano",
+                "url": "https://www.orano.group/en",
+                "date": "2026",
+                "scope": "Orano La Hague commercial LWR reprocessing (~1,700 tHM/yr capacity)",
+                "status": "estimated",
+                "locator": "Orano"
+              }
+            },
+            {
+              "country": "Russia",
+              "sharePct": 25.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "Mayak RT-1 commercial reprocessing"
+            },
+            {
+              "country": "India",
+              "sharePct": 10.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              }
+            },
+            {
+              "country": "Japan",
+              "sharePct": 5.0,
+              "provenance": {
+                "sourceId": "sc-nuc-enrich",
+                "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+                "date": "2025",
+                "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+                "status": "estimated",
+                "locator": "WNA Uranium Enrichment"
+              },
+              "note": "JNFL Rokkasho commercial commissioning"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "sc-nuc-orano",
+        "sc-nuc-enrich"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-nuc-kazatomprom",
+      "company": "NAC Kazatomprom JSC",
+      "name": "Chu-Sarysu & Syrdarya ISR Uranium Belt",
+      "city": "Turkistan / Kyzylorda",
+      "country": "Kazakhstan",
+      "lat": 44.15,
+      "lon": 67.25,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "In-situ recovery (ISR) U₃O₈ yellowcake",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 40,
+        "unit": "%",
+        "display": "Anchors Kazakhstan's ~40% of world primary uranium mining",
+        "provenance": {
+          "sourceId": "sc-nuc-mine",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+          "date": "2025",
+          "scope": "Global primary uranium mine production shares (WNA)",
+          "status": "estimated",
+          "locator": "WNA World Uranium Mining Production"
+        }
+      },
+      "notes": "World's lowest-cost, largest uranium mining region; exports transit both Trans-Caspian and Russian rail corridors."
+    },
+    {
+      "id": "fac-nuc-cigar-lake",
+      "company": "Cameco / Orano",
+      "name": "Cigar Lake & McArthur River Athabasca Mines",
+      "city": "Northern Saskatchewan",
+      "country": "Canada",
+      "lat": 58.07,
+      "lon": -104.54,
+      "stageId": "raw-extraction",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "Ultra-high-grade (~15–18% U₃O₈) underground uranium ore",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 17,
+        "unit": "%",
+        "display": "Core of Canada's ~17% world uranium mining share",
+        "provenance": {
+          "sourceId": "sc-nuc-mine",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+          "date": "2025",
+          "scope": "Global primary uranium mine production shares (WNA)",
+          "status": "estimated",
+          "locator": "WNA World Uranium Mining Production"
+        }
+      },
+      "notes": "Highest-grade uranium ore bodies on Earth, providing the premier Western primary supply anchor."
+    },
+    {
+      "id": "fac-nuc-rosatom-novouralsk",
+      "company": "Rosatom (TVEL / UEIP)",
+      "name": "Novouralsk & Siberian Centrifuge Enrichment Complex",
+      "city": "Novouralsk, Sverdlovsk Oblast",
+      "country": "Russia",
+      "lat": 57.24,
+      "lon": 60.08,
+      "stageId": "centrifuge-enrichment",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "Enriched LEU & HALEU UF₆ (SWU)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 42.8,
+        "unit": "%",
+        "display": "Flagship of Rosatom's ~42.8% (~27–29M SWU/yr) global enrichment capacity",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "notes": "World's largest single uranium enrichment complex; subject to U.S. Public Law 118-62 import ban phasing out waivers by Jan 2028."
+    },
+    {
+      "id": "fac-nuc-urenco-almelo",
+      "company": "Urenco Group",
+      "name": "Almelo & Eunice Gas Centrifuge Enrichment Hubs",
+      "city": "Almelo / Eunice NM",
+      "country": "Netherlands",
+      "lat": 52.36,
+      "lon": 6.66,
+      "stageId": "centrifuge-enrichment",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "Enriched LEU UF₆ + stable isotopes (²⁸Si)",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 25,
+        "unit": "%",
+        "display": "Urenco holds ~25% (~17–18M SWU/yr) of global enrichment capacity",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "notes": "Primary Western enrichment pillar across NL, UK, Germany, and New Mexico—also enriching Silicon-28 for quantum spin qubits."
+    },
+    {
+      "id": "fac-nuc-orano-tricastin",
+      "company": "Orano SA",
+      "name": "Tricastin (Philippe Coste UF₆ & Georges Besse II SWU)",
+      "city": "Pierrelatte, Drôme",
+      "country": "France",
+      "lat": 44.33,
+      "lon": 4.73,
+      "stageId": "centrifuge-enrichment",
+      "secondaryStageIds": [
+        "uf6-conversion"
+      ],
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "UF₆ conversion & ~11% global centrifuge enrichment",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 11,
+        "unit": "%",
+        "display": "Orano ~11% global SWU (expanding +30% to ~10M SWU/yr)",
+        "provenance": {
+          "sourceId": "sc-nuc-enrich",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+          "date": "2025",
+          "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+          "status": "estimated",
+          "locator": "WNA Uranium Enrichment"
+        }
+      },
+      "notes": "Integrated European conversion + centrifuge enrichment fortress expanding capacity to close the Western non-Russian SWU deficit."
+    },
+    {
+      "id": "fac-nuc-converdyn-il",
+      "company": "ConverDyn (Honeywell / General Atomics)",
+      "name": "Metropolis Works UF₆ Conversion Plant",
+      "city": "Metropolis, Illinois",
+      "country": "United States",
+      "lat": 37.16,
+      "lon": -88.75,
+      "stageId": "uf6-conversion",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "productForm": "Natural UF₆ centrifuge feedstock",
+      "facilityState": "operating",
+      "capacity": {
+        "value": 10,
+        "unit": "%",
+        "display": "Sole U.S. commercial UF₆ conversion facility (~10% global capacity)",
+        "provenance": {
+          "sourceId": "sc-nuc-conv",
+          "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+          "date": "2025",
+          "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+          "status": "estimated",
+          "locator": "WNA Conversion and Deconversion"
+        }
+      },
+      "notes": "Restarted in 2023 after six years idled; critical single-asset chokepoint for U.S. domestic nuclear fuel independence."
+    },
+    {
+      "id": "fac-nuc-centrus-piketon",
+      "company": "Centrus Energy Corp.",
+      "name": "American Centrifuge HALEU Cascade",
+      "city": "Piketon, Ohio",
+      "country": "United States",
+      "lat": 39.01,
+      "lon": -83.0,
+      "stageId": "centrifuge-enrichment",
+      "chemistries": [
+        "smr-haleu"
+      ],
+      "productForm": "19.75% U-235 HALEU UF₆",
+      "facilityState": "ramping",
+      "capacity": {
+        "value": null,
+        "unit": "kg/yr",
+        "display": "First NRC-licensed Western HALEU cascade (scaling via DOE contracts)",
+        "provenance": {
+          "sourceId": "sc-nuc-plaw",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+          "date": "2024-05-13",
+          "scope": "U.S. statutory phase-out of Russian LEU imports (waivers expire Jan 1, 2028)",
+          "status": "reported",
+          "locator": "Public Law 118-62"
+        }
+      },
+      "notes": "Only NRC-licensed U.S. enrichment cascade producing HALEU to break historical Russian TENEX monopoly for advanced SMRs."
+    }
+  ],
+  "arcs": [
+    {
+      "id": "arc-nuc-kaz-ru",
+      "fromCountry": "Kazakhstan",
+      "toCountry": "Russia",
+      "fromStageId": "raw-extraction",
+      "toStageId": "centrifuge-enrichment",
+      "material": "U₃O₈ yellowcake for conversion & SWU",
+      "chemistries": [
+        "lwr-leu"
+      ],
+      "kind": "corridor",
+      "summary": "Kazakhstan ISR yellowcake feeds Russian, Chinese, European, and North American conversion/enrichment hubs.",
+      "provenance": {
+        "sourceId": "sc-nuc-mine",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+        "date": "2025",
+        "scope": "Global primary uranium mine production shares (WNA)",
+        "status": "estimated",
+        "locator": "WNA World Uranium Mining Production"
+      },
+      "fromLabel": "Chu-Sarysu ISR Belt (Kazakhstan)",
+      "fromLat": 44.15,
+      "fromLon": 67.25,
+      "toLabel": "Novouralsk Enrichment (Russia)",
+      "toLat": 57.24,
+      "toLon": 60.08,
+      "materialForm": "U₃O₈ yellowcake for conversion & SWU"
+    },
+    {
+      "id": "arc-nuc-ca-us",
+      "fromCountry": "Canada",
+      "toCountry": "United States",
+      "fromStageId": "uf6-conversion",
+      "toStageId": "centrifuge-enrichment",
+      "material": "Natural UF₆ (Port Hope → Urenco USA)",
+      "chemistries": [
+        "lwr-leu",
+        "smr-haleu"
+      ],
+      "kind": "documented",
+      "summary": "Cameco Port Hope converts Athabasca uranium into UF₆ shipped to Urenco New Mexico and European enrichers.",
+      "provenance": {
+        "sourceId": "sc-nuc-conv",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+        "date": "2025",
+        "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+        "status": "estimated",
+        "locator": "WNA Conversion and Deconversion"
+      },
+      "fromLabel": "Port Hope UF₆ (Canada)",
+      "fromLat": 43.95,
+      "fromLon": -78.29,
+      "toLabel": "Urenco Eunice, NM (USA)",
+      "toLat": 32.44,
+      "toLon": -103.14,
+      "materialForm": "Natural UF₆ (Port Hope → Urenco USA)"
+    },
+    {
+      "id": "arc-nuc-nl-us",
+      "fromCountry": "Netherlands",
+      "toCountry": "United States",
+      "fromStageId": "centrifuge-enrichment",
+      "toStageId": "fuel-fabrication",
+      "material": "Enriched LEU UF₆",
+      "chemistries": [
+        "lwr-leu"
+      ],
+      "kind": "corridor",
+      "summary": "Urenco European and U.S. centrifuges supply non-Russian LEU to U.S. and European reactor fuel fabricators.",
+      "provenance": {
+        "sourceId": "sc-nuc-enrich",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+        "date": "2025",
+        "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+        "status": "estimated",
+        "locator": "WNA Uranium Enrichment"
+      },
+      "fromLabel": "Urenco Almelo (Netherlands)",
+      "fromLat": 52.36,
+      "fromLon": 6.66,
+      "toLabel": "U.S. Fuel Fabricators",
+      "toLat": 34.0,
+      "toLon": -81.03,
+      "materialForm": "Enriched LEU UF₆"
+    }
+  ],
+  "countryDepth": [
+    {
+      "country": "Russia",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 1–6 · #1 Global SWU enrichment (~42.8%)",
+      "summary": "Vertical nuclear superpower holding ~42.8% of global centrifuge enrichment, ~38% of commercial UF₆ conversion, and historically sole commercial HALEU exports—subject to U.S. PL 118-62 ban phasing out by 2028.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "active",
+          "metric": {
+            "value": 5,
+            "unit": "%",
+            "display": "~5% mined U₃O₈",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Global primary uranium mine production shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA World Uranium Mining Production"
+            }
+          },
+          "role": "Domestic & Kazakh JV supply"
+        },
+        {
+          "stageId": "uf6-conversion",
+          "level": "dominant",
+          "metric": {
+            "value": 38,
+            "unit": "%",
+            "display": "~38% UF₆ conversion",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA Conversion and Deconversion"
+            }
+          },
+          "role": "World #1 UF₆ conversion"
+        },
+        {
+          "stageId": "centrifuge-enrichment",
+          "level": "dominant",
+          "metric": {
+            "value": 42.8,
+            "unit": "%",
+            "display": "~42.8% global SWU",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Dominant global enricher"
+        },
+        {
+          "stageId": "fuel-fabrication",
+          "level": "major",
+          "metric": {
+            "value": 22,
+            "unit": "%",
+            "display": "~22% fuel fabrication",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "TVEL VVER & PWR fuel"
+        },
+        {
+          "stageId": "reactor-baseload",
+          "level": "active",
+          "metric": {
+            "value": 7,
+            "unit": "%",
+            "display": "~7% global GWe",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Rosatom domestic & export fleet"
+        },
+        {
+          "stageId": "reprocessing-recycling",
+          "level": "major",
+          "metric": {
+            "value": 25,
+            "unit": "%",
+            "display": "Mayak reprocessing",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Closed fuel-cycle operations"
+        }
+      ]
+    },
+    {
+      "country": "France",
+      "furthestStageOrder": 6,
+      "furthestStageLabel": "Stages 2–6 · Western conversion, SWU & La Hague recycling",
+      "summary": "Europe's complete nuclear fuel fortress via Orano & Framatome: UF₆ conversion (14%), Georges Besse II enrichment (11%, expanding), Hf-free Zr cladding, 61 GWe nuclear fleet, and La Hague reprocessing.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Imports U₃O₈ (CA/KZ/NA)",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Zero domestic mining; Orano operates mines in Canada & Kazakhstan",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Equity stakes abroad"
+        },
+        {
+          "stageId": "uf6-conversion",
+          "level": "major",
+          "metric": {
+            "value": 14,
+            "unit": "%",
+            "display": "~14% UF₆ conversion",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA Conversion and Deconversion"
+            }
+          },
+          "role": "Orano Malvési/Tricastin"
+        },
+        {
+          "stageId": "centrifuge-enrichment",
+          "level": "major",
+          "metric": {
+            "value": 11,
+            "unit": "%",
+            "display": "~11% global SWU",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Georges Besse II expanding +30%"
+        },
+        {
+          "stageId": "fuel-fabrication",
+          "level": "major",
+          "metric": {
+            "value": 22,
+            "unit": "%",
+            "display": "EU anchor (Framatome)",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Fuel & Hf-free Zr cladding"
+        },
+        {
+          "stageId": "reactor-baseload",
+          "level": "major",
+          "metric": {
+            "value": 16,
+            "unit": "%",
+            "display": "~16% global GWe (~65% grid)",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Europe's clean baseload anchor"
+        },
+        {
+          "stageId": "reprocessing-recycling",
+          "level": "dominant",
+          "metric": {
+            "value": 60,
+            "unit": "%",
+            "display": "La Hague commercial leader",
+            "provenance": {
+              "sourceId": "sc-nuc-orano",
+              "url": "https://www.orano.group/en",
+              "date": "2026",
+              "scope": "Orano La Hague",
+              "status": "estimated",
+              "locator": "Orano"
+            }
+          },
+          "role": "La Hague closed-cycle leader"
+        }
+      ]
+    },
+    {
+      "country": "Kazakhstan",
+      "furthestStageOrder": 1,
+      "furthestStageLabel": "Stage 1 · World #1 uranium miner (~40%)",
+      "summary": "Mines ~40% of global primary uranium through Kazatomprom ISR fields, yet lacks commercial UF₆ conversion or enrichment—exporting yellowcake globally.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "dominant",
+          "metric": {
+            "value": 40,
+            "unit": "%",
+            "display": "~40% world U₃O₈",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Global primary uranium mine production shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA World Uranium Mining Production"
+            }
+          },
+          "role": "World #1 ISR uranium hub"
+        },
+        {
+          "stageId": "uf6-conversion",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "No commercial UF₆",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Exports yellowcake"
+        },
+        {
+          "stageId": "centrifuge-enrichment",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "IAEA LEU bank only",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Storage bank only",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "No commercial SWU"
+        },
+        {
+          "stageId": "fuel-fabrication",
+          "level": "emerging",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Ulba fuel pellets/JV",
+            "provenance": {
+              "sourceId": "sc-nuc-kaz",
+              "url": "https://www.kazatomprom.kz/en",
+              "date": "2026",
+              "scope": "Ulba-FA assembly JV",
+              "status": "not-disclosed",
+              "locator": "Kazatomprom"
+            }
+          },
+          "role": "Ulba-FA fuel pellets"
+        },
+        {
+          "stageId": "reactor-baseload",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Planned",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "No operating commercial reactors",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Planned"
+        },
+        {
+          "stageId": "reprocessing-recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Absent",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "Absent"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "furthestStageOrder": 5,
+      "furthestStageLabel": "Stages 2–5 · Largest reactor fleet, rebuilding SWU/HALEU",
+      "summary": "Operates the world's largest nuclear fleet (~25% of global GWe) and strong fuel fabrication, yet imports >90% of U₃O₈ and relies on ConverDyn (sole UF₆ plant), Urenco NM, and ramping Centrus HALEU to replace Russian SWU.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "minimal",
+          "metric": {
+            "value": 1,
+            "unit": "%",
+            "display": "<1% mined U₃O₈",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Global primary uranium mine production shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA World Uranium Mining Production"
+            }
+          },
+          "role": "Restarting WY/TX/UT ISR mines"
+        },
+        {
+          "stageId": "uf6-conversion",
+          "level": "active",
+          "metric": {
+            "value": 10,
+            "unit": "%",
+            "display": "~10% UF₆ (ConverDyn)",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA Conversion and Deconversion"
+            }
+          },
+          "role": "Single U.S. plant restarted 2023"
+        },
+        {
+          "stageId": "centrifuge-enrichment",
+          "level": "active",
+          "metric": {
+            "value": 7,
+            "unit": "%",
+            "display": "Urenco NM + Centrus HALEU",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Closing ex-Russia SWU deficit"
+        },
+        {
+          "stageId": "fuel-fabrication",
+          "level": "major",
+          "metric": {
+            "value": 24,
+            "unit": "%",
+            "display": "~24% global fuel fab",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Westinghouse, GNF, Framatome"
+        },
+        {
+          "stageId": "reactor-baseload",
+          "level": "dominant",
+          "metric": {
+            "value": 25,
+            "unit": "%",
+            "display": "~25% world GWe (~97 GWe)",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "World's largest nuclear fleet"
+        },
+        {
+          "stageId": "reprocessing-recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Once-through storage",
+            "provenance": {
+              "sourceId": "sc-nuc-eia",
+              "url": "https://www.eia.gov/uranium/marketing/",
+              "date": "2025",
+              "scope": "No commercial civil reprocessing",
+              "status": "not-disclosed",
+              "locator": "EIA"
+            }
+          },
+          "role": "Dry-cask storage"
+        }
+      ]
+    },
+    {
+      "country": "Canada",
+      "furthestStageOrder": 2,
+      "furthestStageLabel": "Stages 1–2 · Premier Western U₃O₈ & UF₆ hub",
+      "summary": "Supplies ~17% of world uranium from ultra-high-grade Athabasca Basin mines and ~16% of commercial UF₆ conversion at Cameco Port Hope, plus CANDU natural-uranium reactors.",
+      "stages": [
+        {
+          "stageId": "raw-extraction",
+          "level": "major",
+          "metric": {
+            "value": 17,
+            "unit": "%",
+            "display": "~17% mined U₃O₈",
+            "provenance": {
+              "sourceId": "sc-nuc-mine",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+              "date": "2025",
+              "scope": "Global primary uranium mine production shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA World Uranium Mining Production"
+            }
+          },
+          "role": "Athabasca high-grade anchor"
+        },
+        {
+          "stageId": "uf6-conversion",
+          "level": "major",
+          "metric": {
+            "value": 16,
+            "unit": "%",
+            "display": "~16% UF₆ (Port Hope)",
+            "provenance": {
+              "sourceId": "sc-nuc-conv",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+              "date": "2025",
+              "scope": "Global commercial UF₆ conversion capacity shares (WNA)",
+              "status": "estimated",
+              "locator": "WNA Conversion and Deconversion"
+            }
+          },
+          "role": "Key Western UF₆ hub"
+        },
+        {
+          "stageId": "centrifuge-enrichment",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Absent (CANDU uses nat-U)",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "CANDU burns natural uranium",
+              "status": "not-disclosed",
+              "locator": "WNA"
+            }
+          },
+          "role": "CANDU bypasses SWU"
+        },
+        {
+          "stageId": "fuel-fabrication",
+          "level": "active",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "CANDU domestic bundles",
+            "provenance": {
+              "sourceId": "sc-nuc-cameco",
+              "url": "https://www.cameco.com/",
+              "date": "2026",
+              "scope": "Domestic CANDU bundles",
+              "status": "not-disclosed",
+              "locator": "Cameco"
+            }
+          },
+          "role": "CANDU fuel bundles"
+        },
+        {
+          "stageId": "reactor-baseload",
+          "level": "active",
+          "metric": {
+            "value": 3.5,
+            "unit": "%",
+            "display": "CANDU fleet (~13 GWe)",
+            "provenance": {
+              "sourceId": "sc-nuc-enrich",
+              "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+              "date": "2025",
+              "scope": "Global commercial centrifuge enrichment capacity (~68–78 M SWU/yr; WNA)",
+              "status": "estimated",
+              "locator": "WNA Uranium Enrichment"
+            }
+          },
+          "role": "Ontario baseload"
+        },
+        {
+          "stageId": "reprocessing-recycling",
+          "level": "absent",
+          "metric": {
+            "value": null,
+            "unit": "%",
+            "display": "Once-through",
+            "provenance": {
+              "sourceId": "sc-nuc-cameco",
+              "url": "https://www.cameco.com/",
+              "date": "2026",
+              "scope": "Once-through",
+              "status": "not-disclosed",
+              "locator": "Cameco"
+            }
+          },
+          "role": "Once-through"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sc-nuc-mine",
+      "title": "World Nuclear Association — World Uranium Mining Production",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+      "date": "2026",
+      "period": "Global U₃O₈ mining",
+      "scope": "Kazakhstan (~39–43%), Canada (~15–20%), Namibia (~11%), Australia (~9%), Uzbekistan (~7%), Russia (~5%).",
+      "license": "Public reference",
+      "notes": "WNA Uranium Mining Library."
+    },
+    {
+      "id": "sc-nuc-conv",
+      "title": "World Nuclear Association — Conversion and Deconversion",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/conversion-and-deconversion",
+      "date": "2026",
+      "period": "Global UF₆ conversion",
+      "scope": "Commercial UF₆ conversion concentrated at Rosatom (Russia), CNNC (China), Cameco (Canada), Orano (France), and ConverDyn (U.S.).",
+      "license": "Public reference",
+      "notes": "WNA Conversion Library."
+    },
+    {
+      "id": "sc-nuc-enrich",
+      "title": "World Nuclear Association — Uranium Enrichment",
+      "publisher": "World Nuclear Association",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+      "date": "2026",
+      "period": "Global centrifuge SWU capacity",
+      "scope": "Four operators hold >99% of commercial enrichment capacity: Rosatom ~43%, Urenco ~25%, CNNC ~20%, Orano ~11%.",
+      "license": "Public reference",
+      "notes": "WNA Enrichment Library."
+    },
+    {
+      "id": "sc-nuc-plaw",
+      "title": "Prohibiting Russian Uranium Imports Act (Public Law 118-62)",
+      "publisher": "U.S. Congress / GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+      "date": "2024-05-13",
+      "period": "2024–2028 phase-out",
+      "scope": "Bans U.S. imports of Russian unirradiated LEU with DOE waiver window through Jan 1, 2028 while funding domestic LEU/HALEU expansion.",
+      "license": "Public domain",
+      "notes": "Statute PLAW-118publ62."
+    },
+    {
+      "id": "sc-nuc-eia",
+      "title": "U.S. EIA — Uranium Marketing Annual Report",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/uranium/marketing/",
+      "date": "2025",
+      "period": "U.S. reactor fuel origins",
+      "scope": "Foreign origin breakdown of uranium, conversion, and enrichment purchased by U.S. civilian nuclear reactors.",
+      "license": "Public domain",
+      "notes": "EIA Uranium Marketing."
+    },
+    {
+      "id": "sc-nuc-kaz",
+      "title": "Kazatomprom Corporate Overview",
+      "publisher": "NAC Kazatomprom JSC",
+      "url": "https://www.kazatomprom.kz/en",
+      "date": "2026",
+      "period": "2025 operations",
+      "scope": "World's largest uranium producer operating ISR mines across Kazakhstan.",
+      "license": "Corporate disclosure",
+      "notes": "Primary Kazatomprom portal."
+    },
+    {
+      "id": "sc-nuc-cameco",
+      "title": "Cameco — Cigar Lake, McArthur River & Port Hope",
+      "publisher": "Cameco Corporation",
+      "url": "https://www.cameco.com/",
+      "date": "2026",
+      "period": "2025 operations",
+      "scope": "High-grade Athabasca Basin uranium mines and Port Hope UF₆ conversion plant.",
+      "license": "Corporate disclosure",
+      "notes": "Primary Cameco portal."
+    },
+    {
+      "id": "sc-nuc-urenco",
+      "title": "Urenco — Centrifuge Enrichment Operations",
+      "publisher": "Urenco Group",
+      "url": "https://www.urenco.com/",
+      "date": "2026",
+      "period": "2025–2026",
+      "scope": "European & U.S. (Eunice NM) gas centrifuge enrichment capacity (~25% world SWU).",
+      "license": "Corporate disclosure",
+      "notes": "Primary Urenco portal."
+    },
+    {
+      "id": "sc-nuc-orano",
+      "title": "Orano — Georges Besse II & La Hague",
+      "publisher": "Orano SA",
+      "url": "https://www.orano.group/en",
+      "date": "2026",
+      "period": "2025–2026",
+      "scope": "French UF₆ conversion (Malvési/Tricastin), centrifuge enrichment (~11% SWU), and spent-fuel reprocessing (La Hague).",
+      "license": "Corporate disclosure",
+      "notes": "Primary Orano portal."
+    }
+  ],
+  "methodologyNotes": [
+    "Uranium mining, UF₆ conversion, and commercial centrifuge enrichment capacity shares follow World Nuclear Association (WNA) fuel-cycle reference tables.",
+    "U.S. Russian LEU import ban timing cites Public Law 118-62 (May 13, 2024; waiver cutoff January 1, 2028)."
+  ]
+}

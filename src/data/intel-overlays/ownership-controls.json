@@ -1,0 +1,715 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-24.1",
+  "reviewedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "ov-own-gcmo",
+      "title": "IEA Global Critical Minerals Outlook 2026",
+      "publisher": "International Energy Agency",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026",
+      "period": "2025–2035",
+      "scope": "Corporate ownership vs host-country geography, 16–18 yr mine lead times, and Indonesia/DRC refining concentration.",
+      "license": "IEA CC BY 4.0",
+      "notes": "IEA GCMO 2026."
+    },
+    {
+      "id": "ov-own-glencore",
+      "title": "Glencore — DRC Cobalt & Copper Operations",
+      "publisher": "Glencore plc",
+      "url": "https://www.glencore.com/what-we-do/metals-and-minerals/cobalt",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Kamoto Copper Company (KCC) & Mutanda cobalt/copper operations in DRC.",
+      "license": "Corporate disclosure",
+      "notes": "Glencore Cobalt."
+    },
+    {
+      "id": "ov-own-rio",
+      "title": "Rio Tinto — Lithium Operations (Argentina & Global)",
+      "publisher": "Rio Tinto plc",
+      "url": "https://www.riotinto.com/en/operations/lithium",
+      "date": "2026",
+      "period": "2025–2026",
+      "scope": "Fénix, Olaroz, and Rincon lithium brine assets in Argentina following Arcadium acquisition.",
+      "license": "Corporate disclosure",
+      "notes": "Rio Tinto Lithium."
+    },
+    {
+      "id": "ov-own-sqm",
+      "title": "SQM — Salar de Atacama & Codelco Partnership",
+      "publisher": "SQM S.A.",
+      "url": "https://www.sqm.com/en/",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Chilean Atacama brine production and Codelco majority JV framework.",
+      "license": "Corporate disclosure",
+      "notes": "SQM."
+    },
+    {
+      "id": "ov-own-alb",
+      "title": "Albemarle — Greenbushes & La Negra Operations",
+      "publisher": "Albemarle Corporation",
+      "url": "https://www.albemarle.com/",
+      "date": "2026",
+      "period": "2025",
+      "scope": "49% Greenbushes JV alongside Tianqi/IGO (51%) and Atacama/La Negra lithium chemicals.",
+      "license": "Corporate disclosure",
+      "notes": "Albemarle."
+    },
+    {
+      "id": "ov-own-kaz",
+      "title": "Kazatomprom & WNA — Uranium Equity Structures",
+      "publisher": "Kazatomprom / WNA",
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Kazakhstan ISR uranium joint ventures and Namibian Chinese-owned uranium mines.",
+      "license": "Public reference",
+      "notes": "WNA Uranium Mining."
+    },
+    {
+      "id": "ov-own-fedreg",
+      "title": "U.S. 2025 Final List of Critical Minerals (90 FR 50494)",
+      "publisher": "Federal Register / USGS",
+      "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19813/2025-final-list-of-critical-minerals",
+      "date": "2025-11-07",
+      "period": "2025 statutory list",
+      "scope": "Addition of copper, lead, potash, rhenium, silicon, silver, boron, met coal, phosphate rock, and uranium.",
+      "license": "Public domain",
+      "notes": "Federal Register 90 FR 50494."
+    },
+    {
+      "id": "ov-own-plaw",
+      "title": "Prohibiting Russian Uranium Imports Act (Public Law 118-62)",
+      "publisher": "U.S. Congress / GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+      "date": "2024-05-13",
+      "period": "2024–2028",
+      "scope": "Statutory U.S. ban on Russian unirradiated LEU with waivers ending Jan 1, 2028.",
+      "license": "Public domain",
+      "notes": "PL 118-62."
+    },
+    {
+      "id": "ov-own-sb",
+      "title": "USGS MCS 2026 — Antimony",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Aug 2024 China antimony controls & Dec 2024 U.S. ban spiking price to $25/lb.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Antimony."
+    },
+    {
+      "id": "ov-own-bi",
+      "title": "USGS MCS 2026 — Bismuth, Indium & Tellurium",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Feb 2025 China export controls on W, Te, Bi, Mo, In spiking Bi 4× to $34.22/lb peak and cutting In exports 72%.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Bismuth."
+    },
+    {
+      "id": "ov-own-re",
+      "title": "USGS MCS 2026 — Rare Earths",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "April 2025 heavy REE export controls & Oct/Nov 2025 expansion and 1-year suspension.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Rare Earths."
+    },
+    {
+      "id": "ov-own-ni",
+      "title": "USGS MCS 2026 — Nickel",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "2024–2025 nickel oversupply, LME price drop to $15,000/t, and Australia -54% output suspension.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Nickel."
+    },
+    {
+      "id": "ov-own-cu",
+      "title": "USGS MCS 2026 — Copper",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "China 48.3% refined copper (14 / 29 Mt) vs 7.8% mined copper; U.S. 57% import reliance & only 2 primary smelters.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Copper."
+    },
+    {
+      "id": "ov-own-co",
+      "title": "USGS MCS 2026 — Cobalt",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "DRC cobalt export controls, quota regime & corporate output concentration.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Cobalt."
+    },
+    {
+      "id": "ov-own-ph",
+      "title": "USGS MCS 2026 — Phosphate Rock",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Morocco state-owned OCP Group controlling 68.5% (50 Gt) of world phosphate reserves.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Phosphate."
+    }
+  ],
+  "ownershipMatrix": [
+    {
+      "id": "own-drc-cmoc",
+      "asset": "Tenke Fungurume (TFM) & Kisanfu (KFM) Mines",
+      "material": "Cobalt & Copper",
+      "hostCountry": "Democratic Republic of the Congo",
+      "controllingEntity": "CMOC Group (80% TFM / 71.25% KFM) + Gécamines",
+      "ownerHomeCountry": "China",
+      "primaryOfftakeCountry": "China",
+      "lat": -10.61,
+      "lon": 26.15,
+      "flagVsOwnerGap": "Appears under the DRC flag on mine maps, yet Chinese corporate ownership & offtake pushed CMOC past Glencore as the world's #1 cobalt producer, routing hydroxide straight into Chinese battery refineries.",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "IEA GCMO 2026 ownership concentration analysis for DRC copper-cobalt",
+        "status": "reported",
+        "locator": "IEA GCMO 2026 & USGS MCS 2026 Cobalt"
+      }
+    },
+    {
+      "id": "own-drc-glencore",
+      "asset": "Kamoto Copper (KCC) & Mutanda",
+      "material": "Cobalt & Copper",
+      "hostCountry": "Democratic Republic of the Congo",
+      "controllingEntity": "Glencore plc (75% KCC / 95% Mutanda)",
+      "ownerHomeCountry": "Switzerland",
+      "primaryOfftakeCountry": "Global / Europe / China",
+      "lat": -10.72,
+      "lon": 25.47,
+      "flagVsOwnerGap": "Largest Western-headquartered cobalt/copper anchor inside the DRC—yet subject to DRC export suspensions/quotas and reliant on Asian/European downstream refining.",
+      "provenance": {
+        "sourceId": "ov-own-glencore",
+        "url": "https://www.glencore.com/what-we-do/metals-and-minerals/cobalt",
+        "date": "2026",
+        "scope": "Glencore DRC cobalt operations overview",
+        "status": "reported",
+        "locator": "Glencore Corporate Portal"
+      }
+    },
+    {
+      "id": "own-id-morowali",
+      "asset": "Morowali (IMIP) & Weda Bay (IWIP) Nickel Parks",
+      "material": "Nickel (Laterite NPI / MHP) & Byproduct Cobalt",
+      "hostCountry": "Indonesia",
+      "controllingEntity": "Tsingshan Holding Group, Zhejiang Huayou Cobalt, Lygend, Eramet",
+      "ownerHomeCountry": "China",
+      "primaryOfftakeCountry": "China",
+      "lat": -2.83,
+      "lon": 122.16,
+      "flagVsOwnerGap": "Indonesia's 66.7% global nickel mine surge was financed and engineered predominantly by Chinese industrial consortia (led by Tsingshan & Huayou), creating FEOC/IRA compliance friction for U.S. EV subsidies.",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "IEA GCMO 2026 analysis of Chinese equity and engineering in Indonesian nickel HPAL/RKEF",
+        "status": "reported",
+        "locator": "IEA GCMO 2026"
+      }
+    },
+    {
+      "id": "own-au-greenbushes",
+      "asset": "Greenbushes Spodumene Mine (Talison Lithium)",
+      "material": "Hard-Rock Lithium (Spodumene)",
+      "hostCountry": "Australia",
+      "controllingEntity": "Tianqi Lithium / IGO (51% JV) + Albemarle (49%)",
+      "ownerHomeCountry": "China / Australia / United States",
+      "primaryOfftakeCountry": "China",
+      "lat": -33.86,
+      "lon": 116.06,
+      "flagVsOwnerGap": "World's premier hard-rock lithium mine sits on allied Australian soil, yet Tianqi holds indirect controlling JV stake and the majority of spodumene concentrate sails directly to Chinese chemical converters.",
+      "provenance": {
+        "sourceId": "ov-own-alb",
+        "url": "https://www.albemarle.com/",
+        "date": "2026",
+        "scope": "Albemarle 49% / Tianqi-IGO 51% Talison ownership & China conversion shipments",
+        "status": "reported",
+        "locator": "Albemarle Form 10-K / Portal"
+      }
+    },
+    {
+      "id": "own-mm-kachin",
+      "asset": "Kachin State Ionic-Adsorption Rare Earth Belt",
+      "material": "Heavy Rare Earths (Dy, Tb)",
+      "hostCountry": "Burma",
+      "controllingEntity": "Local border concessions financed & processed by Chinese REE groups",
+      "ownerHomeCountry": "China",
+      "primaryOfftakeCountry": "China",
+      "lat": 25.95,
+      "lon": 98.38,
+      "flagVsOwnerGap": "USGS MCS 2026 estimates Burma's 22 kt REO output directly from Chinese import data—almost 100% of Myanmar's heavy-REE concentrates flow across the Yunnan border into China's separation monopoly.",
+      "provenance": {
+        "sourceId": "ov-own-re",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Rare Earths footnote 12: Burma 22,000 t REO estimated from China import data",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Rare Earths p. 2"
+      }
+    },
+    {
+      "id": "own-na-husab",
+      "asset": "Husab & Rössing Uranium Mines",
+      "material": "Uranium (U₃O₈)",
+      "hostCountry": "Namibia",
+      "controllingEntity": "China General Nuclear (CGN 90% Husab) & CNNC (68.6% Rössing)",
+      "ownerHomeCountry": "China",
+      "primaryOfftakeCountry": "China",
+      "lat": -22.58,
+      "lon": 15.05,
+      "flagVsOwnerGap": "Namibia supplies ~11% of world primary uranium, yet its two largest mines are majority-owned by Chinese state nuclear corporations supplying China's reactor buildout rather than open Western spot markets.",
+      "provenance": {
+        "sourceId": "ov-own-kaz",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+        "date": "2026",
+        "scope": "WNA Uranium Mining equity ownership for Namibia Husab (CGN) and Rössing (CNNC)",
+        "status": "reported",
+        "locator": "WNA World Uranium Mining"
+      }
+    },
+    {
+      "id": "own-ar-puna",
+      "asset": "Fénix, Olaroz & Cauchari-Olaroz Salars",
+      "material": "Lithium Brine (Li₂CO₃)",
+      "hostCountry": "Argentina",
+      "controllingEntity": "Rio Tinto (Fénix/Olaroz/Rincon) & Ganfeng Lithium / Lithium Argentina (Cauchari-Olaroz)",
+      "ownerHomeCountry": "United Kingdom / Australia / China",
+      "primaryOfftakeCountry": "United States / Asia / China",
+      "lat": -23.49,
+      "lon": -66.77,
+      "flagVsOwnerGap": "Argentina's booming 28 Mt Puna lithium belt is split cleanly between Western majors (Rio Tinto after acquiring Arcadium) and Chinese majors (Ganfeng, Zijin, Tsingshan)—making Argentina a geopolitical frontline.",
+      "provenance": {
+        "sourceId": "ov-own-rio",
+        "url": "https://www.riotinto.com/en/operations/lithium",
+        "date": "2026",
+        "scope": "Rio Tinto Argentina lithium portfolio & USGS MCS 2026 Argentina brine projects",
+        "status": "reported",
+        "locator": "Rio Tinto Lithium & USGS MCS 2026"
+      }
+    },
+    {
+      "id": "own-cl-atacama",
+      "asset": "Salar de Atacama Brine Concessions",
+      "material": "Lithium Brine (Li₂CO₃)",
+      "hostCountry": "Chile",
+      "controllingEntity": "SQM (Tianqi ~22% stake; transitioning to Codelco 50%+1 JV) & Albemarle",
+      "ownerHomeCountry": "Chile / United States / China",
+      "primaryOfftakeCountry": "China / South Korea / United States",
+      "lat": -23.5,
+      "lon": -68.25,
+      "flagVsOwnerGap": "Chile holds the #1 global lithium reserves (9.2 Mt) and supplies 54% of U.S. imports—yet nationalization into Codelco majority control and Tianqi's minority SQM stake illustrate sovereign vs. foreign equity complexity.",
+      "provenance": {
+        "sourceId": "ov-own-sqm",
+        "url": "https://www.sqm.com/en/",
+        "date": "2026",
+        "scope": "SQM Salar de Atacama concession & Codelco partnership framework",
+        "status": "reported",
+        "locator": "SQM & USGS MCS 2026 Lithium"
+      }
+    },
+    {
+      "id": "own-kz-kazatomprom",
+      "asset": "Chu-Sarysu & Syrdarya ISR Uranium Belt",
+      "material": "Uranium (U₃O₈)",
+      "hostCountry": "Kazakhstan",
+      "controllingEntity": "Kazatomprom (state majority) + JVs with Rosatom, CNNC, Orano, Cameco",
+      "ownerHomeCountry": "Kazakhstan",
+      "primaryOfftakeCountry": "China / Russia / Europe / United States",
+      "lat": 44.15,
+      "lon": 67.25,
+      "flagVsOwnerGap": "Kazakhstan mines ~40% of world uranium via state-controlled Kazatomprom, while minority JV stakes and rail transit routes split physical supply between Russia/China and Western Trans-Caspian corridors.",
+      "provenance": {
+        "sourceId": "ov-own-kaz",
+        "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production",
+        "date": "2026",
+        "scope": "WNA & Kazatomprom joint-venture structure across Kazakh ISR mines",
+        "status": "reported",
+        "locator": "WNA Uranium Mining & Kazatomprom"
+      }
+    },
+    {
+      "id": "own-ma-ocp",
+      "asset": "Khouribga & Benguerir Phosphate Basins",
+      "material": "Phosphate Rock (P₂O₅)",
+      "hostCountry": "Morocco",
+      "controllingEntity": "OCP Group (Moroccan State Enterprise)",
+      "ownerHomeCountry": "Morocco",
+      "primaryOfftakeCountry": "Global (South America, India, Africa, Europe)",
+      "lat": 32.88,
+      "lon": -6.91,
+      "flagVsOwnerGap": "Unlike DRC or Indonesia, Flag and Owner align 100%: Morocco's state-owned OCP Group controls 68.5% (50 Gt) of Earth's phosphate rock reserves—giving Rabat multi-century leverage over both food and LFP batteries.",
+      "provenance": {
+        "sourceId": "ov-own-ph",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Phosphate Rock: Morocco 50,000,000 kt of 73,000,000 kt global reserves",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Phosphate Rock p. 2"
+      }
+    }
+  ],
+  "controlTimeline": [
+    {
+      "id": "ctrl-2023-08-gage",
+      "date": "2023-08-01",
+      "yearLabel": "Aug 2023",
+      "actor": "China (MOFCOM / GACC)",
+      "category": "export-control",
+      "title": "Gallium & Germanium Dual-Use Export Licensing",
+      "materials": [
+        "gallium",
+        "germanium"
+      ],
+      "impact": "First modern critical-mineral licensing salvo targeting GaAs/GaN RF chips, power electronics, and IR optics.",
+      "status": "Active (escalated to U.S. ban Dec 2024)",
+      "provenance": {
+        "sourceId": "ov-own-sb",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+        "date": "2026-02",
+        "scope": "China dual-use critical mineral export control sequence",
+        "status": "reported",
+        "locator": "USGS MCS 2026"
+      }
+    },
+    {
+      "id": "ctrl-2023-12-graphite",
+      "date": "2023-12-01",
+      "yearLabel": "Dec 2023",
+      "actor": "China (MOFCOM)",
+      "category": "export-control",
+      "title": "High-Purity Synthetic & Natural Graphite Export Controls",
+      "materials": [
+        "graphite"
+      ],
+      "impact": "Required dual-use export licenses on battery-grade anode graphite where China controls >90% spherical purification and >75% synthetic graphitization.",
+      "status": "Active",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "China graphite dual-use export licensing",
+        "status": "reported",
+        "locator": "IEA GCMO 2026"
+      }
+    },
+    {
+      "id": "ctrl-2024-05-uranium",
+      "date": "2024-05-13",
+      "yearLabel": "May 2024",
+      "actor": "United States (Public Law 118-62)",
+      "category": "sanction-policy",
+      "title": "Prohibiting Russian Uranium Imports Act Enacted",
+      "materials": [
+        "uranium"
+      ],
+      "impact": "Bans U.S. imports of Russian unirradiated LEU (waivers expire Jan 1, 2028) and unlocks $2.7B+ for Western LEU & HALEU centrifuge buildout.",
+      "status": "Active (full cutoff Jan 2028)",
+      "provenance": {
+        "sourceId": "ov-own-plaw",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf",
+        "date": "2024-05-13",
+        "scope": "Public Law 118-62 statutory phase-out of Russian LEU",
+        "status": "reported",
+        "locator": "PLAW-118publ62"
+      }
+    },
+    {
+      "id": "ctrl-2024-07-nickel-crash",
+      "date": "2024-07-11",
+      "yearLabel": "Jul 2024",
+      "actor": "Market Shock (Indonesia Oversupply → BHP Nickel West)",
+      "category": "price-crash",
+      "title": "Nickel Price-Crash Paradox: Western Class 1 Sulfide Mines Suspend",
+      "materials": [
+        "nickel"
+      ],
+      "impact": "Indonesian laterite glut drove LME nickel to $15,000/t, forcing Australian Class 1 sulfide mines into care-and-maintenance and cutting Australia's 2025 nickel output by 54% (98 kt → 45 kt).",
+      "status": "Ongoing care-and-maintenance",
+      "provenance": {
+        "sourceId": "ov-own-ni",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Nickel: Australia production fell 54% due to low prices and care-and-maintenance",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Nickel p. 2"
+      }
+    },
+    {
+      "id": "ctrl-2024-09-antimony",
+      "date": "2024-09-15",
+      "yearLabel": "Aug–Sep 2024",
+      "actor": "China (MOFCOM)",
+      "category": "export-control",
+      "title": "Antimony Ore, Oxide & Smelting Tech Export Controls",
+      "materials": [
+        "antimony"
+      ],
+      "impact": "Restricted antimony exports used in solar glass, flame retardants, and ammunition primers; U.S. net import reliance hit 91%.",
+      "status": "Active",
+      "provenance": {
+        "sourceId": "ov-own-sb",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Antimony: Aug 2024 China restrictions doubled prices from $9.80 to $18.10/lb",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Antimony p. 2"
+      }
+    },
+    {
+      "id": "ctrl-2024-12-usban",
+      "date": "2024-12-03",
+      "yearLabel": "Dec 2024",
+      "actor": "China (MOFCOM)",
+      "category": "export-control",
+      "title": "Direct U.S. Export Ban on Gallium, Germanium & Antimony",
+      "materials": [
+        "gallium",
+        "germanium",
+        "antimony"
+      ],
+      "impact": "Escalated licensing to a targeted U.S. ban in retaliation for semiconductor curbs; antimony averaged $25/lb in 2025 (peaking $27.50/lb).",
+      "status": "Active / rolling trade negotiations",
+      "provenance": {
+        "sourceId": "ov-own-sb",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Antimony: Dec 2024 China banned all exports of antimony to the U.S.",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Antimony p. 2"
+      }
+    },
+    {
+      "id": "ctrl-2025-02-minormetals",
+      "date": "2025-02-04",
+      "yearLabel": "Feb 2025",
+      "actor": "China (MOFCOM Announc. No. 10)",
+      "category": "export-control",
+      "title": "Tungsten, Tellurium, Bismuth, Indium & Molybdenum Controls",
+      "materials": [
+        "tungsten",
+        "tellurium",
+        "bismuth",
+        "indium",
+        "molybdenum"
+      ],
+      "impact": "45-day end-user licensing sent Rotterdam bismuth 4× higher ($34.22/lb peak), European tellurium +84% ($150/kg), and cut China unwrought indium exports 72% YoY.",
+      "status": "Active",
+      "provenance": {
+        "sourceId": "ov-own-bi",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-bismuth.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Bismuth, Indium, Tellurium chapters documenting Feb 2025 export controls and price/volume shocks",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Bi/In/Te"
+      }
+    },
+    {
+      "id": "ctrl-2025-04-hree",
+      "date": "2025-04-04",
+      "yearLabel": "Apr 2025",
+      "actor": "China (MOFCOM Announc. No. 18)",
+      "category": "export-control",
+      "title": "Heavy & Medium Rare Earths + Permanent Magnet Licensing",
+      "materials": [
+        "dysprosium",
+        "neodymium"
+      ],
+      "impact": "Controlled Sm, Gd, Tb, Dy, Lu, Sc, Y oxides, alloys & NdFeB magnets—hitting automotive, wind, robotics, and defense lines worldwide.",
+      "status": "Active (general licenses selective)",
+      "provenance": {
+        "sourceId": "ov-own-re",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Rare Earths: April 2025 export controls on Sm, Gd, Tb, Dy, Lu, Sc, Y",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Rare Earths p. 2"
+      }
+    },
+    {
+      "id": "ctrl-2025-07-lfp-ip",
+      "date": "2025-07-15",
+      "yearLabel": "Jul 2025",
+      "actor": "China (MOFCOM Technology Catalogue)",
+      "category": "ip-control",
+      "title": "Process-IP Controls on LFP Cathode & Spodumene Lithium Extraction",
+      "materials": [
+        "lithium",
+        "phosphorus"
+      ],
+      "impact": "Shifted export controls from raw rocks to manufacturing recipes—restricting overseas licensing of China's dominant LFP cathode and lithium-extraction know-how.",
+      "status": "Active",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "China July 2025 technology-export catalogue restrictions on LFP & lithium processing IP",
+        "status": "reported",
+        "locator": "IEA GCMO 2026"
+      }
+    },
+    {
+      "id": "ctrl-2025-11-uslist",
+      "date": "2025-11-07",
+      "yearLabel": "Nov 2025",
+      "actor": "United States (USGS / Federal Register 90 FR 50494)",
+      "category": "sanction-policy",
+      "title": "2025 U.S. Final Critical Minerals List Adds Cu, Ag, Si, K, P & U",
+      "materials": [
+        "copper",
+        "silver",
+        "silicon",
+        "potash",
+        "phosphorus",
+        "uranium",
+        "rhenium",
+        "boron"
+      ],
+      "impact": "Expanded U.S. statutory critical list to cover grid copper, solar silver & silicon, nuclear uranium, and food-security potash & phosphate rock.",
+      "status": "Enacted",
+      "provenance": {
+        "sourceId": "ov-own-fedreg",
+        "url": "https://www.federalregister.gov/documents/2025/11/07/2025-19813/2025-final-list-of-critical-minerals",
+        "date": "2025-11-07",
+        "scope": "Federal Register 90 FR 50494 Final 2025 List of Critical Minerals",
+        "status": "reported",
+        "locator": "90 FR 50494"
+      }
+    },
+    {
+      "id": "ctrl-2025-drc-cobalt",
+      "date": "2025-10-16",
+      "yearLabel": "2025–2026",
+      "actor": "Democratic Republic of the Congo (ARECOMS)",
+      "category": "export-control",
+      "title": "DRC Cobalt Export Freeze → Quota Regime (Nov 2026 Re-Ban Risk)",
+      "materials": [
+        "cobalt"
+      ],
+      "impact": "DRC (>70% world mined cobalt) imposed temporary export bans in 2025 transitioning to strict quota management to defend prices, creating recurring battery & turbine cathode exposure.",
+      "status": "Active quota regime",
+      "provenance": {
+        "sourceId": "ov-own-co",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Cobalt & IEA GCMO 2026 DRC cobalt export controls",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Cobalt"
+      }
+    }
+  ],
+  "physicalConstraints": [
+    {
+      "id": "const-lead-time",
+      "title": "16–18 Year Mine Lead-Time Wall",
+      "metricDisplay": "~16–18 years discovery → first metal",
+      "category": "time",
+      "summary": "IEA & S&P Global tracking show new critical-mineral mines average 16–18 years from discovery through permitting, financing, and construction—meaning policy subsidies passed today rarely yield new Western primary mines before the mid-2030s.",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "IEA average mine development lead time (~16–18 years)",
+        "status": "reported",
+        "locator": "IEA Global Critical Minerals Outlook 2026"
+      }
+    },
+    {
+      "id": "const-copper-wall",
+      "title": "The Copper Smelting & Refining Wall",
+      "metricDisplay": "China 48.3% refined Cu vs. 7.8% mined Cu",
+      "category": "refining",
+      "summary": "USGS MCS 2026 shows China mines only 1.8 Mt (7.8%) of world copper yet refines 14.0 Mt (48.3% of 29 Mt)—while the United States has only 2 primary smelters left and saw net import reliance surge to 57% in 2025.",
+      "provenance": {
+        "sourceId": "ov-own-cu",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Copper: China 14,000 / 29,000 kt refined Cu; U.S. 2 primary smelters & 57% net import reliance",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Copper pp. 1–2"
+      }
+    },
+    {
+      "id": "const-price-crash",
+      "title": "The Price-Crash Diversification Paradox",
+      "metricDisplay": "Li₂CO₃ -86% · Ni -42% from 2022 highs",
+      "category": "economics",
+      "summary": "Massive low-cost Indonesian nickel and Chinese/African lithium expansions crashed 2025 contract lithium carbonate to $9,000/t (from $63,700/t) and LME nickel to $15,000/t—wiping out higher-cost Western mines (Australia Ni -54%) right when Western policy aimed to diversify.",
+      "provenance": {
+        "sourceId": "ov-own-ni",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Nickel & Lithium price collapse and Western mine suspensions",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Ni & Li"
+      }
+    },
+    {
+      "id": "const-decade-flip",
+      "title": "How Fast Dominance Flips (2015 → 2025)",
+      "metricDisplay": "Indonesia Ni: <10% → 66.7% in 10 yrs",
+      "category": "trajectory",
+      "summary": "Export bans on raw ore paired with Chinese HPAL/RKEF industrial parks vaulted Indonesia from under 10% of global nickel mining a decade ago to 66.7% (2.6 Mt) in 2025—mirroring China's 10-year buildout of 96% solar wafer and 75%+ LFP dominance.",
+      "provenance": {
+        "sourceId": "ov-own-ni",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Nickel & IEA GCMO 2026 decade structural shift",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Nickel & IEA GCMO"
+      }
+    },
+    {
+      "id": "const-water-atacama",
+      "title": "Water Limits: Atacama Brines, Peru Copper & Taiwan Fabs",
+      "metricDisplay": "Arid basins & ultrapure fab water choke expansion",
+      "category": "water",
+      "summary": "Lithium evaporation in Chile's Atacama, high-altitude copper concentrators in Chile/Peru (requiring desalinated coastal pipelines), and advanced semiconductor fabs in Taiwan all hit hard hydrological ceilings—driving mandatory DLE reinjection and desalination CapEx.",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "IEA water-stress risk across Andean lithium/copper basins and semiconductor hubs",
+        "status": "reported",
+        "locator": "IEA GCMO 2026"
+      }
+    },
+    {
+      "id": "const-power-smelting",
+      "title": "Cheap Baseload Power = Refining Destiny",
+      "metricDisplay": "45–60 kWh/kg poly-Si · 14 MWh/t Al · 11 MWh/t synth-C",
+      "category": "power",
+      "summary": "Refining is crystallized electricity: polysilicon (Xinjiang/Sichuan), aluminum smelting, synthetic graphite graphitization (~3,000 °C), and titanium Kroll sponge migrate relentlessly to low-cost coal or hydroelectric grids—making industrial electricity cost the real barrier to Western reshoring.",
+      "provenance": {
+        "sourceId": "ov-own-gcmo",
+        "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+        "date": "2026",
+        "scope": "Energy-intensity drivers of polysilicon, aluminum, graphite & refining concentration",
+        "status": "reported",
+        "locator": "IEA GCMO 2026"
+      }
+    }
+  ]
+}

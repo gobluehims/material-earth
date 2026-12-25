@@ -112,6 +112,27 @@ export const TECHNOLOGY_META: readonly TechnologyAtlasMeta[] = [
     defaultVariantId: "superconducting-qpu",
     accent: "#c084fc",
   },
+  {
+    id: "solar",
+    label: "Solar PV & Grid Silicon",
+    shortLabel: "Solar PV",
+    defaultVariantId: "silicon-pv",
+    accent: "#fbbf24",
+  },
+  {
+    id: "nuclear",
+    label: "Nuclear Fuel Cycle",
+    shortLabel: "Nuclear",
+    defaultVariantId: "lwr-leu",
+    accent: "#34d399",
+  },
+  {
+    id: "fertilizers-pharma",
+    label: "Food & Life-Support",
+    shortLabel: "Food & Pharma",
+    defaultVariantId: "npk-fertilizers",
+    accent: "#fb7185",
+  },
 ];
 
 export const TECHNOLOGY_META_BY_ID: Readonly<
@@ -514,6 +535,15 @@ export const COUNTRY_CENTROIDS: Readonly<Record<string, [number, number]>> = {
   "Saudi Arabia": [45.1, 23.9],
   Qatar: [51.2, 25.3],
   Israel: [34.8, 31.0],
+  Bolivia: [-64.7, -16.5],
+  Ukraine: [31.2, 48.4],
+  Vietnam: [108.3, 14.1],
+  India: [78.9, 20.6],
+  Morocco: [-7.1, 31.8],
+  Burma: [95.9, 21.9],
+  Namibia: [18.5, -22.9],
+  Belarus: [27.9, 53.7],
+  Tajikistan: [71.3, 38.9],
   "Japan & South Korea": [133.0, 36.2],
 };
 

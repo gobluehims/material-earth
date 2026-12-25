@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "intel-overlay-v1",
+  "datasetRevision": "intel-overlays-2026-12-24.1",
+  "reviewedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "ov-geo-ni",
+      "title": "USGS MCS 2026 — Nickel",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Global nickel mine output (3.9 Mt; Indonesia 2.6 Mt, Russia 200 kt), 54% laterite vs 35% sulfide resources, Australia -54% care-and-maintenance drop.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Nickel."
+    },
+    {
+      "id": "ov-geo-nn",
+      "title": "Nornickel — Polar & Kola Class 1 Sulfide Assets",
+      "publisher": "MMC Norilsk Nickel",
+      "url": "https://www.nornickel.com/business/assets/",
+      "date": "2026",
+      "period": "2025",
+      "scope": "Magmatic Ni-Cu-PGM sulfide mining & Class 1 electrolytic nickel production.",
+      "license": "Corporate disclosure",
+      "notes": "Nornickel Assets."
+    },
+    {
+      "id": "ov-geo-li",
+      "title": "USGS MCS 2026 — Lithium",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "150 Mt world measured & indicated resources (U.S. 30 Mt, Argentina 28 Mt, Bolivia 23 Mt, Chile 13 Mt), 290 kt output (Australia 92 kt, Chile 56 kt, Argentina 23 kt), $9,000/t Li2CO3 price crash.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Lithium."
+    },
+    {
+      "id": "ov-geo-re",
+      "title": "USGS MCS 2026 — Rare Earths",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "390 kt REO mine output (China 270 kt, U.S. 51 kt bastnaesite, Australia 29 kt, Burma 22 kt ionic clay), April 2025 heavy REE export controls.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Rare Earths."
+    },
+    {
+      "id": "ov-geo-gr",
+      "title": "USGS MCS 2026 — Graphite",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+      "date": "2026-02",
+      "period": "2025e",
+      "scope": "Natural flake vs synthetic graphite anode feedstocks & purification concentration.",
+      "license": "Public domain",
+      "notes": "USGS MCS 2026 Graphite."
+    },
+    {
+      "id": "ov-geo-gcmo",
+      "title": "IEA Global Critical Minerals Outlook 2026",
+      "publisher": "International Energy Agency",
+      "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+      "date": "2026",
+      "period": "2025–2035",
+      "scope": "Class 1 vs Class 2 nickel refining, brine vs spodumene chemical conversion, and heavy REE separation shares.",
+      "license": "IEA CC BY 4.0",
+      "notes": "IEA GCMO 2026."
+    }
+  ],
+  "paradoxes": [
+    {
+      "id": "nickel-class1-vs-class2",
+      "materialId": "nickel",
+      "title": "Nickel Grade Paradox: Class 1 Sulfide vs. Class 2 Laterite",
+      "headline": "Indonesia mines 66.7% of all nickel — yet jet engines & Western EVs depend on Class 1 sulfide hubs like Russia, Canada & Norway",
+      "whyTonnageLies": "Headline mine tonnage lumps stainless-steel laterites (Class 2 NPI/ferronickel) together with ultra-high-purity Class 1 electrolytic/carbonyl nickel (≥99.8%–99.95% Ni). Single-crystal jet-turbine blades cannot tolerate parts-per-million tramp elements, and battery cathodes require battery-grade NiSO₄ rather than stainless pig iron.",
+      "misconceptionClarification": "Russia vs. Ukraine nuance: Russia (Nornickel's Norilsk magmatic sulfide complex) mines only 5.1% of total world nickel tonnage (200 kt / 3.9 Mt) yet punches far above its weight in ultra-high-purity Class 1 nickel. By contrast, Ukraine is not a top global nickel miner in USGS MCS 2026—Ukraine's historical nickel role was Class 2 ferronickel smelting (Pobuzhsky Ferronickel Plant processing mostly imported laterite ore for stainless steel, disrupted by war). Ukraine's sharp global supply-chain footprints are actually titanium mineral concentrates (~2.1–2.2%), natural graphite, and noble gases (neon/krypton).",
+      "priceCrashNote": "Price-Crash Paradox (USGS MCS 2026): Surging Indonesian laterite supply pushed LME nickel from $25,815/t (2022) to $15,000/t (2025e), forcing Australia's Class 1 sulfide mines (including BHP Nickel West) into care-and-maintenance—slashing Australian output by 54% (98 kt → 45 kt) and tightening Western reliance on Canada, Norway, and Indonesia/China.",
+      "affectedTechIds": [
+        "batteries",
+        "turbines",
+        "robotics"
+      ],
+      "focusPoint": {
+        "lat": 69.35,
+        "lon": 88.19,
+        "label": "Norilsk Class 1 Sulfide Hub (Russia)"
+      },
+      "secondaryPoint": {
+        "lat": -2.83,
+        "lon": 122.16,
+        "label": "Morowali Laterite HPAL/NPI Hub (Indonesia)"
+      },
+      "grades": [
+        {
+          "gradeLabel": "Class 1 Magmatic Sulfide (≥99.8%–99.95% Ni)",
+          "geologyType": "35% of global nickel resources (USGS MCS 2026)",
+          "keyCountries": [
+            "Russia (Norilsk 200 kt)",
+            "Canada (140 kt — 44% U.S. imports)",
+            "Norway (Nikkelverk — 11% U.S. imports)",
+            "Australia (45 kt, down 54% in 2025)"
+          ],
+          "endUses": "Jet-engine single-crystal superalloys (CMSX-4), NMC811 EV cathodes, vacuum melt stock, plating",
+          "bottleneckNote": "Last U.S. primary nickel refinery closed in 1985; Western sulfide capacity contracted sharply during the 2024–2025 price crash."
+        },
+        {
+          "gradeLabel": "Class 2 Laterite (NPI, Ferronickel & HPAL MHP)",
+          "geologyType": "54% of global nickel resources (USGS MCS 2026)",
+          "keyCountries": [
+            "Indonesia (2,600 kt = 66.7% world mined)",
+            "Philippines (270 kt)",
+            "New Caledonia (140 kt)",
+            "Ukraine (historical imported-ore FeNi smelter)"
+          ],
+          "endUses": "Stainless steel (NPI/FeNi) or acid-intensive HPAL conversion into MHP (~9 t sulfur/t Ni) shipped to China for 75% of world NiSO₄",
+          "bottleneckNote": "Indonesia refines 45.1% of total nickel (mostly Class 2) but only ~10% of battery-grade NiSO₄ directly."
+        }
+      ],
+      "provenance": {
+        "sourceId": "ov-geo-ni",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Nickel: 3.9 Mt world mine production, Indonesia 2.6 Mt, Russia 200 kt, Australia -54%, 54% laterite vs 35% sulfide resources",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Nickel pp. 1–2"
+      }
+    },
+    {
+      "id": "lithium-triangle-vs-spodumene",
+      "materialId": "lithium",
+      "title": "Lithium Triangle vs. Spodumene & Bolivia's 23 Mt Paradox",
+      "headline": "Argentina, Bolivia & Chile hold 64 Mt (~43% of Earth's lithium resources) — yet Australia mines the #1 share & Bolivia produces near zero",
+      "whyTonnageLies": "Geological resources, economic reserves, annual mine output, and usable battery chemicals are four completely different numbers. South American salar brines naturally yield lithium carbonate (Li₂CO₃, ideal for LFP cathodes), whereas Australian hard-rock spodumene feeds Chinese conversion plants making lithium hydroxide (LiOH·H₂O, preferred for high-nickel NMC811).",
+      "misconceptionClarification": "Why Bolivia's 23 Mt Salar de Uyuni hasn't flooded the market: Bolivia sits on the #3 measured & indicated lithium resource on Earth (23 Mt, behind U.S. 30 Mt and Argentina 28 Mt in USGS MCS 2026), yet remains absent from top commercial producers because Uyuni's brine carries a very high magnesium-to-lithium (~20:1) ratio and high-altitude rain that disrupt cheap solar evaporation ponds—requiring expensive Direct Lithium Extraction (DLE) still scaling.",
+      "priceCrashNote": "Price-Crash & Chemistry Reality (USGS MCS 2026): Contract battery-grade Li₂CO₃ fell from $63,700/t (2022) to $9,000/t (2025e, -31% YoY), delaying Western hard-rock projects even as U.S. lithium imports remained 97% reliant on the Lithium Triangle (Chile 54%, Argentina 43%).",
+      "affectedTechIds": [
+        "batteries",
+        "ai-datacenters",
+        "robotics"
+      ],
+      "focusPoint": {
+        "lat": -20.13,
+        "lon": -67.49,
+        "label": "Salar de Uyuni (Bolivia — 23 Mt Resources)"
+      },
+      "secondaryPoint": {
+        "lat": -33.86,
+        "lon": 116.06,
+        "label": "Greenbushes Spodumene (Australia — #1 Output)"
+      },
+      "grades": [
+        {
+          "gradeLabel": "Andean Lithium Triangle Brines (Li₂CO₃ → LFP)",
+          "geologyType": "64 Mt identified resources (Argentina 28 Mt, Bolivia 23 Mt, Chile 13 Mt = 43% of 150 Mt world)",
+          "keyCountries": [
+            "Chile (56 kt output / 9.2 Mt #1 reserves — Atacama)",
+            "Argentina (23 kt output / 28 Mt resources — Olaroz/Fénix)",
+            "Bolivia (23 Mt resources / minimal commercial output — Uyuni)"
+          ],
+          "endUses": "In-situ evaporation/DLE into battery-grade Li₂CO₃ (preferred for LFP EV & grid BESS cells); supplies 97% of U.S. lithium imports",
+          "bottleneckNote": "Low Mg:Li Atacama brines thrive on solar evaporation; high Mg:Li Uyuni brines and arid water-table limits constrain scaling."
+        },
+        {
+          "gradeLabel": "Hard-Rock Spodumene Pegmatites (LiOH·H₂O → NMC811)",
+          "geologyType": "Hard-rock 6% Li₂O concentrates (Australia, Zimbabwe, Mali, Brazil, Canada, China)",
+          "keyCountries": [
+            "Australia (92 kt = 31.7% world output — Greenbushes/Pilgangoora)",
+            "China (62 kt = 21.4%)",
+            "Zimbabwe (28 kt = 9.7%)",
+            "Brazil (12 kt)",
+            "Mali (9.4 kt)"
+          ],
+          "endUses": "Shipped overwhelmingly to China (~65%+ global Li chemical refining) for thermal roasting into LiOH·H₂O for high-nickel NMC cathodes",
+          "bottleneckNote": "Fastest to ramp mechanically, yet structurally tethered to Chinese spodumene converters (and China's July 2025 extraction-IP controls)."
+        }
+      ],
+      "provenance": {
+        "sourceId": "ov-geo-li",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Lithium: 150 Mt world measured & indicated resources (U.S. 30 Mt, Argentina 28 Mt, Bolivia 23 Mt, Chile 13 Mt), 290 kt output (Australia 92 kt, China 62 kt, Chile 56 kt, Argentina 23 kt)",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Lithium pp. 1–2"
+      }
+    },
+    {
+      "id": "ree-light-vs-heavy",
+      "materialId": "dysprosium",
+      "title": "Rare Earth Split: Light (Nd/Pr) vs. Heavy Ionic Clays (Dy/Tb)",
+      "headline": "Mining 51 kt of rare earths in California does NOT solve heavy rare earths (Dy/Tb) needed for EV, wind & robot magnets",
+      "whyTonnageLies": "All 17 rare earth elements are reported together as total REO tonnes—hiding the critical divide between abundant light rare earths (Ce, La, Nd, Pr in hard-rock bastnäsite) and scarce heavy rare earths (Dy, Tb in weathered ionic-adsorption clays) required so permanent magnets survive 150–200 °C motor temperatures without demagnetizing.",
+      "misconceptionClarification": "Why the U.S. (51 kt REO, 13.1% of world mining) and Australia (29 kt, 7.4%) still froze when China imposed April 2025 export controls: Mountain Pass bastnäsite ore is heavily weighted toward light rare earths (<1% heavy Dy/Tb), whereas southern China and Kachin State, Burma/Myanmar (22 kt REO shipped directly into China) control the vast majority of commercial heavy rare-earth ionic clay feedstock and ~90%+ of separation.",
+      "priceCrashNote": "April 2025 China Export Control Shock (USGS MCS 2026): China imposed strict export licensing specifically on medium/heavy rare earths (Sm, Gd, Tb, Dy, Lu, Sc, Y) and magnets containing them—proving that light-REE mine tonnage alone cannot insulate Western motors or robotics.",
+      "affectedTechIds": [
+        "motors",
+        "robotics",
+        "aerospace"
+      ],
+      "focusPoint": {
+        "lat": 25.85,
+        "lon": 114.93,
+        "label": "Ganzhou Heavy REE Ionic-Clay Hub (China)"
+      },
+      "secondaryPoint": {
+        "lat": 35.48,
+        "lon": -115.53,
+        "label": "Mountain Pass Bastnäsite Mine (USA — Light REE)"
+      },
+      "grades": [
+        {
+          "gradeLabel": "Heavy Rare Earths — Ionic-Adsorption Clays (Dy, Tb, Y)",
+          "geologyType": "Weathered regolith clays leached in situ (Southern China & Myanmar; emerging Brazil)",
+          "keyCountries": [
+            "China (270 kt total REO — >90% global heavy separation)",
+            "Burma / Myanmar (22 kt REO — exported raw into China)",
+            "Brazil (2 kt ramping — Serra Verde ionic clay)"
+          ],
+          "endUses": "High-coercivity grain-boundary diffusion in NdFeB EV traction motors, offshore wind generators, humanoid robot actuators, defense guidance",
+          "bottleneckNote": "Directly targeted by China's April 2025 MOFCOM Announcement No. 18 licensing regime."
+        },
+        {
+          "gradeLabel": "Light Rare Earths — Bastnäsite & Monazite (Nd, Pr, Ce, La)",
+          "geologyType": "Hard-rock carbonatite & heavy mineral sands",
+          "keyCountries": [
+            "China (Bayan Obo)",
+            "United States (51 kt — Mountain Pass CA)",
+            "Australia (29 kt — Mt Weld → Lynas Malaysia)"
+          ],
+          "endUses": "Base NdPr magnet alloy, fluid-catalytic cracking catalysts, glass polishing powders",
+          "bottleneckNote": "Western mines have scaled light REO concentrates rapidly, yet commercial ex-China heavy-REE separation remains tiny."
+        }
+      ],
+      "provenance": {
+        "sourceId": "ov-geo-re",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Rare Earths: 390 kt world REO (China 270 kt, U.S. 51 kt, Australia 29 kt, Burma 22 kt) and April 2025 heavy-REE controls",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Rare Earths pp. 1–2"
+      }
+    },
+    {
+      "id": "graphite-natural-vs-synthetic",
+      "materialId": "graphite",
+      "title": "Graphite Split: Natural Flake vs. Petroleum Synthetic Anodes",
+      "headline": "Every EV battery holds more graphite by weight than lithium—split between China-purified flake and coal/oil needle coke",
+      "whyTonnageLies": "USGS mine tables track only natural flake graphite (~1.6 Mt/yr) and exclude synthetic graphite completely—even though synthetic graphite made from petroleum needle coke now supplies >60–75% of modern EV battery anodes for faster charging and longer cycle life.",
+      "misconceptionClarification": "Mining natural flake in Mozambique or Madagascar does not immediately break China's battery-anode monopoly: spherical shaping (losing ~50% of flake mass) and hydrofluoric-acid purification (>99.95% C) are >90% concentrated in China, while synthetic graphite relies on ultra-energy-intensive 2,800–3,000 °C Acheson graphitization furnaces and specialty needle coke (e.g., Phillips 66 Humber UK).",
+      "priceCrashNote": "China's December 2023 export controls covered BOTH high-purity synthetic and natural spherical graphite, squeezing anode supply across Korea, Japan, Europe, and North America.",
+      "affectedTechIds": [
+        "batteries",
+        "ai-datacenters",
+        "nuclear"
+      ],
+      "focusPoint": {
+        "lat": 53.63,
+        "lon": -0.22,
+        "label": "Phillips 66 Humber Needle-Coke Refinery (UK)"
+      },
+      "secondaryPoint": {
+        "lat": -13.18,
+        "lon": 38.62,
+        "label": "Balama Natural Flake Deposit (Mozambique)"
+      },
+      "grades": [
+        {
+          "gradeLabel": "Natural Flake → Spherical Purified Graphite (SPG)",
+          "geologyType": "Metamorphic crystalline flake deposits (China, Mozambique, Madagascar, Brazil)",
+          "keyCountries": [
+            "China (dominant miner & >90% spherical purification)",
+            "Mozambique (Syrah Balama — feeding Vidalia LA)",
+            "Madagascar",
+            "Brazil"
+          ],
+          "endUses": "Lower-cost, lower-carbon battery anode blends, refractories, lubricants",
+          "bottleneckNote": "Requires micronizing, spheronizing, and acid/thermal purification to 99.95% carbon."
+        },
+        {
+          "gradeLabel": "Synthetic Graphite (Petroleum / Coal Tar Needle Coke)",
+          "geologyType": "Refinery byproduct needle coke graphitized at ~3,000 °C (excluded from USGS mine totals)",
+          "keyCountries": [
+            "China (>75% global synthetic anode graphitization)",
+            "United Kingdom (Phillips 66 Humber specialty needle coke)",
+            "Japan & South Korea (specialty needle coke/anodes)"
+          ],
+          "endUses": "Fast-charging EV anodes, nuclear-grade isotropic moderator graphite, electric-arc steel electrodes",
+          "bottleneckNote": "Consumes ~10–12 MWh electricity per tonne; directly subject to China Dec 2023 dual-use export controls."
+        }
+      ],
+      "provenance": {
+        "sourceId": "ov-geo-gr",
+        "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+        "date": "2026-02",
+        "scope": "USGS MCS 2026 Graphite & IEA GCMO 2026 anode natural vs synthetic processing shares",
+        "status": "reported",
+        "locator": "USGS MCS 2026 Graphite & IEA GCMO 2026"
+      }
+    }
+  ]
+}

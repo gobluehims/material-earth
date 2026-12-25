@@ -3,6 +3,8 @@ import rawPolicyHorizon from "./policy-horizon.json";
 import rawSubstitutions from "./substitutions.json";
 import rawHiddenChampions from "./hidden-champions.json";
 import rawDominoEngine from "./domino-engine.json";
+import rawGeologyGrades from "./geology-grades.json";
+import rawOwnershipControls from "./ownership-controls.json";
 import type { Source } from "../../types";
 import type { DataStatus, Provenance } from "../supply-chains/schema";
 
@@ -208,6 +210,65 @@ export interface TtsFramework {
   phases: TtsPhaseDefinition[];
 }
 
+export interface GradeSplitVariant {
+  gradeLabel: string;
+  geologyType: string;
+  keyCountries: string[];
+  endUses: string;
+  bottleneckNote: string;
+}
+
+export interface GeologyParadox {
+  id: string;
+  materialId: string;
+  title: string;
+  headline: string;
+  whyTonnageLies: string;
+  misconceptionClarification: string;
+  priceCrashNote: string;
+  affectedTechIds: string[];
+  focusPoint: { lat: number; lon: number; label: string };
+  secondaryPoint: { lat: number; lon: number; label: string };
+  grades: GradeSplitVariant[];
+  provenance: Provenance;
+}
+
+export interface OwnershipEntry {
+  id: string;
+  asset: string;
+  material: string;
+  hostCountry: string;
+  controllingEntity: string;
+  ownerHomeCountry: string;
+  primaryOfftakeCountry: string;
+  lat: number;
+  lon: number;
+  flagVsOwnerGap: string;
+  provenance: Provenance;
+}
+
+export interface ExportControlEvent {
+  id: string;
+  date: string;
+  yearLabel: string;
+  actor: string;
+  category: "export-control" | "sanction-policy" | "price-crash" | "ip-control";
+  title: string;
+  materials: string[];
+  impact: string;
+  status: string;
+  provenance: Provenance;
+}
+
+export interface PhysicalConstraintCard {
+  id: string;
+  title: string;
+  metricDisplay: string;
+  category: "time" | "refining" | "economics" | "trajectory" | "water" | "power";
+  summary: string;
+  provenance: Provenance;
+}
+
 interface OverlayDatasetBase {
   schemaVersion: "intel-overlay-v1";
   datasetRevision: string;
@@ -245,7 +306,19 @@ export const dominoEngineDataset =
     ttsFramework: TtsFramework;
   };
 
-export const INTEL_OVERLAY_REVISION = maritimeDataset.datasetRevision;
+export const geologyGradesDataset =
+  rawGeologyGrades as unknown as OverlayDatasetBase & {
+    paradoxes: GeologyParadox[];
+  };
+
+export const ownershipControlsDataset =
+  rawOwnershipControls as unknown as OverlayDatasetBase & {
+    ownershipMatrix: OwnershipEntry[];
+    controlTimeline: ExportControlEvent[];
+    physicalConstraints: PhysicalConstraintCard[];
+  };
+
+export const INTEL_OVERLAY_REVISION = geologyGradesDataset.datasetRevision;
 export const MARITIME_CHOKEPOINTS: readonly MaritimeChokepoint[] =
   maritimeDataset.chokepoints;
 export const PHYSICAL_HANDLING_PROFILES: readonly PhysicalHandlingProfile[] =
@@ -267,6 +340,14 @@ export const DUAL_SHOCK_PRESETS: readonly DualShockPreset[] =
 export const CROSS_TECH_COLLISIONS: readonly CrossTechCollision[] =
   dominoEngineDataset.crossTechCollisions;
 export const TTS_FRAMEWORK: TtsFramework = dominoEngineDataset.ttsFramework;
+export const GEOLOGY_PARADOXES: readonly GeologyParadox[] =
+  geologyGradesDataset.paradoxes;
+export const OWNERSHIP_MATRIX: readonly OwnershipEntry[] =
+  ownershipControlsDataset.ownershipMatrix;
+export const EXPORT_CONTROL_TIMELINE: readonly ExportControlEvent[] =
+  ownershipControlsDataset.controlTimeline;
+export const PHYSICAL_CONSTRAINTS: readonly PhysicalConstraintCard[] =
+  ownershipControlsDataset.physicalConstraints;
 
 export const EU_CRMA_CEILING_PCT = 65;
 
@@ -278,6 +359,8 @@ export const allIntelOverlaySources: Source[] = Array.from(
       ...substitutionsDataset.sources,
       ...hiddenChampionsDataset.sources,
       ...dominoEngineDataset.sources,
+      ...geologyGradesDataset.sources,
+      ...ownershipControlsDataset.sources,
     ].map((source) => [source.id, source]),
   ).values(),
 );

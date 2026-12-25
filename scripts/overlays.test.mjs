@@ -68,7 +68,7 @@ test("Wave B+C intelligence overlays: Maritime, Policy/2030F, Economy Duel & Esc
         crma.breachingGlobalStages.length +
           crma.compliantGlobalStages.length +
           crma.qualitativeOrTradeStages.length,
-        72,
+        90,
       );
       for (const b of crma.breachingGlobalStages) {
         assert.equal(b.basis, "global-share");
@@ -95,7 +95,7 @@ test("Wave B+C intelligence overlays: Maritime, Policy/2030F, Economy Duel & Esc
   );
 
   await t.test(
-    "Economy Duel compares any 2 economies across all 12 technologies × 6 stages including Japan & South Korea bloc",
+    "Economy Duel compares any 2 economies across all 15 technologies × 6 stages including Japan & South Korea bloc",
     () => {
       assert.equal(atlas.ECONOMY_DUEL_PRESETS.length, 4);
 
@@ -104,13 +104,13 @@ test("Wave B+C intelligence overlays: Maritime, Policy/2030F, Economy Duel & Esc
           preset.countryA,
           preset.countryB,
         );
-        assert.equal(duel.rows.length, 12);
+        assert.equal(duel.rows.length, 15);
         assert.equal(
           duel.totalStagesALeads +
             duel.totalStagesBLeads +
             duel.totalTiedStages,
-          72,
-          `${preset.id} tallies sum to 72`,
+          90,
+          `${preset.id} tallies sum to 90`,
         );
         assert.ok(duel.duelCountryRoles.size >= 2);
         const md = atlas.generateEconomyDuelBriefingMd(duel);
@@ -127,13 +127,13 @@ test("Wave B+C intelligence overlays: Maritime, Policy/2030F, Economy Duel & Esc
   );
 
   await t.test(
-    "Engineering substitution escape hatches cover all 12 technologies with primary provenance",
+    "Engineering substitution escape hatches cover all 15 technologies with primary provenance",
     () => {
-      assert.equal(overlays.ENGINEERING_SUBSTITUTIONS.length, 18);
+      assert.equal(overlays.ENGINEERING_SUBSTITUTIONS.length, 21);
       const techs = new Set(
         overlays.ENGINEERING_SUBSTITUTIONS.map((s) => s.technologyId),
       );
-      assert.equal(techs.size, 12);
+      assert.equal(techs.size, 15);
       for (const sub of overlays.ENGINEERING_SUBSTITUTIONS) {
         assert.ok(overlays.MATURITY_LABELS[sub.maturity]);
         assert.match(sub.provenance.url, /^https:\/\//);

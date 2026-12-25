@@ -33,6 +33,8 @@ import {
   Server,
   Bot,
   Atom,
+  Sun,
+  Sprout,
   Crown,
   Search,
   BookOpen,
@@ -106,7 +108,11 @@ import {
 } from "./data/supply-chains/briefings";
 import type { SupplyChainMapOverlay } from "./components/Globe";
 import type { GlobeArcLine, GlobeFacilityPoint } from "./components/GlobeRoutes";
-import type { Exchange } from "./data/ask";
+import {
+  askRagAnalyst,
+  type RagAction,
+  type RagExchange,
+} from "./data/ragEngine";
 import { initialState, reducer, writeUrl } from "./state";
 import type { Action, State } from "./state";
 import type { Measure, View } from "./types";
@@ -164,6 +170,8 @@ const icons: Record<string, LucideIcon> = {
   Server,
   Bot,
   Atom,
+  Sun,
+  Sprout,
 };
 const batteryMaterialIds = new Set(batteryRows(1).map((row) => row.material));
 const noSites: typeof data.sites = [];
@@ -222,7 +230,7 @@ export default function App() {
     lon: number;
     key: number;
   } | null>(null);
-  const [askHistory, setAskHistory] = useState<Exchange[]>([]);
+  const [askHistory, setAskHistory] = useState<RagExchange[]>([]);
   const [sourceIds, setSourceIds] = useState<string[]>([]);
   const [searchKind, setSearchKind] = useState<
     "all" | "material" | "country" | "technology"
@@ -2157,7 +2165,23 @@ export default function App() {
             onOpenBriefings={openBriefings}
             onOpenBoardroom={() => setDialog("boardroom")}
             onToggleCinema={() => setCinemaMode((v) => !v)}
-            onOpenAskDialog={() => setDialog("ask")}
+            onOpenAskDialog={(prefill?: string) => {
+              if (prefill && prefill.trim()) {
+                setAskHistory((prev) => [
+                  ...prev.slice(-11),
+                  {
+                    id: (prev.at(-1)?.id ?? 0) + 1,
+                    question: prefill.trim(),
+                    answer: askRagAnalyst(
+                      prefill.trim(),
+                      state.batteryCapacity,
+                      prev.at(-1)?.answer.memory,
+                    ),
+                  },
+                ]);
+              }
+              setDialog("ask");
+            }}
             capacity={state.batteryCapacity}
             initial={searchInitial}
             kind={searchKind}
@@ -2197,6 +2221,93 @@ export default function App() {
             history={askHistory}
             setHistory={setAskHistory}
             capacity={state.batteryCapacity}
+            onRagAction={(act: RagAction) => {
+              if (act.kind === "country") {
+                const centroid = COUNTRY_CENTROIDS[act.target];
+                if (centroid) {
+                  setFocusStop({
+                    index: -1,
+                    lat: centroid[1],
+                    lon: centroid[0],
+                    key: Date.now(),
+                  });
+                }
+                patch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  intelScope: "global",
+                  intelDeck: "country",
+                  intelCountry: act.target,
+                  country: act.target !== "European Union" ? act.target : null,
+                  intelShock: null,
+                  autoRotate: false,
+                });
+              } else if (act.kind === "tech") {
+                const [tid, sid] = act.target.split(":");
+                const meta = TECHNOLOGY_META_BY_ID[tid];
+                if (meta) {
+                  patch({
+                    view: "surface",
+                    geoLayer: "chain",
+                    intelScope: "tech",
+                    intelDeck: "chain",
+                    variant: meta.defaultVariantId,
+                    supplyStage: sid ?? "raw-extraction",
+                    intelShock: null,
+                    autoRotate: false,
+                  });
+                }
+              } else if (act.kind === "champion") {
+                const hc = HIDDEN_CHAMPIONS.find((c) => c.id === act.target);
+                if (hc) {
+                  setFocusStop({
+                    index: -1,
+                    lat: hc.lat,
+                    lon: hc.lon,
+                    key: Date.now(),
+                  });
+                }
+                patch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  intelScope: "global",
+                  intelDeck: "champions",
+                  showHiddenChampions: true,
+                  selectedChampion: act.target,
+                  autoRotate: false,
+                });
+              } else if (act.kind === "shock") {
+                patch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  intelScope: "global",
+                  intelDeck: "stress",
+                  intelShock: act.target,
+                  showShading: true,
+                  showPlants: true,
+                  showArcs: true,
+                  autoRotate: false,
+                });
+              } else if (act.kind === "scale") {
+                patch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  intelScope: "global",
+                  intelDeck: "scale",
+                  intelShock: null,
+                  autoRotate: false,
+                });
+              } else {
+                patch({
+                  view: "surface",
+                  geoLayer: "chain",
+                  intelScope: "global",
+                  intelDeck: "truth",
+                  intelShock: null,
+                  autoRotate: false,
+                });
+              }
+            }}
             onClose={() => {
               setDialog(null);
               requestAnimationFrame(() =>

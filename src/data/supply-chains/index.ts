@@ -10,6 +10,9 @@ import rawClocks from "./clocks.json";
 import rawAiDatacenters from "./ai-datacenters.json";
 import rawRobotics from "./robotics.json";
 import rawQuantum from "./quantum.json";
+import rawSolar from "./solar.json";
+import rawNuclear from "./nuclear.json";
+import rawFertilizersPharma from "./fertilizers-pharma.json";
 import type { Source } from "../../types";
 import type {
   ChemicalPathway,
@@ -49,9 +52,14 @@ export const roboticsSupplyChain =
   rawRobotics as unknown as TechnologySupplyChain;
 export const quantumSupplyChain =
   rawQuantum as unknown as TechnologySupplyChain;
+export const solarSupplyChain = rawSolar as unknown as TechnologySupplyChain;
+export const nuclearSupplyChain =
+  rawNuclear as unknown as TechnologySupplyChain;
+export const fertilizersPharmaSupplyChain =
+  rawFertilizersPharma as unknown as TechnologySupplyChain;
 
 /**
- * Registry of multi-stage supply-chain datasets covering all 12 Material Earth
+ * Registry of multi-stage supply-chain datasets covering all 15 Material Earth
  * technology families on the shared supply-chain-v1 schema.
  */
 export const supplyChains: readonly TechnologySupplyChain[] = [
@@ -67,6 +75,9 @@ export const supplyChains: readonly TechnologySupplyChain[] = [
   aiDatacentersSupplyChain,
   roboticsSupplyChain,
   quantumSupplyChain,
+  solarSupplyChain,
+  nuclearSupplyChain,
+  fertilizersPharmaSupplyChain,
 ];
 
 export const supplyChainsByTechnology: Readonly<
